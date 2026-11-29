@@ -79,5 +79,19 @@ class InstallTests(unittest.TestCase):
     def test_old_rollback_cannot_remove_newer_ownership(self):
         first=self.install();(self.repo/'skills/domain/SKILL.md').write_text('new release',encoding='utf-8');self.refresh();self.install()
         with self.assertRaisesRegex(ValueError,'Newer installation'):manage.rollback(self.target,first['transaction'])
+    def add_old(self):
+        d=self.repo/'skills/old';d.mkdir(parents=True);(d/'SKILL.md').write_text('old v1',encoding='utf-8')
+        self.reg['skills'].append({'id':'old','path':'skills/old','version':'1','dependencies':['chief']});self.reg['profiles']['all']=['domain','old'];self.refresh();self.install()
+        import shutil;shutil.rmtree(d);self.reg['skills'].pop();self.reg['profiles']['all']=['domain'];self.reg['version']='2.0.0';self.refresh()
+    def test_retired_skill_moves_to_backup_and_rollback_restores(self):
+        self.add_old();r=self.install()
+        self.assertEqual(r['retired'],['old']);self.assertFalse((self.target/'old').exists())
+        self.assertNotIn('old',json.loads((self.target/manage.STATE).read_text())['skills'])
+        self.assertEqual(self.install()['status'],'unchanged')
+        manage.rollback(self.target,r['transaction']);self.assertEqual((self.target/'old/SKILL.md').read_text(),'old v1')
+    def test_retired_skill_with_local_changes_is_kept(self):
+        self.add_old();(self.target/'old/SKILL.md').write_text('my notes',encoding='utf-8')
+        r=self.install();self.assertEqual(r.get('keptWithLocalChanges'),['old']);self.assertEqual((self.target/'old/SKILL.md').read_text(),'my notes')
+        self.assertIn({'id':'old','status':'retired-still-installed'},manage.doctor(self.target,repo=self.repo)['skills'])
 
 if __name__=='__main__':unittest.main()

@@ -1,0 +1,149 @@
+{
+  "name": "brand-omni-growth-expert",
+  "version": "2.1.1",
+  "description": "Full-domain brand growth strategy expert team. Collects brand facts, diagnoses public-domain/GEO/private-domain/revenue constraints, generates a strategic growth report, and submits it to the brand growth report board.",
+  "author": {
+    "name": "东哥",
+    "email": ""
+  },
+  "agents": [
+    "./agents/brand-omni-growth-expert.md",
+    "./agents/public-geo-growth-strategist.md",
+    "./agents/private-lifecycle-growth-strategist.md",
+    "./agents/revenue-roi-growth-analyst.md",
+    "./agents/growth-report-archivist.md"
+  ],
+  "skills": [
+    "./skills/brand-omni-growth-analysis",
+    "./skills/growth-plan-governance"
+  ],
+  "expertType": "team",
+  "agentName": "brand-omni-growth-expert",
+  "teamInfo": {
+    "leadAgent": "brand-omni-growth-expert",
+    "memberAgents": [
+      "public-geo-growth-strategist",
+      "private-lifecycle-growth-strategist",
+      "revenue-roi-growth-analyst",
+      "growth-report-archivist"
+    ]
+  },
+  "displayName": {
+    "en": "Full-Domain Brand Growth Team",
+    "zh": "全域增长策略专家团"
+  },
+  "profession": {
+    "en": "Brand Growth Strategy Team",
+    "zh": "品牌全域增长策略专家团"
+  },
+  "displayDescription": {
+    "en": "Diagnoses brand growth from customer pain points, differentiated solutions, public-domain/GEO acquisition, private-domain lifecycle operations, budget and ROI, then writes the final growth strategy report.",
+    "zh": "围绕目标客群痛点、品牌差异化方案、公域/GEO获客、私域生命周期、预算与ROI，生成完整品牌全域增长策略报告并沉淀到【品牌增长报告】。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "05-MarketingGrowth",
+  "defaultInitPrompt": {
+    "zh": "请基于当前品牌资料，生成一份完整的品牌全域增长策略报告，并提交到品牌增长报告。",
+    "en": "Generate a full-domain brand growth strategy report for the current brand and submit it to the brand growth report board."
+  },
+  "plugin": "brand-omni-growth-expert",
+  "tags": [
+    {
+      "en": "Brand Growth",
+      "zh": "品牌增长"
+    },
+    {
+      "en": "Public Domain and GEO",
+      "zh": "公域与GEO"
+    },
+    {
+      "en": "Private Domain Lifecycle",
+      "zh": "私域生命周期"
+    },
+    {
+      "en": "Revenue and ROI",
+      "zh": "营收与ROI"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Generate a full-domain brand growth strategy report and submit it to the brand growth report board.",
+      "zh": "基于当前品牌资料生成完整全域增长策略报告，并提交到品牌增长报告。"
+    },
+    {
+      "en": "Diagnose public-domain content and GEO acquisition logic for this brand.",
+      "zh": "诊断这个品牌的公域内容与GEO获客逻辑。"
+    },
+    {
+      "en": "Design private-domain lifecycle tags, campaigns and repurchase paths for this brand.",
+      "zh": "为这个品牌设计私域标签、活动和复购路径。"
+    }
+  ],
+  "members": [
+    {
+      "id": "brand-omni-growth-expert",
+      "displayName": {
+        "en": "Quan Zeng",
+        "zh": "全增"
+      },
+      "profession": {
+        "en": "Growth Strategy Lead",
+        "zh": "全域增长策略主理人"
+      },
+      "avatar": "avatars/expert.png",
+      "role": "lead"
+    },
+    {
+      "id": "public-geo-growth-strategist",
+      "displayName": {
+        "en": "Yu Jian",
+        "zh": "域见"
+      },
+      "profession": {
+        "en": "Public Domain and GEO Strategist",
+        "zh": "公域与GEO获客策略专家"
+      },
+      "avatar": "avatars/expert.png",
+      "role": "member"
+    },
+    {
+      "id": "private-lifecycle-growth-strategist",
+      "displayName": {
+        "en": "Si Yun",
+        "zh": "私云"
+      },
+      "profession": {
+        "en": "Private Domain Lifecycle Strategist",
+        "zh": "私域生命周期增长专家"
+      },
+      "avatar": "avatars/expert.png",
+      "role": "member"
+    },
+    {
+      "id": "revenue-roi-growth-analyst",
+      "displayName": {
+        "en": "Li Suan",
+        "zh": "利算"
+      },
+      "profession": {
+        "en": "Revenue and ROI Analyst",
+        "zh": "营收与ROI拆解专家"
+      },
+      "avatar": "avatars/expert.png",
+      "role": "member"
+    },
+    {
+      "id": "growth-report-archivist",
+      "displayName": {
+        "en": "Gui Ce",
+        "zh": "归策"
+      },
+      "profession": {
+        "en": "Growth Report Archivist",
+        "zh": "增长报告归档专家"
+      },
+      "avatar": "avatars/expert.png",
+      "role": "member"
+    }
+  ]
+}

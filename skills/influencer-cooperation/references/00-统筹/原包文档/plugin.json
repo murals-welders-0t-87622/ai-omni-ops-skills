@@ -1,0 +1,74 @@
+{
+  "name": "kol-screening-team",
+  "version": "1.0.0",
+  "description": "KOL screening and tracking expert team for brand-influencer collaboration",
+  "author": {
+    "name": "Wang Xiaodong",
+    "email": "wangxiaodong@17ai.site"
+  },
+  "agents": [
+    "./agents/kol-screening-team-team-lead.md",
+    "./agents/kol-matcher.md",
+    "./agents/kol-tracker.md"
+  ],
+
+  "expertType": "team",
+  "agentName": "kol-screening-team-team-lead",
+  "teamInfo": {
+    "leadAgent": "kol-screening-team-team-lead",
+    "memberAgents": ["kol-matcher", "kol-tracker"]
+  },
+
+  "displayName": {
+    "en": "KOL Screening Team",
+    "zh": "达人合作筛选专家团"
+  },
+  "profession": {
+    "en": "KOL Screening Team",
+    "zh": "达人合作筛选专家团"
+  },
+  "displayDescription": {
+    "en": "End-to-end KOL discovery, matching, and performance tracking via brand MCP tools",
+    "zh": "基于品牌MCP实现全链路达人搜索、智能匹配推荐、合作跟踪与效果评估，助力品牌精准选对达人"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "05-MarketingGrowth",
+  "defaultInitPrompt": {
+    "zh": "帮我从品牌资料库出发，搜索匹配达人并建立达人跟踪体系",
+    "en": "Help me discover matching KOLs from brand profile and set up creator tracking"
+  },
+  "plugin": "kol-screening-team",
+  "tags": [
+    { "en": "KOL Matching", "zh": "达人匹配" },
+    { "en": "Creator Tracking", "zh": "达人跟踪" },
+    { "en": "Brand Marketing", "zh": "品牌营销" }
+  ],
+  "quickPrompts": [
+    { "en": "Help me discover matching KOLs from brand profile and set up creator tracking", "zh": "帮我从品牌资料库出发，搜索匹配达人并建立达人跟踪体系" },
+    { "en": "Search KOLs by keywords and add qualified ones to the match list", "zh": "按关键词搜索抖音达人，筛选符合品牌定位的达人加入匹配列表" },
+    { "en": "Review tracked creator performance and suggest next actions", "zh": "查看达人跟踪数据，评估合作效果并给出复投/调整/暂停建议" }
+  ],
+  "members": [
+    {
+      "id": "kol-screening-team-team-lead",
+      "displayName": { "en": "Ren Jianren", "zh": "任荐仁" },
+      "profession": { "en": "KOL Collaboration Director", "zh": "达人合作总监" },
+      "avatar": "avatars/kol-screening-team-team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "kol-matcher",
+      "displayName": { "en": "Zhen Huiyan", "zh": "甄慧眼" },
+      "profession": { "en": "KOL Matching Specialist", "zh": "达人匹配专家" },
+      "avatar": "avatars/kol-matcher.png",
+      "role": "member"
+    },
+    {
+      "id": "kol-tracker",
+      "displayName": { "en": "Gu Xiaoguo", "zh": "顾效果" },
+      "profession": { "en": "Creator Performance Tracker", "zh": "达人跟踪专家" },
+      "avatar": "avatars/kol-tracker.png",
+      "role": "member"
+    }
+  ]
+}

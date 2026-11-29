@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="csrf-token" content="__CSRF_TOKEN__">
+  <title>专家团治理工作台</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">G</span>
+      <div>
+        <strong>专家团治理工作台</strong>
+        <span>本地任务记录 · 版本追溯</span>
+      </div>
+    </div>
+    <div class="top-actions">
+      <span class="local-badge"><i></i>仅本机运行</span>
+      <button class="button button-quiet" id="backup-button">创建备份</button>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="intro">
+      <div>
+        <p class="eyebrow">LOCAL GOVERNANCE</p>
+        <h1>让每次交接都有据可查</h1>
+        <p class="intro-copy">记录任务阶段、确认版本与产物。专家实际调用、客户端加载状态及 Ontology 服务状态不会由本地页面代为推断。</p>
+      </div>
+      <div class="authority-card">
+        <span class="status-dot"></span>
+        <div><strong>本地记录权威</strong><span>路线与质量策略仍为草案</span></div>
+        <span class="draft-pill" id="policy-status">读取中</span>
+      </div>
+    </section>
+
+    <section class="stats-grid" aria-label="运行概览">
+      <article class="stat-card"><span>任务总数</span><strong id="stat-tasks">—</strong><small>SQLite 持久化记录</small></article>
+      <article class="stat-card"><span>待处理任务</span><strong id="stat-open">—</strong><small>需要继续或补充证据</small></article>
+      <article class="stat-card"><span>版本候选</span><strong id="stat-releases">—</strong><small>快照校验不等于正式发布</small></article>
+      <article class="stat-card"><span>加载证据</span><strong class="stat-unknown">未验证</strong><small>需 WorkBuddy 现场验收</small></article>
+    </section>
+
+    <nav class="tabs" aria-label="工作台模块">
+      <button class="tab active" data-tab="tasks-view">任务工作台</button>
+      <button class="tab" data-tab="versions-view">版本治理</button>
+      <span class="tab-note">数据目录由 DOUYIN_GOVERNANCE_HOME 配置</span>
+    </nav>
+
+    <section id="tasks-view" class="view active">
+      <div class="task-layout">
+        <div class="panel task-panel">
+          <div class="panel-heading">
+            <div><p class="eyebrow">TASKS</p><h2>任务记录</h2></div>
+            <button class="button button-quiet" id="refresh-tasks">刷新</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>品牌 / 目标</th><th>路线</th><th>状态</th><th>版本</th><th></th></tr></thead>
+              <tbody id="task-rows"><tr><td colspan="5" class="empty">正在读取任务…</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="panel create-panel">
+          <div class="panel-heading"><div><p class="eyebrow">NEW TASK</p><h2>创建任务</h2></div></div>
+          <form id="create-task-form" class="form-stack">
+            <label>品牌标识<input name="brand_id" required placeholder="例如 brand-alpha"></label>
+            <label>任务目标<input name="goal" required placeholder="希望专家团交付什么"></label>
+            <label>验收终点<input name="scope_end" required placeholder="例如：验收通过的选题方案"></label>
+            <label>业务路线<select name="route_hint" id="route-select" required></select></label>
+            <label>来源引用 <span class="optional">每行一条，可留空</span><textarea name="source_refs" rows="3" placeholder="file:brief.md"></textarea></label>
+            <p class="form-note">内容家族在选题确认时绑定到选定的候选版本。</p>
+            <button class="button button-primary" type="submit">建立本地任务</button>
+          </form>
+        </aside>
+      </div>
+
+      <section class="panel execution-panel" aria-label="专家与技能调用概况">
+        <div class="panel-heading">
+          <div><p class="eyebrow">EXECUTION TRACE</p><h2>专家与 Skill 调用</h2></div>
+          <button class="button button-quiet" id="refresh-execution">刷新</button>
+        </div>
+        <p class="form-note">仅统计已通过工具上报的调用。成功率以有结果的调用为分母；开始后未回报不算成功或失败。耗时为两次上报之间的时间。</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>类型 / 名称</th><th>调用</th><th>成功</th><th>失败</th><th>已恢复</th><th>未回报</th><th>上报耗时均值</th></tr></thead>
+            <tbody id="execution-rows"><tr><td colspan="7" class="empty">暂无专家或 Skill 调用回执</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel detail-panel" id="task-detail">
+        <div class="empty-detail"><span class="empty-icon">↗</span><strong>选择一条任务查看详情</strong><span>任务阶段、专家与 Skill 执行、失败处理及版本记录会显示在这里。</span></div>
+      </section>
+    </section>
+
+    <section id="versions-view" class="view">
+      <section class="panel source-diff-panel">
+        <div class="panel-heading"><div><p class="eyebrow">SOURCE REVISION</p><h2>当前源码与最近快照对比</h2></div><button class="button button-quiet" id="refresh-diff">重新扫描</button></div>
+        <div class="source-summary" id="source-summary"><div class="empty">正在扫描白名单文件…</div></div>
+      </section>
+      <div class="version-layout">
+        <section class="panel">
+          <div class="panel-heading"><div><p class="eyebrow">RELEASE CANDIDATES</p><h2>不可变快照</h2></div><button class="button button-quiet" id="refresh-releases">刷新</button></div>
+          <div id="release-list" class="release-list"><div class="empty">正在读取版本记录…</div></div>
+        </section>
+        <section class="panel">
+          <div class="panel-heading"><div><p class="eyebrow">SNAPSHOT</p><h2>生成候选快照</h2></div></div>
+          <form id="release-form" class="form-stack">
+            <label>候选版本号<input name="version" required pattern="[0-9]+\.[0-9]+\.[0-9]+" placeholder="例如 4.0.0"></label>
+            <div class="field-row">
+              <label>契约版本<input name="contract_version" value="handoff-contract/1.0.0" required></label>
+              <label>策略版本<input name="policy_version" value="gates/1.0.0" required></label>
+            </div>
+            <label>兼容等级<select name="level"><option>PATCH</option><option>MINOR</option><option>MAJOR</option></select></label>
+            <label>变更原因<input name="reason" required placeholder="说明兼容性判断依据"></label>
+            <label>验证引用 <span class="optional">每行一条，例如测试名或报告路径</span><textarea name="validation_refs" rows="3" placeholder="A2 自动化回归测试"></textarea></label>
+            <button class="button button-primary" type="submit">生成候选并校验</button>
+            <p class="form-note">快照仅包含专家包白名单文件；不会安装、发布或证明运行时已加载。</p>
+          </form>
+        </section>
+      </div>
+
+      <section class="panel usage-panel">
+        <div class="panel-heading"><div><p class="eyebrow">VERSION USAGE</p><h2>任务版本使用登记</h2></div></div>
+        <form id="usage-form" class="usage-form">
+          <label>任务<select name="task_id" id="usage-task" required></select></label>
+          <label>候选版本<select name="release_id" id="usage-release" required></select></label>
+          <label>记录阶段<select name="phase"><option value="start">开始使用</option><option value="end">结束使用</option></select></label>
+          <button class="button button-primary" type="submit">登记使用</button>
+        </form>
+        <p class="form-note">开始登记默认显示 installed / loaded 为“未验证”。本地登记不是 WorkBuddy 加载回执。</p>
+        <div id="usage-receipt" class="inline-message" aria-live="polite"></div>
+      </section>
+    </section>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <footer><span>专家团优化 · 本地治理原型</span><span>服务端绑定 127.0.0.1 · SQLite WAL</span></footer>
+  </main>
+</body>
+</html>

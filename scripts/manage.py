@@ -82,12 +82,20 @@ def install(target,profile='all',names=None,dry=False,adopt=False,repo=REPO):
         elif not prior and adopt:action='adopt-with-backup'
         else:raise ValueError('Local or unmanaged changes; no files changed: '+n+' (review first; --adopt-existing only for reviewed unmanaged copies)')
         plans.append({'id':n,'action':action,'files':result,'baseFiles':expected,'localFiles':local_files,'version':r['version'],'source':r['path']})
+    # Managed skills that the new release no longer ships are retired: unchanged copies move into this
+    # transaction's backup (rollback restores them); locally edited copies stay and are reported.
+    current_ids={r['id'] for r in reg['skills']};retire=[];kept=[];dropped=[]
+    for n in sorted(set(old['skills'])-current_ids):
+        d=safe_child(target,n);cur=digest(d)
+        if cur is None:dropped.append(n)
+        elif cur==old['skills'][n]['files']:retire.append(n)
+        else:kept.append(n)
     warnings=check_other_scopes(target,rows)
     if warnings and not dry:raise ValueError('Duplicate skills exist in another user scope; choose that existing scope with --target and review: '+', '.join(warnings))
-    if dry:return {'dryRun':True,'target':str(target),'plan':[{k:v for k,v in p.items() if k not in {'files'}} for p in plans],'otherScopeDuplicates':warnings}
+    if dry:return {'dryRun':True,'target':str(target),'plan':[{k:v for k,v in p.items() if k not in {'files'}} for p in plans],'retire':retire,'keptWithLocalChanges':kept,'otherScopeDuplicates':warnings}
     changes=[p for p in plans if p['action']!='unchanged']
     # First-time unchanged adoption still needs an ownership receipt for future safe updates.
-    if not changes and all(p['id'] in old['skills'] for p in plans):return {'status':'unchanged','target':str(target)}
+    if not changes and not retire and not dropped and all(p['id'] in old['skills'] for p in plans):return {'status':'unchanged','target':str(target),'keptWithLocalChanges':kept}
     tid=datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S')+'-'+uuid.uuid4().hex[:8]
     backup=target/BACKUPS/tid;backup.mkdir(parents=True)
     journal={'schemaVersion':1,'id':tid,'status':'preparing','before':old,'after':json.loads(json.dumps(old)),'changed':[],'release':release['version']}
@@ -104,6 +112,7 @@ def install(target,profile='all',names=None,dry=False,adopt=False,repo=REPO):
                     destination.parent.mkdir(parents=True,exist_ok=True); shutil.copy2(source,destination)
             if digest(stage)!=p['files']:raise ValueError('Staged copy mismatch: '+n)
         for p in plans:journal['after']['skills'][p['id']]={'version':p['version'],'files':p['files'],'baseFiles':p['baseFiles'],'release':release['version']}
+        for n in retire+dropped:journal['after']['skills'].pop(n,None)
         journal['status']='applying';write(backup/'transaction.json',journal)
         for p in changes:
             n=p['id'];dest=safe_child(target,n);had=dest.exists()
@@ -113,11 +122,17 @@ def install(target,profile='all',names=None,dry=False,adopt=False,repo=REPO):
                 prev=backup/'previous'/n;prev.parent.mkdir(exist_ok=True);dest.rename(prev)
             (backup/'staged'/n).rename(dest)
             journal['changed'][-1]['phase']='done';write(backup/'transaction.json',journal)
+        for n in retire:
+            dest=safe_child(target,n)
+            journal['changed'].append({'id':n,'hadPrevious':True,'installedFiles':None,'phase':'pending','retired':True})
+            write(backup/'transaction.json',journal)
+            prev=backup/'previous'/n;prev.parent.mkdir(exist_ok=True);dest.rename(prev)
+            journal['changed'][-1]['phase']='done';write(backup/'transaction.json',journal)
         write(target/STATE,journal['after']);journal['status']='complete';write(backup/'transaction.json',journal)
     except BaseException:
         rollback(target,tid,recover=True)
         raise
-    return {'status':'installed','transaction':tid,'target':str(target),'changed':len(changes),'skills':len(plans)}
+    return {'status':'installed','transaction':tid,'target':str(target),'changed':len(changes),'skills':len(plans),'retired':retire,'keptWithLocalChanges':kept}
 def rollback(target,tid,recover=False):
     target=target.expanduser().resolve()
     if not re.fullmatch(r'[A-Za-z0-9T-]+',tid):raise ValueError('Invalid transaction id')
@@ -147,6 +162,9 @@ def doctor(target,repo=REPO):
         current=digest(safe_child(target,r['id']));owned=state['skills'].get(r['id'])
         status='missing' if current is None else ('current' if current==digest(repo/r['path']) else ('managed-with-local' if owned and current==owned['files'] and owned.get('baseFiles',owned['files'])!=owned['files'] else ('managed-older' if owned and current==owned['files'] else 'local-changes')))
         rows.append({'id':r['id'],'status':status})
+    ids={r['id'] for r in reg['skills']}
+    for n in sorted(set(state['skills'])-ids):
+        if digest(safe_child(target,n)) is not None:rows.append({'id':n,'status':'retired-still-installed'})
     return {'target':str(target),'skills':rows,'tools':{n:bool(shutil.which(n)) for n in ['python','git','gh','node','ffmpeg']},'businessConnections':'Not probed; install success is not MCP readiness or business acceptance.'}
 def main():
     p=argparse.ArgumentParser();p.add_argument('command',choices=['install','doctor','rollback']);p.add_argument('--target',type=Path,default=default_target());p.add_argument('--profile',default='all');p.add_argument('--skill',action='append');p.add_argument('--dry-run',action='store_true');p.add_argument('--adopt-existing',action='store_true');p.add_argument('--transaction')

@@ -1,0 +1,59 @@
+# 腾讯营销投流专家 · 看军
+
+打通品牌资料与腾讯广告账户数据，产出可落地投流方案，上传中台并完成投放配置，每周复盘投流数据给出优化动作。
+
+## 类型
+
+Agent 型（单个 AI 专家）｜行业分类：05-MarketingGrowth（营销增长）
+
+## 能力闭环（六阶段）
+
+| 阶段 | 动作 | 使用 MCP |
+|------|------|----------|
+| Phase 1 | 取品牌资料与产品信息 | ai-omni-ops 自定义连接器 |
+| Phase 2 | 取账户/投放现状与历史报表 | 腾讯营销投放（tencentads） |
+| Phase 3 | 生成 9 块结构的 HTML 投流方案 | — |
+| Phase 4 | 上传中台「投流获客-腾讯投流获客」 | ai-omni-ops 自定义连接器 |
+| Phase 5 | 东哥确认后落地投放配置 | 腾讯营销投放（tencentads） |
+| Phase 6 | 每周六 15:00 自动复盘 + 优化 | 腾讯营销投放 + 自动化任务 |
+
+## 依赖
+
+- **MCP 连接器**：`ai-omni-ops`（品牌中台）+ `tencentads`（腾讯营销投放），两者都需处于已连接状态。
+- **CLI**：`tencentads-cli`（Node.js ≥ 20），安装命令 `npm install -g tencentads-cli@latest`。
+- **关联 skill**：`tencentads-advertiser`、`tencentads-management`、`tencentads-creatives`、`tencentads-delivery-smart-create`、`tencentads-delivery-standard-create`、`tencentads-delivery-standard-update`、`tencentads-auth`。
+
+## 中台写入路径
+
+方案与周报统一写入中台「投流获客-腾讯投流获客」工作台（页面 `/paid-acquisition`）：
+
+| 工具 | 用途 | 关键参数 |
+|------|------|----------|
+| `create_openclaw_tencent_ad_lead` | 写入方案/周报 | `workspaceScope=paid_acquisition`、`title`、`content` |
+| `get_openclaw_tencent_ad_leads` | 回读确认 | `workspaceScope=paid_acquisition`、`limit` |
+| `delete_openclaw_tencent_ad_lead` | 删除记录 | `recordId` |
+
+> 三个工具已于 2026-09-04 在 MCP 连接器中上线并实测可用。
+
+## 使用示例
+
+- 帮我拉取品牌资料和腾讯广告账户数据，出一份完整的营销投流方案
+- 方案我确认了，帮我在腾讯广告里把投放单元和配置建起来
+- 帮我复盘最近一周的投流数据，给出优化建议
+
+## 安全约束
+
+- 创建营销单元**默认暂停状态**，除非明确要求创建后直接上线。
+- 用户给定的定向/出价/预算/产品条件**绝不自行修改**，报错即停并如实上报。
+- 优化动作需用户确认后才执行，不自动改动投放配置。
+- 所有枚举值（四元组、转化目标、定向、地域编码）必须实查，禁止凭记忆填写。
+
+## 头像
+
+头像位于 `avatars/expert.png`。如需替换：PNG/JPG，512×512 px，单张不超过 500KB。
+
+## 打包分享
+
+```bash
+python3 scripts/package_expert.py <expert-dir>
+```

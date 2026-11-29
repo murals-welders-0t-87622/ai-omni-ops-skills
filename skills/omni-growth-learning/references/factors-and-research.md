@@ -17,4 +17,4 @@
 
 同一症状列出至少两种合理解释，用可得到的信息筛选：本品牌的差异表达是否清楚？材料/制作能否支持？竞争解释（平台分发、付费、季节、受众、版本和测量）能否被排除？列出优先假设、为何优先、可推翻条件及下一步。不要把其他平台固定分段或阈值直接套到抖音/小红书。
 
-来源：用户对增长学习流程的要求；已读本库 `brand-content-growth/references/07-measurement-and-learning.md`；已读授权工作区 WorkBuddy 小红书运营方法的账号定位、封面/标题/互动部分（其固定流量偏好、固定字数和因果判断不照搬）；Google YouTube 留存和流量帮助用于理解通用观察，不能替代中国平台当前口径：[留存](https://support.google.com/youtube/answer/9314415?hl=en)、[展现与观看](https://support.google.com/youtube/answer/9314486?hl=en)。
+来源：用户对增长学习流程的要求；已读本库 `brand-content-growth/references/07-measurement-and-learning.md`（2.3 起暂存于 `brand-omni-growth-expert/references/暂存/brand-content-growth/`）；已读授权工作区 WorkBuddy 小红书运营方法的账号定位、封面/标题/互动部分（其固定流量偏好、固定字数和因果判断不照搬）；Google YouTube 留存和流量帮助用于理解通用观察，不能替代中国平台当前口径：[留存](https://support.google.com/youtube/answer/9314415?hl=en)、[展现与观看](https://support.google.com/youtube/answer/9314486?hl=en)。

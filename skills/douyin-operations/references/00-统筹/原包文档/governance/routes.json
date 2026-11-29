@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_status": "draft_not_frozen",
+  "routes": [
+    {
+      "route_id": "brand_to_plan",
+      "route_version": "1.0.0",
+      "description": "Brand source material to an accepted strategy and topic plan.",
+      "stages": [
+        { "key": "intake", "owner": "douyin-strategy-expert", "requires": ["brand_scope", "goal", "source_refs"], "produces": ["verified_context", "gap_list"], "depends_on": [] },
+        { "key": "strategy", "owner": "douyin-strategy-expert", "requires": ["verified_context", "goal"], "produces": ["strategy_plan", "family_priorities"], "depends_on": ["intake"] },
+        { "key": "topics", "owner": "douyin-topic-expert", "requires": ["verified_context", "goal"], "produces": ["topic_candidates", "evidence", "content_family", "capability_needs"], "depends_on": ["strategy"] },
+        { "key": "topic_confirmation", "owner": "douyin-fullflow-ops-team-lead", "requires": ["selected_topic_candidate_revision", "content_family"], "produces": ["approved_topic"], "depends_on": ["topics"], "work_mode": "user_approval", "approval": "user_confirmation_bound_to_selected_topic_revision" }
+      ],
+      "terminal_artifact": "accepted_strategy_topic_plan",
+      "rules": ["creative_requires_approved_topic"]
+    },
+    {
+      "route_id": "topic_to_video",
+      "route_version": "1.0.0",
+      "description": "An accepted topic through creative package, video plan, production, and delivery.",
+      "stages": [
+        { "key": "creative", "owner": "douyin-copywriting-expert", "requires": ["approved_topic", "verified_brand_context"], "produces": ["creative_package"], "depends_on": [] },
+        { "key": "production_plan", "owner": "selected_video_expert", "requires": ["creative_package", "asset_plan", "capability_availability"], "produces": ["DESIGN.md", "STORYBOARD.md", "demo.html", "primary_skill_selection"], "depends_on": ["creative"], "work_mode": "expert_then_user_approval", "approval": "artifact_revision_bound" },
+        { "key": "production", "owner": "selected_video_expert", "requires": ["accepted_production_plan", "authorized_capabilities"], "produces": ["video_package", "project_files"], "depends_on": ["production_plan"] },
+        { "key": "delivery", "owner": "selected_video_expert", "requires": ["readable_video_package", "verification_evidence"], "produces": ["delivery_report"], "depends_on": ["production"] }
+      ],
+      "terminal_artifact": "accepted_video_package",
+      "rules": ["video_delivery_does_not_authorize_publication", "one_primary_video_skill_per_attempt"]
+    },
+    {
+      "route_id": "script_to_video",
+      "route_version": "1.0.0",
+      "description": "Review and reuse an existing script or brief without silently rewriting it.",
+      "stages": [
+        { "key": "input_review", "owner": "douyin-copywriting-expert", "requires": ["supplied_script_or_brief", "source_refs"], "produces": ["verified_input_package", "input_gaps"], "depends_on": [] },
+        { "key": "production_plan", "owner": "selected_video_expert", "requires": ["verified_input_package", "asset_plan", "capability_availability"], "produces": ["DESIGN.md", "STORYBOARD.md", "demo.html", "primary_skill_selection"], "depends_on": ["input_review"], "work_mode": "expert_then_user_approval", "approval": "artifact_revision_bound" },
+        { "key": "production", "owner": "selected_video_expert", "requires": ["accepted_production_plan", "authorized_capabilities"], "produces": ["video_package", "project_files"], "depends_on": ["production_plan"] },
+        { "key": "delivery", "owner": "selected_video_expert", "requires": ["readable_video_package", "verification_evidence"], "produces": ["delivery_report"], "depends_on": ["production"] }
+      ],
+      "terminal_artifact": "accepted_video_package",
+      "rules": ["preserve_accepted_script", "script_changes_require_change_request", "video_delivery_does_not_authorize_publication"]
+    },
+    {
+      "route_id": "revise_deliverable",
+      "route_version": "1.0.0",
+      "description": "Revise an existing artifact and re-run only impacted stages and checks.",
+      "stages": [
+        { "key": "impact_review", "owner": "responsible_artifact_expert", "requires": ["artifact_revision", "change_request"], "produces": ["impact_map", "invalidated_approvals"], "depends_on": [] },
+        { "key": "affected_stages", "owner": "owners_from_impact_map", "requires": ["impact_map", "current_inputs"], "produces": ["revised_artifact_revisions"], "depends_on": ["impact_review"] },
+        { "key": "delivery", "owner": "responsible_artifact_expert", "requires": ["revised_artifact_revisions", "impacted_checks"], "produces": ["revision_delivery_report"], "depends_on": ["affected_stages"] }
+      ],
+      "terminal_artifact": "accepted_revised_artifact",
+      "rules": ["preserve_prior_revisions", "invalidate_dependent_approvals", "do_not_rerun_unaffected_stages"]
+    },
+    {
+      "route_id": "weekly_review",
+      "route_version": "1.0.0",
+      "description": "Review authorized account data for a fixed period and produce measurable next actions.",
+      "stages": [
+        { "key": "data_fetch", "owner": "douyin-data-review-expert", "requires": ["brand_scope", "authorized_accounts", "date_range"], "produces": ["data_sample", "coverage_report"], "depends_on": [] },
+        { "key": "analysis", "owner": "douyin-data-review-expert", "requires": ["data_sample", "coverage_report"], "produces": ["review_report", "evidence_links"], "depends_on": ["data_fetch"] },
+        { "key": "recommendations", "owner": "douyin-data-review-expert", "requires": ["review_report"], "produces": ["prioritized_actions", "baseline_metrics", "verification_metrics"], "depends_on": ["analysis"] }
+      ],
+      "terminal_artifact": "accepted_weekly_review",
+      "rules": ["separate_observation_from_causation", "method_changes_are_proposals_until_approved"]
+    },
+    {
+      "route_id": "bounded_ad_hoc",
+      "route_version": "1.0.0",
+      "description": "A supported, bounded request outside the standard routes.",
+      "stages": [
+        { "key": "clarify", "owner": "douyin-fullflow-ops-team-lead", "requires": ["requested_result", "brand_scope", "authority", "acceptance_criteria"], "produces": ["bounded_task_brief", "capability_decision"], "depends_on": [] },
+        { "key": "execute", "owner": "selected_capable_expert", "requires": ["bounded_task_brief", "capability_decision"], "produces": ["requested_artifact"], "depends_on": ["clarify"] },
+        { "key": "accept", "owner": "douyin-fullflow-ops-team-lead", "requires": ["requested_artifact", "limitations"], "produces": ["acceptance_record"], "depends_on": ["execute"] }
+      ],
+      "terminal_artifact": "accepted_bounded_result",
+      "rules": ["no_silent_public_route_change", "no_implicit_permission_or_publication"]
+    }
+  ],
+  "shared_rules": {
+    "default_quality_threshold": 0.8,
+    "hard_conditions_override_quality_score": true,
+    "approval_binds_to_artifact_revision": true,
+    "topic_selection_requires_revision_bound_user_approval": true,
+    "primary_skill_selection_stage": "production_plan",
+    "full_video_plan_applies_to_all_content_families": true,
+    "full_video_plan_artifacts": ["DESIGN.md", "STORYBOARD.md", "demo.html"],
+    "task_resumption_preserves_task_id": true,
+    "publication_requires_separate_scope": true
+  }
+}

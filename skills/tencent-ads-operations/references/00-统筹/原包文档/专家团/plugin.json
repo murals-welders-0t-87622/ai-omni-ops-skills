@@ -1,0 +1,74 @@
+{
+  "name": "tencent-ads",
+  "version": "1.0.0",
+  "description": "Tencent Ads marketing team that turns brand assets and content data into ad creative plans, and manages campaign delivery, tracking and weekly performance review.",
+  "author": {
+    "name": "东哥",
+    "email": "dongge@workbuddy.local"
+  },
+  "agents": [
+    "./agents/tencent-ads-team-lead.md",
+    "./agents/ad-creative-strategist.md",
+    "./agents/ad-campaign-manager.md"
+  ],
+
+  "expertType": "team",
+  "agentName": "tencent-ads-team-lead",
+  "teamInfo": {
+    "leadAgent": "tencent-ads-team-lead",
+    "memberAgents": ["ad-creative-strategist", "ad-campaign-manager"]
+  },
+
+  "displayName": {
+    "en": "Tencent Ads Marketing Team",
+    "zh": "腾讯营销广告专家团"
+  },
+  "profession": {
+    "en": "Tencent Ads Marketing Team",
+    "zh": "腾讯营销广告专家团"
+  },
+  "displayDescription": {
+    "en": "Pulls brand assets and cross-platform content data, produces HTML ad creative plans, and manages Tencent Ads delivery, tracking and weekly performance review.",
+    "zh": "打通品牌资料与全平台内容数据，产出HTML广告创意策划方案，并管理腾讯营销广告的投放、跟踪与每周复盘。"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "05-MarketingGrowth",
+  "defaultInitPrompt": {
+    "zh": "帮我基于品牌资料和内容数据，生成一份腾讯营销广告创意策划方案",
+    "en": "Generate a Tencent Ads creative strategy plan based on my brand assets and content data"
+  },
+  "plugin": "tencent-ads",
+  "tags": [
+    { "en": "Ad Creative Strategy", "zh": "广告创意策划" },
+    { "en": "Campaign Management", "zh": "广告投放管理" },
+    { "en": "Performance Review", "zh": "投放效果复盘" }
+  ],
+  "quickPrompts": [
+    { "en": "Generate a Tencent Ads creative strategy plan based on my brand assets and content data", "zh": "帮我基于品牌资料和内容数据，生成一份腾讯营销广告创意策划方案" },
+    { "en": "Check the current status and performance of my Tencent Ads campaigns", "zh": "帮我查一下当前腾讯营销广告的投放情况和效果数据" },
+    { "en": "Evaluate whether this video or article is worth promoting and how to deliver it", "zh": "帮我评估这条视频或文章适不适合投广告，该怎么投" }
+  ],
+  "members": [
+    {
+      "id": "tencent-ads-team-lead",
+      "displayName": { "en": "He Liuchuan", "zh": "贺流川" },
+      "profession": { "en": "Paid Media Director", "zh": "投流总监" },
+      "avatar": "avatars/tencent-ads-team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "ad-creative-strategist",
+      "displayName": { "en": "Wen Siyuan", "zh": "文思远" },
+      "profession": { "en": "Ad Creative Strategy Director", "zh": "品牌广告创意策划专家" },
+      "avatar": "avatars/ad-creative-strategist.png",
+      "role": "member"
+    },
+    {
+      "id": "ad-campaign-manager",
+      "displayName": { "en": "Guan Xiaoming", "zh": "关效明" },
+      "profession": { "en": "Campaign Delivery Manager", "zh": "创意广告管理专家" },
+      "avatar": "avatars/ad-campaign-manager.png",
+      "role": "member"
+    }
+  ]
+}

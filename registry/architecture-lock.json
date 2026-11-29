@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "baselineCommit": "32f77a67641bb4fa830712d445cc8b88f0ef1caa",
+  "baselineCommit": "7d2e463e9e66c5c4e893db6433d8834ab0719661",
   "layers": [
     "orchestration",
     "domain-and-craft",
@@ -21,32 +21,8 @@
       "dependencies": []
     },
     {
-      "id": "ai-commerce-video",
-      "path": "skills/ai-commerce-video",
-      "kind": "domain",
-      "dependencies": [
-        "brand-omni-growth-expert"
-      ]
-    },
-    {
       "id": "ai-sales-operations",
       "path": "skills/ai-sales-operations",
-      "kind": "domain",
-      "dependencies": [
-        "brand-omni-growth-expert"
-      ]
-    },
-    {
-      "id": "brand-content-growth",
-      "path": "skills/brand-content-growth",
-      "kind": "domain",
-      "dependencies": [
-        "brand-omni-growth-expert"
-      ]
-    },
-    {
-      "id": "brand-creative-video",
-      "path": "skills/brand-creative-video",
       "kind": "domain",
       "dependencies": [
         "brand-omni-growth-expert"
@@ -59,24 +35,16 @@
       "dependencies": []
     },
     {
-      "id": "content-decomposition",
-      "path": "skills/content-decomposition",
+      "id": "brand-omni-growth-strategy",
+      "path": "skills/brand-omni-growth-strategy",
       "kind": "domain",
       "dependencies": [
         "brand-omni-growth-expert"
       ]
     },
     {
-      "id": "content-distribution",
-      "path": "skills/content-distribution",
-      "kind": "domain",
-      "dependencies": [
-        "brand-omni-growth-expert"
-      ]
-    },
-    {
-      "id": "creative-production-router",
-      "path": "skills/creative-production-router",
+      "id": "comment-lead-operations",
+      "path": "skills/comment-lead-operations",
       "kind": "domain",
       "dependencies": [
         "brand-omni-growth-expert"
@@ -85,22 +53,6 @@
     {
       "id": "douyin-operations",
       "path": "skills/douyin-operations",
-      "kind": "domain",
-      "dependencies": [
-        "brand-omni-growth-expert"
-      ]
-    },
-    {
-      "id": "dynamic-video-craft",
-      "path": "skills/dynamic-video-craft",
-      "kind": "domain",
-      "dependencies": [
-        "brand-omni-growth-expert"
-      ]
-    },
-    {
-      "id": "ecommerce-detail-creative",
-      "path": "skills/ecommerce-detail-creative",
       "kind": "domain",
       "dependencies": [
         "brand-omni-growth-expert"
@@ -163,8 +115,8 @@
       ]
     },
     {
-      "id": "public-lead-operations",
-      "path": "skills/public-lead-operations",
+      "id": "platform-lead-operations",
+      "path": "skills/platform-lead-operations",
       "kind": "domain",
       "dependencies": [
         "brand-omni-growth-expert"
@@ -181,14 +133,6 @@
     {
       "id": "tencent-ads-operations",
       "path": "skills/tencent-ads-operations",
-      "kind": "domain",
-      "dependencies": [
-        "brand-omni-growth-expert"
-      ]
-    },
-    {
-      "id": "video-recreation",
-      "path": "skills/video-recreation",
       "kind": "domain",
       "dependencies": [
         "brand-omni-growth-expert"

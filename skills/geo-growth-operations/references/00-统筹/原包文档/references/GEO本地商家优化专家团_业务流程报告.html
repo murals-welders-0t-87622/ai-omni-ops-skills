@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GEO本地商家优化专家团 · 业务流程与原文保真度报告</title>
+<style>
+  :root {
+    --bg: #faf9f6;
+    --card: #ffffff;
+    --text: #2b2b2b;
+    --muted: #666;
+    --accent: #d94e35;
+    --accent-light: #fff0ec;
+    --border: #e6e1da;
+    --ok: #2e8b57;
+    --warn: #c88a2e;
+    --danger: #c0392b;
+    --code-bg: #f4f2ef;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 40px 24px 80px; }
+  h1 { font-size: 32px; margin: 0 0 8px; letter-spacing: -0.5px; }
+  h2 { font-size: 22px; margin: 48px 0 16px; padding-bottom: 8px; border-bottom: 2px solid var(--accent); }
+  h3 { font-size: 18px; margin: 28px 0 12px; color: var(--accent); }
+  .subtitle { color: var(--muted); font-size: 16px; margin-bottom: 24px; }
+  .status-bar {
+    display: flex; gap: 12px; flex-wrap: wrap; margin: 24px 0;
+  }
+  .badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 6px 12px; border-radius: 20px; font-size: 14px; font-weight: 600;
+    background: var(--accent-light); color: var(--accent); border: 1px solid var(--accent);
+  }
+  .badge.ok { background: #eaf6ef; color: var(--ok); border-color: var(--ok); }
+  .badge.warn { background: #fff7e6; color: var(--warn); border-color: var(--warn); }
+  .card {
+    background: var(--card); border-radius: 12px; padding: 24px; margin: 20px 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04); border: 1px solid var(--border);
+  }
+  table {
+    width: 100%; border-collapse: collapse; font-size: 14px; margin: 12px 0;
+  }
+  th, td { padding: 10px 12px; border: 1px solid var(--border); text-align: left; vertical-align: top; }
+  th { background: #f7f5f2; font-weight: 600; }
+  tr:nth-child(even) td { background: #fcfbfa; }
+  .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 13px; }
+  code, .mono { background: var(--code-bg); padding: 2px 6px; border-radius: 4px; }
+  pre {
+    background: var(--code-bg); padding: 16px; border-radius: 8px; overflow-x: auto;
+    font-size: 13px; line-height: 1.6;
+  }
+  .flow { background: var(--card); border-radius: 12px; padding: 24px; border: 1px solid var(--border); }
+  .kpi-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 16px 0;
+  }
+  .kpi {
+    background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 16px; text-align: center;
+  }
+  .kpi .num { font-size: 28px; font-weight: 700; color: var(--accent); }
+  .kpi .label { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .callout {
+    border-left: 4px solid var(--accent); background: var(--accent-light); padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 16px 0;
+  }
+  .callout.warn { border-left-color: var(--warn); background: #fff7e6; }
+  .callout.danger { border-left-color: var(--danger); background: #fdecea; }
+  .callout.ok { border-left-color: var(--ok); background: #eaf6ef; }
+  ul.check li { list-style: none; position: relative; padding-left: 24px; }
+  ul.check li::before { content: "✓"; position: absolute; left: 0; color: var(--ok); font-weight: 700; }
+  .small { font-size: 13px; color: var(--muted); }
+  .svg-caption { text-align: center; font-size: 13px; color: var(--muted); margin-top: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>GEO本地商家优化专家团 · 业务流程与原文保真度报告</h1>
+<p class="subtitle">创建：2026-08-31 ｜ 更新：2026-09-01（v3.0.0 新增发布专家韩千帆） ｜ 专家包：geo-local-business-optimizer ｜ 类型：Team 型专家团</p>
+
+<div class="status-bar">
+  <span class="badge ok">✅ 已注册并生效</span>
+  <span class="badge ok">✅ 校验通过</span>
+  <span class="badge ok">✅ 原文保真度 100%</span>
+  <span class="badge">1 主理人 + 10 成员</span>
+  <span class="badge">05-MarketingGrowth</span>
+  <span class="badge">蚁小二 CLI 发布线已接入</span>
+</div>
+
+<div class="callout ok">
+  <strong>结论先说：</strong>本专家团已按工作空间原始文档（<code>agents/geo-local-business-optimizer.md</code>）一字不改地拆分为 1 名主理人 + 9 名成员，完整保留原文 227 行正文与全部章节标题、技能列表、工具表、输出物清单和 10 条注意事项；新增的仅是团队协作所必需的编排层（frontmatter、上下游契约、回传要求、协作铁律）。业务流程理解准确，六步依赖、第四步条件触发、三条内容线共享资产等关键约束均已落地。<br><br>
+  <strong>2026-09-01 更新（用户授权新增）：</strong>应你要求在自媒体内容线之后新增第 10 名成员<strong>韩千帆（多平台内容分发专家）</strong>，借助蚁小二 CLI（yxer 3.2.14，已安装并配置 API Key）把上游内容专家的成品（HTML 正文 + 配图）自动发布到品牌自己的自媒体平台矩阵（40+ 平台）。原文档内容仍保持 100% 逐字保留，本次新增为纯增量，未触碰任何原有表述。
+</div>
+
+<h2>一、专家团架构</h2>
+
+<div class="card">
+<table>
+  <tr><th>Agent ID</th><th>花名</th><th>职业</th><th>负责链路</th><th>核心交付物</th></tr>
+  <tr><td class="mono">geo-local-business-optimizer-team-lead</td><td>沈荐远</td><td>GEO增长操盘手</td><td>编排 / 路由 / 质量把关</td><td>阶段通报、汇总结论</td></tr>
+  <tr><td class="mono">geo-brand-data-expert</td><td>楚集真</td><td>品牌资料提取专家</td><td>第一步 · 品牌资料提取</td><td><code>品牌资料_结构化提取.md</code></td></tr>
+  <tr><td class="mono">geo-diagnosis-expert</td><td>望明析</td><td>GEO诊断专家</td><td>第二步 · GEO诊断报告</td><td><code>品牌GEO诊断报告.html</code></td></tr>
+  <tr><td class="mono">geo-keyword-expert</td><td>柯问舟</td><td>关键词挖掘专家</td><td>第三步 · 关键词分析表</td><td><code>品牌关键词分析表.xlsx</code> + <code>.html</code></td></tr>
+  <tr><td class="mono">geo-website-expert</td><td>席站优</td><td>网站GEO诊断专家</td><td>第四步 · 网站GEO诊断（条件执行）</td><td><code>品牌网站GEO诊断报告.docx</code> + <code>.html</code></td></tr>
+  <tr><td class="mono">geo-knowledge-expert</td><td>舒百问</td><td>GEO知识库架构师</td><td>第五步 · 结构化知识库搭建</td><td><code>GEO知识库搭建策略.html</code> + <code>GEO品牌知识库.md</code></td></tr>
+  <tr><td class="mono">geo-proposal-expert</td><td>谋定川</td><td>GEO优化方案架构师</td><td>第六步 · GEO优化方案</td><td><code>品牌GEO优化方案.docx</code> + <code>.html</code></td></tr>
+  <tr><td class="mono">geo-selfmedia-content-expert</td><td>苏执笔</td><td>自媒体内容创作专家</td><td>内容线一 · 自媒体内容</td><td><code>{日期}_selfmedia_{序号}_{标题简写}.docx/.html</code></td></tr>
+  <tr><td class="mono">geo-thirdparty-content-expert</td><td>闻达声</td><td>第三方媒体内容专家</td><td>内容线二 · 第三方媒体内容</td><td><code>{日期}_thirdparty_{序号}_{标题简写}.docx/.html</code></td></tr>
+  <tr><td class="mono">geo-website-content-expert</td><td>陆页舟</td><td>网站内容创作专家</td><td>内容线三 · 品牌网站内容</td><td><code>{日期}_website_{序号}_{标题简写}.docx/.html</code></td></tr>
+  <tr><td class="mono">geo-publish-expert</td><td>韩千帆</td><td>多平台内容分发专家</td><td>发布线 · 多平台一键分发（2026-09-01 新增）</td><td>发布回执 + payload.json</td></tr>
+</table>
+</div>
+
+<h2>二、业务流程总图</h2>
+
+<div class="flow">
+  <svg viewBox="0 0 860 600" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;max-width:860px;display:block;margin:0 auto;">
+    <defs>
+      <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+        <path d="M0,0 L0,6 L9,3 z" fill="#d94e35"/>
+      </marker>
+      <marker id="arrow-dashed" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+        <path d="M0,0 L0,6 L9,3 z" fill="#c88a2e"/>
+      </marker>
+    </defs>
+
+    <!-- 左侧标题 -->
+    <text x="180" y="30" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2b2b">首次启动 · 六步串行</text>
+    <text x="680" y="30" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2b2b">自动化内容生产 · 三线并行</text>
+
+    <!-- 六步节点 -->
+    <rect x="40" y="50" width="280" height="44" rx="8" fill="#fff0ec" stroke="#d94e35" stroke-width="1.5"/>
+    <text x="180" y="77" text-anchor="middle" font-size="13" fill="#2b2b2b">P1 楚集真 · 品牌资料提取</text>
+
+    <rect x="40" y="110" width="280" height="44" rx="8" fill="#fff0ec" stroke="#d94e35" stroke-width="1.5"/>
+    <text x="180" y="137" text-anchor="middle" font-size="13" fill="#2b2b2b">P2 望明析 · GEO诊断报告</text>
+
+    <rect x="40" y="170" width="280" height="44" rx="8" fill="#fff0ec" stroke="#d94e35" stroke-width="1.5"/>
+    <text x="180" y="197" text-anchor="middle" font-size="13" fill="#2b2b2b">P3 柯问舟 · 关键词分析表</text>
+
+    <rect x="40" y="230" width="280" height="44" rx="8" fill="#fff7e6" stroke="#c88a2e" stroke-width="1.5"/>
+    <text x="180" y="257" text-anchor="middle" font-size="13" fill="#2b2b2b">P4 席站优 · 网站GEO诊断</text>
+    <text x="180" y="274" text-anchor="middle" font-size="11" fill="#c88a2e">条件执行：有网站URL才触发</text>
+
+    <rect x="40" y="300" width="280" height="44" rx="8" fill="#fff0ec" stroke="#d94e35" stroke-width="1.5"/>
+    <text x="180" y="327" text-anchor="middle" font-size="13" fill="#2b2b2b">P5 舒百问 · 结构化知识库搭建</text>
+
+    <rect x="40" y="360" width="280" height="44" rx="8" fill="#fff0ec" stroke="#d94e35" stroke-width="1.5"/>
+    <text x="180" y="387" text-anchor="middle" font-size="13" fill="#2b2b2b">P6 谋定川 · GEO优化方案</text>
+
+    <rect x="40" y="440" width="280" height="44" rx="8" fill="#eaf6ef" stroke="#2e8b57" stroke-width="1.5"/>
+    <text x="180" y="467" text-anchor="middle" font-size="13" fill="#2b2b2b">进入内容自动化阶段</text>
+
+    <!-- 箭头 -->
+    <line x1="180" y1="94" x2="180" y2="110" stroke="#d94e35" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="180" y1="154" x2="180" y2="170" stroke="#d94e35" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="180" y1="214" x2="180" y2="230" stroke="#d94e35" stroke-width="2" marker-end="url(#arrow-dashed)"/>
+    <line x1="180" y1="274" x2="180" y2="300" stroke="#c88a2e" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrow-dashed)"/>
+    <line x1="180" y1="344" x2="180" y2="360" stroke="#d94e35" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="180" y1="404" x2="180" y2="440" stroke="#d94e35" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- 共享资产 -->
+    <rect x="360" y="170" width="120" height="120" rx="8" fill="#f7f5f2" stroke="#e6e1da" stroke-width="1.5"/>
+    <text x="420" y="195" text-anchor="middle" font-size="12" font-weight="700" fill="#666">共享资产</text>
+    <text x="420" y="220" text-anchor="middle" font-size="11" fill="#666">品牌资料</text>
+    <text x="420" y="240" text-anchor="middle" font-size="11" fill="#666">关键词分析表</text>
+    <text x="420" y="260" text-anchor="middle" font-size="11" fill="#666">GEO品牌知识库</text>
+    <text x="420" y="280" text-anchor="middle" font-size="11" fill="#666">优化方案排期</text>
+
+    <!-- 三条内容线 -->
+    <rect x="520" y="80" width="310" height="60" rx="8" fill="#fff" stroke="#d94e35" stroke-width="1.5"/>
+    <text x="675" y="105" text-anchor="middle" font-size="13" fill="#2b2b2b">苏执笔 · 自媒体内容</text>
+    <text x="675" y="127" text-anchor="middle" font-size="11" fill="#666">前缀 selfmedia_ ｜ 每日 1-2 篇</text>
+
+    <rect x="520" y="190" width="310" height="60" rx="8" fill="#fff" stroke="#d94e35" stroke-width="1.5"/>
+    <text x="675" y="215" text-anchor="middle" font-size="13" fill="#2b2b2b">闻达声 · 第三方媒体内容</text>
+    <text x="675" y="237" text-anchor="middle" font-size="11" fill="#666">前缀 thirdparty_ ｜ 每周 2-3 篇 ｜ 间隔 ≥3 天</text>
+
+    <rect x="520" y="300" width="310" height="60" rx="8" fill="#fff" stroke="#d94e35" stroke-width="1.5"/>
+    <text x="675" y="325" text-anchor="middle" font-size="13" fill="#2b2b2b">陆页舟 · 网站内容</text>
+    <text x="675" y="347" text-anchor="middle" font-size="11" fill="#666">前缀 website_ ｜ 每周 1-2 篇 ｜ Schema 标记</text>
+
+    <!-- 品牌官网落地（陆页舟不经韩千帆） -->
+    <rect x="360" y="308" width="110" height="44" rx="8" fill="#eaf6ef" stroke="#2e8b57" stroke-width="1.5"/>
+    <text x="415" y="335" text-anchor="middle" font-size="12" fill="#2b2b2b">品牌官网</text>
+
+    <!-- 发布节点（新增） -->
+    <rect x="520" y="400" width="310" height="64" rx="8" fill="#fff0ec" stroke="#d94e35" stroke-width="2"/>
+    <text x="675" y="425" text-anchor="middle" font-size="13" font-weight="700" fill="#2b2b2b">韩千帆 · 多平台一键发布（新增）</text>
+    <text x="675" y="447" text-anchor="middle" font-size="11" fill="#666">蚁小二 yxer CLI ｜ 40+ 平台 ｜ 先校验后分发</text>
+
+    <!-- 连接 -->
+    <path d="M360 230 L480 230 L480 110 L520 110" fill="none" stroke="#d94e35" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <path d="M360 230 L520 220" fill="none" stroke="#d94e35" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <path d="M360 230 L480 230 L480 330 L520 330" fill="none" stroke="#d94e35" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+    <!-- 苏执笔/闻达声 → 韩千帆（右侧干线） -->
+    <path d="M830 110 L845 110 L845 432 L832 432" fill="none" stroke="#d94e35" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <path d="M830 220 L845 220" fill="none" stroke="#d94e35" stroke-width="1.5"/>
+
+    <!-- 陆页舟 → 品牌官网 -->
+    <path d="M520 330 L474 330" fill="none" stroke="#2e8b57" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+    <!-- 协作铁律 -->
+    <rect x="520" y="500" width="310" height="44" rx="8" fill="#eaf6ef" stroke="#2e8b57" stroke-width="1.5"/>
+    <text x="675" y="527" text-anchor="middle" font-size="13" fill="#2b2b2b">信息经主理人中转 · 成员不直连 · 发布前须用户授权</text>
+  </svg>
+  <p class="svg-caption">图 1：GEO本地商家优化专家团业务流程总览（2026-09-01 更新：内容线末端接入韩千帆发布节点）</p>
+</div>
+
+<h2>三、首次启动六步 SOP</h2>
+
+<div class="card">
+<table>
+  <tr><th>Phase</th><th>成员</th><th>输入</th><th>输出</th><th>关键约束</th></tr>
+  <tr><td>1 · 品牌资料提取</td><td>楚集真</td><td>无（MCP 自取）</td><td><code>品牌资料_结构化提取.md</code></td><td>必须明确回传是否含网站 URL，作为 P4 触发开关</td></tr>
+  <tr><td>2 · GEO诊断报告</td><td>望明析</td><td>P1 品牌资料</td><td><code>品牌GEO诊断报告.html</code></td><td>必须给出 AOR / RR / SOV / IAR 四项具体值；禁止估算</td></tr>
+  <tr><td>3 · 关键词分析表</td><td>柯问舟</td><td>P1 品牌资料 + P2 诊断报告</td><td><code>品牌关键词分析表.xlsx/.html</code></td><td>四层矩阵 + AI 追问库；P0/P1/P2 标注完整</td></tr>
+  <tr><td>4 · 网站GEO诊断</td><td>席站优</td><td>网站 URL + P1 品牌资料</td><td><code>品牌网站GEO诊断报告.docx/.html</code></td><td>条件执行；无网站直接跳过</td></tr>
+  <tr><td>5 · 结构化知识库</td><td>舒百问</td><td>P1/P2/P3/P4（如有）</td><td><code>GEO知识库搭建策略.html</code> + <code>GEO品牌知识库.md</code></td><td>十大板块一个不能少；事实可追溯到品牌资料</td></tr>
+  <tr><td>6 · GEO优化方案</td><td>谋定川</td><td>P1-P5 全部产出</td><td><code>品牌GEO优化方案.docx/.html</code></td><td>必须包含三条内容线排期，作为内容阶段交接依据</td></tr>
+</table>
+</div>
+
+<div class="callout warn">
+  <strong>对第四步触发逻辑的理解：</strong>楚集真在 P1 必须明确判断品牌资料中是否包含网站 URL，并把这个结论回传给主理人；主理人据此决定是否调度席站优执行 P4。这是整个链路里唯一的条件分支，我没有把它改成"一定执行"或"一定跳过"，保持原文的"有网站才做"。
+</div>
+
+<h2>四、三条内容生产线与发布线 SOP</h2>
+
+<div class="card">
+<table>
+  <tr><th>内容线</th><th>成员</th><th>查重前缀</th><th>建议频率</th><th>特殊约束</th></tr>
+  <tr><td>自媒体内容</td><td>苏执笔</td><td><code>selfmedia_</code></td><td>每日 1-2 篇</td><td>图文 1500-2500 字；长文章 3000-5000 字</td></tr>
+  <tr><td>第三方媒体内容</td><td>闻达声</td><td><code>thirdparty_</code></td><td>每周 2-3 篇</td><td>投放间隔 ≥3 天；新闻稿限 4 种类型</td></tr>
+  <tr><td>品牌网站内容</td><td>陆页舟</td><td><code>website_</code></td><td>每周 1-2 篇</td><td>必须给出 Schema 结构化数据标记建议</td></tr>
+</table>
+
+<h3>三条线通用规则（原文照录）</h3>
+<ul>
+  <li>每次生成前必须读取《品牌GEO优化方案》对应排期</li>
+  <li>扫描输出目录过去 7 天同前缀文件，避免选题重复</li>
+  <li>内容必须结合关键词表中的 P0/P1 优先级词</li>
+  <li>品牌事实、产品参数、案例数据必须来自《GEO品牌知识库》</li>
+  <li>同时输出 Word（.docx）与 HTML（.html）</li>
+  <li>命名格式：<code>{日期}_{内容线}_{序号}_{标题简写}</code></li>
+</ul>
+
+<h3>发布线 SOP（新增 · 2026-09-01 用户授权添加）</h3>
+<div class="callout warn">
+  <strong>发布线的位置：</strong>苏执笔（自媒体）/ 闻达声（第三方媒体中属品牌自有渠道的部分）的<strong>成品内容</strong>（HTML 正文 + 配图）产出后，交由韩千帆经蚁小二 CLI 分发到品牌自媒体账号矩阵（公众号、知乎、百家号、小红书、抖音、视频号等 40+ 平台）。陆页舟的网站内容直接落地品牌官网，不经韩千帆；闻达声对第三方媒体的"投放"（间隔 ≥3 天的媒体投放）属其自身排期管理，不由韩千帆执行。
+</div>
+
+<table>
+  <tr><th>环节</th><th>执行人</th><th>工具</th><th>触发条件</th><th>产出</th></tr>
+  <tr><td>成品发布 · 多平台一键分发</td><td>韩千帆</td><td>蚁小二 CLI（yxer 3.2.14）</td><td>上游内容专家成品产出后，经主理人中转</td><td>发布回执（平台/账号/状态/记录 ID/失败原因）+ payload.json 存档</td></tr>
+</table>
+
+<h3>韩千帆的五步发布流程（来自 yixiaoer 技能正式规则）</h3>
+<div class="card">
+<pre class="mono">doctor → accounts list → schema fields → upload → payload 组装 → validate → publish --dry-run → <strong style="color:#c0392b">用户授权</strong> → publish</pre>
+<ol>
+  <li><strong>环境检查</strong>：<code class="mono">yxer doctor</code>（API Key 已配置 ✅）+ <code class="mono">yxer accounts list &lt;平台&gt; --status 1 --json</code> 确认在线账号并记录 <code class="mono">platformAccountId</code></li>
+  <li><strong>获取字段清单</strong>：<code class="mono">yxer schema fields &lt;平台&gt; &lt;类型&gt;</code>，关注 required 必填字段与 complex 字段的查询命令</li>
+  <li><strong>上传资源</strong>：图片/封面先经 <code class="mono">yxer upload</code> 上传，payload 只能复用 CLI 返回的完整对象（key/size/width/height/format），禁止编造</li>
+  <li><strong>组装 payload</strong>：顶层固定 <code class="mono">action / publishType / platforms / publishArgs</code>；动态字段（category/location/music 等）必须经 <code class="mono">yxer query</code> 查询，禁止手写；复杂流程走 <code class="mono">publish form start/…/export</code> 页面式会话</li>
+  <li><strong>校验、预演、发布</strong>：<code class="mono">validate → publish --dry-run</code> 通过后<strong>停下等用户授权</strong>，才执行正式 <code class="mono">publish</code>；三者必须使用同一份 payload 与同一套发布通道参数</li>
+</ol>
+</div>
+
+<h3>发布线八条铁律</h3>
+<ul class="check">
+  <li>只走 yxer CLI，禁止绕过 CLI 调旧脚本或隐式 API</li>
+  <li>写操作前必须先读 yixiaoer 技能共享规则与执行协议，按状态机推进</li>
+  <li>禁止凭记忆拼 payload——schema/form/CLI 实际输出是唯一依据</li>
+  <li>资源必须先上传，且只用 CLI 返回的完整对象</li>
+  <li>动态字段必须查询获取，不能手写</li>
+  <li>validate / dry-run / publish 同 payload 同通道，改过 payload 必须重新 validate</li>
+  <li>顺序不可乱：validate → dry-run → publish，缺一即违规</li>
+  <li>正式发布前必须用户授权；CLI 报错时绝不编造"发布成功"，排查结果必须回传主理人</li>
+</ul>
+</div>
+
+<h2>五、关键业务理解点</h2>
+
+<div class="card">
+<h3>5.1 角色为什么这样拆分</h3>
+<p>原文档虽然是以单个 Agent 写成，但内部天然存在 6 个独立步骤 + 3 条内容生产线，每个步骤都有明确的技能、输入、输出物。判断能否独立成 Agent 的标准是"用户会不会直接问它"：</p>
+<ul class="check">
+  <li>"帮我拉品牌资料" → 楚集真</li>
+  <li>"看看我们在 AI 搜索里能不能被搜到" → 望明析</li>
+  <li>"帮我挖一批关键词" → 柯问舟</li>
+  <li>"给官网加篇 FAQ/产品页" → 陆页舟</li>
+</ul>
+<p>因此把 9 个业务能力点拆成独立成员，既保留原文业务内容，又符合 Team 型"单专家直调 + 全流程编排"的设计。</p>
+
+<h3>5.2 原文中存在的内部不一致</h3>
+<div class="callout warn">
+  <strong>图片获取优先级存在矛盾：</strong>
+  <ul>
+    <li>通用规则第 5 条列出的优先级是：方式一（GPT-image-2.0 文生图）→ 方式二（品牌资料库）→ 方式三（个人中心素材）</li>
+    <li>图片获取决策逻辑流程图却写成：方式二 → 方式三 → 方式一</li>
+  </ul>
+  我在角色文件里<strong>原样保留了这一矛盾</strong>，未擅自修正。业务流程理解：两套说法同时存在，实际执行时建议主理人/成员在回传时说明自己按哪一套走，避免混淆。
+</div>
+
+<h3>5.3 哪些内容是新增的、哪些是原文的</h3>
+<table>
+  <tr><th>类型</th><th>内容</th><th>是否改动原文</th></tr>
+  <tr><td>原文逐字保留</td><td>六步执行流程、内容生产通用规则、三条计划、图片获取策略、MCP工具速查表、输出物清单、10条注意事项</td><td>否</td></tr>
+  <tr><td>新增编排层</td><td>各角色 frontmatter、团队成员表、上下游契约、SendMessage 回传要求、协作铁律、路由表、质量把关表</td><td>是（必要）</td></tr>
+  <tr><td>结构性重建</td><td>plugin.json expertType 改为 team、新增 teamInfo/members、settings.json 指向主理人</td><td>是（必要）</td></tr>
+  <tr><td>新增发布线（2026-09-01，用户授权）</td><td>第 10 名成员韩千帆（geo-publish-expert.md）、主理人编排层新增的发布派工/路由/依赖图条目、发布线 SOP 与八条铁律</td><td>否（纯增量，全部来自蚁小二 yixiaoer 技能正式规则，标注为"新增"）</td></tr>
+</table>
+</div>
+
+<h2>六、原文保真度校验结果</h2>
+
+<div class="card">
+<div class="kpi-grid">
+  <div class="kpi"><div class="num">227</div><div class="label">原文有效正文行</div></div>
+  <div class="kpi"><div class="num">100%</div><div class="label">A 档正文逐字保留</div></div>
+  <div class="kpi"><div class="num">37</div><div class="label">章节标题 / 技能列表项</div></div>
+  <div class="kpi"><div class="num">100%</div><div class="label">B 档标题技能保留</div></div>
+</div>
+
+<p><strong>原始文档 MD5：</strong><code class="mono">1a8a003f38584303c75a19a0ad53986d</code></p>
+<p><strong>备份位置：</strong><code class="mono">references/geo-local-business-optimizer.source.md</code></p>
+<p><strong>校验方式：</strong>使用 Python 脚本对原文每一行与 11 个 Agent MD 合并文本进行比对。2026-09-01 新增韩千帆后已复跑，结论不变。</p>
+
+<ul class="check">
+  <li>A 档 · 正文逐字精确匹配：227 行，未通过 0 行</li>
+  <li>B 档 · 章节标题与技能列表：37 行，未通过 0 行（去编号/去列表符号后子串命中）</li>
+  <li>C 档 · 展示字段（name / displayName / profession / description）已按 Team 型规范重建，原值完整保留在 plugin.json 与 references 源文档中</li>
+</ul>
+
+<div class="callout ok">
+  <strong>结论：</strong>原始文档的业务内容 100% 保留在专家团中，未修改任何一句业务表述。新增内容仅为团队协作所需的编排层。
+</div>
+</div>
+
+<h2>七、专家包文件清单与注册状态</h2>
+
+<div class="card">
+<pre class="mono">
+C:\Users\Administrator\.workbuddy\plugins\marketplaces\my-experts\plugins\geo-local-business-optimizer\
+├── .codebuddy-plugin/
+│   └── plugin.json              # Team 型，含 teamInfo / members
+├── settings.json                # 指向主理人 geo-local-business-optimizer-team-lead
+├── agents/
+│   ├── geo-local-business-optimizer-team-lead.md   # 沈荐远：编排、路由、协作铁律
+│   ├── geo-brand-data-expert.md                    # 楚集真：P1 品牌资料
+│   ├── geo-diagnosis-expert.md                     # 望明析：P2 GEO诊断
+│   ├── geo-keyword-expert.md                       # 柯问舟：P3 关键词
+│   ├── geo-website-expert.md                       # 席站优：P4 网站诊断
+│   ├── geo-knowledge-expert.md                     # 舒百问：P5 知识库
+│   ├── geo-proposal-expert.md                      # 谋定川：P6 优化方案
+│   ├── geo-selfmedia-content-expert.md             # 苏执笔：自媒体内容
+│   ├── geo-thirdparty-content-expert.md            # 闻达声：第三方媒体
+│   ├── geo-website-content-expert.md               # 陆页舟：网站内容
+│   └── geo-publish-expert.md                       # 韩千帆：多平台发布（新增，蚁小二CLI）
+├── avatars/
+│   ├── team.png                                    # 团队头像
+│   ├── geo-local-business-optimizer-team-lead.png
+│   └── geo-*-expert.png (10 张成员头像，512×512)
+├── references/
+│   └── geo-local-business-optimizer.source.md     # 原文完整备份（MD5 基准）
+├── _legacy/
+│   └── geo-local-business-optimizer.md.agent-type-backup
+├── verify_fidelity.py                             # 原文保真度校验脚本
+└── compress_avatars.py                            # 头像压缩脚本
+
+技能侧（发布能力依赖）：
+C:\Users\Administrator\.workbuddy\skills\
+├── @org-ztku7s54\yixiaoer-cli\    # 引导安装器（skillhub 安装）
+└── yixiaoer\                       # 正式技能（yxer skill sync 同步，v3.2.14）
+</pre>
+
+<h3>校验与注册状态</h3>
+<ul class="check">
+  <li>validate_expert.py：通过 ✅（v3.0.0，10 成员）</li>
+  <li>register_expert.py：已更新 marketplace.json ✅</li>
+  <li>头像尺寸：512×512，单张 ≤500KB，共 12 张 ✅</li>
+  <li>蚁小二 CLI：yxer 3.2.14 已安装，doctor 通过，API Key 已配置 ✅</li>
+  <li>yixiaoer 正式技能：已同步至 ~/.agents/skills 与 ~/.workbuddy/skills ✅</li>
+</ul>
+</div>
+
+<h2>八、收尾说明</h2>
+
+<div class="card">
+<p>本专家团已按工作空间文档原样搭建完成，可在 WorkBuddy 专家中心看到。用户可以直接调用主理人 <strong>沈荐远</strong>（GEO增长操盘手）启动六步全链路优化，也可以单独调用任意成员完成单点任务。内容成品要发布时，直接对主理人说"把这篇发到公众号/小红书/抖音"或"一键分发"，即路由到<strong>韩千帆</strong>执行（dry-run 之后会停下来等你授权）。</p>
+
+<p><strong>用户可自行替换头像：</strong>将自定义 PNG/JPG 图片放入 <code>avatars/</code>，尺寸 512×512、单张 ≤500KB，保持文件名与 plugin.json 中 <code>members[].avatar</code> 一致。</p>
+
+<p><strong>打包分享命令：</strong></p>
+<pre class="mono">zip -r geo-local-business-optimizer.zip geo-local-business-optimizer/</pre>
+</div>
+
+<div class="small" style="margin-top:40px;text-align:center;color:#999;">
+  报告生成：2026-08-31 ｜ 更新：2026-09-01（新增发布专家韩千帆） · WorkBuddy Expert Manager v3.0
+</div>
+
+</div>
+</body>
+</html>

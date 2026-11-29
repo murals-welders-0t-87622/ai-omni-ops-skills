@@ -2,7 +2,7 @@
 name: omni-skill-maintenance
 description: 运行遇到能力缺口、收到用户反馈或新资料时，从现有技能、WorkBuddy和GitHub查证并分类优化本技能库，验证后同步Git；保持主业务框架，框架变更先确认。
 metadata:
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # 技能测试与版本维护

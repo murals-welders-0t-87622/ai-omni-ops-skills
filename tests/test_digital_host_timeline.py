@@ -5,7 +5,7 @@ import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / 'skills/dynamic-video-craft/scripts/check_timeline.py'
+SCRIPT = ROOT / 'skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/scripts/check_timeline.py'
 spec = importlib.util.spec_from_file_location('host_timeline', SCRIPT)
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
@@ -16,7 +16,7 @@ class DigitalHostTimelineTests(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.public = Path(self.tmp.name)
         (self.public / 'host.mp4').write_bytes(b'placeholder')
-        self.timeline = json.loads((ROOT / 'skills/dynamic-video-craft/assets/remotion-starter/src/video.json').read_text(encoding='utf-8'))
+        self.timeline = json.loads((ROOT / 'skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/assets/remotion-starter/src/video.json').read_text(encoding='utf-8'))
 
     def tearDown(self):
         self.tmp.cleanup()

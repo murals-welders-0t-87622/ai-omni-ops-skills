@@ -57,7 +57,7 @@ class LocalArchiveTests(unittest.TestCase):
         result=self.run_init('--area','content','--name','本期内容')
         self.assertEqual(result.returncode,0,result.stderr)
         task=self.root/'公域获客'/'内容获客'/'内容规划'/'项目'/'本期内容'
-        existing=SCRIPT.parents[2]/'brand-content-growth'/'scripts'/'project.py'
+        existing=SCRIPT.parents[1]/'references'/'暂存'/'brand-content-growth'/'scripts'/'project.py'
         init=subprocess.run([sys.executable,'-X','utf8',str(existing),'init','--root',str(task/'内容项目数据'),'--brand','品牌A'],capture_output=True,text=True,encoding='utf-8')
         self.assertEqual(init.returncode,0,init.stderr)
         self.assertTrue((task/'内容项目数据'/'project.json').is_file())

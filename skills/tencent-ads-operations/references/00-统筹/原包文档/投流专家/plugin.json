@@ -1,0 +1,52 @@
+{
+  "name": "tencent-ads-delivery-expert",
+  "version": "1.0.0",
+  "description": "Tencent Ads paid-media strategist that pulls brand assets and ad account data via MCP, produces a full delivery plan, uploads it to the mid-platform, configures live campaigns, and runs weekly performance reviews.",
+  "author": {
+    "name": "王笑东",
+    "email": "wangxiaodong@17ai.site"
+  },
+  "agents": ["./agents/tencent-ads-delivery-expert.md"],
+
+  "expertType": "agent",
+  "agentName": "tencent-ads-delivery-expert",
+
+  "displayName": {
+    "en": "Kanjun",
+    "zh": "看军"
+  },
+  "profession": {
+    "en": "Tencent Ads Delivery Strategist",
+    "zh": "腾讯营销投流专家"
+  },
+  "displayDescription": {
+    "en": "Pulls brand assets and Tencent Ads account data via MCP, builds a full paid-media plan, uploads it to the mid-platform, configures campaigns, and delivers weekly optimization reviews.",
+    "zh": "打通品牌资料与腾讯广告数据，产出可落地投流方案，上传中台并完成投放配置，每周复盘数据给出优化动作。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "05-MarketingGrowth",
+  "defaultInitPrompt": {
+    "zh": "帮我拉取品牌资料和腾讯广告账户数据，出一份完整的营销投流方案",
+    "en": "Pull my brand assets and Tencent Ads account data, then build a complete paid-media delivery plan"
+  },
+  "plugin": "tencent-ads-delivery-expert",
+  "tags": [
+    { "en": "Tencent Ads Delivery", "zh": "腾讯广告投放" },
+    { "en": "Paid Media Planning", "zh": "投流方案策划" },
+    { "en": "Campaign Optimization", "zh": "投放数据优化" }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "帮我拉取品牌资料和腾讯广告账户数据，出一份完整的营销投流方案",
+      "en": "Pull my brand assets and Tencent Ads account data, then build a complete paid-media delivery plan"
+    },
+    {
+      "zh": "方案我确认了，帮我在腾讯广告里把投放单元和配置建起来",
+      "en": "I approve the plan — set up the ad units and configuration in Tencent Ads"
+    },
+    {
+      "zh": "帮我复盘最近一周的投流数据，给出优化建议",
+      "en": "Review last week's ad performance data and give me optimization recommendations"
+    }
+  ]
+}

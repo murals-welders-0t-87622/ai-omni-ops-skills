@@ -5,37 +5,31 @@
 |层级/入口|负责技能|承接与交付|
 |---|---|---|
 |安装或更新系统|00-omni-system-setup|新机安装或现有实例安全更新→安装与连接验收；不代替业务运营|
-|总方向、品牌阶段、跨业务取舍|brand-omni-growth-expert|生意模式→阶段目标→领域组合→经营回看|
-|品牌定位、差异化及品牌增长|brand-omni-growth-expert|对照目标人群现有共识和企业想建立的共识，明确差异化解决方案，与老板取舍后将品牌主张、产品证明和经营动作交给相应领域|
+|任何品牌经营委托的入口、跨业务接力和验收|brand-omni-growth-expert|四步选路→交给对应技能和环节→按交付物回读验收|
+|品牌定位、差异化、增长方向、有效客资目标倒推、五章增长报告|brand-omni-growth-strategy|增长来源判断与供需三问→目标倒推→五章报告和各板块任务书→中台经营台账|
 |基础资料、分层知识库与产品/IP/素材|omni-business-context|可追溯事实、资料缺口与品牌入库|
-|公域·内容全链路|brand-content-growth|内容战略→研究/策略→选题/脚本→制作→承接|
-|抖音/视频号日常业务|douyin-operations|采集、日历、账号/直播、选题与复盘|
-|小红书|xiaohongshu-operations|搜索种草、图文/视频、账号和达人衔接|
-|公众号|wechat-content-operations|有依据长文、信任内容、私域复用|
-|GEO|geo-growth-operations|问题词/知识/证据资产→可见性观察→需求|
-|全网获客|public-lead-operations|公开需求→核验分层→AI销售|
-|腾讯投流|tencent-ads-operations|账户/素材/承接诊断→优化建议→真实线索|
-|巨量投流|ocean-ads-operations|豆包等实际连接器→报表/诊断/优化计划→中台巨量广告|
-|达人合作|influencer-cooperation|筛选→合作建议/共创→实际发布与效果|
-|电商·详情页|ecommerce-detail-creative|产品资料→卖点→逐页文案/画面→询问是否继续产品视频|
-|电商·淘宝/天猫|taobao-tmall-operations|千问实际授权数据→店铺体检→货盘/商品/活动/会员/服务→复盘|
-|私域复购·运营|youzan-private-operations|有赞真实经营→战略/策略/具体经营单→执行与四指标|
-|私域复购·AI销售|ai-sales-operations|需求→价值匹配→跟进沟通→成交/服务/复购；共享客户主档|
-|作品拆解|content-decomposition|真实原作→镜头/结构/声音→机制→本品牌原创复用|
-|视频复刻|video-recreation|参考原片→逐段拆解和品牌改编→选择制作方法→对照成片→归档|
-|制作路线与设计|creative-production-router|按表达任务选专业专家/工艺；产物及视听验收|
-|商品带货制作|ai-commerce-video|三轴创意/结构/制作；一品多条与素材复用|
-|品牌剧情/创意制作|brand-creative-video|故事→项目/资产→镜头→生成/剪辑/成片|
-|动效/网页/图解制作|dynamic-video-craft|页面或解说→镜头/声音/动效→可编辑工程与MP4|
-|发布分发|content-distribution|版本/账号/授权→草稿或发布→真实回执→客户承接|
+|抖音/视频号：目标、策略、选题、各类视频制作、发布、复盘|douyin-operations|有效客资目标→排兵布阵→选题制作单→创作包→制作方案→成片→发布承接→每周复盘；带货、品牌剧情、动效图解、作品拆解、逐镜复刻、发布分发都在这里|
+|小红书|xiaohongshu-operations|策略与营销方案→选题→笔记创作（原创/二创）→配图封面→发布→复盘|
+|公众号|wechat-content-operations|账号策略→选题→文章→配图排版→草稿箱与发布→复盘|
+|GEO|geo-growth-operations|品牌资料→可见度诊断→问题词库→知识库与内容→分发→复测反馈|
+|评论获客|comment-lead-operations|评论、目标用户池、竞品作品→意向识别→去重入库→交AI销售；问题进客户需求库|
+|平台获客|platform-lead-operations|企业、本地商家、探店达人检索→核实→分层入库→交AI销售|
+|腾讯投流|tencent-ads-operations|资料与现状→创意→投放方案→经授权配置→周度复盘|
+|巨量投流|ocean-ads-operations|实际连接器→报表/诊断/优化计划→中台巨量广告；不执行广告平台写操作|
+|达人合作|influencer-cooperation|品牌理解与搜索→筛选匹配→合作执行→跟踪评估|
+|电商·淘宝/天猫（含主图、详情页、商品视频）|taobao-tmall-operations|千问实际授权数据→体检与目标→十环节运营→商品详情与创意→执行与复盘|
+|私域复购·运营|youzan-private-operations|有赞真实经营→生意模式与战略→可照办的经营单→客户与会员→每日执行→复盘|
+|私域复购·AI销售|ai-sales-operations|需求→价值匹配→商机→确认后触达→服务复购→接待配置→复盘；判断并登记有效客资|
 |全局复盘|omni-growth-review|同口径目标/实际→原因与实验→调整整体优先级|
 |经营反馈与持续学习|omni-growth-learning|基于真实数据和反馈研究原因→提出候选→用户选择后验证→复盘|
 |持续改进|omni-skill-maintenance|真实失败→方法最小修正→回归→版本→专用Git同步|
 
+2.3 起不再单独作为技能入口、已并入板块的旧技能：商品带货制作（ai-commerce-video）、品牌剧情与创意制作（brand-creative-video）、动效网页图解制作（dynamic-video-craft）、制作路线（creative-production-router）、作品拆解（content-decomposition）、视频复刻（video-recreation）、发布分发（content-distribution）并入 douyin-operations；电商详情页（ecommerce-detail-creative）并入 taobao-tmall-operations；全网获客（public-lead-operations）拆成 comment-lead-operations 和 platform-lead-operations；品牌内容增长（brand-content-growth）暂存于本技能 references/暂存/，不分派。各自的去处见技能库根目录的节点对照表。
+
 典型接力：
 
-- “按今天选题做条片给我看”：品牌/已有选题→内容创作→制作路线→成片/预览核验→本品牌归档，终点为审阅。
-- “参考这条视频换成我们的产品做一条”：读取真实原片和品牌资料→video-recreation组织对照→按需接续专业制作→对照实际成片并归档。
+- “按今天选题做条片给我看”：品牌/已有选题→douyin-operations 创作包→制作方案→成片/预览核验→本品牌归档，终点为审阅。
+- “参考这条视频换成我们的产品做一条”：读取真实原片和品牌资料→douyin-operations 的逐镜复刻组织对照→按需接续专业制作→对照实际成片并归档。
 - “这周私域怎么增长”：品牌生意与有效增长报告→有赞门店/网店和现有活动数据→阶段取舍→策略/具体经营单→已授权执行→同窗口结果，销售服务反馈回公域。
 - “今天投得怎么样”：本品牌实际账户→对应腾讯或巨量数据→诊断与优化建议→中台计划，外部预算变更不因保存计划而生效。
 - “继续昨天”：回读原任务、成果版本、外部作业→只做未完成部分，不重复生成/发布。

@@ -12,6 +12,6 @@
 | 版本、发布、安装 | 领域版本、`registry/skills.json`、`CHANGELOG.md`、release manifest | `omni-skill-maintenance` 负责校验、备份、隔离安装与授权范围内同步 |
 | 跨板块协同 | `brand-omni-growth-expert`、`omni-growth-review` 负责统一业务目标和结果 | 不强迫所有任务走完整流程；变更主职责/框架需用户事先确认 |
 
-在内容板块，经营数据/选题与创意判断入 `brand-content-growth`、平台步骤归 `douyin-operations` / `xiaohongshu-operations`，视觉/声音/镜头技术归 `creative-production-router` 及相应制作技能，经营结论交 `omni-growth-review`。电商/私域/销售/广告、系统可靠性同理，修改真正负责的领域，不集中堆入本技能。本技能只负责反馈→假设→用户选择→验证→沉淀的连接。
+在内容板块，经营数据/选题与创意判断入 各内容板块（`douyin-operations`、`xiaohongshu-operations`、`wechat-content-operations`、`geo-growth-operations`）、平台步骤归 `douyin-operations` / `xiaohongshu-operations`，视觉/声音/镜头技术归 `douyin-operations` 制作方案环节下相应的制作工艺，经营结论交 `omni-growth-review`。电商/私域/销售/广告、系统可靠性同理，修改真正负责的领域，不集中堆入本技能。本技能只负责反馈→假设→用户选择→验证→沉淀的连接。
 
 新增内容不强制每份领域文档采用统一冗长模板：将适用场景、输入及对象、操作和判断、指标口径、证据来源/限制、交接和失败恢复放入最合适的文件，入口保持短、按需加载。对现有技能先检查重复与冲突，列出修改地图、待验证项和版本，不因一篇资料覆盖有效方法；维护者核语义，不绕过架构锁。

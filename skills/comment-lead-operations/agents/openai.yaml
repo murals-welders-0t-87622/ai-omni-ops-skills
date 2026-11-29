@@ -1,0 +1,6 @@
+interface:
+  display_name: "评论获客"
+  short_description: "从评论、目标用户池和竞品作品里找到真正有需求的人，判断意向后入库并交接。"
+  default_prompt: "使用 $comment-lead-operations 完成本品牌当前委托，读取已有上下文并保存可继续的结果。"
+policy:
+  allow_implicit_invocation: true

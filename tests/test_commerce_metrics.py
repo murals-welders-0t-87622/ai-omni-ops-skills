@@ -2,7 +2,7 @@ import importlib.util
 import unittest
 from pathlib import Path
 
-spec = importlib.util.spec_from_file_location("commerce_metrics", Path(__file__).resolve().parents[1] / "skills/taobao-tmall-operations/scripts/commerce_metrics.py")
+spec = importlib.util.spec_from_file_location("commerce_metrics", Path(__file__).resolve().parents[1] / "skills/taobao-tmall-operations/references/04-执行与复盘/scripts/commerce_metrics.py")
 m = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(m)
 

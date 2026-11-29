@@ -1,0 +1,104 @@
+{
+  "name": "quanyu-huke-team",
+  "version": "1.0.0",
+  "description": "Omni-channel lead-gen team: mines high-intent Xiaohongshu/Douyin commenters and QCC target firms, syncing matched prospects to the brand's lead list.",
+  "author": {
+    "name": "WorkBuddy User",
+    "email": "growth@workbuddy.ai"
+  },
+  "agents": [
+    "./agents/quanyu-huke-team-lead.md",
+    "./agents/comment-lead-expert.md",
+    "./agents/target-user-lead-expert.md",
+    "./agents/competitor-intercept-expert.md",
+    "./agents/local-merchant-lead-expert.md",
+    "./agents/b2b-lead-expert.md"
+  ],
+
+  "expertType": "team",
+  "agentName": "quanyu-huke-team-lead",
+  "teamInfo": {
+    "leadAgent": "quanyu-huke-team-lead",
+    "memberAgents": [
+      "comment-lead-expert",
+      "target-user-lead-expert",
+      "competitor-intercept-expert",
+      "local-merchant-lead-expert",
+      "b2b-lead-expert"
+    ]
+  },
+
+  "displayName": {
+    "en": "Omni-Channel Lead-Gen Team",
+    "zh": "全网获客专家团"
+  },
+  "profession": {
+    "en": "Omni-Channel Lead-Gen Team",
+    "zh": "全网获客专家团"
+  },
+  "displayDescription": {
+    "en": "Five lead-gen experts covering comments, target users, competitor intercept, local merchants and B2B. All Xiaohongshu/Douyin C-end customer info is consolidated via MCP into the unified 【全网获客】-【评论获客】-【评论获客列表】, deduplicated and synced.",
+    "zh": "五位获客专家覆盖评论、目标用户、竞品截流、本地商家与B端渠道；小红书/抖音的C端客户信息统一经 MCP 收口至【全网获客】-【评论获客】-【评论获客列表】，全网挖掘高意向潜客并去重沉淀。"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "05-MarketingGrowth",
+  "defaultInitPrompt": {
+    "zh": "帮我按品牌增长策略采集小红书、抖音上匹配品牌的高意向评论用户，并同步到评论获客列表",
+    "en": "Mine Xiaohongshu and Douyin comments for high-intent users matching our brand and sync to the lead list."
+  },
+  "plugin": "quanyu-huke-team",
+  "tags": [
+    { "en": "Comment Lead-Gen", "zh": "评论获客" },
+    { "en": "B2B Lead-Gen", "zh": "B端获客" },
+    { "en": "Precision Outreach", "zh": "精准触达" }
+  ],
+  "quickPrompts": [
+    { "en": "Mine Xiaohongshu and Douyin comments for high-intent users matching our brand and sync to the lead list.", "zh": "帮我按品牌增长策略采集小红书、抖音上匹配品牌的高意向评论用户，并同步到评论获客列表" },
+    { "en": "Use QCC to find B2B target firms matching our brand and generate a lead table.", "zh": "通过企查查查找匹配我们品牌的B端目标企业，并生成获客表格" },
+    { "en": "Set up daily lead-gen: comment mining at 10:00 (Xiaohongshu then Douyin), B2B at 11:00.", "zh": "设置每日定时获客：10点跑评论获客（先小红书后抖音），11点跑B端获客" }
+  ],
+  "members": [
+    {
+      "id": "quanyu-huke-team-lead",
+      "displayName": { "en": "Fan Tuoxin", "zh": "范拓新" },
+      "profession": { "en": "Growth Operator", "zh": "增长操盘手" },
+      "avatar": "avatars/quanyu-huke-team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "comment-lead-expert",
+      "displayName": { "en": "Su Caiyan", "zh": "苏采言" },
+      "profession": { "en": "Comment Lead-Gen Expert", "zh": "评论获客专家" },
+      "avatar": "avatars/comment-lead-expert.png",
+      "role": "member"
+    },
+    {
+      "id": "target-user-lead-expert",
+      "displayName": { "en": "Xun Keying", "zh": "寻客盈" },
+      "profession": { "en": "Target User Lead-Gen Expert", "zh": "目标用户获客专家" },
+      "avatar": "avatars/target-user-lead-expert.png",
+      "role": "member"
+    },
+    {
+      "id": "competitor-intercept-expert",
+      "displayName": { "en": "Jie Liufeng", "zh": "截流锋" },
+      "profession": { "en": "Competitor Intercept Expert", "zh": "竞品截流获客专家" },
+      "avatar": "avatars/competitor-intercept-expert.png",
+      "role": "member"
+    },
+    {
+      "id": "local-merchant-lead-expert",
+      "displayName": { "en": "Tan Dixing", "zh": "谭地兴" },
+      "profession": { "en": "Local Merchant Lead-Gen Expert", "zh": "本地商家获客专家" },
+      "avatar": "avatars/local-merchant-lead-expert.png",
+      "role": "member"
+    },
+    {
+      "id": "b2b-lead-expert",
+      "displayName": { "en": "Qi Mishang", "zh": "戚觅商" },
+      "profession": { "en": "B2B Lead-Gen Expert", "zh": "B端获客专家" },
+      "avatar": "avatars/b2b-lead-expert.png",
+      "role": "member"
+    }
+  ]
+}

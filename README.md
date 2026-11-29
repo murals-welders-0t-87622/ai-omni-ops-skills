@@ -14,13 +14,14 @@
 
 |层次|内容|负责什么|
 |---|---|---|
-|总统筹|品牌全域增长策略专家团 · brand-omni-growth-expert|从生意模式、客户需求和经营事实判断阶段、方向、优先级与跨板块协同|
-|业务与工艺|业务、制作及安装与持续学习入口|内容/GEO/全网/广告/达人、电商、私域/AI销售、制作/分发、资料/复盘/维护|
-|专业知识|通用方法、209个来源包导航、279个角色及687个原Skill目录|按当前业务环节取用必要专业知识；目录数量含镜像和历史，不代表独立已验能力|
+|总统筹|brand-omni-growth-expert|把一句业务话交到正确的技能和环节，安排接力，按交付物回读验收；共用运行规则（品牌 MCP、本地建档、保存回读）|
+|一级|brand-omni-growth-strategy|增长来自哪里、供需三问、从营收倒推有效客资目标、五章增长报告和各板块任务书|
+|12 个经营板块|抖音／视频号、小红书、公众号、GEO、评论获客、平台获客、腾讯广告、巨量广告、达人合作、AI 销售、私域运营、淘宝／天猫|每个板块的主文件是一条完整业务流程，具体工艺在板块 references 里按环节读取|
+|公共支撑|00-omni-system-setup、omni-business-context、omni-growth-review、omni-growth-learning、omni-skill-maintenance|安装更新、品牌资料、全局复盘、持续学习、技能维护|
 
-业务主线保持 **生意模式→战略→策略→执行→数据反馈**。战略说明先完成什么，策略说明通过哪些组合动作完成，执行落到产品、人群、内容、价格/库存、时间和负责人，反馈对照流量、转化、客单、复购等实际目标。
+所有获客板块的终点是**有效客资**：带着真实需求来、有可能成交的人。目标从营收倒推，复盘先看目标进度再按链路找卡点。业务主线保持 **生意模式→战略→策略→执行→数据反馈**。
 
-详见 [架构](docs/ARCHITECTURE.md)、[业务路由](skills/brand-omni-growth-expert/references/business-routing.md)、[全部26项](registry/skills.json)、[来源导航](skills/brand-omni-growth-expert/references/package-index.md)。
+详见 [架构](docs/ARCHITECTURE.md)、[业务路由](skills/brand-omni-growth-expert/references/business-routing.md)、[全部 19 项](registry/skills.json)、[技能节点编号](docs/SKILL-NODES.md)、[来源导航](skills/brand-omni-growth-expert/references/package-index.md)。
 
 ## 新电脑安装
 
@@ -39,7 +40,7 @@ python scripts/manage.py doctor
 
 Codex 在品牌业务目录使用配套技能时，安装和 doctor 均传入同一个 --workspace "实际品牌工作区"。安装器检查或更新该目录的 AGENTS.md 受管段，保留用户自己的规则。新会话用一句品牌业务委托验证路由。
 
-默认26项安装到用户的 `~/.agents/skills`。旧电脑已在 `~/.codex/skills` 使用同名技能时显式指定 `--target` 选择原目录，避免重复。只装总统筹/资料/复盘/维护可用 `--profile core`；单项 `--skill youzan-private-operations` 会补齐依赖。
+默认19项安装到用户的 `~/.agents/skills`。旧电脑已在 `~/.codex/skills` 使用同名技能时显式指定 `--target` 选择原目录，避免重复。只装总统筹/资料/复盘/维护可用 `--profile core`；单项 `--skill youzan-private-operations` 会补齐依赖。
 
 已有同名未托管文件会阻止覆盖；审查后才用 `--adopt-existing` 纳管并备份。受管技能按上次发布基准、本地和新版本逐文件比较：仅一方修改或双方相同的内容可安全合并，双方同时修改同一文件则保留本地并停止，让 Codex 比较、人工审读后处理；这不是自动理解语义的行级合并。本地新增技能不受影响。克隆本身不会执行安装。当前会话未发现新技能时开启新对话或重载客户端；安装和原生加载须分别核验。
 
@@ -84,7 +85,7 @@ python scripts/manage.py rollback --transaction <安装回执中的transaction>
 
 ## 公开范围
 
-本版完整提供26项通用技能、自有工程/模板和专业方法；来源目录是导航，**不包含旧版私有原文全集、真实品牌项目、客户资料或凭据；数字人口播工艺按用户指定包含随包的上游资料与代码**。旧完整私有历史另行保留。需要专有资料时从用户已授权WorkBuddy/中台或可访问原项目读取，拿不到就明确缺项，不能声称目录卡就是专家全文。
+本版完整提供19项通用技能、自有工程/模板和专业方法；来源目录是导航，**不包含旧版私有原文全集、真实品牌项目、客户资料或凭据；数字人口播工艺按用户指定包含随包的上游资料与代码**。旧完整私有历史另行保留。需要专有资料时从用户已授权WorkBuddy/中台或可访问原项目读取，拿不到就明确缺项，不能声称目录卡就是专家全文。
 
 第三方代码、样片、字体、音乐、人物、数据与云服务各自核使用条件；本仓公开可访问不替代第三方授权，也不承诺经营效果。详见 [公开范围与来源](docs/PUBLIC-DISTRIBUTION.md) 和 [验收边界](docs/VALIDATION.md)。曾克隆旧私有版的电脑应保留旧目录另克隆新版，避免把旧完整历史推到公开仓。
 

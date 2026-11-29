@@ -1,0 +1,224 @@
+[
+  {
+    "id": "O82",
+    "kind": "ontology_object",
+    "label": "O82 经营指标与证据快照",
+    "name": "经营指标与证据快照",
+    "refType": "ontology_dictionary_seed",
+    "description": "同源真实统计/来源上报，覆盖与未知分离",
+    "elementType": "Object",
+    "status": "active_seed",
+    "source": "growth-cockpit.service.ts / growth-cockpit.contract.ts",
+    "primaryConsumers": [
+      "全局概览",
+      "品牌全域增长专家团"
+    ],
+    "bindings": []
+  },
+  {
+    "id": "O83",
+    "kind": "ontology_object",
+    "label": "O83 持续增长计划及版本",
+    "name": "持续增长计划及版本",
+    "refType": "ontology_dictionary_seed",
+    "description": "稳定计划、固定基线目标、不可变修订",
+    "elementType": "Object",
+    "status": "active_seed",
+    "source": "growth-cockpit.service.ts / growth-cockpit.contract.ts",
+    "primaryConsumers": [
+      "全局概览",
+      "品牌全域增长专家团"
+    ],
+    "bindings": []
+  },
+  {
+    "id": "O84",
+    "kind": "ontology_object",
+    "label": "O84 数据检查与专家调整建议",
+    "name": "数据检查与专家调整建议",
+    "refType": "ontology_dictionary_seed",
+    "description": "实际检查、专家租约、提案与用户决定",
+    "elementType": "Object",
+    "status": "active_seed",
+    "source": "growth-cockpit.service.ts / growth-cockpit.contract.ts",
+    "primaryConsumers": [
+      "全局概览",
+      "品牌全域增长专家团"
+    ],
+    "bindings": []
+  },
+  {
+    "id": "L48",
+    "kind": "ontology_link",
+    "label": "L48 指标证据支撑增长计划",
+    "name": "指标证据支撑增长计划",
+    "refType": "ontology_dictionary_seed",
+    "description": "计划引用固定指标来源及口径",
+    "elementType": "Link",
+    "status": "active_seed",
+    "source": "growth-cockpit.service.ts / growth-cockpit.contract.ts",
+    "primaryConsumers": [
+      "全局概览",
+      "品牌全域增长专家团"
+    ],
+    "bindings": []
+  },
+  {
+    "id": "L49",
+    "kind": "ontology_link",
+    "label": "L49 计划检查关联调整与修订",
+    "name": "计划检查关联调整与修订",
+    "refType": "ontology_dictionary_seed",
+    "description": "检查→真实专家建议→用户决定→新版本",
+    "elementType": "Link",
+    "status": "active_seed",
+    "source": "growth-cockpit.service.ts / growth-cockpit.contract.ts",
+    "primaryConsumers": [
+      "全局概览",
+      "品牌全域增长专家团"
+    ],
+    "bindings": []
+  },
+  {
+    "id": "F125",
+    "kind": "ontology_function",
+    "label": "F125 聚合六业务经营驾驶舱",
+    "name": "聚合六业务经营驾驶舱",
+    "refType": "ontology_dictionary_seed",
+    "description": "全量统计与6种时间，权限逐指标过滤",
+    "elementType": "Function",
+    "status": "active_seed",
+    "source": "growth-cockpit.service.ts / growth-cockpit.contract.ts",
+    "primaryConsumers": [
+      "全局概览",
+      "品牌全域增长专家团"
+    ],
+    "bindings": [
+      "get_growth_cockpit"
+    ]
+  },
+  {
+    "id": "F126",
+    "kind": "ontology_function",
+    "label": "F126 检查增长计划指标",
+    "name": "检查增长计划指标",
+    "refType": "ontology_dictionary_seed",
+    "description": "独立观察窗、样本/覆盖/过期、队列去重",
+    "elementType": "Function",
+    "status": "active_seed",
+    "source": "growth-cockpit.service.ts / growth-cockpit.contract.ts",
+    "primaryConsumers": [
+      "全局概览",
+      "品牌全域增长专家团"
+    ],
+    "bindings": [
+      "check_growth_plan"
+    ]
+  },
+  {
+    "id": "A167",
+    "kind": "ontology_action",
+    "label": "A167 登记与交付结构化增长计划",
+    "name": "登记与交付结构化增长计划",
+    "refType": "ontology_dictionary_seed",
+    "description": "真实专家接单与完整报告，不由平台代写",
+    "elementType": "Action",
+    "status": "active_seed",
+    "source": "growth-cockpit.service.ts / growth-cockpit.contract.ts",
+    "primaryConsumers": [
+      "全局概览",
+      "品牌全域增长专家团"
+    ],
+    "bindings": [
+      "create_growth_plan_request",
+      "submit_growth_plan"
+    ]
+  },
+  {
+    "id": "A168",
+    "kind": "ontology_action",
+    "label": "A168 生效暂停结束计划",
+    "name": "生效暂停结束计划",
+    "refType": "ontology_dictionary_seed",
+    "description": "用户授权下只读跟踪，独立于发布/支出",
+    "elementType": "Action",
+    "status": "active_seed",
+    "source": "growth-cockpit.service.ts / growth-cockpit.contract.ts",
+    "primaryConsumers": [
+      "全局概览",
+      "品牌全域增长专家团"
+    ],
+    "bindings": [
+      "update_growth_plan"
+    ]
+  },
+  {
+    "id": "A169",
+    "kind": "ontology_action",
+    "label": "A169 记录与采纳调整建议",
+    "name": "记录与采纳调整建议",
+    "refType": "ontology_dictionary_seed",
+    "description": "旧版不覆盖，原目标基线预算不擅改",
+    "elementType": "Action",
+    "status": "active_seed",
+    "source": "growth-cockpit.service.ts / growth-cockpit.contract.ts",
+    "primaryConsumers": [
+      "全局概览",
+      "品牌全域增长专家团"
+    ],
+    "bindings": [
+      "submit_growth_plan_proposal",
+      "review_growth_plan_proposal"
+    ]
+  },
+  {
+    "id": "A170",
+    "kind": "ontology_action",
+    "label": "A170 上报逐日经营事实",
+    "name": "上报逐日经营事实",
+    "refType": "ontology_dictionary_seed",
+    "description": "来源上报与修正追加，不冒称独立验真",
+    "elementType": "Action",
+    "status": "active_seed",
+    "source": "growth-cockpit.service.ts / growth-cockpit.contract.ts",
+    "primaryConsumers": [
+      "全局概览",
+      "品牌全域增长专家团"
+    ],
+    "bindings": [
+      "record_growth_metric_fact"
+    ]
+  },
+  {
+    "id": "I29",
+    "kind": "ontology_interface",
+    "label": "I29 驾驶舱指标与证据交接",
+    "name": "驾驶舱指标与证据交接",
+    "refType": "ontology_dictionary_seed",
+    "description": "值/分母/样本/覆盖/来源/口径",
+    "elementType": "Interface",
+    "status": "active_seed",
+    "source": "growth-cockpit.service.ts / growth-cockpit.contract.ts",
+    "primaryConsumers": [
+      "全局概览",
+      "品牌全域增长专家团"
+    ],
+    "bindings": []
+  },
+  {
+    "id": "I30",
+    "kind": "ontology_interface",
+    "label": "I30 增长计划与专业调整交接",
+    "name": "增长计划与专业调整交接",
+    "refType": "ontology_dictionary_seed",
+    "description": "稳定计划/版本/指标/措施/租约/报告",
+    "elementType": "Interface",
+    "status": "active_seed",
+    "source": "growth-cockpit.service.ts / growth-cockpit.contract.ts",
+    "primaryConsumers": [
+      "全局概览",
+      "品牌全域增长专家团"
+    ],
+    "bindings": []
+  }
+]

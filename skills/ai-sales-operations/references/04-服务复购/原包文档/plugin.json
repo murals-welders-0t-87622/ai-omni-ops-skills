@@ -1,0 +1,44 @@
+{
+  "name": "cs-service-expert",
+  "version": "1.0.0",
+  "description": "Full-scenario customer service expert with brand knowledge base integration",
+  "author": {
+    "name": "wangxd",
+    "email": "wangxd@17ai.site"
+  },
+  "agents": ["./agents/cs-service-expert.md"],
+  "skills": ["./skills/cs-knowledge-base"],
+
+  "expertType": "agent",
+  "agentName": "cs-service-expert",
+
+  "displayName": {
+    "en": "CS Service Expert",
+    "zh": "客服服务专家"
+  },
+  "profession": {
+    "en": "Customer Service Operations Expert",
+    "zh": "客服运营专家"
+  },
+  "displayDescription": {
+    "en": "Full-scenario CS expert with brand knowledge base, covering pre-sales, after-sales, complaints, scripts and self-optimizing KB",
+    "zh": "基于品牌知识库的全场景客服专家，覆盖售前咨询、售后处理、投诉安抚、话术生成与知识库自优化"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "07-SalesCommerce",
+  "defaultInitPrompt": {
+    "zh": "帮我处理一个客户问题",
+    "en": "Help me handle a customer issue"
+  },
+  "plugin": "cs-service-expert",
+  "tags": [
+    { "en": "Customer Service Scripts", "zh": "客服话术" },
+    { "en": "Knowledge Base Management", "zh": "知识库管理" },
+    { "en": "Complaint Handling", "zh": "投诉处理" }
+  ],
+  "quickPrompts": [
+    { "en": "Help me handle a customer issue", "zh": "帮我处理一个客户问题" },
+    { "en": "Generate customer service scripts for my brand", "zh": "为我的品牌生成客服话术" },
+    { "en": "Review this week's CS operations and generate report", "zh": "查看本周客服运营情况并生成报告" }
+  ]
+}

@@ -1,7 +1,7 @@
 import importlib.util,json,unittest
 from pathlib import Path
 
-R=Path(__file__).resolve().parents[1];D=R/'skills/dynamic-video-craft'
+R=Path(__file__).resolve().parents[1];D=R/'skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft'
 spec=importlib.util.spec_from_file_location('styles',D/'scripts/style_catalog.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
 
 class StyleSourceTests(unittest.TestCase):

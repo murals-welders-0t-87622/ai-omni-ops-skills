@@ -1,0 +1,91 @@
+{
+  "report_date": "2026-09-26",
+  "workspace": "development/douyin-fullflow-ops-next",
+  "overall": "PASS_LOCAL_WITH_EXTERNAL_GAPS",
+  "scope": "A-side isolated implementation and offline shared-contract fixture checks only; not live A/B service integration or real WorkBuddy execution.",
+  "workbench_integration": {
+    "status": "LOCAL_MCP_ADAPTER_IMPLEMENTED_CLIENT_NOT_ACCEPTED",
+    "product_acceptance": "NOT_ACCEPTED",
+    "captures_only": "Records explicitly written by governance MCP tool calls or submitted through the separate local browser workbench; neither path observes unreported WorkBuddy activity.",
+    "does_not_capture": [
+      "WorkBuddy tasks, runs, or stage events unless the team lead explicitly records them through MCP",
+      "Real Agent/Skill invocation and loading receipts",
+      "Automatic Git or Skill package version changes"
+    ],
+    "mcp_adapter": {
+      "server": "tooling.mcp_server",
+      "transport": "stdio",
+      "tool_count": 9,
+      "shared_service_and_store": "GovernanceService and SQLite ledger used by the local browser workbench",
+      "write_evidence_level": "workbuddy_tool_reported",
+      "source_marker": "workbuddy-mcp-stdio / workbuddy-mcp:*",
+      "passive_event_capture": false,
+      "installed_in_workbuddy": false,
+      "tested_in_isolated_runtime": true
+    },
+    "target_entry": "Use explicit MCP tool calls at WorkBuddy team-lead handoffs; verify WorkBuddy 5.6.2 client support before claiming integration. A custom embedded UI and passive event stream are separate unverified requirements.",
+    "interface_research": {
+      "status": "DOCUMENTATION_REVIEW_ONLY",
+      "evidence_file": "A3-WORKBUDDY-INTEGRATION-ASSESSMENT.md",
+      "candidate_capabilities": [
+        "Public plugin reference describes Beta lifecycle Hooks and HTTP POST event delivery."
+      ],
+      "unverified": [
+        "Whether the documented CodeBuddy Hook runtime applies to the installed WorkBuddy Desktop 5.6.2 client",
+        "Stable task, plugin, expert, and Skill-version identity in event payloads",
+        "Filtering events to this expert team and excluding unrelated session activity",
+        "Reliable authentication, idempotency, retry, and offline failure handling",
+        "A supported custom embedded workbench UI extension point"
+      ],
+      "runtime_hook_tested": false,
+      "hook_installed_or_enabled": false
+    }
+  },
+  "a_side_automated_tests": {
+    "command": "python -m unittest discover -s tooling/tests -v",
+    "passed": 25,
+    "failed": 0,
+    "status": "PASS_LOCAL"
+  },
+  "static_checks": [
+    {
+      "command": "python -m compileall -q tooling",
+      "status": "PASS_LOCAL"
+    },
+    {
+      "command": "node --check tooling/workbench/app.js",
+      "status": "PASS_LOCAL"
+    }
+  ],
+  "b_handoff_offline_verifier": {
+    "source": "B-Ontology独立改造开发交接包/B-Ontology独立改造开发交接包/verify_contracts.py",
+    "execution": "Copied required inputs to a temporary directory and ran the verifier there; the handoff source was not modified.",
+    "fixture_and_gate_checks_passed": 13,
+    "reference_sha256_checks_passed": 552,
+    "status": "PASS_LOCAL",
+    "limitations": [
+      "The verifier implements a finite subset of JSON Schema keywords and is not a general Draft 2020-12 validator.",
+      "These checks do not call a running Ontology service or WorkBuddy client."
+    ]
+  },
+  "shared_case_matrix": {
+    "total": 30,
+    "pass_local": 12,
+    "partial_local": 7,
+    "not_run": 11
+  },
+  "environment_probes": {
+    "workbuddy_cli_available": false,
+    "workbuddy_desktop_version": "5.6.2",
+    "workbuddy_version_source": "Windows uninstall metadata and D:\\workbuddy\\WorkBuddy.exe version resources",
+    "ontology_service_available": false,
+    "python_jsonschema_available": false,
+    "node_ajv_available": false
+  },
+  "not_run": [
+    "Real WorkBuddy TeamCreate/AgentTool member invocation and Skill loading evidence.",
+    "Runtime validation of the documented Beta Hooks/HTTP callbacks against WorkBuddy Desktop 5.6.2, including event payloads and expert-team filtering.",
+    "Live Ontology API/MCP authorization, migration takeover, lost-receipt recovery, and rollback.",
+    "External provider job reconciliation and production/staging isolation."
+  ]
+}

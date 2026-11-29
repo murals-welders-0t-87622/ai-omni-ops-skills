@@ -1,0 +1,292 @@
+{
+ "schemaVersion": 1,
+ "from": "正式库 1.13.9（26 个技能入口）",
+ "to": "2.3.0",
+ "mapping": [
+  {
+   "old": "00-omni-system-setup",
+   "status": "保留",
+   "new": [
+    "00-omni-system-setup"
+   ],
+   "note": "系统安装与更新（由中台和技能库维护方负责），2.3 正式版原样保留"
+  },
+  {
+   "old": "ai-commerce-video",
+   "status": "已归位",
+   "new": [
+    "douyin-operations/ai-commerce-video"
+   ],
+   "more": 0,
+   "note": ""
+  },
+  {
+   "old": "ai-sales-operations",
+   "status": "已归位",
+   "new": [
+    "ai-sales-operations",
+    "ai-sales-operations/00-统筹/正式库1.13.9-AI销售原文",
+    "ai-sales-operations/00-统筹/连接、数据与回写",
+    "ai-sales-operations/00-统筹/自然语言验收",
+    "ai-sales-operations/00-统筹/来源与能力边界",
+    "ai-sales-operations/00-统筹",
+    "ai-sales-operations/01-客户与需求/客户360、需求与价值匹配",
+    "ai-sales-operations/02-商机推进/从获客到回款的销售流程",
+    "ai-sales-operations/03-沟通触达/个性化沟通与实际发送",
+    "ai-sales-operations/04-服务复购/服务、客户成功与复购",
+    "ai-sales-operations/05-接待配置/3Chat接待与运营配置候选",
+    "ai-sales-operations/06-复盘教练/销售经营与教练复盘"
+   ],
+   "more": 0,
+   "note": ""
+  },
+  {
+   "old": "brand-content-growth",
+   "status": "暂存",
+   "new": [],
+   "more": 0,
+   "note": "按此前决定暂存，不分派；其中方法已由各内容板块承接"
+  },
+  {
+   "old": "brand-creative-video",
+   "status": "已归位",
+   "new": [
+    "douyin-operations/brand-creative-video"
+   ],
+   "more": 0,
+   "note": ""
+  },
+  {
+   "old": "brand-omni-growth-expert",
+   "status": "已归位",
+   "new": [
+    "brand-omni-growth-expert"
+   ],
+   "more": 0,
+   "note": "同名，重写为四步选路的统筹"
+  },
+  {
+   "old": "content-decomposition",
+   "status": "已归位",
+   "new": [
+    "douyin-operations/content-decomposition"
+   ],
+   "more": 0,
+   "note": ""
+  },
+  {
+   "old": "content-distribution",
+   "status": "已归位",
+   "new": [
+    "douyin-operations/content-distribution"
+   ],
+   "more": 0,
+   "note": ""
+  },
+  {
+   "old": "creative-production-router",
+   "status": "已归位",
+   "new": [
+    "douyin-operations/creative-production-router",
+    "douyin-operations/dynamic-video-craft"
+   ],
+   "more": 0,
+   "note": "并入抖音／视频号运营的制作方案环节"
+  },
+  {
+   "old": "douyin-operations",
+   "status": "已归位",
+   "new": [
+    "douyin-operations",
+    "douyin-operations/dynamic-video-craft",
+    "douyin-operations/00-统筹",
+    "douyin-operations/03-创作/创作包/customer-copy-and-revision"
+   ],
+   "more": 0,
+   "note": ""
+  },
+  {
+   "old": "dynamic-video-craft",
+   "status": "已归位",
+   "new": [
+    "douyin-operations/dynamic-video-craft"
+   ],
+   "more": 0,
+   "note": ""
+  },
+  {
+   "old": "ecommerce-detail-creative",
+   "status": "已归位",
+   "new": [
+    "taobao-tmall-operations/03-商品详情与创意/ecommerce-detail-creative/正文"
+   ],
+   "more": 0,
+   "note": "并入淘宝／天猫运营的商品详情与创意环节"
+  },
+  {
+   "old": "geo-growth-operations",
+   "status": "已归位",
+   "new": [
+    "geo-growth-operations",
+    "geo-growth-operations/geo-growth-operations",
+    "geo-growth-operations/00-统筹"
+   ],
+   "more": 0,
+   "note": ""
+  },
+  {
+   "old": "influencer-cooperation",
+   "status": "已归位",
+   "new": [
+    "influencer-cooperation",
+    "influencer-cooperation/00-统筹/正式库 1.13.9 的达人合作原文",
+    "influencer-cooperation/00-统筹"
+   ],
+   "more": 0,
+   "note": ""
+  },
+  {
+   "old": "ocean-ads-operations",
+   "status": "已归位",
+   "new": [
+    "ocean-ads-operations",
+    "ocean-ads-operations/00-统筹/正式库 1.13.9 的巨量广告原文",
+    "ocean-ads-operations/provider-routing",
+    "ocean-ads-operations/midplatform-contract",
+    "ocean-ads-operations/01-取数与归档",
+    "ocean-ads-operations/operating-methods",
+    "ocean-ads-operations/report-and-plan",
+    "ocean-ads-operations/source-notes",
+    "ocean-ads-operations/00-统筹"
+   ],
+   "more": 0,
+   "note": ""
+  },
+  {
+   "old": "omni-business-context",
+   "status": "保留",
+   "new": [
+    "omni-business-context"
+   ],
+   "note": "品牌上下文读取的公共支撑技能，2.3 正式版原样保留"
+  },
+  {
+   "old": "omni-growth-learning",
+   "status": "保留",
+   "new": [
+    "omni-growth-learning"
+   ],
+   "note": "持续学习的公共支撑技能，2.3 正式版原样保留"
+  },
+  {
+   "old": "omni-growth-review",
+   "status": "保留",
+   "new": [
+    "omni-growth-review"
+   ],
+   "note": "复盘的公共支撑技能，2.3 正式版原样保留"
+  },
+  {
+   "old": "omni-skill-maintenance",
+   "status": "保留",
+   "new": [
+    "omni-skill-maintenance"
+   ],
+   "note": "技能库维护的公共支撑技能，2.3 正式版原样保留"
+  },
+  {
+   "old": "public-lead-operations",
+   "status": "已归位",
+   "new": [
+    "comment-lead-operations/00-统筹/正式库 1.13.9 的全网获客原文",
+    "comment-lead-operations/00-统筹"
+   ],
+   "more": 0,
+   "note": "拆成评论获客和平台获客两个板块"
+  },
+  {
+   "old": "taobao-tmall-operations",
+   "status": "已归位",
+   "new": [
+    "taobao-tmall-operations",
+    "taobao-tmall-operations/00-统筹",
+    "taobao-tmall-operations/00-统筹/正式库1.13.9-淘宝天猫运营原文",
+    "taobao-tmall-operations/00-统筹/千问办公与来源边界",
+    "taobao-tmall-operations/00-统筹/运营结果回写契约",
+    "taobao-tmall-operations/00-统筹/电商能力覆盖与来源核查",
+    "taobao-tmall-operations/01-体检与目标/历史事实怎样成为可执行经营计划",
+    "taobao-tmall-operations/01-体检与目标/从GMV到每天能执行的工作",
+    "taobao-tmall-operations/02-全流程运营/淘天运营工作流（十个环节）",
+    "taobao-tmall-operations/02-全流程运营/从品牌生意模式到电商增长闭环",
+    "taobao-tmall-operations/02-全流程运营/经营指标到具体动作",
+    "taobao-tmall-operations/04-执行与复盘/财务目标到每日经营"
+   ],
+   "more": 3,
+   "note": ""
+  },
+  {
+   "old": "tencent-ads-operations",
+   "status": "已归位",
+   "new": [
+    "tencent-ads-operations",
+    "tencent-ads-operations/00-统筹/正式库 1.13.9 的腾讯广告原文",
+    "tencent-ads-operations/00-统筹"
+   ],
+   "more": 0,
+   "note": ""
+  },
+  {
+   "old": "video-recreation",
+   "status": "已归位",
+   "new": [
+    "douyin-operations/video-recreation"
+   ],
+   "more": 0,
+   "note": ""
+  },
+  {
+   "old": "wechat-content-operations",
+   "status": "已归位",
+   "new": [
+    "wechat-content-operations",
+    "wechat-content-operations/00-统筹/正式库1.13.9-公众号运营原文",
+    "wechat-content-operations/00-统筹",
+    "wechat-content-operations/00-统筹/research-and-images"
+   ],
+   "more": 0,
+   "note": ""
+  },
+  {
+   "old": "xiaohongshu-operations",
+   "status": "已归位",
+   "new": [
+    "xiaohongshu-operations",
+    "xiaohongshu-operations/xiaohongshu-operations",
+    "xiaohongshu-operations/00-统筹/production-and-platform",
+    "xiaohongshu-operations/00-统筹"
+   ],
+   "more": 0,
+   "note": ""
+  },
+  {
+   "old": "youzan-private-operations",
+   "status": "已归位",
+   "new": [
+    "youzan-private-operations",
+    "youzan-private-operations/00-统筹",
+    "youzan-private-operations/00-统筹/正式库1.13.9-私域运营原文",
+    "youzan-private-operations/00-统筹/专业私域运营官：方向、打法、执行、证据",
+    "youzan-private-operations/00-统筹/有赞工具契约",
+    "youzan-private-operations/00-统筹/中台私域运营读写契约",
+    "youzan-private-operations/00-统筹/自然语言验收情境",
+    "youzan-private-operations/00-统筹/运营方法来源范围",
+    "youzan-private-operations/01-生意模式与战略/先弄清品牌怎样做生意",
+    "youzan-private-operations/01-生意模式与战略/战略、策略、执行",
+    "youzan-private-operations/01-生意模式与战略/私域全景：四目标与全业务协同",
+    "youzan-private-operations/01-生意模式与战略/行业资料与案例的使用"
+   ],
+   "more": 7,
+   "note": ""
+  }
+ ]
+}

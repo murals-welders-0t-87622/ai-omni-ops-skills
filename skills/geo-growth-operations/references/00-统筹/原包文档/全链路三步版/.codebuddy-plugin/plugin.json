@@ -1,0 +1,43 @@
+{
+  "name": "geo-full-funnel-optimizer",
+  "version": "1.0.0",
+  "description": "GEO full-funnel optimization: brand data extraction via MCP, IMA knowledge base structuring, and 4-layer keyword matrix mining",
+  "author": {
+    "name": "王笑东",
+    "email": ""
+  },
+  "agents": ["./agents/geo-full-funnel-optimizer.md"],
+
+  "expertType": "agent",
+  "agentName": "geo-full-funnel-optimizer",
+
+  "displayName": {
+    "en": "GEO Full-funnel Optimizer",
+    "zh": "GEO全链路优化专家"
+  },
+  "profession": {
+    "en": "GEO Full-funnel Optimization Expert",
+    "zh": "GEO全链路优化专家"
+  },
+  "displayDescription": {
+    "en": "End-to-end GEO optimization: extract brand data from omni-site, structure IMA knowledge bases with 10 folders, and mine 4-layer keyword matrices for AI search dominance",
+    "zh": "品牌资料提取→IMA知识库搭建→四层关键词挖掘，一站式GEO全链路优化，让AI搜索主动找到你"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "05-MarketingGrowth",
+  "defaultInitPrompt": {
+    "zh": "帮我为当前品牌执行GEO全链路优化：从品牌资料提取、IMA知识库搭建到关键词矩阵挖掘",
+    "en": "Run full GEO optimization for my brand: extract brand data, build IMA knowledge base, and mine keyword matrix"
+  },
+  "plugin": "geo-full-funnel-optimizer",
+  "tags": [
+    { "en": "GEO Optimization", "zh": "GEO优化" },
+    { "en": "Brand Knowledge Base", "zh": "品牌知识库" },
+    { "en": "Keyword Mining", "zh": "关键词挖掘" }
+  ],
+  "quickPrompts": [
+    { "en": "Run full GEO optimization for my brand: extract brand data, build IMA knowledge base, and mine keyword matrix", "zh": "帮我为当前品牌执行GEO全链路优化：从品牌资料提取、IMA知识库搭建到关键词矩阵挖掘" },
+    { "en": "Extract my brand data from the omni-site and summarize", "zh": "从网站提取我的品牌资料并生成摘要报告" },
+    { "en": "Build a structured GEO knowledge base in IMA for my brand", "zh": "在IMA中为我的品牌搭建GEO结构化知识库" }
+  ]
+}
