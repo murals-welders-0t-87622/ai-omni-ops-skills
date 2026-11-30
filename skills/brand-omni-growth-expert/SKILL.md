@@ -2,7 +2,7 @@
 name: brand-omni-growth-expert
 description: 品牌经营委托的统一入口。用户提出任何与品牌增长、内容、获客、投放、达人、销售、私域、电商有关的事，或说“继续”“按今天的选题做”这类没点名技能的话时，先用它判断该由哪个技能、从哪个环节接手，并负责交接和验收。它自己不做专业工作。
 metadata:
-  version: "2.3.0"
+  version: "2.3.1"
   level: 统筹入口
 ---
 
@@ -244,6 +244,7 @@ metadata:
 | 中台意图路由只是辅助 | 先判断推荐的板块是不是用户真正要做的事，再核对当次实际工具目录和参数；不猜工具名，不把路由成功当作业务完成 | [业务地图与技能分工](references/business-routing.md) |
 | 持续增长计划 | 先核品牌与已有计划，按当前工具定义读取、续做和回读；监测、建议、用户决定和外部行动分别记录 | [增长计划接力](references/growth-plan-workflow.md) |
 | 持续学习与技能改进 | 出现有来源的异常、用户反馈或执行失败时，交 `omni-growth-learning` 研究、交 `omni-skill-maintenance` 修正；品牌和客户数据只回中台，不进通用技能库 | [来源包索引](references/package-index.md) |
+| 按本品牌的生效正文执行技能 | 中台有技能目录时（1.0.45 起），执行某个工艺前经品牌 MCP 读取该节点的生效正文（官方正文加本品牌的补充或改写）和停用状态；停用的节点跳过；没有技能目录时读本机安装的技能。复盘里想改技能，只提交带证据的提议，用户批准后才生效 | [经营资产与四个知识库](../brand-omni-growth-strategy/references/经营资产与四个知识库.md) |
 
 写完整增长报告时，一级技能之外还可以对照本技能 references 里的正式库原有资料：[红罐王老吉五章报告](references/red-can-wanglaoji-growth-report.md)、[报告规范与分板块职责](references/report-orchestration.md)、[真实案例与原始参考文档](references/growth-cases-and-sources.md)、[差异化多轮共创方法](references/brand-differentiation.md)、[核心战略](references/core-strategy.md)。正式库 1.13.9 的统筹原文保留在 [references](references/正式库1.13.9-统筹原文.md)。
 

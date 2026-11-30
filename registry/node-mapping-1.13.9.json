@@ -12,15 +12,6 @@
    "note": "系统安装与更新（由中台和技能库维护方负责），2.3 正式版原样保留"
   },
   {
-   "old": "ai-commerce-video",
-   "status": "已归位",
-   "new": [
-    "douyin-operations/ai-commerce-video"
-   ],
-   "more": 0,
-   "note": ""
-  },
-  {
    "old": "ai-sales-operations",
    "status": "已归位",
    "new": [
@@ -41,22 +32,6 @@
    "note": ""
   },
   {
-   "old": "brand-content-growth",
-   "status": "暂存",
-   "new": [],
-   "more": 0,
-   "note": "按此前决定暂存，不分派；其中方法已由各内容板块承接"
-  },
-  {
-   "old": "brand-creative-video",
-   "status": "已归位",
-   "new": [
-    "douyin-operations/brand-creative-video"
-   ],
-   "more": 0,
-   "note": ""
-  },
-  {
    "old": "brand-omni-growth-expert",
    "status": "已归位",
    "new": [
@@ -66,32 +41,22 @@
    "note": "同名，重写为四步选路的统筹"
   },
   {
-   "old": "content-decomposition",
+   "old": "brand-omni-growth-strategy",
    "status": "已归位",
    "new": [
-    "douyin-operations/content-decomposition"
+    "brand-omni-growth-strategy"
    ],
    "more": 0,
    "note": ""
   },
   {
-   "old": "content-distribution",
+   "old": "comment-lead-operations",
    "status": "已归位",
    "new": [
-    "douyin-operations/content-distribution"
+    "comment-lead-operations"
    ],
    "more": 0,
    "note": ""
-  },
-  {
-   "old": "creative-production-router",
-   "status": "已归位",
-   "new": [
-    "douyin-operations/creative-production-router",
-    "douyin-operations/dynamic-video-craft"
-   ],
-   "more": 0,
-   "note": "并入抖音／视频号运营的制作方案环节"
   },
   {
    "old": "douyin-operations",
@@ -104,24 +69,6 @@
    ],
    "more": 0,
    "note": ""
-  },
-  {
-   "old": "dynamic-video-craft",
-   "status": "已归位",
-   "new": [
-    "douyin-operations/dynamic-video-craft"
-   ],
-   "more": 0,
-   "note": ""
-  },
-  {
-   "old": "ecommerce-detail-creative",
-   "status": "已归位",
-   "new": [
-    "taobao-tmall-operations/03-商品详情与创意/ecommerce-detail-creative/正文"
-   ],
-   "more": 0,
-   "note": "并入淘宝／天猫运营的商品详情与创意环节"
   },
   {
    "old": "geo-growth-operations",
@@ -195,14 +142,13 @@
    "note": "技能库维护的公共支撑技能，2.3 正式版原样保留"
   },
   {
-   "old": "public-lead-operations",
+   "old": "platform-lead-operations",
    "status": "已归位",
    "new": [
-    "comment-lead-operations/00-统筹/正式库 1.13.9 的全网获客原文",
-    "comment-lead-operations/00-统筹"
+    "platform-lead-operations"
    ],
    "more": 0,
-   "note": "拆成评论获客和平台获客两个板块"
+   "note": ""
   },
   {
    "old": "taobao-tmall-operations",
@@ -231,15 +177,6 @@
     "tencent-ads-operations",
     "tencent-ads-operations/00-统筹/正式库 1.13.9 的腾讯广告原文",
     "tencent-ads-operations/00-统筹"
-   ],
-   "more": 0,
-   "note": ""
-  },
-  {
-   "old": "video-recreation",
-   "status": "已归位",
-   "new": [
-    "douyin-operations/video-recreation"
    ],
    "more": 0,
    "note": ""

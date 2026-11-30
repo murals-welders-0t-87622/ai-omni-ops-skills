@@ -2,7 +2,7 @@
 name: 00-omni-system-setup
 description: 从官网下载 Windows 原生安装包安装或安全更新 AI 全域运营中台，或仅安装配套技能、接入已有实例；验证 Codex、WorkBuddy 和品牌 MCP，不用于日常业务执行。
 metadata:
-  version: 1.1.9
+  version: 1.1.10
 ---
 
 # 安装与更新 AI 全域运营系统

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "baselineCommit": "7d2e463e9e66c5c4e893db6433d8834ab0719661",
+  "baselineCommit": "8ee6992c72dd34ca6c0094bad71d9fd803cc0d24",
   "layers": [
     "orchestration",
     "domain-and-craft",

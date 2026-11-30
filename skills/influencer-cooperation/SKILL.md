@@ -2,7 +2,7 @@
 name: influencer-cooperation
 description: 达人合作的完整流程：理解品牌与目标受众、搜索达人、筛选匹配并写推荐理由、合作执行（共创简报、权益与交付）、建档跟踪作品数据、评估并给出复投/调整/暂停建议。用户提到找达人、KOL、KOC、达人匹配、推荐理由、达人合作方案、跟踪达人作品、该不该复投时使用；具体方法在本技能 references 内按环节读取。
 metadata:
-  version: "2.3.0"
+  version: "2.3.1"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---

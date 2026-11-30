@@ -2,7 +2,7 @@
 name: ai-sales-operations
 description: AI 销售的完整流程：接住线索与客户、弄清需求并匹配产品、推进商机、经确认后沟通触达、成交交付、售后与复购、3Chat 接待配置、销售复盘。用户提到今天该跟进谁、客户不回复、给客户推荐产品、推进大客户商机、报价谈判、回访、售后、老客复购、搭接待 Agent、销售复盘时使用；具体方法在本技能 references 内按环节读取。
 metadata:
-  version: "2.3.0"
+  version: "2.3.1"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---

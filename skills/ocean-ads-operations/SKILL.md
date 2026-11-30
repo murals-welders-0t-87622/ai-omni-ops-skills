@@ -2,7 +2,7 @@
 name: ocean-ads-operations
 description: 巨量广告的完整流程：确认品牌与账户、取数并归档报表快照、按问题诊断（经营概览、商品、人群、搜索词、素材、预算）、制定优化计划、复盘。用户提到巨量引擎、千川、本地推、巨量账户日报、投放诊断、素材疲劳、搜索词、人群拓展、投放复盘时使用；具体方法在本技能 references 内按环节读取。腾讯广告不归本技能。
 metadata:
-  version: "2.3.0"
+  version: "2.3.1"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---

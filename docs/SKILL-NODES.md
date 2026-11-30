@@ -23,8 +23,8 @@
 |---|---|
 | 公共支撑 | 5 |
 | 二级 | 12 |
-| 环节 | 93 |
-| 工艺 | 269 |
+| 环节 | 92 |
+| 工艺 | 261 |
 | 统筹 | 1 |
 | 一级 | 1 |
 
@@ -33,17 +33,11 @@
 | 旧技能入口 | 状态 | 主要去处 | 说明 |
 |---|---|---|---|
 | `00-omni-system-setup` | 保留 | `00-omni-system-setup` | 系统安装与更新（由中台和技能库维护方负责），2.3 正式版原样保留 |
-| `ai-commerce-video` | 已归位 | `douyin-operations/ai-commerce-video` |  |
 | `ai-sales-operations` | 已归位 | `ai-sales-operations`、`ai-sales-operations/00-统筹/正式库1.13.9-AI销售原文`、`ai-sales-operations/00-统筹/连接、数据与回写` 等 |  |
-| `brand-content-growth` | 暂存 |  | 按此前决定暂存，不分派；其中方法已由各内容板块承接 |
-| `brand-creative-video` | 已归位 | `douyin-operations/brand-creative-video` |  |
 | `brand-omni-growth-expert` | 已归位 | `brand-omni-growth-expert` | 同名，重写为四步选路的统筹 |
-| `content-decomposition` | 已归位 | `douyin-operations/content-decomposition` |  |
-| `content-distribution` | 已归位 | `douyin-operations/content-distribution` |  |
-| `creative-production-router` | 已归位 | `douyin-operations/creative-production-router`、`douyin-operations/dynamic-video-craft` | 并入抖音／视频号运营的制作方案环节 |
+| `brand-omni-growth-strategy` | 已归位 | `brand-omni-growth-strategy` |  |
+| `comment-lead-operations` | 已归位 | `comment-lead-operations` |  |
 | `douyin-operations` | 已归位 | `douyin-operations`、`douyin-operations/dynamic-video-craft`、`douyin-operations/00-统筹` 等 |  |
-| `dynamic-video-craft` | 已归位 | `douyin-operations/dynamic-video-craft` |  |
-| `ecommerce-detail-creative` | 已归位 | `taobao-tmall-operations/03-商品详情与创意/ecommerce-detail-creative/正文` | 并入淘宝／天猫运营的商品详情与创意环节 |
 | `geo-growth-operations` | 已归位 | `geo-growth-operations`、`geo-growth-operations/geo-growth-operations`、`geo-growth-operations/00-统筹` |  |
 | `influencer-cooperation` | 已归位 | `influencer-cooperation`、`influencer-cooperation/00-统筹/正式库 1.13.9 的达人合作原文`、`influencer-cooperation/00-统筹` |  |
 | `ocean-ads-operations` | 已归位 | `ocean-ads-operations`、`ocean-ads-operations/00-统筹/正式库 1.13.9 的巨量广告原文`、`ocean-ads-operations/provider-routing` 等 |  |
@@ -51,10 +45,9 @@
 | `omni-growth-learning` | 保留 | `omni-growth-learning` | 持续学习的公共支撑技能，2.3 正式版原样保留 |
 | `omni-growth-review` | 保留 | `omni-growth-review` | 复盘的公共支撑技能，2.3 正式版原样保留 |
 | `omni-skill-maintenance` | 保留 | `omni-skill-maintenance` | 技能库维护的公共支撑技能，2.3 正式版原样保留 |
-| `public-lead-operations` | 已归位 | `comment-lead-operations/00-统筹/正式库 1.13.9 的全网获客原文`、`comment-lead-operations/00-统筹` | 拆成评论获客和平台获客两个板块 |
+| `platform-lead-operations` | 已归位 | `platform-lead-operations` |  |
 | `taobao-tmall-operations` | 已归位 | `taobao-tmall-operations`、`taobao-tmall-operations/00-统筹`、`taobao-tmall-operations/00-统筹/正式库1.13.9-淘宝天猫运营原文` 等 |  |
 | `tencent-ads-operations` | 已归位 | `tencent-ads-operations`、`tencent-ads-operations/00-统筹/正式库 1.13.9 的腾讯广告原文`、`tencent-ads-operations/00-统筹` |  |
-| `video-recreation` | 已归位 | `douyin-operations/video-recreation` |  |
 | `wechat-content-operations` | 已归位 | `wechat-content-operations`、`wechat-content-operations/00-统筹/正式库1.13.9-公众号运营原文`、`wechat-content-operations/00-统筹` 等 |  |
 | `xiaohongshu-operations` | 已归位 | `xiaohongshu-operations`、`xiaohongshu-operations/xiaohongshu-operations`、`xiaohongshu-operations/00-统筹/production-and-platform` 等 |  |
 | `youzan-private-operations` | 已归位 | `youzan-private-operations`、`youzan-private-operations/00-统筹`、`youzan-private-operations/00-统筹/正式库1.13.9-私域运营原文` 等 |  |

@@ -2,7 +2,7 @@
 name: youzan-private-operations
 description: 私域运营的完整流程：从品牌生意模式出发明确私域承担的任务、制定阶段战略、做成可照办的经营单（商品、价格、名额、人群、文案、有赞设置）、客户标签与会员、老板每日执行、复盘。用户提到私域、有赞、会员、老客复购、会员日、沉睡唤醒、客户分层、一人千面、这周私域做什么时使用；具体方法在本技能 references 内按环节读取。
 metadata:
-  version: "2.3.0"
+  version: "2.3.1"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---

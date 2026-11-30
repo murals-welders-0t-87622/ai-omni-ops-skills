@@ -2,7 +2,7 @@
 name: comment-lead-operations
 description: 评论获客的完整流程：界定目标、从公开评论/目标用户池/竞品作品采集、识别真实需求、去重入库、交接销售、复盘。用户提到评论区找客户、看谁有意向、从竞品视频评论里找人、按客群画像找用户时使用；具体方法在本技能 references 内按环节读取。
 metadata:
-  version: "2.3.0"
+  version: "2.3.1"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---

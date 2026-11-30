@@ -78,7 +78,9 @@ def install(target,profile='all',names=None,dry=False,adopt=False,repo=REPO):
             result,conflicts=merge_files(base,current,expected)
             if conflicts:raise ValueError('Overlapping local and upstream changes; no files changed: '+n+' / '+', '.join(conflicts)+' (review and merge before updating)')
             local_files=[p for p,h in result.items() if expected.get(p)!=h]
-            action='merge-local' if result!=expected else 'update'
+            # 本地改动此前已合并、上游也没有新变化：不再建立新事务
+            if result==current and base==expected:action='unchanged'
+            else:action='merge-local' if result!=expected else 'update'
         elif not prior and adopt:action='adopt-with-backup'
         else:raise ValueError('Local or unmanaged changes; no files changed: '+n+' (review first; --adopt-existing only for reviewed unmanaged copies)')
         plans.append({'id':n,'action':action,'files':result,'baseFiles':expected,'localFiles':local_files,'version':r['version'],'source':r['path']})
@@ -88,7 +90,7 @@ def install(target,profile='all',names=None,dry=False,adopt=False,repo=REPO):
     for n in sorted(set(old['skills'])-current_ids):
         d=safe_child(target,n);cur=digest(d)
         if cur is None:dropped.append(n)
-        elif cur==old['skills'][n]['files']:retire.append(n)
+        elif cur==old['skills'][n]['files'] and old['skills'][n]['files']==old['skills'][n].get('baseFiles',old['skills'][n]['files']):retire.append(n)
         else:kept.append(n)
     warnings=check_other_scopes(target,rows)
     if warnings and not dry:raise ValueError('Duplicate skills exist in another user scope; choose that existing scope with --target and review: '+', '.join(warnings))

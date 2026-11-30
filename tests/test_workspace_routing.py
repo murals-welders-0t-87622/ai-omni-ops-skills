@@ -29,6 +29,15 @@ class WorkspaceRoutingTests(unittest.TestCase):
             with self.assertRaises(ValueError):module.configure(directory)
             self.assertEqual(path.read_bytes(),changed)
 
+    def test_upgrade_block_written_by_1_13_9(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path=Path(directory)/'AGENTS.md'
+            path.write_text('# Mine\n\n'+module.BLOCK_1_13_9+'\n',encoding='utf-8')
+            self.assertEqual(module.configure(directory,check=True)[0],'outdated')
+            self.assertEqual(module.configure(directory)[0],'updated')
+            text=path.read_text(encoding='utf-8')
+            self.assertIn('douyin-operations',text);self.assertNotIn('creative-production-router',text);self.assertTrue(text.startswith('# Mine'))
+
     def test_partial_markers_not_overwritten(self):
         parent=ROOT/'.local/test-tmp'; parent.mkdir(parents=True,exist_ok=True)
         with tempfile.TemporaryDirectory(dir=parent) as directory:
