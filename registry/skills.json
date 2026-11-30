@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2.3.1",
+  "version": "2.3.2",
   "repository": "https://github.com/murals-welders-0t-87622/ai-omni-ops-skills",
   "skills": [
     {
@@ -26,7 +26,7 @@
     {
       "id": "brand-omni-growth-expert",
       "path": "skills/brand-omni-growth-expert",
-      "version": "2.3.1",
+      "version": "2.3.2",
       "dependencies": [],
       "kind": "orchestrator",
       "description": "品牌经营委托的统一入口。用户提出任何与品牌增长、内容、获客、投放、达人、销售、私域、电商有关的事，或说“继续”“按今天的选题做”这类没点名技能的话时，先用它判断该由哪个技能、从哪个环节接手，并负责交接和验收。它自己不做专业工作。",
@@ -35,7 +35,7 @@
     {
       "id": "brand-omni-growth-strategy",
       "path": "skills/brand-omni-growth-strategy",
-      "version": "2.3.1",
+      "version": "2.3.2",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
@@ -57,7 +57,7 @@
     {
       "id": "douyin-operations",
       "path": "skills/douyin-operations",
-      "version": "2.3.1",
+      "version": "2.3.2",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
