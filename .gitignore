@@ -7,3 +7,6 @@ __pycache__/
 .omni-skills-backups/
 .DS_Store
 Thumbs.db
+# 本机从技能广场安装或下载、未获授权进公开仓的第三方内容
+/五个完整技能包-20261103/
+/dev-expert__skillhub/
