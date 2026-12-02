@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.3.1",
+  "version": "2.3.4",
   "generatedFrom": "公开版（已按公开规则过滤）",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "公共支撑": 5,
     "二级": 12,
-    "环节": 92,
+    "环节": 93,
     "工艺": 261,
     "统筹": 1,
     "一级": 1
@@ -240,9 +240,9 @@
       "title": "品牌全域增长统筹",
       "type": "技能",
       "path": "brand-omni-growth-expert/SKILL.md",
-      "version": "2.3.1",
+      "version": "2.3.4",
       "summary": "品牌经营委托的统一入口。用户提出任何与品牌增长、内容、获客、投放、达人、销售、私域、电商有关的事，或说“继续”“按今天的选题做”这类没点名技能的话时，先用它判断该由哪个技能、从哪个环节接手，并负责交接和验收。它自己不做专业工作。",
-      "sha256": "6e11f2b480c729b54f23f82290c3046d60aa1d509e2d19b662423f6fe192a1a1"
+      "sha256": "bc198f8e072e9ae475aeae9cb40e0ef4b5c09815ca68f0cac873abaf1761b6b2"
     },
     {
       "id": "brand-omni-growth-strategy",
@@ -251,9 +251,9 @@
       "title": "品牌全域增长",
       "type": "技能",
       "path": "brand-omni-growth-strategy/SKILL.md",
-      "version": "2.3.1",
+      "version": "2.3.4",
       "summary": "找出一个品牌的增长究竟来自哪里（差异化解决方案和可交付的付费产品），从营收目标倒推出各板块要带来的有效客资，再由此推出公域、私域、电商各板块怎么做，形成诊断、五章增长报告（含各板块任务书）或持续增长计划。用户问品牌诊断、定位与差异化、为什么卖不动、先做哪条增长路径、全域增长策略、营收与 ROI、年度增长方向时使用。",
-      "sha256": "d9da0f8b723e409e19d368afb56e5fce94ae62ac3d6511d712bfbc8ff8009952"
+      "sha256": "d544473281964f25b9336cb2234e6b7c2406e37bdf09f70c38607b58de8a96b4"
     },
     {
       "id": "brand-omni-growth-strategy/中台经营台账",
@@ -262,9 +262,9 @@
       "title": "中台经营台账",
       "type": "方法资料",
       "path": "brand-omni-growth-strategy/references/中台经营台账.md",
-      "version": "2.3.1",
+      "version": "2.3.4",
       "summary": "2.3 新增。中台 1.0.44 起提供“经营台账”，存放有效客资相关的经营数据。所有板块共用这一份说明。动作名取自 1.0.44 隔离验收版的品牌 MCP；每个动作要传哪些字段，以当前连接返回的工具定义为准，不要猜。",
-      "sha256": "e786b22c845bec8081a3d1612ec23f5b8b59cc340ab1b3fad8d852364e998fde"
+      "sha256": "9fb57ac1873c77ddacac983cdf143ddb6816e20c008f39b3ce93c02c1e3e0f5f"
     },
     {
       "id": "brand-omni-growth-strategy/供需三问与目标倒推",
@@ -295,9 +295,9 @@
       "title": "各板块执行方法",
       "type": "方法资料",
       "path": "brand-omni-growth-strategy/references/各板块执行方法.md",
-      "version": "2.3.1",
+      "version": "2.3.4",
       "summary": "前提是品牌增长第一性原理：增长只来自两件事，建立共识和兑现共识。每个板块都是在某一类触点上做这两件事里的一件。下面逐个板块写清：它在共识链条上承担什么、由原理推出哪些做法、开工前要具备什么、怎样判断做对了、做偏了该怎么改。",
-      "sha256": "9dcc053a844525acf2cbf3179740c95371efe76223bf23004d04eeed3e7c0ec0"
+      "sha256": "6266a9cb06cc8199f7a1b05cc470b721e6560fd20cd5458929f1da7abf12cfef"
     },
     {
       "id": "brand-omni-growth-strategy/品牌增长案例库",
@@ -339,9 +339,9 @@
       "title": "板块任务书",
       "type": "方法资料",
       "path": "brand-omni-growth-strategy/references/板块任务书.md",
-      "version": "2.3.1",
+      "version": "2.3.4",
       "summary": "2.2 新增。品牌增长报告交给每个板块的一份固定格式的开工依据，让一级的第一性原理判断真正进入各板块的执行。",
-      "sha256": "4875881cdad4d29a88cf7abf5a33c43e9278643a74190ea9c76a7c5b6d8c267c"
+      "sha256": "46de8f20ee39e79b3819df10db72074f807c582519a30d883e4adfff94b737f9"
     },
     {
       "id": "brand-omni-growth-strategy/经营资产与四个知识库",
@@ -537,9 +537,9 @@
       "title": "抖音／视频号运营",
       "type": "技能",
       "path": "douyin-operations/SKILL.md",
-      "version": "2.3.1",
+      "version": "2.3.4",
       "summary": "抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。",
-      "sha256": "bfd4e8d667794f74e5981df7f6d69891a49db3a2a0b8201b9b8ab1a11a371d8a"
+      "sha256": "f1b5b881df00e91dfc5cc6861f022f75cd0b165d0cde004e2dcfe4aa584c80b8"
     },
     {
       "id": "douyin-operations/00-统筹",
@@ -713,9 +713,9 @@
       "title": "策略环节",
       "type": "环节",
       "path": "douyin-operations/references/01-策略/目录.md",
-      "version": "2.3.1",
+      "version": "2.3.4",
       "summary": "这一环节回答：这段时间为什么做这些内容，它们一起帮哪类客户作出什么判断。",
-      "sha256": "8403ec275681fb32406aa2d190f21dcf7bf1f2cdbd40efd2c756866f2d3ecdfb"
+      "sha256": "d086e4456d25930a3c3d22c57e29c5b417e7a76f0ede8d43aa2013ae0e6b37e5"
     },
     {
       "id": "douyin-operations/strategy-goal-backcast",
@@ -724,9 +724,9 @@
       "title": "目标倒推与内容排兵布阵",
       "type": "2.2 新增方法",
       "path": "douyin-operations/references/01-策略/目标倒推与内容排兵布阵.md",
-      "version": "2.3.1",
+      "version": "2.3.4",
       "summary": "策略第一步：从有效客资目标倒推播放和每周条数，再分给需求、专业、案例、转化四类内容，定比例和主看指标。",
-      "sha256": "c416b559c3827e385fcdcb271dbe60a6bb194e045194814968dfb9a4b65a770b"
+      "sha256": "a7d7dc0c49bcb0629253d40e06e50c31730b5648adf145c19530312c9dfdd2df"
     },
     {
       "id": "douyin-operations/douyin-content-form-mix-planning",
@@ -801,9 +801,9 @@
       "title": "选题环节",
       "type": "环节",
       "path": "douyin-operations/references/02-选题/目录.md",
-      "version": "2.3.1",
+      "version": "2.3.4",
       "summary": "这一环节把方向变成一次具体的沟通，并写成营销日历上的一张制作单。",
-      "sha256": "dedb63b6eb89aec78e10f561dd67c18fdaba93c550a360f2a21badf3d4093035"
+      "sha256": "28ec26286b47afa4326cfc373e7ce77a890e81a88ee1ac56491b1344b5a0101f"
     },
     {
       "id": "douyin-operations/ft-douyin-topic-flova-planning",
@@ -1483,9 +1483,9 @@
       "title": "数字人视频",
       "type": "环节",
       "path": "douyin-operations/references/03-创作/数字人视频/目录.md",
-      "version": "2.3.1",
+      "version": "2.3.4",
       "summary": "需要一个人把复杂信息讲明白、建立信任或稳定日更时选这一类。同一条任务只选一个主工艺。",
-      "sha256": "44f5bb4b9c8da04cd40408f4a06e986e9c8bd8ccb9abb964b5f67f64aac3c42c"
+      "sha256": "98064f45dbd476c948882a88183dc7595716a119ce54f88b2539e4b13c65f2ca"
     },
     {
       "id": "douyin-operations/douyin-dh-landscape-html-video",
@@ -1516,9 +1516,9 @@
       "title": "竖屏数字人 A/B 轨",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/数字人视频/douyin-dh-vertical-abroll-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.3.4",
       "summary": "口播数字人 + 竖屏 + ABroll。基于原始 `talking-head-broll-video` 技能重构而来，用于把已成型口播内容制作成竖屏精细化数字人口播视频。强调配置文档先行、预览页与生产页同源、组件点名硬约束、门禁与验收闭环。适合互联网产品、付费产品、科普、教程、案例拆解等需要更强画面组织与镜头节奏的内容。",
-      "sha256": "f21124cf2a0228811fb9fc669f1c71833207dd50a7392959febc945c06303ca0"
+      "sha256": "80c5478ba38a05c0f740e73a06930f347fde709c8b1ad8a8bf1a80d0131645f5"
     },
     {
       "id": "douyin-operations/douyin-transcript-broll-planner",
@@ -1549,9 +1549,9 @@
       "title": "流量工艺",
       "type": "环节",
       "path": "douyin-operations/references/03-创作/流量工艺/目录.md",
-      "version": "2.3.1",
+      "version": "2.3.4",
       "summary": "平台只给两种流量：推荐流量让人刷到你，搜索流量让人搜到你。每条内容在选题时就定好主攻哪一种，创作、发布、复盘按对应的工艺做。",
-      "sha256": "5918ebed6661ad0dc1e5e130905be0ea024040b9f8b9953c7e52fda6a3d7cb04"
+      "sha256": "561d4ca722f04f8068731b86ba19869449aed20699a45559c3c581c51ffc9c00"
     },
     {
       "id": "douyin-operations/traffic-recommend-hook",
@@ -1560,9 +1560,9 @@
       "title": "推荐流量：钩子与完播",
       "type": "2.2 新增方法",
       "path": "douyin-operations/references/03-创作/流量工艺/推荐流量：钩子与完播.md",
-      "version": "2.3.1",
+      "version": "2.3.4",
       "summary": "专业型、案例型、转化型等主要靠刷到的内容：开头结构、完播、按数据找问题。",
-      "sha256": "1fd2c8a39ffa62c88f4aa163ea0fc7d2804eca1dccf93b27119190ba08aae5f0"
+      "sha256": "58a31f4034e36e70146f6ee6071108fa3045143c6e5b25032a9d54d70f4712d7"
     },
     {
       "id": "douyin-operations/traffic-search-keyword",
@@ -1725,9 +1725,20 @@
       "title": "数据分析与复盘环节",
       "type": "环节",
       "path": "douyin-operations/references/05-数据复盘/目录.md",
-      "version": "2.3.1",
+      "version": "2.3.4",
       "summary": "每周一次，按固定顺序做：拉数据、多维分析、出下周动作单、更新策略优化记录、必要时更新品牌增长记忆。方法总纲在 `weekly-review-methodology.md`。",
-      "sha256": "6da3ba5e549271fc4b26263f45773dd4b956708a08f7385f49d8a2862ebb62e2"
+      "sha256": "61a788d3fec35a87b37fe19e45e899a7a115822dc9ac7c6632a681506c4add73"
+    },
+    {
+      "id": "douyin-operations/content-task-film-spec",
+      "level": "环节",
+      "parent": "douyin-operations",
+      "title": "内容任务成片规格",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/内容任务成片规格.md",
+      "version": "2.3.4",
+      "summary": "五类内容（需求、流量、专业、案例、转化）各自的开头、结构、案例、画面和承接，让成片一眼看出是哪一类；案例典型性、承接合规、短视频画面规格和两道闸门。和各工艺正文冲突时以它为准。",
+      "sha256": "ee3f822090c368a96539d2b5c9411732fa3b1d5c36db37bf0bd788d6f8a095a7"
     },
     {
       "id": "douyin-operations/review-goal-chain",
@@ -1736,9 +1747,9 @@
       "title": "目标与链路复盘",
       "type": "2.2 新增方法",
       "path": "douyin-operations/references/05-数据复盘/目标与链路复盘.md",
-      "version": "2.3.1",
+      "version": "2.3.4",
       "summary": "每周复盘的顺序：目标进度、链路卡点、四类内容指标、校准分母、沉淀资产。",
-      "sha256": "ae6eea91f0769b4215a8df0f3ad060c87f8a545aad224bf6c81ea8aeb6a9e497"
+      "sha256": "3e32718c77db1dc590c2763c47112d34d30a0f2d5df08da2e8f631bbd6abfaea"
     },
     {
       "id": "douyin-operations/douyin-weekly-optimization-plan",
