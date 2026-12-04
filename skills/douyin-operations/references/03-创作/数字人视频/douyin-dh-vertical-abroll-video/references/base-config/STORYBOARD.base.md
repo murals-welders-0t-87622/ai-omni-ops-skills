@@ -113,7 +113,7 @@ y=1740 ────── 页脚 ────────────── y=18
 | T6 | 左图右文 | `mc-imgleft` | 左 42% 图 + 右 58% 文 | **gpt-image-2 1024×1024** |
 | T7 | 上图下卡 | `mc-imgtop` | 上 34% 图 + 下 66% 3 横卡 | **gpt-image-2 1280×720** |
 | T8 | 无 DH 完整版式 | `no-DH` | 主卡组件轮换 + 右 5 主题卡 | 无 |
-| T9 | **有 DH 完整版式** | `with-DH` | 主卡 + **右下 `.dh` 数字人**（≥30px 间距） | DH=RunningHub LTX2.3 |
+| T9 | **有 DH 完整版式** | `with-DH` | 主卡 + **右下 `.dh` 数字人**（≥30px 间距） | DH=品牌数字人首选应用（不可用再用次选） |
 | T10 | 横版参考 _1 | `horiz` | 4 横卡 + 黄总结条（仅参考） | —— |
 | T11 | 横版参考 _2 | `horiz` | 4 横卡 + 黄总结条（仅参考） | —— |
 
@@ -270,7 +270,7 @@ y=1740 ────── 页脚 ────────────── y=18
 2. **完整中文提示词必须放 `additionalInstruction` 字段**——`spec` 仅填尺寸（`imageSize` 等价字段）。
 3. **designType 用中文类型名**（如「信息图海报」「品牌封面图」）。
 4. **图片尺寸**：模板 T6 (mc-imgleft) `1024×1024`；模板 T7 (mc-imgtop) `1280×720` 16:9。
-5. **数字人**（T9 / P1a/P1b/P3a/P3b）：RunningHub LTX2.3 模板；prompt 必须含 `no microphone, no handheld items, no glasses, plain black t-shirt only`（#75 铁律）。
+5. **数字人**（T9 / P1a/P1b/P3a/P3b）：品牌数字人首选应用（不可用再用次选）；prompt 必须含 `no microphone, no handheld items, no glasses, plain black t-shirt only`（#75 铁律）。
 6. **PIL / Pillow 绝对禁用**：禁止任何图片用 PIL 制作/合成/叠字/兜底（#71 铁律）。通道故障期用 `.img-ph` 占位，**绝不允许降级 PIL**。
 
 ---
@@ -296,7 +296,7 @@ y=1740 ────── 页脚 ────────────── y=18
    - 渲染脚本 grep 自查：`grep -n 'overlay=0:700' *.py` 必须 0 命中
 5. ✅ 出图铁律校验：`create_design_work` 通道可用 + token 未过期。
 6. ✅ TTS 通道可用 + 字幕 `punctuate_subs()` 输出非空。
-7. ✅ DH 通道 RunningHub 任务不超 60s 失败率（每段 ≤30s）。
+7. ✅ DH 通道数字人生成任务不超 60s 失败率（每段 ≤30s）。
 
 7 项全绿，才允许进入正式视频渲染。
 

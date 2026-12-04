@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "library": "品牌技能库",
   "version": "2.6.0",
-  "generatedFrom": "六级导航 v2.6：新增视频复刻（F8）配比与竞品视频文案仿写，参考视频逐镜复刻改为与模型无关",
+  "generatedFrom": "六级导航 v2.6：新增视频复刻（F8）配比与竞品视频文案仿写，参考视频逐镜复刻和各视频工艺改为与模型无关",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
@@ -240,9 +240,9 @@
       "title": "原主理人规程（拾光）",
       "type": "原专家规程",
       "path": "douyin-operations/references/00-统筹/原主理人规程（拾光）.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "Lead of the Douyin full-flow operations team. Orchestrates strategy, topic, copywriting, digital-human video, drama short-film, brand promo, explainer, creative video, and weekly data-review experts o",
-      "sha256": "5ad528d00bf944b7b249e8d1204f8f94a1d100575ffc9838582d551da5189814"
+      "sha256": "1e629e3bcbe51dc0cc89fca31ff926c37a1c73de6fedd6736f7393f9606d8f18"
     },
     {
       "id": "douyin-operations/douyin-video-expert",
@@ -262,9 +262,9 @@
       "title": "AI 全域增长数字中台 · 抖音板块 MCP 路径地图",
       "type": "方法资料",
       "path": "douyin-operations/references/00-统筹/platform-mcp-map.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "本文件是全专家团的**共享底座**。所有网站操作必须通过 `品牌运营助手` Skill 路由到 `ai-omni-ops` MCP， 禁止绕过 MCP 用本地脚本模拟网站数据。",
-      "sha256": "2d2f3ed5f8f43cf6c7c087c830c24749be51b35936381dd18809f31902a03f85"
+      "sha256": "730bb95570cacb752b34b22594e41758fb64e43dd18a38455fd86a5b51ab2129"
     },
     {
       "id": "douyin-operations/00-统筹/workflow-routes",
@@ -350,9 +350,9 @@
       "title": "专家注册表（expert-registry）",
       "type": "方法资料",
       "path": "douyin-operations/references/00-统筹/expert-registry.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "本文件是 `douyin-fullflow-ops` 的专家层单一真源。 只回答四件事： 1. 现行有哪些专家； 2. 每个专家属于哪一层； 3. 每个专家接什么输入、交什么输出； 4. 每个专家的下游是谁。",
-      "sha256": "bbdb0d209028d7ef264274662cf5a075d4bc995632f1ba4ce2ca469e3e19e9b9"
+      "sha256": "5f32b70c660f0a788228fec250edcf3b93513b7e159d5a16e0f8bbb6529e509c"
     },
     {
       "id": "douyin-operations/00-统筹/skill-registry",
@@ -361,9 +361,9 @@
       "title": "技能注册表（skill-registry）",
       "type": "方法资料",
       "path": "douyin-operations/references/00-统筹/skill-registry.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "本文件是 `douyin-fullflow-ops` 的 Skill 层单一真源。 只回答五件事： 1. 当前团队有哪些 Skill； 2. 每个 Skill 归哪个专家负责； 3. 什么时候该用它； 4. 最低输入是什么； 5. 产出什么。",
-      "sha256": "6872e36137fd2aa7cb44ebb49cc6cb591d6654f6de7c9a3076269e24fea463e7"
+      "sha256": "70d08be1f82f4481e89d68a8bea1bbbf84b92d1f6ca24989bd9353aaa2f4df48"
     },
     {
       "id": "douyin-operations/01-策略",
@@ -570,9 +570,9 @@
       "title": "电影质感呈现形式目录（cinema-form-catalog）",
       "type": "方法资料",
       "path": "douyin-operations/references/02-选题/cinema-form-catalog.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "本文件是**上游三层（策略 / 选题 / 创作）共享的真源**，只回答一个问题： **什么情况下应该把这条内容交给影质（`ft-douyin-cinema-video-expert`）？** 上游不需要记住 165 个技能，只需要认得下面 **8 种呈现形式簇** 和 **6 条选它的信号**。 具体到 `skill_i",
-      "sha256": "70a7bff9d7f62ebf2d72808c67042d1c10579522c75793209e0f4907f1d5c812"
+      "sha256": "45b4c262a5bf6adbfa065e519358e1bfab185ebc32103af4702fac1c2ae62ab8"
     },
     {
       "id": "douyin-operations/02-选题/douyin-topic-method",
@@ -594,7 +594,7 @@
       "path": "douyin-operations/references/03-创作/创作包/目录.md",
       "version": "2.6.0",
       "summary": "选题确认后，先写文案和封面：四变量锁定、按内容任务起稿、三版自检，再出封面图，最后过违禁词与发布前检查。",
-      "sha256": "705039d33b6d92e3238ccfb816c2506fbcd0c37ff23db5b3f64d7d42e5a07141"
+      "sha256": "7d8b5515ea8f8c6a102cbcf7591d1442ba787d1389cadec4056725f31b3a5804"
     },
     {
       "id": "douyin-operations/03-创作/创作包/文案",
@@ -856,9 +856,9 @@
       "title": "原创作专家规程（文见深）",
       "type": "原专家规程",
       "path": "douyin-operations/references/03-创作/创作包/原创作专家规程（文见深）.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "Douyin creative expert. Converts confirmed topics into the correct family-specific creation package, preserves any user-selected compatible method, and hands off capability needs for the video expert ",
-      "sha256": "b1347896bdbf635ef895b35c02470a3af4836d81a7eb5fcfcfc4c515dcddb99c"
+      "sha256": "7b3d818b042f464135b6dfb37c228dfca7b58f2aa08e802d08da2e53e6c022f6"
     },
     {
       "id": "douyin-operations/03-创作/创作包/douyin-script-structure",
@@ -900,9 +900,9 @@
       "title": "短剧带货链路总纲（现行 Skill：`douyin-microdrama-commerce-video`）",
       "type": "方法资料",
       "path": "douyin-operations/references/03-创作/创作包/microdrama-commerce-chain.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "本文是【抖音全流程运营】专家团剧情链路——**短剧带货**——的唯一真源。 四棒（策略 / 选题 / 创作 / 剧情视频）在做短剧带货之前都必须读本文对应章节。 数字人口播类内容不受本文约束，走 `video-production-playbook.md` 与现行视频 Skill。",
-      "sha256": "16571ddc6f286514ee409529d49efa73be9463f1b1228c091e8d98d2d355a2d7"
+      "sha256": "15195c20840b6c96c1c2581a0ea356a61e543587c9d83e7f26d473b08eb8035e"
     },
     {
       "id": "douyin-operations/03-创作/video-creation",
@@ -944,9 +944,9 @@
       "title": "IP 潮玩六宫格动态海报",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-ip-toy-grid-motion-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已授权的 IP 角色制作成 9:16 潮玩不规则六宫格静态海报与 6 秒动态海报。适合角色/IP 周边展示；不用于未授权角色、自由改造角色或通用产品广告。",
-      "sha256": "cb9f8009a797efd95923fdb3a47a2a51a54706f27386f022ba889694c5c94104"
+      "sha256": "b813122e5c02cd6f87fb18948a024d751279d695141bfd256c8fb62c152e9626"
     },
     {
       "id": "douyin-operations/douyin-fpv-tour-video",
@@ -955,9 +955,9 @@
       "title": "一镜到底 FPV 穿越",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-fpv-tour-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认的场景展示创作包制作成场景优先、角色可选的一镜到底 FPV 穿越视频。适合建筑、景区、海岸、室内、活动场地、游戏空间和产品空间；不适合真人口播、静态产品广告、普通高空航拍或蒙太奇预告。",
-      "sha256": "64b0e1d43f50e1dab915097967cfb9318daf59975140c81331801f4a997deffe"
+      "sha256": "2a51c15745d0f647c42a9afe8c3484e6274a9be5a4222d8f0fccc3d770c21e02"
     },
     {
       "id": "douyin-operations/brand-creative-video",
@@ -966,9 +966,9 @@
       "title": "品牌创意剧情视频",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创意剧情视频/brand-creative-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "为品牌制作有清楚剧情和服务价值的AI创意视频，覆盖研究、建项目、剧本、分镜、角色场景道具图片资产、图生视频提示词、生成任务、剪辑与验收。适用于品牌短剧、猫咪或古人等旅游反差创意及既有项目续做；也可只交脚本或提示词。按当前阶段取用通用方法与可核读原资料，以图片资产保持一致性，不把文字方案当成已生成的视频。",
-      "sha256": "bc80a9d89422ef6a86c1a954ab62a4876bd3d3725b4682befffa3459accc82b8"
+      "sha256": "a6c90d6e55874215d24df1038ade2d9be80ba9548b2bc20a090d64624ab1c81f"
     },
     {
       "id": "douyin-operations/douyin-handdrawn-live-video",
@@ -977,9 +977,9 @@
       "title": "实拍与手绘融合短片",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-handdrawn-live-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认的单场景创意包制作成 15 秒、16:9 的实拍空间与粗糙发光手绘动画融合短片，包含 0–3 秒真实接触、同一实体连续变形、慢半拍手机追拍和空间级温柔结尾。不用于精致 3D、毛绒角色、恐怖跳吓、多场景剪辑或纯提示词请求。",
-      "sha256": "de7154dc1a55b3f175f62b67de3ee29434eccff0c8c0bbf2557f03b83562b1bd"
+      "sha256": "a87df85fa97be993484323f0a6e5762b7a15e6a8544ae19a15179f272a1e07a8"
     },
     {
       "id": "douyin-operations/douyin-live-sketch-motion-video",
@@ -988,9 +988,9 @@
       "title": "实景马克笔显影",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-live-sketch-motion-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认的实景照片、参考视频或文字场景制作成 Live Sketch Motion：真实场景先自然动起来，真实手持蓝色马克笔从笔尖同步显影，运动主体逐步转成三层彩铅/蜡笔手绘对象且全程不冻结。不用于静态贴纸、普通描边、字幕、纯修图或长篇多镜叙事。",
-      "sha256": "77819f5d7b5673dd5b3645feaafb1e582bb005a8647f56a53dd6c05ce6f01eeb"
+      "sha256": "01037cbb784f99fb3aab4920701e184639ca2722a936b301a82a9caacc6cdc80"
     },
     {
       "id": "douyin-operations/douyin-music-video-subtitle-video",
@@ -999,9 +999,9 @@
       "title": "歌词贴字音乐 MV",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-music-video-subtitle-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认的歌曲/Beat、歌词、人物、场景与视觉创作包制作成歌词贴字音乐美学 MV，以唯一 Master Audio 驱动人物表演、空间文字和多镜头卡拍。适合 Trap、Dark-pop、Cyber-grunge、Gospel hip-hop 及情绪短片；不用于普通字幕烧录、纯剪辑、非音乐广告或照搬版权角色。",
-      "sha256": "a4b90f327431284991133f8f25e63a932d81f869cda93fee0b8dfb2eca77efeb"
+      "sha256": "3e36a5b27de4d1a6e2098b3cffe9bbfc08c017c97f3372745f27a959c65e7610"
     },
     {
       "id": "douyin-operations/douyin-film-reference-prompt-writer",
@@ -1032,9 +1032,9 @@
       "title": "原创意视频专家规程",
       "type": "原专家规程",
       "path": "douyin-operations/references/03-创作/创意剧情视频/原创意视频专家规程.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "Douyin creative video expert. Routes work to handdrawn-live fusion, FPV tour, live sketch, IP toy-grid, music subtitle, and visual-reference workflow Skills.",
-      "sha256": "815bd281a92ef741134166ce9f8b6c484d43e87975812cd97aa580ff26935ef1"
+      "sha256": "f2b7a33707140a0a6b75d940d414072852530653f9f67be5e6e7699e43fc966d"
     },
     {
       "id": "douyin-operations/03-创作/制作方案",
@@ -1065,9 +1065,9 @@
       "title": "抖音视频 Skill 生产契约（video-skill-production-contract）",
       "type": "方法资料",
       "path": "douyin-operations/references/03-创作/制作方案/video-skill-production-contract.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "适用于 `douyin-fullflow-ops` 中全部**成片生成型**视频 Skill（第 8 节为 电影质感路线的专门例外）。它把 MiniMaxDesign 的创作方法迁入专家团，但不迁入其旧的工具调用方式。唯一例外是“视觉参考提示词”和“B-roll 规划”两类预生产辅助 Skill：它们交付给主视频 ",
-      "sha256": "dfe6e79ee66b2948d3d3aa46cc5d2dd6fc888ee7f952459386f635111f666615"
+      "sha256": "c0b9edb37851d672097a4c32f7a0f7858fb84b0f7cc8d99a33be59e4b204b185"
     },
     {
       "id": "douyin-operations/03-创作/制作方案/video-production-playbook",
@@ -1076,9 +1076,9 @@
       "title": "抖音视频制作参考手册（旧结构映射 + 历史踩坑清单）",
       "type": "方法资料",
       "path": "douyin-operations/references/03-创作/制作方案/video-production-playbook.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "本文件是抖音视频层的深度技术参考。现行结构已经改成 **数字人视频专家 / 剧情视频专家 + 具体 Skill**， 本文件保留旧生产经验、完整命令和踩坑清单，供新 Skill 继承。 遇到问题先查本文件\"踩坑清单\"，大概率已经有答案。 **剧情类视频的完整规范不在本文件**，见 `microdrama-commerc",
-      "sha256": "01dcbb5e1b7435adeee852f3173662f409418ec4bc5db97f2f39b3ff8e1bfe09"
+      "sha256": "21d16fcd474f7f390c69550b0a117fe1ec26ac6cbf78cf8d3f858093694f5932"
     },
     {
       "id": "douyin-operations/03-创作/制作方案/digital-human-config-package-spec",
@@ -1109,9 +1109,9 @@
       "title": "视频制作 Skill 业务流程框架（V3）",
       "type": "方法资料",
       "path": "douyin-operations/references/03-创作/制作方案/video-skill-business-workflow-framework.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "这是每一个下游视频 Skill 的共同运行骨架。来源 Skill 中的创作方法必须被放入下列阶段；来源的旧画布、`hub_*` 工具、普通对话确认和本地临时交付方式，不得直接进入 WorkBuddy 的生产链。",
-      "sha256": "7b0c8c65e3b6415aba13c08a4f21ed5a37f126696ebf98eaa844e9241f35d97d"
+      "sha256": "fa762f13e058116454d824215d9c07687070134878a29f4584af192c90f05a65"
     },
     {
       "id": "douyin-operations/03-创作/制作方案/video-skill-routing",
@@ -1120,9 +1120,9 @@
       "title": "视频技能路由表（video-skill-routing）",
       "type": "方法资料",
       "path": "douyin-operations/references/03-创作/制作方案/video-skill-routing.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "本文件是 `douyin-fullflow-ops` 视频层的单一真源。 只回答三件事： 1. 现在有哪些视频专家； 2. 每个专家下面有哪些 Skill； 3. 什么业务场景该走哪个专家和 Skill。 选中视频 Skill 后，直接读取该 Skill 根部唯一的 `SKILL.md`。只有当主流程走到明确标注的制作",
-      "sha256": "86655fb5cc68a3eb26af9e59cb16739640dd9467e75e302be3bbe37b3c651192"
+      "sha256": "48bb24d987d89494e627a133bb302cf0519b0e028679084f0924fffdee8f7438"
     },
     {
       "id": "douyin-operations/03-创作/剧情短片",
@@ -1142,9 +1142,9 @@
       "title": "30 秒短剧带货",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/剧情短片/douyin-microdrama-commerce-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "短剧带货视频。用于把已经完成的短剧脚本与两段分镜提示词，制作成 30 秒竖屏剧情带货视频。执行流程是：输入验收 → 第 1 段生成 → 抽尾帧 → 第 2 段生成 → 连续性与合规检查 → 归一化拼接 → 成片交付。归属 `douyin-drama-video-expert`。",
-      "sha256": "3609b9bd7036d39c8e64f1e068a1aee57add6ecf53ffca098d00ebb4e6fa199e"
+      "sha256": "86282a73eafbd6cfca69ec5fe35bdc34a6094860c0df70aa55b72eda57bbda7a"
     },
     {
       "id": "douyin-operations/douyin-3d-animation-short-video",
@@ -1153,9 +1153,9 @@
       "title": "3D 动画短片",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/剧情短片/douyin-3d-animation-short-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认的剧情创作包制作成角色与世界观连续的 3D 动画短片。适用于故事驱动、角色关系、变身或风格化世界观；不用于旁白讲解、单图、真人写实或孤立镜头。",
-      "sha256": "31b967f3831c94f3672acd41534736121621b0fefdff864e76daadf4e0473344"
+      "sha256": "76a2b48a4091008b7b461d3b8c96a2fc4947ab182d48a5e2a1d104d6fb990a3e"
     },
     {
       "id": "douyin-operations/douyin-chinese-style-short-drama-video",
@@ -1164,9 +1164,9 @@
       "title": "国风短剧",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/剧情短片/douyin-chinese-style-short-drama-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认的单集剧情创作包制作成国风、仙侠、古风或东方美学真人感短剧。适用于需要稳定角色、古装妆造、关系冲突、表情正反切和连续剧情的脚本到成片任务；不用于只写剧本、单张古风图、数字人口播、纯讲解或仅剪辑已有片段。",
-      "sha256": "35ac698b71b7d4f25a22531c3d658a423e9e153df74ef8a7cc84007d6d44f49a"
+      "sha256": "cfbbf012bd0d620861e3fd69d4eb3675db4f4dcd88cbab1da5bac77be7844817"
     },
     {
       "id": "douyin-operations/douyin-pov-short-film-video",
@@ -1175,9 +1175,9 @@
       "title": "第一人称 POV 短片",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/剧情短片/douyin-pov-short-film-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认的创意、剧本、参考图或既有片段制作成严格第一人称 POV 沉浸式短片，所有镜头都是主角亲眼所见，只允许手、衣袖、鞋、局部倒影和手持物入画。适合悬疑、生存、恋爱、惊悚、职场与现实片段；不用于第三人称剧情、群像正反打、产品展示或长剧集统筹。",
-      "sha256": "a66131423e6abfd64bb790101bf268ae6088defe99f051cb7f6ceaf6b411f2b0"
+      "sha256": "03f40d1d6fff036e58911b508acf40f674e3ec8c315d4c9bfc22ad240eeee00f"
     },
     {
       "id": "douyin-operations/douyin-micro-expression-video",
@@ -1186,9 +1186,9 @@
       "title": "微表情表演镜头",
       "type": "辅助",
       "path": "douyin-operations/references/03-创作/剧情短片/douyin-micro-expression-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认剧情中的一个人物情绪转折制作成克制、连续的微表情表演镜头。适合破防、犹豫、强撑、心动、愧疚等细腻表演；不用于完整编剧、面部绑定、口型修复或整片合成。",
-      "sha256": "8fdc3aa93bd1a977070d15bd5a0ae656462c67589f1457294cb6370b8de10999"
+      "sha256": "8f5d9f9aadc1e338c521a3d18560ecbff5f07021c521a10437db9684f2eff65a"
     },
     {
       "id": "douyin-operations/douyin-suspense-title-sequence-video",
@@ -1197,9 +1197,9 @@
       "title": "悬疑标题序列",
       "type": "辅助",
       "path": "douyin-operations/references/03-创作/剧情短片/douyin-suspense-title-sequence-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认剧情钩子制作成悬疑标题序列、开场氛围或转场短片。",
-      "sha256": "bd0b3f8200c283376c000d15a79ab0a41e1424b323d863547a2e791ede8cd5fd"
+      "sha256": "6a72c5f8f16b338b8ea90ef90f5fc5d1c5d17f2b9e82b72ce99b6b90c1a8bc68"
     },
     {
       "id": "douyin-operations/douyin-drama-video-expert",
@@ -1208,9 +1208,9 @@
       "title": "原剧情短片专家规程",
       "type": "原专家规程",
       "path": "douyin-operations/references/03-创作/剧情短片/原剧情短片专家规程.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "Douyin drama short-film expert. Routes plot-driven work to microdrama commerce, 3D animation, POV, Chinese-style drama, micro-expression, or suspense-title workflow Skills, and enforces truth, continu",
-      "sha256": "1115df157aa1455818707a1ff48ff10f97868f6b89d91b52921936f99756a5ea"
+      "sha256": "1b090d092156b9a2ee838a8291f66621fc2f4d6e8964951df958a18c2fca7fea"
     },
     {
       "id": "douyin-operations/03-创作/动态视频通用工艺",
@@ -1252,9 +1252,9 @@
       "title": "15–30 秒品牌宣传短片",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-brand-promo-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认的品牌主张、真实品牌资产和产品证据制作成 15–30 秒品牌宣传短片。适合新品、活动、网站、App、实体产品、服务与品牌形象传播；不用于虚构功能、仿制身份资产或长剧情。",
-      "sha256": "bb8161ba9c491b33016e6978a2bb4f8f8b64499b74900a6b9367c417d3af1962"
+      "sha256": "06448c0d9430e9e68f53304fa60f9616dcaab508c7fd6b268bca11bef892ced8"
     },
     {
       "id": "douyin-operations/douyin-silkscreen-illustration-short-video",
@@ -1263,9 +1263,9 @@
       "title": "丝印插画海报感短片",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-silkscreen-illustration-short-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认品牌创作包制作成丝印、装饰插画和海报感短片。",
-      "sha256": "d0220330f5bd40bb11fd78b6f14116f9fb61dbfc9ea0584743c3fb7f9c5a8ba0"
+      "sha256": "79c2542ce634411cdca44040b647ada1285c365caa4e78899b75eca9959fea29"
     },
     {
       "id": "douyin-operations/douyin-digital-product-promo-video",
@@ -1274,9 +1274,9 @@
       "title": "数字产品功能宣传片",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-digital-product-promo-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将真实网页、App、SaaS、桌面产品或前端项目制作成电影感功能宣传片。适合发布片、功能演示与产品叙事；不用于虚构界面、无关动效或通用剪辑。",
-      "sha256": "944b1efb7503f9b6bebd5fd9ec50b61e58df2ca49b1302ba062404fd08e6baf3"
+      "sha256": "c62c2257328501fcf82a710950981f14add47fed7bc51fc86cc5ca45f4373b3d"
     },
     {
       "id": "douyin-operations/douyin-minimalist-product-ad-video",
@@ -1285,9 +1285,9 @@
       "title": "极简高质感产品短片",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-minimalist-product-ad-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认的真实商品与广告创作包制作成 5/10/15 秒极简高质感产品短片，以三张独立产品锚图、产品专属叙事、精确节拍和一体化英文画面文案控制成片。适合食品、潮玩、数码、配件和小家电；不用于 KOC 口播、普通剪辑、纪录科普或复杂屏幕演示。",
-      "sha256": "c4ff8a709ce2bbc1b0e58f5f6eb6369477e346a6f92f3b0de4e6690550d36392"
+      "sha256": "09a5fd9f83e9eb12d2bcab5cfde645322d88e3ad59c362b2c9d01d49d1faa09d"
     },
     {
       "id": "douyin-operations/douyin-surreal-spot-video",
@@ -1296,9 +1296,9 @@
       "title": "超现实视觉广告",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-surreal-spot-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认品牌/产品创意包制作成超现实视觉广告短片，适合新品传播与强记忆点。",
-      "sha256": "4382d1514ce529e55e40b93f18fae56381a7c79ace143f793725b641c48556c7"
+      "sha256": "f04f4e31683747dc2d6ae104f8e02381604bca9984ffbfa380023afebddc025e"
     },
     {
       "id": "douyin-operations/douyin-promo-video",
@@ -1307,9 +1307,9 @@
       "title": "通用宣传与活动承接短片",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-promo-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认主题、卖点和 CTA 制作成通用宣传或活动承接短片。",
-      "sha256": "339319f24e156833633afdb07c1262d6df304bf1f6a58ec1f01e80db40ce91c0"
+      "sha256": "b01e52f8d2b195350722ad62bafd3cc5472e5bbee25ea615045999c45ff132f1"
     },
     {
       "id": "douyin-operations/douyin-brand-promo-video-expert",
@@ -1318,9 +1318,9 @@
       "title": "原品牌广告视频专家规程",
       "type": "原专家规程",
       "path": "douyin-operations/references/03-创作/品牌产品宣传/原品牌广告视频专家规程.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "Douyin brand and product promo video expert. Routes work to brand promo, minimalist product ad, silkscreen illustration, digital product, generic promo, and surreal spot workflow Skills.",
-      "sha256": "8c41f4218373b9d8e3e91f09c3a8a115127a65fb49a9bf6becd378ed04c7ff90"
+      "sha256": "8972c729a159adf26dd3c825a4e645675bfc5fe9fe2e13f9618bf76375c59f96"
     },
     {
       "id": "douyin-operations/03-创作/带货视频",
@@ -1362,9 +1362,9 @@
       "title": "横屏数字人 + HTML 动态画面",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/数字人视频/douyin-dh-landscape-html-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "口播数字人 + 横屏 + HTML 动态视频。基于原始 `shiguang-daily-dh-html` 技能重构而来，用于把已成型口播文案制作成「数字人 A-roll + HTML 动态 B-roll」的横屏视频。适合互联网产品、付费产品、单概念解读、事件解读与速度优先的稳定交付。正式生产前必须先生成并确认 `DESIGN.md`、`STORYBOARD.md`、`demo.html`。",
-      "sha256": "4079a395d7c62a4ee444a3cdb455f4d9ebfa2d10c987130806ddeb8c827118c7"
+      "sha256": "476de95135c8c833ee67ed4ff2ee1209318fd66a1ededf3c682c713bc4973e6e"
     },
     {
       "id": "douyin-operations/douyin-dh-landscape-remotion-video",
@@ -1373,9 +1373,9 @@
       "title": "横屏数字人 + Remotion 高动态",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/数字人视频/douyin-dh-landscape-remotion-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "口播数字人 + 横屏 + Remotion 高动态视频。用于把已成型的口播内容制作成高质量横屏数字人口播视频：A-roll 仍是数字人，但允许透明背景贴边、缩位到角落或阶段性让位；B-roll 统一用 Remotion 渲出高质量动态效果，并按画面需要决定是否同时保留数字人。正式制作前必须先生成 `DESIGN.md`、`STORYBOARD.md`、`demo.html`，用户确认后再进入生产。",
-      "sha256": "3924fbe11c86629379d77cac15fa49073d29276ef9789ce3e7a8bced194a6e89"
+      "sha256": "f33ef608e684af1a4f88e23f023e2db64f90ecddcdf1ac7f592e920709e7c810"
     },
     {
       "id": "douyin-operations/douyin-dh-vertical-abroll-video",
@@ -1395,9 +1395,9 @@
       "title": "逐字稿拆 B-roll 与证据计划",
       "type": "辅助",
       "path": "douyin-operations/references/03-创作/数字人视频/douyin-transcript-broll-planner/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认的逐字稿、口播稿或数据型讲稿拆成可审阅的 B-roll、证据与素材计划，交接给主视频 Skill；不单独制作或发布成片。",
-      "sha256": "dec28fbe2c41187698cd1a6cc70f162fa11ac3d3e1ef05fa7d279cae43656f58"
+      "sha256": "f73facb40168d20e898a76358e60033353b2db48218eb673667a0739f3d865c8"
     },
     {
       "id": "douyin-operations/douyin-digital-human-video-expert",
@@ -1406,9 +1406,9 @@
       "title": "原数字人视频专家规程",
       "type": "原专家规程",
       "path": "douyin-operations/references/03-创作/数字人视频/原数字人视频专家规程.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "Douyin digital-human video expert. Routes tasks to digital-human workflow Skills including landscape HTML, landscape Remotion, dynamic-video-craft hybrid A-roll/B-roll, vertical ABroll, and transcript",
-      "sha256": "fba9e5568af4d99b9856ee56b4fcf780ee48985a4ce3a7398467ed6847ac9c8b"
+      "sha256": "bd44bc7e029f2b239deb9ad0819b841e0a276805089c736f1912f73a6abaf5c4"
     },
     {
       "id": "douyin-operations/03-创作/流量工艺",
@@ -1463,7 +1463,7 @@
       "path": "douyin-operations/references/03-创作/画布建项与调度/creative-production-router/正文.md",
       "version": "2.6.0",
       "summary": "按脚本、目标和素材选择设计、商品视频、品牌剧情、数字人、图解或动态视频制作；不替代内容战略。",
-      "sha256": "1532d6ac35a34e5339bd834db3946bd54e2abee204c99bcf0d1e985889fe986f"
+      "sha256": "1609cc8b455aa38f96e9d0a7536b184cd5d09352e683b6e68f43607c1f632487"
     },
     {
       "id": "douyin-operations/03-创作/科普讲解",
@@ -1483,9 +1483,9 @@
       "title": "Vox 风格数据解释",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/科普讲解/douyin-vox-style-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认论点、数据和证据包制作成 Vox 风格数据新闻/观点解释短片。",
-      "sha256": "0f041d9c8424a136020934bde5c93b473e639cb4ff3f3e16956f3bcb18dd86a1"
+      "sha256": "75cfb4389d373a43690e035fef28c7ba20dcb737e2e18436272af14e56125ab0"
     },
     {
       "id": "douyin-operations/douyin-paper-collage-explainer-video",
@@ -1494,9 +1494,9 @@
       "title": "半调纸拼贴讲解",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/科普讲解/douyin-paper-collage-explainer-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认的观点、知识点、故事节点或旁白上下文制作成高级半调纸拼贴讲解/B-roll，以视觉隐喻、批准静帧和逐片停格组装表达含义，默认带触感纸音效、不加 BGM/旁白/字幕。不用于真人口播广告、写实产品片、复杂文字排版或需要精确可编辑图层的项目。",
-      "sha256": "e623f107c24624f9a6ea82ee7e4abf00f8b2eff3c88852dd27060c4d0279d37d"
+      "sha256": "398884e8b6a5e7db9e98ae56301129ee949e01e826fb2236a6ad2baa06477a93"
     },
     {
       "id": "douyin-operations/douyin-mg-voiceover-animation-video",
@@ -1505,9 +1505,9 @@
       "title": "口播驱动 MG 动画",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/科普讲解/douyin-mg-voiceover-animation-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认的产品、App/SaaS、功能说明、发布展示、数据或抽象主题创作包制作成口播驱动 MG 动画。按输入组合产品 Hero、UI 演示、信息可视化、生活方式或抽象动效，不套固定模板；不用于真人口播、纯线条科普、静态幻灯片或未确认真实产品资料的仿官方广告。",
-      "sha256": "face1a59877134836aa312778531e8c24d0d34eba427b35bb2d779027441a333"
+      "sha256": "fa60dda30f2ff54972b6da89f2be808313af893e32344f3ef2eef0726b5d9eed"
     },
     {
       "id": "douyin-operations/douyin-papercraft-stop-motion-explainer-video",
@@ -1516,9 +1516,9 @@
       "title": "纸艺定格讲解",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/科普讲解/douyin-papercraft-stop-motion-explainer-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认的科学、教育或泛知识创作包制作成微缩纸艺舞台定格讲解视频，包含纸偶、4–7 层纸雕布景、机关道具、预览图、分镜、纸片物理运镜转场、旁白与触感音效。适合纸雕、剪纸、立体书和微缩定格；不用于普通二维卡通、线稿涂鸦、真人写实或无纸材物理感的科普。",
-      "sha256": "e2596282d9b07f6c5970a32237144198151f6a421243f985b7a39e1bcbce8dec"
+      "sha256": "3244794e7969165b3e96e8a1156b77f5d4c695dd49805355ef9ae3d1a49db32c"
     },
     {
       "id": "douyin-operations/douyin-line-doodle-explainer-video",
@@ -1527,9 +1527,9 @@
       "title": "线条小人图解讲解",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/科普讲解/douyin-line-doodle-explainer-video/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "将已确认的科学、人文、历史、社会科学、教材或课程创作包制作成极简线条小人 + 信息图的完整讲解视频，覆盖口播、图解系统、主视觉、分镜、关键帧、动效、旁白、字幕与合成。不用于彩色儿童卡通、泛 MG、课堂测验或没有解释主线的装饰动画。",
-      "sha256": "3df3ae3d3370e067faa6268146d129a4178ebe7c086300f26004bcd07cf8f020"
+      "sha256": "093a53afb0d267161b8a13f2bf72e9b3c58113751d49eb6f519f36e7d283c165"
     },
     {
       "id": "douyin-operations/douyin-explainer-video-expert",
@@ -1538,9 +1538,9 @@
       "title": "原科普讲解视频专家规程",
       "type": "原专家规程",
       "path": "douyin-operations/references/03-创作/科普讲解/原科普讲解视频专家规程.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "Douyin explainer video expert. Routes work to paper collage, papercraft stop-motion, Vox-style, line doodle, and MG voiceover animation workflow Skills.",
-      "sha256": "8b8a676f2e75ccca885f4ddfa1bddaed8d31e79b5b89038259e7ebe95a663cc3"
+      "sha256": "482fe6257b545b38edee1eda40672a6cdb3f67696d86d23603fc7ba8d7100e61"
     },
     {
       "id": "douyin-operations/03-创作/逐镜复刻",
@@ -4849,9 +4849,9 @@
       "title": "淘宝／天猫运营",
       "type": "技能",
       "path": "taobao-tmall-operations/SKILL.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "淘宝／天猫运营的完整流程：确认店铺与周期、店铺体检与目标、十个环节的全流程运营（市场、货盘、商品详情、搜索推荐、推广、活动、会员、客服履约）、商品主图详情页与创意视频、执行与复盘。用户提到诊断天猫店、淘宝运营、店铺本周数据、主图标题怎么改、做一套详情页、商品视频、电商复盘时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "3950426c1cca95137a291f13d5938fbe73c47c068f0159b8c037d95f9574b9d3"
+      "sha256": "f88bf1d60d402649db084acccfe39e859d2d3e2f93c062639162e6a24a74adc1"
     },
     {
       "id": "taobao-tmall-operations/00-统筹",
@@ -4893,9 +4893,9 @@
       "title": "电商能力覆盖与来源核查",
       "type": "方法资料",
       "path": "taobao-tmall-operations/references/00-统筹/电商能力覆盖与来源核查.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "来源：正式技能库 1.13.9 的 `taobao-tmall-operations/references/capability-map.md`。以下是原文；文中的相对路径按旧路径对照查找。",
-      "sha256": "4ece1d7c9408824088bd7ce2cd8b5225b492e10c96499b59f82a88ae93f4d355"
+      "sha256": "4248dbc8c8c623e42a802a23c61f1b7344222c7b993722193f454b78e2cb0b1f"
     },
     {
       "id": "taobao-tmall-operations/00-统筹/运营结果回写契约",
@@ -5047,9 +5047,9 @@
       "title": "商品详情页与创意视频",
       "type": "正式库原文",
       "path": "taobao-tmall-operations/references/03-商品详情与创意/ecommerce-detail-creative/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "来源：正式技能库 1.13.9 的 `ecommerce-detail-creative/SKILL.md`。以下是原文；文中指向 `references/…` 的路径按本技能的旧路径对照查找，指向 `../brand-omni-growth-expert/…` 的属于正式库的总统筹技能。现行流程以板块 SKILL.m",
-      "sha256": "627cc3fd48e423e247b53f215fad079c36319ca1efb0647d2857b2caa4494024"
+      "sha256": "ed53af547f596195db157aa64d71ff300a74e3d400343b2f39f8b5052581532e"
     },
     {
       "id": "taobao-tmall-operations/04-执行与复盘",

@@ -127,7 +127,7 @@
 
 > **三件套的适用口径**：电影质感路线不产出本地 Remotion 工程，因此不适用 `DESIGN.md / STORYBOARD.md / demo.html` 的本地工程三件套；它以**配置确认闸 + 简报版本**替代，确认对象必须绑定到「所选应用与风格方向 + 画幅 + 品牌融入描述 + 音频方案」这一组具体参数。详见 `references/video-skill-production-contract.md` 第 8 节。
 >
-> **通道互斥**：电影质感路线经品牌 MCP 在画布出片，不走 `manage_douyin_video_production`；数字人对口型仍唯一走 LTX2.3。
+> **通道互斥**：电影质感路线经品牌 MCP 在画布出片，不走 `manage_douyin_video_production`；数字人对口型用本品牌设置的数字人首选应用，首选不可用再用次选。
 
 ## 十一、数据分析与复盘层 Skill
 

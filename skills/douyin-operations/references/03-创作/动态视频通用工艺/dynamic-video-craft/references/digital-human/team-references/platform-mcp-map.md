@@ -136,12 +136,14 @@ get_recent_design_works        → 504 超时后回查任务（必用，禁止�
 | `video` / `direct_video` / `remix_short_video` | 视频生成 |
 | `ad_preaudit` | 广告预审 |
 
+用哪个应用不在这里定：生成前读取本品牌已生效的制作应用首选和次选（数字人用数字人首选和次选），按本次授权执行；没有可读偏好时用用户本次明确指定的工具，都没有就在真正要付费时问用户。下面是所选应用属于 RunningHub 类时的调用方法。
+
 **RunningHub 固定顺序**：`list_apps` → `get_app_detail` → 读 `nodeInfoList` 模板并回填 `fieldValue` → `generate`。
 只回填 `fieldValue`，不猜 `nodeId`，不手改 `fieldData`。
 
 **任务状态查询**：`get_recent_tasks_summary` → `get_task_detail(taskId)` → 读 `data.taskStatus` 与 `data.outputJson.primaryResultUrl`。
 
-#### ⚠ RunningHub 串行提交铁律（用户 2026-08-31 定版）
+#### ⚠ RunningHub 串行提交（该平台实测限制，用户 2026-08-31 定版）
 
 **同一时刻只允许有一个 RunningHub 任务在跑。批量并行提交会全部失败。**
 

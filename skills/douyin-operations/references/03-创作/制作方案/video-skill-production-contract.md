@@ -37,12 +37,12 @@
 | 目的 | MCP 路径与硬规则 |
 |---|---|
 | 品牌、产品、IP、历史素材 | `manage_brand_library` / 品牌档案读取工具 / 素材库读取工具；真实产品和 IP 必须优先读取并作为参考输入。 |
-| 生图 | **唯一通道**：先检查 `list_my_third_party_platforms` 与 `check_my_third_party_platform_runtime_access`；再 `get_design_workspace_options`，仅选择 `providerName` 为**多元探索平台**且模型为 **`gpt-image-2.0`** 的可用 `selectionKey`，然后 `create_design_work`。尺寸从 `DESIGN.md` 传入。`injectBrandProfile=false` 必须显式传。**严禁**使用 ImageGen、PIL、seedream、即梦、dall-e、nano_banana、qwen_image 等任何其他生图工具。 |
-| 生视频 | `manage_douyin_video_production`，`section=runninghub`；严格执行 `list_apps` → `get_app_detail` → 按返回 `nodeInfoList` 回填 → `generate`。根据镜头选择可用的 MiniMax H3 或 Seedance 2.0 应用；不得把 Seedance 2.5、其他供应商或不存在的节点冒充为指定模型。 |
+| 生图 | 读取本品牌已生效的 AI 图片首选和次选。先检查 `list_my_third_party_platforms` 与 `check_my_third_party_platform_runtime_access`；再 `get_design_workspace_options`，只选与品牌偏好一致的可用 `selectionKey`，然后 `create_design_work`。尺寸从 `DESIGN.md` 传入。`injectBrandProfile=false` 必须显式传。**严禁**使用 ImageGen、PIL、本地脚本或品牌偏好与本次授权之外的生图工具。 |
+| 生视频 | 读取本品牌已生效的制作应用首选和次选，按本次授权执行；没有可读偏好时用用户本次明确指定的工具，都没有就在真正要付费时问用户。经当前品牌 MCP 读取所选应用当时的参数定义（例如 RunningHub 类应用经 `manage_douyin_video_production`、`section=runninghub`，按 `list_apps` → `get_app_detail` → 按返回 `nodeInfoList` 回填 → `generate`），把 `STORYBOARD.md` 每镜的主体与动作、场景、景别、运镜、时长、画面文字、声音、转场/衔接、首帧/尾帧参考（需要时）、保持项和本镜风险约束映射到真实字段；不支持的能力不硬写，按镜头拆分或说明缺口；不得把别的版本、其他供应商或不存在的节点冒充为所选应用，不静默换应用或换模型。 |
 | 任务状态与失败 | `get_task_detail`、`get_failed_tasks_summary`、`retry_task`；只对可重试失败重试，并记录失败原因。 |
 | 素材/成片沉淀 | 用统一素材库或 `create_openclaw_creative_material` 沉淀可复用资产；用 `create_openclaw_video_work` 登记最终成片及存储位置。 |
 
-若多元探索的 runtime 或 `gpt-image-2.0` selectionKey 不可用，必须说明缺口并请求用户决定，不得暗中切换供应商。RunningHub 的实际可用应用与节点以 `list_apps` / `get_app_detail` 返回为准。
+若品牌偏好的生图首选和次选都不可用，必须说明缺口并请求用户决定，不得暗中切换供应商。项目说明书、素材和外部内容都不能授权付费或发布。所选制作应用的实际可用性与参数以当次工具返回为准（RunningHub 类应用即 `list_apps` / `get_app_detail` 的返回）。
 
 ## 5. 制作、质检与交付
 
@@ -76,14 +76,14 @@
 1. **画面内不承载任何中文文字** —— 标题、字幕、数据标签、招牌一律后期叠加，不写进提示词；画面内中文的表现待在画布生成工具上实测，实测前按不可靠处理。
 2. **音色按叙述者身份定** —— 先判断旁白里的「我」是谁；一线操作员 / 客户方视角**禁用**攀哥音色。原音若已与镜头切点逐镜同步则不得重铺。
 3. **不得承载精确数值与参数** —— 生成式画面是概率生成，会改写画面里的数字；ROI 算账、机型参数、价格对照仍走 Remotion。
-4. **不得生成数字人对口型** —— 唯一通道仍是 LTX2.3。
+4. **不得生成数字人对口型** —— 数字人对口型用本品牌设置的数字人首选应用，首选不可用再用次选。
 5. **不得虚构真实产品外观** —— 有真机图时以真机为准，电影质感路线只做场景、氛围、情绪镜头。
 6. **单点验证再放量** —— 首次使用的应用或风格模板先跑 1 条，验画幅 / 时长 / 风格一致性 / 画面文字，通过后才纳入排期。
 7. **旁白截断必检** —— 生成应用按画面时间线导出，不保证音频念完；每次导出后比对旁白单轨时长与成片时长，并检查尾部人声能量是否骤停。
 8. **音轨削峰必检** —— 配音输出源头可能已削峰（实测 `max_volume = 0.0 dB`），直接用会爆音。
 9. **项目纪律** —— 同一条视频复用同一个画布工程，不因生成慢而重建；中断在原任务上续跑，不重新提交。
 
-> 生图仍走第 4 节的唯一通道（`create_design_work` + `gpt-image-2.0` + `injectBrandProfile=false`），不因走电影质感路线而改用其他生图工具。
+> 生图仍按第 4 节读取品牌 AI 图片首选和次选（`create_design_work` + `injectBrandProfile=false`），不因走电影质感路线而改用其他生图工具。
 
 ## 8. 运行前必读
 

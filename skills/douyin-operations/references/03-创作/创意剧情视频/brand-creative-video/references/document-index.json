@@ -142,8 +142,8 @@
         "prompt",
         "review"
       ],
-      "bytes": 5079,
-      "sha256": "87f8018036e32a7e2cb00749a516e4d9ae2c95278cf55029ff6c8445266bea3c",
+      "bytes": 5427,
+      "sha256": "cc4577e74400e52176ee8886acc5aee0e65675d3089af33a27d9024a55bde2ae",
       "lines": 57,
       "headings": [
         {
@@ -156,7 +156,7 @@
         },
         {
           "line": 9,
-          "title": "指定RunningHub应用的已知参数"
+          "title": "示例：某个 RunningHub 单图应用的已知参数"
         },
         {
           "line": 25,
@@ -183,8 +183,8 @@
         "prompt",
         "review"
       ],
-      "bytes": 1719,
-      "sha256": "5d1d2142afd50d16ccfb95fc262a533bb6ac60fc9317af52a953e1bbe6c0e173",
+      "bytes": 1782,
+      "sha256": "ec4fde989678fc07c2fb5968b94201272accf99ba5a38d4a55ed68dbf469ebb6",
       "lines": 13,
       "headings": [
         {
@@ -348,8 +348,8 @@
         "prompt",
         "review"
       ],
-      "bytes": 2576,
-      "sha256": "f16a113837112f08333d091882984096191de171628a26a1b269e68103b0a824",
+      "bytes": 2617,
+      "sha256": "d6b48382da563884d46c5f0ec2dc8e3096399c25ddd345530d294cdaf3921c93",
       "lines": 17,
       "headings": [
         {

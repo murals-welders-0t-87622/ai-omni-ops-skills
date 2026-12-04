@@ -10,10 +10,10 @@ A clip may fail to render, drift from spatial anchors, lose character identity, 
 
 1. Retry once with the exact reference-anchor block, shorter wording, and the relevant audio-mode or mouth-state constraint strengthened.
 2. If the cause is duration, motion density, or reference overload, shorten the clip to a supported duration, split the row, remove a nonessential prop, or simplify the action; re-run the shot-table self-check.
-3. If the user explicitly selected another model and the failure is model-specific, perform one capability re-check and follow the user's choice when supported. Otherwise switch to another available compatible model after explaining why; do not keep retrying the failing model.
+3. If the failure is app-specific, perform one capability re-check. Then offer the brand's secondary production app (or another configured app) with the reason, and switch only with the user's agreement within this run's authorization; do not keep retrying the failing app.
 4. After the second failed attempt for the same cause, pause with a 确认记录: simplify the request, split the shot, supply a reference asset, or skip the shot with a documented placeholder.
 
-The default route remains RunningHub 中实际可用的 MiniMax H3 应用. An explicitly selected other model is an execution choice, never a required or preferred model. Do not preconfigure a named alternative or add a named alternative to option cards.
+The app always comes from the brand's production-app preference (primary, then secondary) or, when none is readable, the tool the user explicitly named for this run. No model is a default or required route. Do not preconfigure a named alternative or add a named alternative to option cards.
 
 ## Audio and mouth-state fallback
 

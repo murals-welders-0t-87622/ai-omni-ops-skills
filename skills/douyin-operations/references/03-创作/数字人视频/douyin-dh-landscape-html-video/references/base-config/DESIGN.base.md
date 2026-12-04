@@ -375,7 +375,7 @@ y=1920
 | 6 | `mc-imgleft` | `.plate > mc-imgleft` | **gpt-image-2 1024×1024** | ≤10s |
 | 7 | `mc-imgtop` | `.plate > mc-imgtop` | **gpt-image-2 1280×720** | ≤10s |
 | 8 | `no-DH` (完整版式) | `.plate` 内含 bstat/b/items… + `.bot` = sticky + topics | 无 | ≤10s |
-| 9 | `with-DH` (完整版式) | `.plate` 内含 ctitle/mc-summary + `.bot` = sticky + DH | **DH 由 RunningHub LTX2.3 出** | ≤10s |
+| 9 | `with-DH` (完整版式) | `.plate` 内含 ctitle/mc-summary + `.bot` = sticky + DH | **DH 由品牌数字人首选应用出（不可用再用次选）** | ≤10s |
 | 10 | `horiz-frame` | `.horiz-frame` 横版 1280×720 | —— | 不计时（仅参考） |
 | 11 | `horiz-frame` | 同上 | —— | 不计时（仅参考） |
 
@@ -394,7 +394,7 @@ y=1920
    - 不允许用 PIL 创建图片
    - 不允许用 PIL 合成/叠字/兜底
    - 通道故障期用 `.ai-pending` / `.img-ph` 占位，**绝不允许降级 PIL**
-3. **数字人**（镜 9）：RunningHub LTX2.3 模板；prompt 必须含 `no microphone, no handheld items, no glasses, plain black t-shirt only`（#75 铁律）。
+3. **数字人**（镜 9）：品牌数字人首选应用（不可用再用次选）；prompt 必须含 `no microphone, no handheld items, no glasses, plain black t-shirt only`（#75 铁律）。
 
 ---
 
@@ -404,7 +404,7 @@ y=1920
 |---|---|---|---|
 | 主标题行 stagger | `fade-in + translateY(20px → 0)` | 0.4s/行 | ease-out |
 | 卡 stagger | `fade-in` | 0.3s/卡 | ease-out |
-| 数字人 | LTX2.3 实时口型 | 跟随 TTS | —— |
+| 数字人 | 数字人应用实时口型 | 跟随 TTS | —— |
 | `topic-card.active` | 下沉阴影闪烁（持续） | 1.5s loop | ease-in-out |
 | `.sticky .diamond` | 闪烁 | 2s loop | linear |
 | 主卡垂直晃动 | **禁用**（`BREATH_JS return 0`） | —— | —— |
@@ -423,7 +423,7 @@ y=1920
    - 图占位不超主卡边界
 3. ✅ 出图铁律校验：`create_design_work` 通道可用 + token 未过期（`~/.workbuddy/mcp.json`）。
 4. ✅ TTS 通道可用 + `punctuate_subs()` 输出非空。
-5. ✅ DH 通道（镜 9）RunningHub 任务不超 60s 失败率（每镜 ≤30s）。
+5. ✅ DH 通道（镜 9）数字人生成任务不超 60s 失败率（每镜 ≤30s）。
 
 5 项全绿，才允许进入正式视频渲染。
 

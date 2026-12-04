@@ -2,7 +2,7 @@
 name: taobao-tmall-operations
 description: 淘宝／天猫运营的完整流程：确认店铺与周期、店铺体检与目标、十个环节的全流程运营（市场、货盘、商品详情、搜索推荐、推广、活动、会员、客服履约）、商品主图详情页与创意视频、执行与复盘。用户提到诊断天猫店、淘宝运营、店铺本周数据、主图标题怎么改、做一套详情页、商品视频、电商复盘时使用；具体方法在本技能 references 内按环节读取。
 metadata:
-  version: "2.3.1"
+  version: "2.6.0"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---

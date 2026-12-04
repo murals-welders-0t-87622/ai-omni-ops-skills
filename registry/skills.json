@@ -156,7 +156,7 @@
     {
       "id": "taobao-tmall-operations",
       "path": "skills/taobao-tmall-operations",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
