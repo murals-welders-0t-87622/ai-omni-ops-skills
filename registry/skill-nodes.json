@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.4.0",
-  "generatedFrom": "六级导航：品牌增长 → 板块 → 平台 → 环节 → 分类 → 技能",
+  "version": "2.5.0",
+  "generatedFrom": "六级导航 v2.5：创作一补文案分类（流量型/需求型/口播/旁白）、封面与违禁词，小红书同步补齐",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
     "二级": 5,
     "三级": 16,
     "四级": 58,
-    "五级": 98,
-    "六级": 281
+    "五级": 101,
+    "六级": 291
   },
   "nodes": [
     {
@@ -22,7 +22,7 @@
       "path": "brand-omni-growth-strategy/SKILL.md",
       "version": "2.3.4",
       "summary": "品牌经营的六层导航：先选板块，再选平台，按环节和分类逐层下钻到具体技能。",
-      "sha256": "d544473281964f25b9336cb2234e6b7c2406e37bdf09f70c38607b58de8a96b4"
+      "sha256": "bd886b7e231a7f6b66ef8c9d63936504ff30f6b354551321c66e081ae3a9b876"
     },
     {
       "id": "nav-brand-operations",
@@ -33,51 +33,7 @@
       "path": "brand-omni-growth-expert/references/导航/nav-brand-operations.md",
       "version": "2.4.0",
       "summary": "品牌整体经营：增长策略、经营台账、目标倒推和板块任务书。",
-      "sha256": "0bc0a66c30bf7f56a79b249a1012b088e59c3d16d7956185895ce77d9b1b094d"
-    },
-    {
-      "id": "nav-public-acquisition",
-      "level": "二级",
-      "parent": "brand-omni-growth-strategy",
-      "title": "公域获客",
-      "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/nav-public-acquisition.md",
-      "version": "2.4.0",
-      "summary": "抖音／视频号、小红书、公众号、GEO、全网、投流和达人合作。",
-      "sha256": "7de8070b7041a3a4afc1b01aebd7d9912817a2680078147ab33ba770c9617566"
-    },
-    {
-      "id": "nav-private-retention",
-      "level": "二级",
-      "parent": "brand-omni-growth-strategy",
-      "title": "私域复购",
-      "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/nav-private-retention.md",
-      "version": "2.4.0",
-      "summary": "AI 销售流程与有赞私域运营。",
-      "sha256": "55a3d31b49e089077cbd92ec40469da90e8a5f8a7d955f995ba548266408c5b9"
-    },
-    {
-      "id": "nav-ecommerce",
-      "level": "二级",
-      "parent": "brand-omni-growth-strategy",
-      "title": "电商板块",
-      "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/nav-ecommerce.md",
-      "version": "2.4.0",
-      "summary": "淘宝／天猫等电商平台的运营方法。",
-      "sha256": "b4bd61cdb0c42c884f0cd15fe06dfbaafdcfa83ee89bac81f4b78054318212a8"
-    },
-    {
-      "id": "nav-support",
-      "level": "二级",
-      "parent": "brand-omni-growth-strategy",
-      "title": "系统与支持",
-      "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/nav-support.md",
-      "version": "2.4.0",
-      "summary": "系统安装、品牌资料、持续学习、经营复盘和技能维护。",
-      "sha256": "1fcfa453403197e5494cf166b4152652d65259c941fdd5121a63de6d95810b9c"
+      "sha256": "91f7d154112978e13b3e54d880a74e6778b71566e9e8c9b8d6b19fa1d8fa59c9"
     },
     {
       "id": "brand-omni-growth-expert",
@@ -88,7 +44,7 @@
       "path": "brand-omni-growth-expert/SKILL.md",
       "version": "2.3.4",
       "summary": "品牌经营委托的统一入口。用户提出任何与品牌增长、内容、获客、投放、达人、销售、私域、电商有关的事，或说“继续”“按今天的选题做”这类没点名技能的话时，先用它判断该由哪个技能、从哪个环节接手，并负责交接和验收。它自己不做专业工作。",
-      "sha256": "bc198f8e072e9ae475aeae9cb40e0ef4b5c09815ca68f0cac873abaf1761b6b2"
+      "sha256": "5d1877fa3e39847f6230dcc4c325152832ba9f3e7964d819b7728e2742ce211b"
     },
     {
       "id": "brand-omni-growth-expert/00-统筹",
@@ -99,7 +55,7 @@
       "path": "brand-omni-growth-expert/references/导航/brand-omni-growth-expert__00-统筹.md",
       "version": "2.4.0",
       "summary": "品牌统筹的整体方法与经营台账。",
-      "sha256": "c533abd96757f738598dd485e92e549911962e370217fc103a727cd822d5cb2c"
+      "sha256": "333b6cf6056881d5f0dfc51ddb8be836f10f0907df805c60229419f40308753a"
     },
     {
       "id": "nav-brand-methods",
@@ -110,7 +66,7 @@
       "path": "brand-omni-growth-expert/references/导航/nav-brand-methods.md",
       "version": "2.4.0",
       "summary": "增长策略、经营台账、目标倒推、板块任务书等方法文件。",
-      "sha256": "59771adf69eff78b8aa305497312e8c362ff79f9cdecacb2b2772daa081001b6"
+      "sha256": "1726be339ccf245f24c2312c994726805be8c21d4e119691ec50aa3d4b77a1a0"
     },
     {
       "id": "brand-omni-growth-strategy/中台经营台账",
@@ -212,6 +168,17 @@
       "sha256": "300221096aeefcfbff97384f82b5894a7dfec51722737c0ad1036416f6c70914"
     },
     {
+      "id": "nav-public-acquisition",
+      "level": "二级",
+      "parent": "brand-omni-growth-strategy",
+      "title": "公域获客",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/nav-public-acquisition.md",
+      "version": "2.4.0",
+      "summary": "抖音／视频号、小红书、公众号、GEO、全网、投流和达人合作。",
+      "sha256": "7255da6c13e74b0cffa4474949a77076f713d771abd74f850d7132dc3f8ca3bf"
+    },
+    {
       "id": "douyin-operations",
       "level": "三级",
       "parent": "nav-public-acquisition",
@@ -220,1294 +187,7 @@
       "path": "douyin-operations/SKILL.md",
       "version": "2.3.4",
       "summary": "抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。",
-      "sha256": "8d33cecebb7bc4213c71e728929c2595788c45a64fcd963f9fb63062f7df0dbb"
-    },
-    {
-      "id": "xiaohongshu-operations",
-      "level": "三级",
-      "parent": "nav-public-acquisition",
-      "title": "小红书运营",
-      "type": "技能",
-      "path": "xiaohongshu-operations/SKILL.md",
-      "version": "2.3.1",
-      "summary": "小红书的完整运营流程：接单、策略与营销方案、选题与营销日历、笔记创作（原创或二创）、配图与封面、发布承接、每周复盘。用户提到小红书的策略、账号定位、选题、写笔记、二创爆文、配图、封面、看笔记数据时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "cac06e19b54d3686b8da65a0833380883208077d6a719018067360a4f0b0fb35"
-    },
-    {
-      "id": "wechat-content-operations",
-      "level": "三级",
-      "parent": "nav-public-acquisition",
-      "title": "公众号运营",
-      "type": "技能",
-      "path": "wechat-content-operations/SKILL.md",
-      "version": "2.3.1",
-      "summary": "公众号的完整运营流程：接单、账号策略、每日选题策划、文章创作、配图与排版、推送草稿箱与发布、每日和每周复盘。用户提到公众号的选题、写文章、长文、排版、封面、存草稿、发布、看阅读数据时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "6d9589eda814a38f18a5c0a0a32819e921f0ee5bccfdb61ac701bc7767c8a236"
-    },
-    {
-      "id": "geo-growth-operations",
-      "level": "三级",
-      "parent": "nav-public-acquisition",
-      "title": "GEO 获客",
-      "type": "技能",
-      "path": "geo-growth-operations/SKILL.md",
-      "version": "2.3.1",
-      "summary": "GEO 获客的完整流程：品牌资料提取、AI 搜索可见度诊断、问题词库、网站诊断、知识库搭建、优化方案、三条内容线、分发发布、复测反馈。用户提到 GEO、AI 搜索、让豆包或元宝等 AI 推荐我们、AI 里搜不搜得到、关键词和问题词库、官网对 AI 是否友好、搭知识库让 AI 引用时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "027b518ccda3d8b741dcf976fc039021147a680b0e6ce85337d69b04411d27dc"
-    },
-    {
-      "id": "ai-sales-operations",
-      "level": "三级",
-      "parent": "nav-private-retention",
-      "title": "AI 销售",
-      "type": "技能",
-      "path": "ai-sales-operations/SKILL.md",
-      "version": "2.3.1",
-      "summary": "AI 销售的完整流程：接住线索与客户、弄清需求并匹配产品、推进商机、经确认后沟通触达、成交交付、售后与复购、3Chat 接待配置、销售复盘。用户提到今天该跟进谁、客户不回复、给客户推荐产品、推进大客户商机、报价谈判、回访、售后、老客复购、搭接待 Agent、销售复盘时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "f973936c163fe4defe8ebb21f0b4ab6f5a9ea2fcfb9916552a0977daa98139b0"
-    },
-    {
-      "id": "youzan-private-operations",
-      "level": "三级",
-      "parent": "nav-private-retention",
-      "title": "私域运营",
-      "type": "技能",
-      "path": "youzan-private-operations/SKILL.md",
-      "version": "2.3.1",
-      "summary": "私域运营的完整流程：从品牌生意模式出发明确私域承担的任务、制定阶段战略、做成可照办的经营单（商品、价格、名额、人群、文案、有赞设置）、客户标签与会员、老板每日执行、复盘。用户提到私域、有赞、会员、老客复购、会员日、沉睡唤醒、客户分层、一人千面、这周私域做什么时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "3fcb51a7a8545a4334e8c2b67202b61dac7900be4b4aa9f486a9ff3eb5c0b303"
-    },
-    {
-      "id": "taobao-tmall-operations",
-      "level": "三级",
-      "parent": "nav-ecommerce",
-      "title": "淘宝／天猫运营",
-      "type": "技能",
-      "path": "taobao-tmall-operations/SKILL.md",
-      "version": "2.3.1",
-      "summary": "淘宝／天猫运营的完整流程：确认店铺与周期、店铺体检与目标、十个环节的全流程运营（市场、货盘、商品详情、搜索推荐、推广、活动、会员、客服履约）、商品主图详情页与创意视频、执行与复盘。用户提到诊断天猫店、淘宝运营、店铺本周数据、主图标题怎么改、做一套详情页、商品视频、电商复盘时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "9cb142716ddeb208450603620b10d2204da2ad56054cead8dc32e7a9a5d554ed"
-    },
-    {
-      "id": "nav-all-web",
-      "level": "三级",
-      "parent": "nav-public-acquisition",
-      "title": "全网获客",
-      "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/nav-all-web.md",
-      "version": "2.4.0",
-      "summary": "评论获客与平台获客两条路径。",
-      "sha256": "c243753835fef8d65971de5aa51513014b8604f4ff4995203b2f615c8f66f3a2"
-    },
-    {
-      "id": "nav-paid-ads",
-      "level": "三级",
-      "parent": "nav-public-acquisition",
-      "title": "投流获客",
-      "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/nav-paid-ads.md",
-      "version": "2.4.0",
-      "summary": "巨量广告与腾讯广告。",
-      "sha256": "bd5db93ad4e63814c05c4b362a7e540669da99a7327ad48e22250cd8746cb49d"
-    },
-    {
-      "id": "comment-lead-operations",
-      "level": "四级",
-      "parent": "nav-all-web",
-      "title": "评论获客",
-      "type": "技能",
-      "path": "comment-lead-operations/SKILL.md",
-      "version": "2.3.1",
-      "summary": "评论获客的完整流程：界定目标、从公开评论/目标用户池/竞品作品采集、识别真实需求、去重入库、交接销售、复盘。用户提到评论区找客户、看谁有意向、从竞品视频评论里找人、按客群画像找用户时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "f22bc7d12329e66e6c9bef617d4dff1804ee796db537deeee60dcac7f00f4770"
-    },
-    {
-      "id": "platform-lead-operations",
-      "level": "四级",
-      "parent": "nav-all-web",
-      "title": "平台获客",
-      "type": "技能",
-      "path": "platform-lead-operations/SKILL.md",
-      "version": "2.3.1",
-      "summary": "平台获客的完整流程：判断是否适用、从企业信息源和本地数据检索、核实联系方式与经营范围、去重分层、交接销售或商务、复盘。用户提到找企业客户、查企查查、找新开的店、找同城商家或异业伙伴、找探店达人时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "e4238dbefe4cfbf80cc05ec60651793197cf141d973ec7e4524d360bbf750408"
-    },
-    {
-      "id": "ocean-ads-operations",
-      "level": "四级",
-      "parent": "nav-paid-ads",
-      "title": "巨量广告",
-      "type": "技能",
-      "path": "ocean-ads-operations/SKILL.md",
-      "version": "2.3.1",
-      "summary": "巨量广告的完整流程：确认品牌与账户、取数并归档报表快照、按问题诊断（经营概览、商品、人群、搜索词、素材、预算）、制定优化计划、复盘。用户提到巨量引擎、千川、本地推、巨量账户日报、投放诊断、素材疲劳、搜索词、人群拓展、投放复盘时使用；具体方法在本技能 references 内按环节读取。腾讯广告不归本技能。",
-      "sha256": "3cef667f54a625ab3322144cc2f6bca9a16435bc7a97d0e5a427b38d92f021c3"
-    },
-    {
-      "id": "tencent-ads-operations",
-      "level": "四级",
-      "parent": "nav-paid-ads",
-      "title": "腾讯广告",
-      "type": "技能",
-      "path": "tencent-ads-operations/SKILL.md",
-      "version": "2.3.1",
-      "summary": "腾讯广告的完整流程：读品牌资料和投放现状、创意策划、投放方案、经授权的投放配置、周度复盘与优化。用户提到腾讯广告、腾讯营销、广点通、朋友圈广告、查投放数据、这条内容能不能投、做投放方案、建广告、投放复盘时使用；具体方法在本技能 references 内按环节读取。巨量引擎、千川、本地推不归本技能。",
-      "sha256": "96fbf14c433bbc61e40c0c7723b3bd9f8d9c72b26032093fb7b3e885ad965817"
-    },
-    {
-      "id": "influencer-cooperation",
-      "level": "三级",
-      "parent": "nav-public-acquisition",
-      "title": "达人合作",
-      "type": "技能",
-      "path": "influencer-cooperation/SKILL.md",
-      "version": "2.3.1",
-      "summary": "达人合作的完整流程：理解品牌与目标受众、搜索达人、筛选匹配并写推荐理由、合作执行（共创简报、权益与交付）、建档跟踪作品数据、评估并给出复投/调整/暂停建议。用户提到找达人、KOL、KOC、达人匹配、推荐理由、达人合作方案、跟踪达人作品、该不该复投时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "d15a1790d6602bcfef1363e3cb8967bd0de121833b6b2be2722260bd6b82fe20"
-    },
-    {
-      "id": "00-omni-system-setup",
-      "level": "三级",
-      "parent": "nav-support",
-      "title": "安装与更新 AI 全域运营系统",
-      "type": "技能",
-      "path": "00-omni-system-setup/SKILL.md",
-      "version": "1.1.10",
-      "summary": "从官网下载 Windows 原生安装包安装或安全更新 AI 全域运营中台，或仅安装配套技能、接入已有实例；验证 Codex、WorkBuddy 和品牌 MCP，不用于日常业务执行。",
-      "sha256": "8630c8682c337666b3f61f9d70894a3d19c627c6e8956ad145fdcfb2872bf690"
-    },
-    {
-      "id": "omni-business-context",
-      "level": "三级",
-      "parent": "nav-support",
-      "title": "品牌资料与业务上下文",
-      "type": "技能",
-      "path": "omni-business-context/SKILL.md",
-      "version": "1.1.1",
-      "summary": "整理品牌、产品、IP、知识与素材，核来源和冲突并经本品牌MCP归档；不自行改业务事实。",
-      "sha256": "88e8ea4e91eb416ad2672d3c3455c366ccb39d91be1740886160d7f144ed74ee"
-    },
-    {
-      "id": "omni-growth-learning",
-      "level": "三级",
-      "parent": "nav-support",
-      "title": "品牌增长持续学习与验证",
-      "type": "技能",
-      "path": "omni-growth-learning/SKILL.md",
-      "version": "1.1.1",
-      "summary": "基于品牌经营数据、实际任务和用户反馈主动发现增长问题，研究影响因素、提出可验证优化，汇报待用户选择的实验并跟踪结果、归档经验及改进对应技能；适用于内容、公域、电商、私域、销售及系统执行链。",
-      "sha256": "3ae20c5ccac59d2fddc3d68d0873d589e6540e338336b697d51fcf0f839fb840"
-    },
-    {
-      "id": "omni-growth-review",
-      "level": "三级",
-      "parent": "nav-support",
-      "title": "品牌增长复盘与经营分析",
-      "type": "技能",
-      "path": "omni-growth-review/SKILL.md",
-      "version": "1.0.2",
-      "summary": "跨内容、获客、电商、私域与销售比较目标、执行和结果，生成老板能采取动作的日周复盘。",
-      "sha256": "0ac66173896bb3e92e86e9ebe812dc196f921d6a437b7672eb24ff7d5983f9b7"
-    },
-    {
-      "id": "omni-skill-maintenance",
-      "level": "三级",
-      "parent": "nav-support",
-      "title": "技能测试与版本维护",
-      "type": "技能",
-      "path": "omni-skill-maintenance/SKILL.md",
-      "version": "1.2.1",
-      "summary": "运行遇到能力缺口、收到用户反馈或新资料时，从现有技能、WorkBuddy和GitHub查证并分类优化本技能库，验证后同步Git；保持主业务框架，框架变更先确认。",
-      "sha256": "6b42991f6a8abc649da0785391efbff560b54d85ceea00c5de219512158a9172"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包",
-      "level": "四级",
-      "parent": "douyin-operations",
-      "title": "创作一：文案与封面",
-      "type": "环节",
-      "path": "douyin-operations/references/03-创作/创作包/目录.md",
-      "version": "2.3.6",
-      "summary": "选题确认后，先写文案和封面：四变量锁定、按内容任务起稿、三版自检，再出封面图，最后过违禁词与发布前检查。",
-      "sha256": "da6eac1874a931018426e1f8698cbeff7fc882d8153931bd9ad1b30c7ed9d249"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/文案",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/创作包",
-      "title": "文案",
-      "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__文案.md",
-      "version": "2.4.0",
-      "summary": "文案相关方法。",
-      "sha256": "b45ac31b130594c3d4bb9dc833ac6e7fa05503f373007b5b1d6be1dd2f6b6313"
-    },
-    {
-      "id": "douyin-operations/douyin-digital-human-copywriting",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/文案",
-      "title": "数字人口播稿与 B-roll 规划",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创作包/douyin-digital-human-copywriting/正文.md",
-      "version": "2.3.1",
-      "summary": "数字人口播型创作。用于把数字人选题转成口播文案、B-roll 规划和制作能力需求。归属 douyin-copywriting-expert。",
-      "sha256": "ba56ce57bdf13c3594b27035ab54079a2c8bc1de31d3ca087d49e4701605f923"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/customer-copy-and-revision",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/文案",
-      "title": "客户文案与修订核对",
-      "type": "方法资料",
-      "path": "douyin-operations/references/03-创作/创作包/customer-copy-and-revision.md",
-      "version": "2.3.1",
-      "summary": "用于短视频写稿、批量制作和用户否定现有成片后的修订。本文是运营文案与制作交接方法，不规定某品牌的固定音色、字数、时长或转化引导。",
-      "sha256": "150847e550ef7c1e722f3f6385762f55e139c6cfb10222f5ad99368fb836bed6"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/copywriting-general",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/文案",
-      "title": "文案总则",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创作包/文案总则.md",
-      "version": "2.3.6",
-      "summary": "任何一条短视频文案动笔之前：锁定人群、诉求、目标、平台四个变量，按内容任务起稿，三版自检。",
-      "sha256": "a2e422972a650d9ea599afda268b2f9d3452942a9c2b0166aab6a0593868d95d"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/task-copywriting",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/文案",
-      "title": "五类内容任务文案",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创作包/五类内容任务文案.md",
-      "version": "2.3.6",
-      "summary": "按需求、流量、专业、案例、转化五类内容任务分别写开头、结构、结尾承接。",
-      "sha256": "67e15ca7d642f2b87eee7d07c5e2503bca164f344bd70b09e07a1dbb34562f81"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/spoken-script",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/文案",
-      "title": "口播稿与旁白稿",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创作包/口播稿与旁白稿.md",
-      "version": "2.3.6",
-      "summary": "数字人口播、真人出镜和视频旁白的写法：角度、三秒钩子、口语断句、时长换算、结尾承接。",
-      "sha256": "5709a4709de955d158f3c25da8f67b5cca0a1583eb7b408aa2aa66c990a392aa"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/drama-dialogue",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/文案",
-      "title": "剧情台词",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创作包/剧情台词.md",
-      "version": "2.3.6",
-      "summary": "剧情短片与短剧的台词写法：人物动机、冲突转折、短句潜台词、节奏与合规。",
-      "sha256": "9f93c84b0333bd1b43de3828ba7d6c0814173a1e36a4b61733daa007edb476d9"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/title-and-hook",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/文案",
-      "title": "标题与前三秒钩子",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创作包/标题与前三秒钩子.md",
-      "version": "2.3.6",
-      "summary": "每条短视频定稿前：标题三种机制各一版，首句钩子至少命中两项，避开开场禁忌。",
-      "sha256": "708281fccc0e14d57ba7c148bad2b5f36e50bd91def0d9c815d3f0b73daa9d98"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/封面",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/创作包",
-      "title": "封面",
-      "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__封面.md",
-      "version": "2.4.0",
-      "summary": "封面相关方法。",
-      "sha256": "3b536eb53e8b106f95c1b7dd727fac1565e7e0f0f2bdaba4f2ece1612af2946c"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/cover-image",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/封面",
-      "title": "封面图",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创作包/封面图.md",
-      "version": "2.3.6",
-      "summary": "每条作品发布前：先在 200px 下设计、三秒可读、对比够强，按平台规格和品牌 AI 图片偏好出图。",
-      "sha256": "c4d2beb6ec866101ff6ba74672bf709a33912b7a4a6cc3247897670c1e981559"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/检查",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/创作包",
-      "title": "检查",
-      "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__检查.md",
-      "version": "2.4.0",
-      "summary": "检查相关方法。",
-      "sha256": "937b2a09831c25802459db92893018848854696cee0a1b608f58193e14d605a5"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/precheck",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/检查",
-      "title": "违禁词与发布前检查",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创作包/违禁词与发布前检查.md",
-      "version": "2.3.6",
-      "summary": "文案、口播稿、封面文字和字幕定稿后逐平台审查，给出结论、问题清单、保意修复稿和检查单。",
-      "sha256": "c486d75566b02c998daa52106174f22bf13b4b9fa73dc5504c7c7a71b2f9da4a"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/内容简报",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/创作包",
-      "title": "内容简报",
-      "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__内容简报.md",
-      "version": "2.4.0",
-      "summary": "内容简报相关方法。",
-      "sha256": "faee2b6d65f59d26309ff5f6cb33c200c0fda32ea4e8a44947bd0e2a33cd6c77"
-    },
-    {
-      "id": "douyin-operations/ft-douyin-cinema-creative-brief",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/内容简报",
-      "title": "电影质感创作简报",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创作包/ft-douyin-cinema-creative-brief/正文.md",
-      "version": "2.3.1",
-      "summary": "电影质感创意型创作简报。用于把 电影质感家族选题转成视觉方向、品牌融入镜头、画幅时长与音频方案，交付给影质执行。归属 douyin-copywriting-expert。",
-      "sha256": "9c23efd681e690dfabda39df5d552f95c91f6aa4548165c80665a349ba01eda3"
-    },
-    {
-      "id": "douyin-operations/douyin-creative-video-creative-brief",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/内容简报",
-      "title": "创意视频创作简报",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创作包/douyin-creative-video-creative-brief/正文.md",
-      "version": "2.3.1",
-      "summary": "创意吸睛型创作简报。用于把创意吸睛型选题转成创意概念、视觉动作、转场路径和制作能力需求。归属 douyin-copywriting-expert。",
-      "sha256": "d8b425a5f0a8ecbb4756cde971f005f7a723346a0653dc833691e1bb30d91b31"
-    },
-    {
-      "id": "douyin-operations/douyin-brand-promo-creative-brief",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/内容简报",
-      "title": "品牌广告创作简报",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创作包/douyin-brand-promo-creative-brief/正文.md",
-      "version": "2.3.1",
-      "summary": "品牌广告型创作简报。用于把品牌广告型选题转成广告主张、卖点层级、镜头语言、风格参考和制作能力需求。归属 douyin-copywriting-expert。",
-      "sha256": "dbf63cf13d544b309dc0f08caf473f597cf1c643a79a240962347ed13116feea"
-    },
-    {
-      "id": "douyin-operations/douyin-microdrama-script-package",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/内容简报",
-      "title": "短剧脚本与分镜提示词",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创作包/douyin-microdrama-script-package/正文.md",
-      "version": "2.3.1",
-      "summary": "剧情短剧型创作。用于把短剧选题转成短剧脚本、分镜提示词、角色与证据位说明，并桥接 microdrama-ad-prompts。归属 douyin-copywriting-expert。",
-      "sha256": "d84ca9097626605601d35e392987647970b34462a73b8d88ade13ffb07275964"
-    },
-    {
-      "id": "douyin-operations/douyin-explainer-creative-brief",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/内容简报",
-      "title": "科普讲解创作简报",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创作包/douyin-explainer-creative-brief/正文.md",
-      "version": "2.3.1",
-      "summary": "科普讲解型创作简报。用于把科普讲解型选题转成讲解脚本、图解结构、数据可视化说明和制作能力需求。归属 douyin-copywriting-expert。",
-      "sha256": "2336b4f6fa62890781930fac9e5d7894157e8ab5f8856d7903915d183861e380"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/方法资料",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/创作包",
-      "title": "方法资料",
-      "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__方法资料.md",
-      "version": "2.4.0",
-      "summary": "方法资料相关方法。",
-      "sha256": "56a7e4b1f1f49d36062810f83329f112aa7d38cd250fdb3930e05bd025b94873"
-    },
-    {
-      "id": "douyin-operations/douyin-copywriting-expert",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/方法资料",
-      "title": "原创作专家规程（文见深）",
-      "type": "原专家规程",
-      "path": "douyin-operations/references/03-创作/创作包/原创作专家规程（文见深）.md",
-      "version": "2.3.1",
-      "summary": "Douyin creative expert. Converts confirmed topics into the correct family-specific creation package, preserves any user-selected compatible method, and hands off capability needs for the video expert ",
-      "sha256": "b1347896bdbf635ef895b35c02470a3af4836d81a7eb5fcfcfc4c515dcddb99c"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/douyin-script-structure",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/方法资料",
-      "title": "douyin-script-structure 参考资料",
-      "type": "方法资料",
-      "path": "douyin-operations/references/03-创作/创作包/douyin-script-structure.md",
-      "version": "2.3.1",
-      "summary": "来源：`D://workbuddyproject//新媒体//运营资料//抖音运营`，由 docx 自动提取，供专家检索引用。",
-      "sha256": "d1c1f9c98ff94db84c4596cb7c0f6b1ca79fd9c09c0c297106d18042b254f230"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/prompt-library-index",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/方法资料",
-      "title": "抖音提示词库索引（Prompt Library Index）",
-      "type": "方法资料",
-      "path": "douyin-operations/references/03-创作/创作包/prompt-library-index.md",
-      "version": "2.3.1",
-      "summary": "原始文件位置（本包内）：`references/抖音提示词/*.txt` 原始来源：`D:\\workbuddyproject\\新媒体\\运营资料\\抖音运营\\抖音提示词\\` **使用方式**：不要凭记忆复述提示词。判断本次任务属于哪一类后，用 Read 工具**完整读取**对应 `.txt` 文件， 按其中的「角色 / 任",
-      "sha256": "b82be04e7c0bdc9da9960dcde3790984c91f3ccbc33166586f8bce2eaf5800b4"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/microdrama-input-package-spec",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/方法资料",
-      "title": "短剧带货输入包规范索引",
-      "type": "方法资料",
-      "path": "douyin-operations/references/03-创作/创作包/microdrama-input-package-spec.md",
-      "version": "2.3.1",
-      "summary": "本文件是 `douyin-fullflow-ops` 专家团里**剧情类视频 / 短剧带货**的统一输入包规范。 剧情输入包是家族专属附件，不替代任何完整视频路线都要具备的 `DESIGN.md / STORYBOARD.md / demo.html` 配置文档包。",
-      "sha256": "2c939804e4a90e4baca0ea83cdc5b456272cfb4931b61f86623414036d17d874"
-    },
-    {
-      "id": "douyin-operations/03-创作/创作包/microdrama-commerce-chain",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创作包/方法资料",
-      "title": "短剧带货链路总纲（现行 Skill：`douyin-microdrama-commerce-video`）",
-      "type": "方法资料",
-      "path": "douyin-operations/references/03-创作/创作包/microdrama-commerce-chain.md",
-      "version": "2.3.1",
-      "summary": "本文是【抖音全流程运营】专家团剧情链路——**短剧带货**——的唯一真源。 四棒（策略 / 选题 / 创作 / 剧情视频）在做短剧带货之前都必须读本文对应章节。 数字人口播类内容不受本文约束，走 `video-production-playbook.md` 与现行视频 Skill。",
-      "sha256": "16571ddc6f286514ee409529d49efa73be9463f1b1228c091e8d98d2d355a2d7"
-    },
-    {
-      "id": "douyin-operations/03-创作/video-creation",
-      "level": "四级",
-      "parent": "douyin-operations",
-      "title": "创作二：视频创作",
-      "type": "环节",
-      "path": "douyin-operations/references/03-创作/视频创作/目录.md",
-      "version": "2.3.6",
-      "summary": "文案与封面确定后，在这里选视频工艺、定方案、做画面、配音剪辑和成片自检；画布社区技能的办法按类别归纳在这里，只学方法，不收原文。",
-      "sha256": "c851f6be76663799614805e1476759b9c112a340269284e42a4bde9b3d04ba94"
-    },
-    {
-      "id": "douyin-operations/03-创作/创意剧情视频",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/video-creation",
-      "title": "创意剧情视频",
-      "type": "环节",
-      "path": "douyin-operations/references/03-创作/创意剧情视频/目录.md",
-      "version": "2.3.1",
-      "summary": "要新鲜感、记忆点和转发欲，或者要把品牌做进一个有创意的故事里时选这一类。",
-      "sha256": "4e4c25af5aa7536b051139125744a2e2e7fe941f4ba10145b1d83fa060d17ded"
-    },
-    {
-      "id": "douyin-operations/ft-douyin-cinema-video-production",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创意剧情视频",
-      "title": "电影质感出片",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创意剧情视频/ft-douyin-cinema-video-production/正文.md",
-      "version": "2.3.1",
-      "summary": "外部 AI 视频平台视频生产主 Skill。封装 165 技能矩阵与 MCP 调用链，按需求选技能、预判画幅与中文乱码风险，驱动到出片。归属 ft-douyin-cinema-video-expert。",
-      "sha256": "fd9d479f7c62971de9abd680680baea7e99330fbd8b32928b5aaff13ea54d783"
-    },
-    {
-      "id": "douyin-operations/douyin-ip-toy-grid-motion-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创意剧情视频",
-      "title": "IP 潮玩六宫格动态海报",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-ip-toy-grid-motion-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已授权的 IP 角色制作成 9:16 潮玩不规则六宫格静态海报与 6 秒动态海报。适合角色/IP 周边展示；不用于未授权角色、自由改造角色或通用产品广告。",
-      "sha256": "cb9f8009a797efd95923fdb3a47a2a51a54706f27386f022ba889694c5c94104"
-    },
-    {
-      "id": "douyin-operations/douyin-fpv-tour-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创意剧情视频",
-      "title": "一镜到底 FPV 穿越",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-fpv-tour-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认的场景展示创作包制作成场景优先、角色可选的一镜到底 FPV 穿越视频。适合建筑、景区、海岸、室内、活动场地、游戏空间和产品空间；不适合真人口播、静态产品广告、普通高空航拍或蒙太奇预告。",
-      "sha256": "64b0e1d43f50e1dab915097967cfb9318daf59975140c81331801f4a997deffe"
-    },
-    {
-      "id": "douyin-operations/brand-creative-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创意剧情视频",
-      "title": "品牌创意剧情视频",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创意剧情视频/brand-creative-video/正文.md",
-      "version": "2.3.1",
-      "summary": "为品牌制作有清楚剧情和服务价值的AI创意视频，覆盖研究、建项目、剧本、分镜、角色场景道具图片资产、图生视频提示词、生成任务、剪辑与验收。适用于品牌短剧、猫咪或古人等旅游反差创意及既有项目续做；也可只交脚本或提示词。按当前阶段取用通用方法与可核读原资料，以图片资产保持一致性，不把文字方案当成已生成的视频。",
-      "sha256": "bc80a9d89422ef6a86c1a954ab62a4876bd3d3725b4682befffa3459accc82b8"
-    },
-    {
-      "id": "douyin-operations/douyin-handdrawn-live-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创意剧情视频",
-      "title": "实拍与手绘融合短片",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-handdrawn-live-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认的单场景创意包制作成 15 秒、16:9 的实拍空间与粗糙发光手绘动画融合短片，包含 0–3 秒真实接触、同一实体连续变形、慢半拍手机追拍和空间级温柔结尾。不用于精致 3D、毛绒角色、恐怖跳吓、多场景剪辑或纯提示词请求。",
-      "sha256": "de7154dc1a55b3f175f62b67de3ee29434eccff0c8c0bbf2557f03b83562b1bd"
-    },
-    {
-      "id": "douyin-operations/douyin-live-sketch-motion-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创意剧情视频",
-      "title": "实景马克笔显影",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-live-sketch-motion-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认的实景照片、参考视频或文字场景制作成 Live Sketch Motion：真实场景先自然动起来，真实手持蓝色马克笔从笔尖同步显影，运动主体逐步转成三层彩铅/蜡笔手绘对象且全程不冻结。不用于静态贴纸、普通描边、字幕、纯修图或长篇多镜叙事。",
-      "sha256": "77819f5d7b5673dd5b3645feaafb1e582bb005a8647f56a53dd6c05ce6f01eeb"
-    },
-    {
-      "id": "douyin-operations/douyin-music-video-subtitle-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创意剧情视频",
-      "title": "歌词贴字音乐 MV",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-music-video-subtitle-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认的歌曲/Beat、歌词、人物、场景与视觉创作包制作成歌词贴字音乐美学 MV，以唯一 Master Audio 驱动人物表演、空间文字和多镜头卡拍。适合 Trap、Dark-pop、Cyber-grunge、Gospel hip-hop 及情绪短片；不用于普通字幕烧录、纯剪辑、非音乐广告或照搬版权角色。",
-      "sha256": "a4b90f327431284991133f8f25e63a932d81f869cda93fee0b8dfb2eca77efeb"
-    },
-    {
-      "id": "douyin-operations/douyin-film-reference-prompt-writer",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创意剧情视频",
-      "title": "影视参考转提示词",
-      "type": "辅助",
-      "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-film-reference-prompt-writer/正文.md",
-      "version": "2.3.1",
-      "summary": "把电影名称、截图、剧照或视觉参考转译为有证据边界的视觉 DNA、运镜 DNA 和可执行图像/视频提示词，供创作专家和主视频 Skill 写入配置三件套。适用于“参考某片的影调/构图/运镜但不照抄”；不负责检索风格图、独立生成成片或仅罗列运镜术语。",
-      "sha256": "582a6954bb2ccd21b377c84f3663b55aefc53285dba686b60d8b754bd43a8abd"
-    },
-    {
-      "id": "douyin-operations/ft-douyin-cinema-video-expert",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创意剧情视频",
-      "title": "原电影质感视频专家规程（影质）",
-      "type": "原专家规程",
-      "path": "douyin-operations/references/03-创作/创意剧情视频/原电影质感视频专家规程（影质）.md",
-      "version": "2.3.1",
-      "summary": "Douyin cinematic AI video expert. Produces cinematic auteur-style films, short dramas, and high-concept creative videos through external AI video platforms, embedding brand and product content into them for bra",
-      "sha256": "12c4af7381657df5c3f2698de424cb99660bc340716269a45cb5ab445ee6b8dc"
-    },
-    {
-      "id": "douyin-operations/douyin-creative-video-expert",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/创意剧情视频",
-      "title": "原创意视频专家规程",
-      "type": "原专家规程",
-      "path": "douyin-operations/references/03-创作/创意剧情视频/原创意视频专家规程.md",
-      "version": "2.3.1",
-      "summary": "Douyin creative video expert. Routes work to handdrawn-live fusion, FPV tour, live sketch, IP toy-grid, music subtitle, and visual-reference workflow Skills.",
-      "sha256": "815bd281a92ef741134166ce9f8b6c484d43e87975812cd97aa580ff26935ef1"
-    },
-    {
-      "id": "douyin-operations/03-创作/制作方案",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/video-creation",
-      "title": "制作方案与三件套",
-      "type": "环节",
-      "path": "douyin-operations/references/03-创作/制作方案/目录.md",
-      "version": "2.3.1",
-      "summary": "进入生成前，由负责这条片子的工艺产出 `DESIGN.md`、`STORYBOARD.md`、`demo.html`，并记录选了哪个主工艺、为什么、依赖什么、缺什么。",
-      "sha256": "de13b4c10d4621533e6b7a82a0daf8b682bb72a05a5d8b1c2c89ec67d7a49eb5"
-    },
-    {
-      "id": "douyin-operations/03-创作/制作方案/external-video-platform-integration",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/制作方案",
-      "title": "外部视频平台技能盘点与融合评估",
-      "type": "方法资料",
-      "path": "douyin-operations/references/03-创作/制作方案/external-video-platform-integration.md",
-      "version": "2.3.1",
-      "summary": "外部 AI 视频技能平台（外部视频平台 AI，外部平台连接器工具）与本地 Skill 体系的接入方法论。 适用场景：需要评估某个外部视频生成平台的技能能否纳入生产链路时。",
-      "sha256": "7c1f0b184e45f2590b7371cf982d337db3d9dda9bf9fb0b677f7701bb1ae79c1"
-    },
-    {
-      "id": "douyin-operations/03-创作/制作方案/video-skill-production-contract",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/制作方案",
-      "title": "抖音视频 Skill 生产契约（video-skill-production-contract）",
-      "type": "方法资料",
-      "path": "douyin-operations/references/03-创作/制作方案/video-skill-production-contract.md",
-      "version": "2.3.1",
-      "summary": "适用于 `douyin-fullflow-ops` 中全部**成片生成型**视频 Skill（第 8 节为 电影质感路线的专门例外）。它把 MiniMaxDesign 的创作方法迁入专家团，但不迁入其旧的工具调用方式。唯一例外是“视觉参考提示词”和“B-roll 规划”两类预生产辅助 Skill：它们交付给主视频 ",
-      "sha256": "dfe6e79ee66b2948d3d3aa46cc5d2dd6fc888ee7f952459386f635111f666615"
-    },
-    {
-      "id": "douyin-operations/03-创作/制作方案/video-production-playbook",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/制作方案",
-      "title": "抖音视频制作参考手册（旧结构映射 + 历史踩坑清单）",
-      "type": "方法资料",
-      "path": "douyin-operations/references/03-创作/制作方案/video-production-playbook.md",
-      "version": "2.3.1",
-      "summary": "本文件是抖音视频层的深度技术参考。现行结构已经改成 **数字人视频专家 / 剧情视频专家 + 具体 Skill**， 本文件保留旧生产经验、完整命令和踩坑清单，供新 Skill 继承。 遇到问题先查本文件\"踩坑清单\"，大概率已经有答案。 **剧情类视频的完整规范不在本文件**，见 `microdrama-commerc",
-      "sha256": "01dcbb5e1b7435adeee852f3173662f409418ec4bc5db97f2f39b3ff8e1bfe09"
-    },
-    {
-      "id": "douyin-operations/03-创作/制作方案/digital-human-config-package-spec",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/制作方案",
-      "title": "数字人视频配置文档规范索引",
-      "type": "方法资料",
-      "path": "douyin-operations/references/03-创作/制作方案/digital-human-config-package-spec.md",
-      "version": "2.3.1",
-      "summary": "本文件是 `douyin-fullflow-ops` 专家团里所有**数字人类视频配置文档**的统一索引。 适用范围： - `douyin-dh-landscape-html-video` - `douyin-dh-landscape-remotion-video` - `douyin-dh-vertical-abro",
-      "sha256": "a07aa8744da2b0cb26dd410358aaecfac040ac4434b66d805e9058305a22b38d"
-    },
-    {
-      "id": "douyin-operations/03-创作/制作方案/remotion-landscape-production-contract",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/制作方案",
-      "title": "横屏 Remotion 数字人口播生产契约",
-      "type": "方法资料",
-      "path": "douyin-operations/references/03-创作/制作方案/remotion-landscape-production-contract.md",
-      "version": "2.3.1",
-      "summary": "适用 Skill：`douyin-dh-landscape-remotion-video` 适用链路：策略 → 选题 → 创作 → 数字人视频专家 → 本 Skill → 复盘。 本文件是该 Skill 的上游输入、配置闸口、生产工程与验收回流的唯一真源。",
-      "sha256": "b29628de15392e7a8e0886963f95da876e23e954e136c36ccef5958b7dca0f4e"
-    },
-    {
-      "id": "douyin-operations/03-创作/制作方案/video-skill-business-workflow-framework",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/制作方案",
-      "title": "视频制作 Skill 业务流程框架（V3）",
-      "type": "方法资料",
-      "path": "douyin-operations/references/03-创作/制作方案/video-skill-business-workflow-framework.md",
-      "version": "2.3.1",
-      "summary": "这是每一个下游视频 Skill 的共同运行骨架。来源 Skill 中的创作方法必须被放入下列阶段；来源的旧画布、`hub_*` 工具、普通对话确认和本地临时交付方式，不得直接进入 WorkBuddy 的生产链。",
-      "sha256": "7b0c8c65e3b6415aba13c08a4f21ed5a37f126696ebf98eaa844e9241f35d97d"
-    },
-    {
-      "id": "douyin-operations/03-创作/制作方案/video-skill-routing",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/制作方案",
-      "title": "视频技能路由表（video-skill-routing）",
-      "type": "方法资料",
-      "path": "douyin-operations/references/03-创作/制作方案/video-skill-routing.md",
-      "version": "2.3.1",
-      "summary": "本文件是 `douyin-fullflow-ops` 视频层的单一真源。 只回答三件事： 1. 现在有哪些视频专家； 2. 每个专家下面有哪些 Skill； 3. 什么业务场景该走哪个专家和 Skill。 选中视频 Skill 后，直接读取该 Skill 根部唯一的 `SKILL.md`。只有当主流程走到明确标注的制作",
-      "sha256": "86655fb5cc68a3eb26af9e59cb16739640dd9467e75e302be3bbe37b3c651192"
-    },
-    {
-      "id": "douyin-operations/03-创作/剧情短片",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/video-creation",
-      "title": "剧情短片",
-      "type": "环节",
-      "path": "douyin-operations/references/03-创作/剧情短片/目录.md",
-      "version": "2.3.1",
-      "summary": "需要用冲突、人物关系、第一视角或风格化叙事让人停留和代入时选这一类。",
-      "sha256": "e535d4c1b481ca99de00c55980decfdda169373a20f10f62aebe87c4fc5ec1d9"
-    },
-    {
-      "id": "douyin-operations/douyin-microdrama-commerce-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/剧情短片",
-      "title": "30 秒短剧带货",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/剧情短片/douyin-microdrama-commerce-video/正文.md",
-      "version": "2.3.1",
-      "summary": "短剧带货视频。用于把已经完成的短剧脚本与两段分镜提示词，制作成 30 秒竖屏剧情带货视频。执行流程是：输入验收 → 第 1 段生成 → 抽尾帧 → 第 2 段生成 → 连续性与合规检查 → 归一化拼接 → 成片交付。归属 `douyin-drama-video-expert`。",
-      "sha256": "3609b9bd7036d39c8e64f1e068a1aee57add6ecf53ffca098d00ebb4e6fa199e"
-    },
-    {
-      "id": "douyin-operations/douyin-3d-animation-short-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/剧情短片",
-      "title": "3D 动画短片",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/剧情短片/douyin-3d-animation-short-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认的剧情创作包制作成角色与世界观连续的 3D 动画短片。适用于故事驱动、角色关系、变身或风格化世界观；不用于旁白讲解、单图、真人写实或孤立镜头。",
-      "sha256": "31b967f3831c94f3672acd41534736121621b0fefdff864e76daadf4e0473344"
-    },
-    {
-      "id": "douyin-operations/douyin-chinese-style-short-drama-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/剧情短片",
-      "title": "国风短剧",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/剧情短片/douyin-chinese-style-short-drama-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认的单集剧情创作包制作成国风、仙侠、古风或东方美学真人感短剧。适用于需要稳定角色、古装妆造、关系冲突、表情正反切和连续剧情的脚本到成片任务；不用于只写剧本、单张古风图、数字人口播、纯讲解或仅剪辑已有片段。",
-      "sha256": "35ac698b71b7d4f25a22531c3d658a423e9e153df74ef8a7cc84007d6d44f49a"
-    },
-    {
-      "id": "douyin-operations/douyin-pov-short-film-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/剧情短片",
-      "title": "第一人称 POV 短片",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/剧情短片/douyin-pov-short-film-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认的创意、剧本、参考图或既有片段制作成严格第一人称 POV 沉浸式短片，所有镜头都是主角亲眼所见，只允许手、衣袖、鞋、局部倒影和手持物入画。适合悬疑、生存、恋爱、惊悚、职场与现实片段；不用于第三人称剧情、群像正反打、产品展示或长剧集统筹。",
-      "sha256": "a66131423e6abfd64bb790101bf268ae6088defe99f051cb7f6ceaf6b411f2b0"
-    },
-    {
-      "id": "douyin-operations/douyin-micro-expression-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/剧情短片",
-      "title": "微表情表演镜头",
-      "type": "辅助",
-      "path": "douyin-operations/references/03-创作/剧情短片/douyin-micro-expression-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认剧情中的一个人物情绪转折制作成克制、连续的微表情表演镜头。适合破防、犹豫、强撑、心动、愧疚等细腻表演；不用于完整编剧、面部绑定、口型修复或整片合成。",
-      "sha256": "8fdc3aa93bd1a977070d15bd5a0ae656462c67589f1457294cb6370b8de10999"
-    },
-    {
-      "id": "douyin-operations/douyin-suspense-title-sequence-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/剧情短片",
-      "title": "悬疑标题序列",
-      "type": "辅助",
-      "path": "douyin-operations/references/03-创作/剧情短片/douyin-suspense-title-sequence-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认剧情钩子制作成悬疑标题序列、开场氛围或转场短片。",
-      "sha256": "bd0b3f8200c283376c000d15a79ab0a41e1424b323d863547a2e791ede8cd5fd"
-    },
-    {
-      "id": "douyin-operations/douyin-drama-video-expert",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/剧情短片",
-      "title": "原剧情短片专家规程",
-      "type": "原专家规程",
-      "path": "douyin-operations/references/03-创作/剧情短片/原剧情短片专家规程.md",
-      "version": "2.3.1",
-      "summary": "Douyin drama short-film expert. Routes plot-driven work to microdrama commerce, 3D animation, POV, Chinese-style drama, micro-expression, or suspense-title workflow Skills, and enforces truth, continu",
-      "sha256": "1115df157aa1455818707a1ff48ff10f97868f6b89d91b52921936f99756a5ea"
-    },
-    {
-      "id": "douyin-operations/03-创作/动态视频通用工艺",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/video-creation",
-      "title": "动态视频通用工艺",
-      "type": "环节",
-      "path": "douyin-operations/references/03-创作/动态视频通用工艺/目录.md",
-      "version": "2.3.1",
-      "summary": "产品页面的 2.5D 运镜、动态文字、数据演绎、旁白对齐这类代码渲染的动态视频，以及横屏数字人口播的默认做法，都在这里。它被数字人、品牌宣传、科普讲解等多类视频共用，全库只保留这一份。",
-      "sha256": "aa013bb1deacf979565c381673906cb82bb48e43b5841c34df416286bd35063b"
-    },
-    {
-      "id": "douyin-operations/dynamic-video-craft",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/动态视频通用工艺",
-      "title": "动态视频通用工艺",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/正文.md",
-      "version": "2.3.1",
-      "summary": "制作品牌、产品宣传和知识讲解动态视频；按需求检索 MotionGit 模板、Lemo 风格及 Shotcraft / Talkcraft 镜头，核查模板获取和素材许可，制作预览与可编辑成片。",
-      "sha256": "20b02f421ef8d152edf2c5b10048ffa5fd92d67da0ca5f9814946e9ed8c17d92"
-    },
-    {
-      "id": "douyin-operations/03-创作/品牌产品宣传",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/video-creation",
-      "title": "品牌与产品宣传视频",
-      "type": "环节",
-      "path": "douyin-operations/references/03-创作/品牌产品宣传/目录.md",
-      "version": "2.3.1",
-      "summary": "要放大品牌气质、讲清产品卖点，或承接新品、活动时选这一类。",
-      "sha256": "e16eec8acecd169f13c803e28c41665ba6bac5a5fe6f0bb3cec7db108c6feb25"
-    },
-    {
-      "id": "douyin-operations/douyin-brand-promo-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/品牌产品宣传",
-      "title": "15–30 秒品牌宣传短片",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-brand-promo-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认的品牌主张、真实品牌资产和产品证据制作成 15–30 秒品牌宣传短片。适合新品、活动、网站、App、实体产品、服务与品牌形象传播；不用于虚构功能、仿制身份资产或长剧情。",
-      "sha256": "bb8161ba9c491b33016e6978a2bb4f8f8b64499b74900a6b9367c417d3af1962"
-    },
-    {
-      "id": "douyin-operations/douyin-silkscreen-illustration-short-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/品牌产品宣传",
-      "title": "丝印插画海报感短片",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-silkscreen-illustration-short-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认品牌创作包制作成丝印、装饰插画和海报感短片。",
-      "sha256": "d0220330f5bd40bb11fd78b6f14116f9fb61dbfc9ea0584743c3fb7f9c5a8ba0"
-    },
-    {
-      "id": "douyin-operations/douyin-digital-product-promo-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/品牌产品宣传",
-      "title": "数字产品功能宣传片",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-digital-product-promo-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将真实网页、App、SaaS、桌面产品或前端项目制作成电影感功能宣传片。适合发布片、功能演示与产品叙事；不用于虚构界面、无关动效或通用剪辑。",
-      "sha256": "944b1efb7503f9b6bebd5fd9ec50b61e58df2ca49b1302ba062404fd08e6baf3"
-    },
-    {
-      "id": "douyin-operations/douyin-minimalist-product-ad-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/品牌产品宣传",
-      "title": "极简高质感产品短片",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-minimalist-product-ad-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认的真实商品与广告创作包制作成 5/10/15 秒极简高质感产品短片，以三张独立产品锚图、产品专属叙事、精确节拍和一体化英文画面文案控制成片。适合食品、潮玩、数码、配件和小家电；不用于 KOC 口播、普通剪辑、纪录科普或复杂屏幕演示。",
-      "sha256": "c4ff8a709ce2bbc1b0e58f5f6eb6369477e346a6f92f3b0de4e6690550d36392"
-    },
-    {
-      "id": "douyin-operations/douyin-surreal-spot-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/品牌产品宣传",
-      "title": "超现实视觉广告",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-surreal-spot-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认品牌/产品创意包制作成超现实视觉广告短片，适合新品传播与强记忆点。",
-      "sha256": "4382d1514ce529e55e40b93f18fae56381a7c79ace143f793725b641c48556c7"
-    },
-    {
-      "id": "douyin-operations/douyin-promo-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/品牌产品宣传",
-      "title": "通用宣传与活动承接短片",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-promo-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认主题、卖点和 CTA 制作成通用宣传或活动承接短片。",
-      "sha256": "339319f24e156833633afdb07c1262d6df304bf1f6a58ec1f01e80db40ce91c0"
-    },
-    {
-      "id": "douyin-operations/douyin-brand-promo-video-expert",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/品牌产品宣传",
-      "title": "原品牌广告视频专家规程",
-      "type": "原专家规程",
-      "path": "douyin-operations/references/03-创作/品牌产品宣传/原品牌广告视频专家规程.md",
-      "version": "2.3.1",
-      "summary": "Douyin brand and product promo video expert. Routes work to brand promo, minimalist product ad, silkscreen illustration, digital product, generic promo, and surreal spot workflow Skills.",
-      "sha256": "8c41f4218373b9d8e3e91f09c3a8a115127a65fb49a9bf6becd378ed04c7ff90"
-    },
-    {
-      "id": "douyin-operations/03-创作/带货视频",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/video-creation",
-      "title": "带货视频",
-      "type": "环节",
-      "path": "douyin-operations/references/03-创作/带货视频/目录.md",
-      "version": "2.3.1",
-      "summary": "目标是让人下单的商品视频选这一类。短剧形式的带货在剧情短片的「30 秒短剧带货」。",
-      "sha256": "dfa6665efb152863eba2a2f5896b96ecdb82a48239131f61160ab6e95632ab26"
-    },
-    {
-      "id": "douyin-operations/ai-commerce-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/带货视频",
-      "title": "带货视频",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/带货视频/ai-commerce-video/正文.md",
-      "version": "2.3.1",
-      "summary": "为电商商品做市场与人群研究、案例归类、选品和多结构带货短视频策划，按授权制作AI、实拍或混剪视频，支持一品多条和效果复盘。适用于商品带货及既有样片优化，不用于无商品知识讲解或单纯字幕处理。",
-      "sha256": "0cbc0b587ce3ac7efe165bcb91692937301c3061b08633be0218785a27a3e55f"
-    },
-    {
-      "id": "douyin-operations/03-创作/数字人视频",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/video-creation",
-      "title": "数字人视频",
-      "type": "环节",
-      "path": "douyin-operations/references/03-创作/数字人视频/目录.md",
-      "version": "2.3.4",
-      "summary": "需要一个人把复杂信息讲明白、建立信任或稳定日更时选这一类。同一条任务只选一个主工艺。",
-      "sha256": "98064f45dbd476c948882a88183dc7595716a119ce54f88b2539e4b13c65f2ca"
-    },
-    {
-      "id": "douyin-operations/douyin-dh-landscape-html-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/数字人视频",
-      "title": "横屏数字人 + HTML 动态画面",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/数字人视频/douyin-dh-landscape-html-video/正文.md",
-      "version": "2.3.1",
-      "summary": "口播数字人 + 横屏 + HTML 动态视频。基于原始 `shiguang-daily-dh-html` 技能重构而来，用于把已成型口播文案制作成「数字人 A-roll + HTML 动态 B-roll」的横屏视频。适合互联网产品、付费产品、单概念解读、事件解读与速度优先的稳定交付。正式生产前必须先生成并确认 `DESIGN.md`、`STORYBOARD.md`、`demo.html`。",
-      "sha256": "4079a395d7c62a4ee444a3cdb455f4d9ebfa2d10c987130806ddeb8c827118c7"
-    },
-    {
-      "id": "douyin-operations/douyin-dh-landscape-remotion-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/数字人视频",
-      "title": "横屏数字人 + Remotion 高动态",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/数字人视频/douyin-dh-landscape-remotion-video/正文.md",
-      "version": "2.3.1",
-      "summary": "口播数字人 + 横屏 + Remotion 高动态视频。用于把已成型的口播内容制作成高质量横屏数字人口播视频：A-roll 仍是数字人，但允许透明背景贴边、缩位到角落或阶段性让位；B-roll 统一用 Remotion 渲出高质量动态效果，并按画面需要决定是否同时保留数字人。正式制作前必须先生成 `DESIGN.md`、`STORYBOARD.md`、`demo.html`，用户确认后再进入生产。",
-      "sha256": "3924fbe11c86629379d77cac15fa49073d29276ef9789ce3e7a8bced194a6e89"
-    },
-    {
-      "id": "douyin-operations/douyin-dh-vertical-abroll-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/数字人视频",
-      "title": "竖屏数字人 A/B 轨",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/数字人视频/douyin-dh-vertical-abroll-video/正文.md",
-      "version": "2.3.4",
-      "summary": "口播数字人 + 竖屏 + ABroll。基于原始 `talking-head-broll-video` 技能重构而来，用于把已成型口播内容制作成竖屏精细化数字人口播视频。强调配置文档先行、预览页与生产页同源、组件点名硬约束、门禁与验收闭环。适合互联网产品、付费产品、科普、教程、案例拆解等需要更强画面组织与镜头节奏的内容。",
-      "sha256": "80c5478ba38a05c0f740e73a06930f347fde709c8b1ad8a8bf1a80d0131645f5"
-    },
-    {
-      "id": "douyin-operations/douyin-transcript-broll-planner",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/数字人视频",
-      "title": "逐字稿拆 B-roll 与证据计划",
-      "type": "辅助",
-      "path": "douyin-operations/references/03-创作/数字人视频/douyin-transcript-broll-planner/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认的逐字稿、口播稿或数据型讲稿拆成可审阅的 B-roll、证据与素材计划，交接给主视频 Skill；不单独制作或发布成片。",
-      "sha256": "dec28fbe2c41187698cd1a6cc70f162fa11ac3d3e1ef05fa7d279cae43656f58"
-    },
-    {
-      "id": "douyin-operations/douyin-digital-human-video-expert",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/数字人视频",
-      "title": "原数字人视频专家规程",
-      "type": "原专家规程",
-      "path": "douyin-operations/references/03-创作/数字人视频/原数字人视频专家规程.md",
-      "version": "2.3.1",
-      "summary": "Douyin digital-human video expert. Routes tasks to digital-human workflow Skills including landscape HTML, landscape Remotion, dynamic-video-craft hybrid A-roll/B-roll, vertical ABroll, and transcript",
-      "sha256": "fba9e5568af4d99b9856ee56b4fcf780ee48985a4ce3a7398467ed6847ac9c8b"
-    },
-    {
-      "id": "douyin-operations/03-创作/流量工艺",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/video-creation",
-      "title": "流量工艺",
-      "type": "环节",
-      "path": "douyin-operations/references/03-创作/流量工艺/目录.md",
-      "version": "2.3.4",
-      "summary": "平台只给两种流量：推荐流量让人刷到你，搜索流量让人搜到你。每条内容在选题时就定好主攻哪一种，创作、发布、复盘按对应的工艺做。",
-      "sha256": "561d4ca722f04f8068731b86ba19869449aed20699a45559c3c581c51ffc9c00"
-    },
-    {
-      "id": "douyin-operations/traffic-recommend-hook",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/流量工艺",
-      "title": "推荐流量：钩子与完播",
-      "type": "2.2 新增方法",
-      "path": "douyin-operations/references/03-创作/流量工艺/推荐流量：钩子与完播.md",
-      "version": "2.3.4",
-      "summary": "专业型、案例型、转化型等主要靠刷到的内容：开头结构、完播、按数据找问题。",
-      "sha256": "58a31f4034e36e70146f6ee6071108fa3045143c6e5b25032a9d54d70f4712d7"
-    },
-    {
-      "id": "douyin-operations/traffic-search-keyword",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/流量工艺",
-      "title": "搜索流量：关键词布局",
-      "type": "2.2 新增方法",
-      "path": "douyin-operations/references/03-创作/流量工艺/搜索流量：关键词布局.md",
-      "version": "2.3.1",
-      "summary": "需求型和希望长期被搜到的内容：关键词来源、分层、放在哪里、怎样判断有效。",
-      "sha256": "86e133871226b0b70213fcbd515053af30f2b1b308a396852f6ff9001bbd1249"
-    },
-    {
-      "id": "douyin-operations/03-创作/画布建项与调度",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/video-creation",
-      "title": "画布建项与创作调度",
-      "type": "环节",
-      "path": "douyin-operations/references/03-创作/画布建项与调度/目录.md",
-      "version": "2.3.1",
-      "summary": "从营销日历把选题建成画布项目、判断这次的终点是脚本、预览、素材、成片还是修订、选择制作方式、记录生成作业，都在这里。",
-      "sha256": "f27c9d6d60d8a401cb704b9ec337694492cc7e517078a093d08efa41a224c98d"
-    },
-    {
-      "id": "douyin-operations/creative-production-router",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/画布建项与调度",
-      "title": "画布建项与创作调度",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/画布建项与调度/creative-production-router/正文.md",
-      "version": "2.3.1",
-      "summary": "按脚本、目标和素材选择设计、商品视频、品牌剧情、数字人、图解或动态视频制作；不替代内容战略。",
-      "sha256": "52d4e35da4cf7d12359fc360188bb1c506dab561f76fcf02365a8b36e0ceea0a"
-    },
-    {
-      "id": "douyin-operations/03-创作/科普讲解",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/video-creation",
-      "title": "科普与讲解视频",
-      "type": "环节",
-      "path": "douyin-operations/references/03-创作/科普讲解/目录.md",
-      "version": "2.3.1",
-      "summary": "要拆解概念、比较条件、解释数据，降低理解难度时选这一类。",
-      "sha256": "5005dd93c37dc3081173a55f53a7720669802dceceaeb2065e57158ef7c4d622"
-    },
-    {
-      "id": "douyin-operations/douyin-vox-style-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/科普讲解",
-      "title": "Vox 风格数据解释",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/科普讲解/douyin-vox-style-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认论点、数据和证据包制作成 Vox 风格数据新闻/观点解释短片。",
-      "sha256": "0f041d9c8424a136020934bde5c93b473e639cb4ff3f3e16956f3bcb18dd86a1"
-    },
-    {
-      "id": "douyin-operations/douyin-paper-collage-explainer-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/科普讲解",
-      "title": "半调纸拼贴讲解",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/科普讲解/douyin-paper-collage-explainer-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认的观点、知识点、故事节点或旁白上下文制作成高级半调纸拼贴讲解/B-roll，以视觉隐喻、批准静帧和逐片停格组装表达含义，默认带触感纸音效、不加 BGM/旁白/字幕。不用于真人口播广告、写实产品片、复杂文字排版或需要精确可编辑图层的项目。",
-      "sha256": "e623f107c24624f9a6ea82ee7e4abf00f8b2eff3c88852dd27060c4d0279d37d"
-    },
-    {
-      "id": "douyin-operations/douyin-mg-voiceover-animation-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/科普讲解",
-      "title": "口播驱动 MG 动画",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/科普讲解/douyin-mg-voiceover-animation-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认的产品、App/SaaS、功能说明、发布展示、数据或抽象主题创作包制作成口播驱动 MG 动画。按输入组合产品 Hero、UI 演示、信息可视化、生活方式或抽象动效，不套固定模板；不用于真人口播、纯线条科普、静态幻灯片或未确认真实产品资料的仿官方广告。",
-      "sha256": "face1a59877134836aa312778531e8c24d0d34eba427b35bb2d779027441a333"
-    },
-    {
-      "id": "douyin-operations/douyin-papercraft-stop-motion-explainer-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/科普讲解",
-      "title": "纸艺定格讲解",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/科普讲解/douyin-papercraft-stop-motion-explainer-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认的科学、教育或泛知识创作包制作成微缩纸艺舞台定格讲解视频，包含纸偶、4–7 层纸雕布景、机关道具、预览图、分镜、纸片物理运镜转场、旁白与触感音效。适合纸雕、剪纸、立体书和微缩定格；不用于普通二维卡通、线稿涂鸦、真人写实或无纸材物理感的科普。",
-      "sha256": "e2596282d9b07f6c5970a32237144198151f6a421243f985b7a39e1bcbce8dec"
-    },
-    {
-      "id": "douyin-operations/douyin-line-doodle-explainer-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/科普讲解",
-      "title": "线条小人图解讲解",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/科普讲解/douyin-line-doodle-explainer-video/正文.md",
-      "version": "2.3.1",
-      "summary": "将已确认的科学、人文、历史、社会科学、教材或课程创作包制作成极简线条小人 + 信息图的完整讲解视频，覆盖口播、图解系统、主视觉、分镜、关键帧、动效、旁白、字幕与合成。不用于彩色儿童卡通、泛 MG、课堂测验或没有解释主线的装饰动画。",
-      "sha256": "3df3ae3d3370e067faa6268146d129a4178ebe7c086300f26004bcd07cf8f020"
-    },
-    {
-      "id": "douyin-operations/douyin-explainer-video-expert",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/科普讲解",
-      "title": "原科普讲解视频专家规程",
-      "type": "原专家规程",
-      "path": "douyin-operations/references/03-创作/科普讲解/原科普讲解视频专家规程.md",
-      "version": "2.3.1",
-      "summary": "Douyin explainer video expert. Routes work to paper collage, papercraft stop-motion, Vox-style, line doodle, and MG voiceover animation workflow Skills.",
-      "sha256": "8b8a676f2e75ccca885f4ddfa1bddaed8d31e79b5b89038259e7ebe95a663cc3"
-    },
-    {
-      "id": "douyin-operations/03-创作/逐镜复刻",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/video-creation",
-      "title": "参考视频逐镜复刻",
-      "type": "环节",
-      "path": "douyin-operations/references/03-创作/逐镜复刻/目录.md",
-      "version": "2.3.1",
-      "summary": "用户给了参考视频，要求复刻、替换成自己的品牌，或改编成新片时选这一类。只需要分析不需要出片的，用参考作品拆解。",
-      "sha256": "8f9bca41028a439b86f4cb1d8cc21ab444789565e8628145090ee59aab7e62bd"
-    },
-    {
-      "id": "douyin-operations/video-recreation",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/逐镜复刻",
-      "title": "参考视频逐镜复刻",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/逐镜复刻/video-recreation/正文.md",
-      "version": "2.3.1",
-      "summary": "对参考视频进行完整观察、逐镜反推与品牌产品替换，形成高保真拆解、逐镜首帧与动态提示词；用户需要成片时衔接中台实际制作、对照和归档。适用于视频复刻、视频反推及逐镜重制。",
-      "sha256": "c063c91a6126257a06126e5c381f6ad54aedb7ae6bb403848533804df2ed24bc"
-    },
-    {
-      "id": "douyin-operations/03-创作/video-creation/视频工艺总览",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/video-creation",
-      "title": "视频工艺总览",
-      "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__video-creation__视频工艺总览.md",
-      "version": "2.4.0",
-      "summary": "按题材归纳的视频工艺：只学方法，不收外部作者原文。",
-      "sha256": "29355d19af1e7901cf12fd842db22f2f437b1962be5f628740563341196c26a8"
-    },
-    {
-      "id": "douyin-operations/03-创作/video-creation/planning",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
-      "title": "视频方案与工艺选择",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/视频创作/视频方案与工艺选择.md",
-      "version": "2.3.6",
-      "summary": "每条视频开工前：接单校验、选定一个主工艺、出方案、过确认闸、单点验证再放量。",
-      "sha256": "7e354e52bd0c8437ad28cc5ffb47194dc7ac4902f734c868042944f5a1fe8187"
-    },
-    {
-      "id": "douyin-operations/03-创作/video-creation/film-style",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
-      "title": "导演风格与影像美学",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/视频创作/导演风格与影像美学.md",
-      "version": "2.3.6",
-      "summary": "要电影质感和品牌调性时：拆参考片成视觉 DNA，把控构图、光影、色彩、镜头运动和节奏。",
-      "sha256": "56aa0a5514f4d0cbd9963417c418a74aeb0f4215f23ee7979f50398ffd953926"
-    },
-    {
-      "id": "douyin-operations/03-创作/video-creation/story-drama",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
-      "title": "剧情短片与微短剧",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/视频创作/剧情短片与微短剧.md",
-      "version": "2.3.6",
-      "summary": "有故事、冲突、反转或系列化需求时：一个冲突、转折支点、台词与竖屏语法。",
-      "sha256": "7eec08a98f72bc9f35bd6dd00257bdcf975128dd444e04946fabbf4551aec360"
-    },
-    {
-      "id": "douyin-operations/03-创作/video-creation/mv-dance",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
-      "title": "音乐 MV 与舞蹈舞台",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/视频创作/音乐MV与舞蹈舞台.md",
-      "version": "2.3.6",
-      "summary": "有已授权音乐、舞蹈、打歌舞台或歌词贴字时：节拍切镜、卡点、队形与光位。",
-      "sha256": "d1d438b8d7307cae958c0d57ab9682989050ff86585593936742ebe9b68fb555"
-    },
-    {
-      "id": "douyin-operations/03-创作/video-creation/ads-brand",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
-      "title": "广告与品牌片",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/视频创作/广告与品牌片.md",
-      "version": "2.3.6",
-      "summary": "讲主张、卖点和品牌势能时：单一主卖点、品牌融入四选一、真机为准、合规表述。",
-      "sha256": "73b5427624b2ae2d688ad63bf7fc262960c1133f5fe93dc6f3f9a7bbaab1aef7"
-    },
-    {
-      "id": "douyin-operations/03-创作/video-creation/ecommerce-product",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
-      "title": "电商与产品视觉",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/视频创作/电商与产品视觉.md",
-      "version": "2.3.6",
-      "summary": "主图、详情页、产品展示、场景合成、换色和平台尺寸适配。",
-      "sha256": "3d8df026c70d0d1f5eefc6cb560f3e18a89a7f1eff9a515e4c53185f9b1a849e"
-    },
-    {
-      "id": "douyin-operations/03-创作/video-creation/design-social",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
-      "title": "平面与社媒视觉",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/视频创作/平面与社媒视觉.md",
-      "version": "2.3.6",
-      "summary": "封面、海报、图文套件、朋友圈日签和公众号配图：信息层级、网格、字体与授权。",
-      "sha256": "a20aacb867c9b28b877a26b20dd4e6af2b6340445a98ad7937122006108be286"
-    },
-    {
-      "id": "douyin-operations/03-创作/video-creation/ip-character",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
-      "title": "IP 与角色设计",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/视频创作/IP与角色设计.md",
-      "version": "2.3.6",
-      "summary": "角色设定、三视图、IP 延展、潮玩与周边：比例一致、标志物一致、授权清楚。",
-      "sha256": "bacaee32b461350e67be694a7d6a374f7cf6a050d7fa24bc329e1ccef01c71ad"
-    },
-    {
-      "id": "douyin-operations/03-创作/video-creation/game-anime",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
-      "title": "游戏与二次元",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/视频创作/游戏与二次元.md",
-      "version": "2.3.6",
-      "summary": "游戏风、动漫化、像素风、变身与次元玩法：世界观规则、UI 规范、不侵权。",
-      "sha256": "48eaff5162fcc60ae9a656cf578c42750d4be6311b81eeda7d2f2df132aafbd0"
-    },
-    {
-      "id": "douyin-operations/03-创作/video-creation/lifestyle-vlog",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
-      "title": "生活 Vlog 与治愈内容",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/视频创作/生活Vlog与治愈内容.md",
-      "version": "2.3.6",
-      "summary": "日常、旅行、萌宠、探店和治愈系独白：第一视角、真实感、旁白音色与自然植入。",
-      "sha256": "84c3275cf85eaf2e3c97d3da1361f853793ef253462b7c463ffe8e6172ef264f"
-    },
-    {
-      "id": "douyin-operations/03-创作/video-creation/documentary-explainer",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
-      "title": "纪录与科普",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/视频创作/纪录与科普.md",
-      "version": "2.3.6",
-      "summary": "知识讲解、原理拆解、行业纪录和工艺流程：结论先行、证据、图解、数据来源。",
-      "sha256": "06e65bc8fa43da0882231f816c9be159a40d8ac760129d38cb9ce14136b2bae7"
-    },
-    {
-      "id": "douyin-operations/03-创作/video-creation/audio-podcast",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
-      "title": "音频与播客",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/视频创作/音频与播客.md",
-      "version": "2.3.6",
-      "summary": "播客、有声书、广播剧：结构、问题清单、角色声音表、降噪与响度。",
-      "sha256": "1368de2979ea89dbf6ba4ea9da639f06abf94027f8d1f40270fdda92eba1da8a"
-    },
-    {
-      "id": "douyin-operations/03-创作/video-creation/tools",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
-      "title": "拉片复刻与素材工具",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/视频创作/拉片复刻与素材工具.md",
-      "version": "2.3.6",
-      "summary": "有参考片要复刻结构，或要做素材清洗、拼接、修复和镜头表。",
-      "sha256": "26a5de2fca39d775442a1fb65cd8c9e87288469b10976685188f86f3573c0267"
+      "sha256": "8ceaf412b833d67f116b5510d9b25df61b55ee084949e335c2b6bf9fef634cf0"
     },
     {
       "id": "douyin-operations/00-统筹",
@@ -1518,7 +198,7 @@
       "path": "douyin-operations/references/00-统筹/目录.md",
       "version": "2.3.1",
       "summary": "接到委托先在这里定三件事：这次办的是哪个品牌的哪件事、从哪个环节起步、做到哪里停。然后才进入策略、选题、创作、发布或复盘。",
-      "sha256": "e5e8fdcad3187d67057d2a1469d7f9da4110a8e49f63c9ea12ba8526b436ea04"
+      "sha256": "23daa65831507912cfb91a170612905775e13c34a80ca63d88c0386474ed5150"
     },
     {
       "id": "douyin-operations/00-统筹/通用方法",
@@ -1529,7 +209,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__00-统筹__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "6efdfc8cdee85b829658b7499eac5329a0f901bcf5c89bb3c2d35f1824a3d26c"
+      "sha256": "6ea359a683316faf1188cd333439c820a13495c5fa2e3d1c26e251c1379458cc"
     },
     {
       "id": "douyin-operations/douyin-version-governance",
@@ -1694,7 +374,7 @@
       "path": "douyin-operations/references/01-策略/目录.md",
       "version": "2.3.4",
       "summary": "这一环节回答：这段时间为什么做这些内容，它们一起帮哪类客户作出什么判断。",
-      "sha256": "d086e4456d25930a3c3d22c57e29c5b417e7a76f0ede8d43aa2013ae0e6b37e5"
+      "sha256": "c31e032addbecf83a0c001c9a2b245c9cd79bab9d25346d3acb22162e475669c"
     },
     {
       "id": "douyin-operations/01-策略/通用方法",
@@ -1705,7 +385,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__01-策略__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "2a02d909945f4518d55e96e709b4ebd3ed0288a0717efbe83d6e3cb7a330e8cc"
+      "sha256": "852cd3c0d9a4b3b8315335f0120ef6ca31f3c9fc7631d2b7db7d73628f47611c"
     },
     {
       "id": "douyin-operations/strategy-goal-backcast",
@@ -1793,7 +473,7 @@
       "path": "douyin-operations/references/02-选题/目录.md",
       "version": "2.3.4",
       "summary": "这一环节把方向变成一次具体的沟通，并写成营销日历上的一张制作单。",
-      "sha256": "70a2155dd7af0686aa9c1dd0c18ca332443b79d1747bfd7dbe0e263cf11a6c59"
+      "sha256": "a7a2e8f89545c62a1d8c0bad5603251e4b034799188d0122ec011d1cb8f697a9"
     },
     {
       "id": "douyin-operations/02-选题/通用方法",
@@ -1804,7 +484,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__02-选题__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "f6285f8c48d34edf43dfa3bd1ffe4eab1ef6a549a97f596b156bd3aff29f782a"
+      "sha256": "806cfe5ec5959792455fd3e10eb7bebda52758acbf8d75ecc6f5a938344dd883"
     },
     {
       "id": "douyin-operations/ft-douyin-topic-cinema-planning",
@@ -1906,6 +586,1128 @@
       "sha256": "fea5a06293702a5331c7ec3b774a5ccc6c1e8d78a42723857c60a646a4d871d2"
     },
     {
+      "id": "douyin-operations/03-创作/创作包",
+      "level": "四级",
+      "parent": "douyin-operations",
+      "title": "创作一：文案与封面",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/创作包/目录.md",
+      "version": "2.3.6",
+      "summary": "选题确认后，先写文案和封面：四变量锁定、按内容任务起稿、三版自检，再出封面图，最后过违禁词与发布前检查。",
+      "sha256": "893ba892d178b361d3154d3bc9e5ff6afaf821fde2ee518a437158ceea33c79a"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/文案",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/创作包",
+      "title": "文案",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__文案.md",
+      "version": "2.4.0",
+      "summary": "文案相关方法。",
+      "sha256": "56bfee824ce86f073c2a6090453b7d8c07589e04d33e5aab4bf88fa5bd340da2"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/copywriting-general",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "文案总则",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/文案总则.md",
+      "version": "2.3.6",
+      "summary": "任何一条短视频文案动笔之前：锁定人群、诉求、目标、平台四个变量，按内容任务起稿，三版自检。",
+      "sha256": "a2e422972a650d9ea599afda268b2f9d3452942a9c2b0166aab6a0593868d95d"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/task-copywriting",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "五类内容任务文案",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/五类内容任务文案.md",
+      "version": "2.3.6",
+      "summary": "按需求、流量、专业、案例、转化五类内容任务分别写开头、结构、结尾承接。",
+      "sha256": "67e15ca7d642f2b87eee7d07c5e2503bca164f344bd70b09e07a1dbb34562f81"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/文案/流量型文案",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "流量型文案",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/文案/流量型文案.md",
+      "version": "2.5.0",
+      "summary": "拉曝光和完播的写法：圈具体人、五类首句、每 8–12 秒一个信息点、完播与互动设计。",
+      "sha256": "9f97c2320493b52d68a21eb8255fe6d227694739b37c60eba24cd6941c743428"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/文案/需求型文案",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "需求型文案",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/文案/需求型文案.md",
+      "version": "2.5.0",
+      "summary": "接搜索和咨询需求的写法：认领问题、四段结构、证据对齐承诺、异议前置与单一行动。",
+      "sha256": "b99a24ee4129e6ad8c0bf86dd1628687628b3376bd9c447208167e76edb52ba4"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/spoken-script",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "口播文案",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/文案/口播文案.md",
+      "version": "2.5.0",
+      "summary": "对镜头说话的写法：按语速定时长、前 3 秒钩子、两种主力结构、口播语言规则与交付格式。",
+      "sha256": "91c5f6e2e4c60994d7049fbaf5a10f74245a147a25a5517ef8b2582e3bf220cf"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/旁白文案",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "旁白文案",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/文案/旁白文案.md",
+      "version": "2.5.0",
+      "summary": "画面为主时的旁白写法：定旁白身份、三个职责、短句与声画对位、镜头级交付格式。",
+      "sha256": "8cc4be151e0230c123801b5b8e1647391e1264032fe5d80bd8147847acbe8f67"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/drama-dialogue",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "剧情台词",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/剧情台词.md",
+      "version": "2.3.6",
+      "summary": "剧情短片与短剧的台词写法：人物动机、冲突转折、短句潜台词、节奏与合规。",
+      "sha256": "9f93c84b0333bd1b43de3828ba7d6c0814173a1e36a4b61733daa007edb476d9"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/title-and-hook",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "标题与前三秒钩子",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/标题与前三秒钩子.md",
+      "version": "2.3.6",
+      "summary": "每条短视频定稿前：标题三种机制各一版，首句钩子至少命中两项，避开开场禁忌。",
+      "sha256": "708281fccc0e14d57ba7c148bad2b5f36e50bd91def0d9c815d3f0b73daa9d98"
+    },
+    {
+      "id": "douyin-operations/douyin-digital-human-copywriting",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "数字人口播稿与 B-roll 规划",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/douyin-digital-human-copywriting/正文.md",
+      "version": "2.3.1",
+      "summary": "数字人口播型创作。用于把数字人选题转成口播文案、B-roll 规划和制作能力需求。归属 douyin-copywriting-expert。",
+      "sha256": "ba56ce57bdf13c3594b27035ab54079a2c8bc1de31d3ca087d49e4701605f923"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/customer-copy-and-revision",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "客户文案与修订核对",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/创作包/customer-copy-and-revision.md",
+      "version": "2.3.1",
+      "summary": "用于短视频写稿、批量制作和用户否定现有成片后的修订。本文是运营文案与制作交接方法，不规定某品牌的固定音色、字数、时长或转化引导。",
+      "sha256": "150847e550ef7c1e722f3f6385762f55e139c6cfb10222f5ad99368fb836bed6"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/封面",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/创作包",
+      "title": "封面",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__封面.md",
+      "version": "2.4.0",
+      "summary": "封面相关方法。",
+      "sha256": "73928869381eba9c65b3a60aa8ac03ddec989692bcff608b76aab2449282d974"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/cover-image",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/封面",
+      "title": "封面图",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/封面/封面图.md",
+      "version": "2.5.0",
+      "summary": "封面是缩略图工程：200px 测试、四种版式、文字与遮挡规则、A/B 与八项终检。",
+      "sha256": "699dad86cb0770b31a33767d3440d156dcf5c954dde94d231074435904453137"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/检查",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/创作包",
+      "title": "检查",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__检查.md",
+      "version": "2.4.0",
+      "summary": "检查相关方法。",
+      "sha256": "f9b008234041589ee091f033e11274fd9ee9e8c7981a99e9ab09dffeca35d543"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/precheck",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/检查",
+      "title": "违禁词检查",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/检查/违禁词检查.md",
+      "version": "2.5.0",
+      "summary": "发布前逐平台检查：标题、口播、字幕、封面、标签七处覆盖，三级判定、语境判断与保意修复。",
+      "sha256": "e2fb0ef127f1a01418c611b652584576bb9e58c2a104c172d57aafa897f3798c"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/内容简报",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/创作包",
+      "title": "内容简报",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__内容简报.md",
+      "version": "2.4.0",
+      "summary": "内容简报相关方法。",
+      "sha256": "6f1fed8dffae28ec9977a604344802dc723cacdfb2e8538648dde341e8f2f483"
+    },
+    {
+      "id": "douyin-operations/ft-douyin-cinema-creative-brief",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/内容简报",
+      "title": "电影质感创作简报",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/ft-douyin-cinema-creative-brief/正文.md",
+      "version": "2.3.1",
+      "summary": "电影质感创意型创作简报。用于把 电影质感家族选题转成视觉方向、品牌融入镜头、画幅时长与音频方案，交付给影质执行。归属 douyin-copywriting-expert。",
+      "sha256": "9c23efd681e690dfabda39df5d552f95c91f6aa4548165c80665a349ba01eda3"
+    },
+    {
+      "id": "douyin-operations/douyin-creative-video-creative-brief",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/内容简报",
+      "title": "创意视频创作简报",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/douyin-creative-video-creative-brief/正文.md",
+      "version": "2.3.1",
+      "summary": "创意吸睛型创作简报。用于把创意吸睛型选题转成创意概念、视觉动作、转场路径和制作能力需求。归属 douyin-copywriting-expert。",
+      "sha256": "d8b425a5f0a8ecbb4756cde971f005f7a723346a0653dc833691e1bb30d91b31"
+    },
+    {
+      "id": "douyin-operations/douyin-brand-promo-creative-brief",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/内容简报",
+      "title": "品牌广告创作简报",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/douyin-brand-promo-creative-brief/正文.md",
+      "version": "2.3.1",
+      "summary": "品牌广告型创作简报。用于把品牌广告型选题转成广告主张、卖点层级、镜头语言、风格参考和制作能力需求。归属 douyin-copywriting-expert。",
+      "sha256": "dbf63cf13d544b309dc0f08caf473f597cf1c643a79a240962347ed13116feea"
+    },
+    {
+      "id": "douyin-operations/douyin-microdrama-script-package",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/内容简报",
+      "title": "短剧脚本与分镜提示词",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/douyin-microdrama-script-package/正文.md",
+      "version": "2.3.1",
+      "summary": "剧情短剧型创作。用于把短剧选题转成短剧脚本、分镜提示词、角色与证据位说明，并桥接 microdrama-ad-prompts。归属 douyin-copywriting-expert。",
+      "sha256": "d84ca9097626605601d35e392987647970b34462a73b8d88ade13ffb07275964"
+    },
+    {
+      "id": "douyin-operations/douyin-explainer-creative-brief",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/内容简报",
+      "title": "科普讲解创作简报",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/douyin-explainer-creative-brief/正文.md",
+      "version": "2.3.1",
+      "summary": "科普讲解型创作简报。用于把科普讲解型选题转成讲解脚本、图解结构、数据可视化说明和制作能力需求。归属 douyin-copywriting-expert。",
+      "sha256": "2336b4f6fa62890781930fac9e5d7894157e8ab5f8856d7903915d183861e380"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/方法资料",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/创作包",
+      "title": "方法资料",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__方法资料.md",
+      "version": "2.4.0",
+      "summary": "方法资料相关方法。",
+      "sha256": "ef6f5a435db06642c94ec1a5ad1d144bb6eb9e9463fc8476d6fd4dfd8552400d"
+    },
+    {
+      "id": "douyin-operations/douyin-copywriting-expert",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/方法资料",
+      "title": "原创作专家规程（文见深）",
+      "type": "原专家规程",
+      "path": "douyin-operations/references/03-创作/创作包/原创作专家规程（文见深）.md",
+      "version": "2.3.1",
+      "summary": "Douyin creative expert. Converts confirmed topics into the correct family-specific creation package, preserves any user-selected compatible method, and hands off capability needs for the video expert ",
+      "sha256": "b1347896bdbf635ef895b35c02470a3af4836d81a7eb5fcfcfc4c515dcddb99c"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/douyin-script-structure",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/方法资料",
+      "title": "douyin-script-structure 参考资料",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/创作包/douyin-script-structure.md",
+      "version": "2.3.1",
+      "summary": "来源：`D://workbuddyproject//新媒体//运营资料//抖音运营`，由 docx 自动提取，供专家检索引用。",
+      "sha256": "d1c1f9c98ff94db84c4596cb7c0f6b1ca79fd9c09c0c297106d18042b254f230"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/prompt-library-index",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/方法资料",
+      "title": "抖音提示词库索引（Prompt Library Index）",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/创作包/prompt-library-index.md",
+      "version": "2.3.1",
+      "summary": "原始文件位置（本包内）：`references/抖音提示词/*.txt` 原始来源：`D:\\workbuddyproject\\新媒体\\运营资料\\抖音运营\\抖音提示词\\` **使用方式**：不要凭记忆复述提示词。判断本次任务属于哪一类后，用 Read 工具**完整读取**对应 `.txt` 文件， 按其中的「角色 / 任",
+      "sha256": "b82be04e7c0bdc9da9960dcde3790984c91f3ccbc33166586f8bce2eaf5800b4"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/microdrama-input-package-spec",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/方法资料",
+      "title": "短剧带货输入包规范索引",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/创作包/microdrama-input-package-spec.md",
+      "version": "2.3.1",
+      "summary": "本文件是 `douyin-fullflow-ops` 专家团里**剧情类视频 / 短剧带货**的统一输入包规范。 剧情输入包是家族专属附件，不替代任何完整视频路线都要具备的 `DESIGN.md / STORYBOARD.md / demo.html` 配置文档包。",
+      "sha256": "2c939804e4a90e4baca0ea83cdc5b456272cfb4931b61f86623414036d17d874"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/microdrama-commerce-chain",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/方法资料",
+      "title": "短剧带货链路总纲（现行 Skill：`douyin-microdrama-commerce-video`）",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/创作包/microdrama-commerce-chain.md",
+      "version": "2.3.1",
+      "summary": "本文是【抖音全流程运营】专家团剧情链路——**短剧带货**——的唯一真源。 四棒（策略 / 选题 / 创作 / 剧情视频）在做短剧带货之前都必须读本文对应章节。 数字人口播类内容不受本文约束，走 `video-production-playbook.md` 与现行视频 Skill。",
+      "sha256": "16571ddc6f286514ee409529d49efa73be9463f1b1228c091e8d98d2d355a2d7"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation",
+      "level": "四级",
+      "parent": "douyin-operations",
+      "title": "创作二：视频创作",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/视频创作/目录.md",
+      "version": "2.3.6",
+      "summary": "文案与封面确定后，在这里选视频工艺、定方案、做画面、配音剪辑和成片自检；画布社区技能的办法按类别归纳在这里，只学方法，不收原文。",
+      "sha256": "0a7b644e0a8cfb9eb4a61897e955573bbce33fb387f3a0f6d4d4129cb4d6b83f"
+    },
+    {
+      "id": "douyin-operations/03-创作/创意剧情视频",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "创意剧情视频",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/创意剧情视频/目录.md",
+      "version": "2.3.1",
+      "summary": "要新鲜感、记忆点和转发欲，或者要把品牌做进一个有创意的故事里时选这一类。",
+      "sha256": "1cc701d266c38f4f57248bbc79c05e900c3bb4542bd3e9a879720b960e221e7f"
+    },
+    {
+      "id": "douyin-operations/ft-douyin-cinema-video-production",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创意剧情视频",
+      "title": "电影质感出片",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创意剧情视频/ft-douyin-cinema-video-production/正文.md",
+      "version": "2.3.1",
+      "summary": "外部 AI 视频平台视频生产主 Skill。封装 165 技能矩阵与 MCP 调用链，按需求选技能、预判画幅与中文乱码风险，驱动到出片。归属 ft-douyin-cinema-video-expert。",
+      "sha256": "fd9d479f7c62971de9abd680680baea7e99330fbd8b32928b5aaff13ea54d783"
+    },
+    {
+      "id": "douyin-operations/douyin-ip-toy-grid-motion-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创意剧情视频",
+      "title": "IP 潮玩六宫格动态海报",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-ip-toy-grid-motion-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已授权的 IP 角色制作成 9:16 潮玩不规则六宫格静态海报与 6 秒动态海报。适合角色/IP 周边展示；不用于未授权角色、自由改造角色或通用产品广告。",
+      "sha256": "cb9f8009a797efd95923fdb3a47a2a51a54706f27386f022ba889694c5c94104"
+    },
+    {
+      "id": "douyin-operations/douyin-fpv-tour-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创意剧情视频",
+      "title": "一镜到底 FPV 穿越",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-fpv-tour-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认的场景展示创作包制作成场景优先、角色可选的一镜到底 FPV 穿越视频。适合建筑、景区、海岸、室内、活动场地、游戏空间和产品空间；不适合真人口播、静态产品广告、普通高空航拍或蒙太奇预告。",
+      "sha256": "64b0e1d43f50e1dab915097967cfb9318daf59975140c81331801f4a997deffe"
+    },
+    {
+      "id": "douyin-operations/brand-creative-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创意剧情视频",
+      "title": "品牌创意剧情视频",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创意剧情视频/brand-creative-video/正文.md",
+      "version": "2.3.1",
+      "summary": "为品牌制作有清楚剧情和服务价值的AI创意视频，覆盖研究、建项目、剧本、分镜、角色场景道具图片资产、图生视频提示词、生成任务、剪辑与验收。适用于品牌短剧、猫咪或古人等旅游反差创意及既有项目续做；也可只交脚本或提示词。按当前阶段取用通用方法与可核读原资料，以图片资产保持一致性，不把文字方案当成已生成的视频。",
+      "sha256": "bc80a9d89422ef6a86c1a954ab62a4876bd3d3725b4682befffa3459accc82b8"
+    },
+    {
+      "id": "douyin-operations/douyin-handdrawn-live-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创意剧情视频",
+      "title": "实拍与手绘融合短片",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-handdrawn-live-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认的单场景创意包制作成 15 秒、16:9 的实拍空间与粗糙发光手绘动画融合短片，包含 0–3 秒真实接触、同一实体连续变形、慢半拍手机追拍和空间级温柔结尾。不用于精致 3D、毛绒角色、恐怖跳吓、多场景剪辑或纯提示词请求。",
+      "sha256": "de7154dc1a55b3f175f62b67de3ee29434eccff0c8c0bbf2557f03b83562b1bd"
+    },
+    {
+      "id": "douyin-operations/douyin-live-sketch-motion-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创意剧情视频",
+      "title": "实景马克笔显影",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-live-sketch-motion-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认的实景照片、参考视频或文字场景制作成 Live Sketch Motion：真实场景先自然动起来，真实手持蓝色马克笔从笔尖同步显影，运动主体逐步转成三层彩铅/蜡笔手绘对象且全程不冻结。不用于静态贴纸、普通描边、字幕、纯修图或长篇多镜叙事。",
+      "sha256": "77819f5d7b5673dd5b3645feaafb1e582bb005a8647f56a53dd6c05ce6f01eeb"
+    },
+    {
+      "id": "douyin-operations/douyin-music-video-subtitle-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创意剧情视频",
+      "title": "歌词贴字音乐 MV",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-music-video-subtitle-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认的歌曲/Beat、歌词、人物、场景与视觉创作包制作成歌词贴字音乐美学 MV，以唯一 Master Audio 驱动人物表演、空间文字和多镜头卡拍。适合 Trap、Dark-pop、Cyber-grunge、Gospel hip-hop 及情绪短片；不用于普通字幕烧录、纯剪辑、非音乐广告或照搬版权角色。",
+      "sha256": "a4b90f327431284991133f8f25e63a932d81f869cda93fee0b8dfb2eca77efeb"
+    },
+    {
+      "id": "douyin-operations/douyin-film-reference-prompt-writer",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创意剧情视频",
+      "title": "影视参考转提示词",
+      "type": "辅助",
+      "path": "douyin-operations/references/03-创作/创意剧情视频/douyin-film-reference-prompt-writer/正文.md",
+      "version": "2.3.1",
+      "summary": "把电影名称、截图、剧照或视觉参考转译为有证据边界的视觉 DNA、运镜 DNA 和可执行图像/视频提示词，供创作专家和主视频 Skill 写入配置三件套。适用于“参考某片的影调/构图/运镜但不照抄”；不负责检索风格图、独立生成成片或仅罗列运镜术语。",
+      "sha256": "582a6954bb2ccd21b377c84f3663b55aefc53285dba686b60d8b754bd43a8abd"
+    },
+    {
+      "id": "douyin-operations/ft-douyin-cinema-video-expert",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创意剧情视频",
+      "title": "原电影质感视频专家规程（影质）",
+      "type": "原专家规程",
+      "path": "douyin-operations/references/03-创作/创意剧情视频/原电影质感视频专家规程（影质）.md",
+      "version": "2.3.1",
+      "summary": "Douyin cinematic AI video expert. Produces cinematic auteur-style films, short dramas, and high-concept creative videos through external AI video platforms, embedding brand and product content into them for bra",
+      "sha256": "12c4af7381657df5c3f2698de424cb99660bc340716269a45cb5ab445ee6b8dc"
+    },
+    {
+      "id": "douyin-operations/douyin-creative-video-expert",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创意剧情视频",
+      "title": "原创意视频专家规程",
+      "type": "原专家规程",
+      "path": "douyin-operations/references/03-创作/创意剧情视频/原创意视频专家规程.md",
+      "version": "2.3.1",
+      "summary": "Douyin creative video expert. Routes work to handdrawn-live fusion, FPV tour, live sketch, IP toy-grid, music subtitle, and visual-reference workflow Skills.",
+      "sha256": "815bd281a92ef741134166ce9f8b6c484d43e87975812cd97aa580ff26935ef1"
+    },
+    {
+      "id": "douyin-operations/03-创作/制作方案",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "制作方案与三件套",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/制作方案/目录.md",
+      "version": "2.3.1",
+      "summary": "进入生成前，由负责这条片子的工艺产出 `DESIGN.md`、`STORYBOARD.md`、`demo.html`，并记录选了哪个主工艺、为什么、依赖什么、缺什么。",
+      "sha256": "42f01d9f04c90b45e6563f5aa722b3d41a455d89cdb0d9b7f9e5294921ef1a04"
+    },
+    {
+      "id": "douyin-operations/03-创作/制作方案/external-video-platform-integration",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/制作方案",
+      "title": "外部视频平台技能盘点与融合评估",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/制作方案/external-video-platform-integration.md",
+      "version": "2.3.1",
+      "summary": "外部 AI 视频技能平台（外部视频平台 AI，外部平台连接器工具）与本地 Skill 体系的接入方法论。 适用场景：需要评估某个外部视频生成平台的技能能否纳入生产链路时。",
+      "sha256": "7c1f0b184e45f2590b7371cf982d337db3d9dda9bf9fb0b677f7701bb1ae79c1"
+    },
+    {
+      "id": "douyin-operations/03-创作/制作方案/video-skill-production-contract",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/制作方案",
+      "title": "抖音视频 Skill 生产契约（video-skill-production-contract）",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/制作方案/video-skill-production-contract.md",
+      "version": "2.3.1",
+      "summary": "适用于 `douyin-fullflow-ops` 中全部**成片生成型**视频 Skill（第 8 节为 电影质感路线的专门例外）。它把 MiniMaxDesign 的创作方法迁入专家团，但不迁入其旧的工具调用方式。唯一例外是“视觉参考提示词”和“B-roll 规划”两类预生产辅助 Skill：它们交付给主视频 ",
+      "sha256": "dfe6e79ee66b2948d3d3aa46cc5d2dd6fc888ee7f952459386f635111f666615"
+    },
+    {
+      "id": "douyin-operations/03-创作/制作方案/video-production-playbook",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/制作方案",
+      "title": "抖音视频制作参考手册（旧结构映射 + 历史踩坑清单）",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/制作方案/video-production-playbook.md",
+      "version": "2.3.1",
+      "summary": "本文件是抖音视频层的深度技术参考。现行结构已经改成 **数字人视频专家 / 剧情视频专家 + 具体 Skill**， 本文件保留旧生产经验、完整命令和踩坑清单，供新 Skill 继承。 遇到问题先查本文件\"踩坑清单\"，大概率已经有答案。 **剧情类视频的完整规范不在本文件**，见 `microdrama-commerc",
+      "sha256": "01dcbb5e1b7435adeee852f3173662f409418ec4bc5db97f2f39b3ff8e1bfe09"
+    },
+    {
+      "id": "douyin-operations/03-创作/制作方案/digital-human-config-package-spec",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/制作方案",
+      "title": "数字人视频配置文档规范索引",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/制作方案/digital-human-config-package-spec.md",
+      "version": "2.3.1",
+      "summary": "本文件是 `douyin-fullflow-ops` 专家团里所有**数字人类视频配置文档**的统一索引。 适用范围： - `douyin-dh-landscape-html-video` - `douyin-dh-landscape-remotion-video` - `douyin-dh-vertical-abro",
+      "sha256": "a07aa8744da2b0cb26dd410358aaecfac040ac4434b66d805e9058305a22b38d"
+    },
+    {
+      "id": "douyin-operations/03-创作/制作方案/remotion-landscape-production-contract",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/制作方案",
+      "title": "横屏 Remotion 数字人口播生产契约",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/制作方案/remotion-landscape-production-contract.md",
+      "version": "2.3.1",
+      "summary": "适用 Skill：`douyin-dh-landscape-remotion-video` 适用链路：策略 → 选题 → 创作 → 数字人视频专家 → 本 Skill → 复盘。 本文件是该 Skill 的上游输入、配置闸口、生产工程与验收回流的唯一真源。",
+      "sha256": "b29628de15392e7a8e0886963f95da876e23e954e136c36ccef5958b7dca0f4e"
+    },
+    {
+      "id": "douyin-operations/03-创作/制作方案/video-skill-business-workflow-framework",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/制作方案",
+      "title": "视频制作 Skill 业务流程框架（V3）",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/制作方案/video-skill-business-workflow-framework.md",
+      "version": "2.3.1",
+      "summary": "这是每一个下游视频 Skill 的共同运行骨架。来源 Skill 中的创作方法必须被放入下列阶段；来源的旧画布、`hub_*` 工具、普通对话确认和本地临时交付方式，不得直接进入 WorkBuddy 的生产链。",
+      "sha256": "7b0c8c65e3b6415aba13c08a4f21ed5a37f126696ebf98eaa844e9241f35d97d"
+    },
+    {
+      "id": "douyin-operations/03-创作/制作方案/video-skill-routing",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/制作方案",
+      "title": "视频技能路由表（video-skill-routing）",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/制作方案/video-skill-routing.md",
+      "version": "2.3.1",
+      "summary": "本文件是 `douyin-fullflow-ops` 视频层的单一真源。 只回答三件事： 1. 现在有哪些视频专家； 2. 每个专家下面有哪些 Skill； 3. 什么业务场景该走哪个专家和 Skill。 选中视频 Skill 后，直接读取该 Skill 根部唯一的 `SKILL.md`。只有当主流程走到明确标注的制作",
+      "sha256": "86655fb5cc68a3eb26af9e59cb16739640dd9467e75e302be3bbe37b3c651192"
+    },
+    {
+      "id": "douyin-operations/03-创作/剧情短片",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "剧情短片",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/剧情短片/目录.md",
+      "version": "2.3.1",
+      "summary": "需要用冲突、人物关系、第一视角或风格化叙事让人停留和代入时选这一类。",
+      "sha256": "8ac0a8092f7ad5b7c2e2c55117dddc14b883650fa57ae8043271ae712229c229"
+    },
+    {
+      "id": "douyin-operations/douyin-microdrama-commerce-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/剧情短片",
+      "title": "30 秒短剧带货",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/剧情短片/douyin-microdrama-commerce-video/正文.md",
+      "version": "2.3.1",
+      "summary": "短剧带货视频。用于把已经完成的短剧脚本与两段分镜提示词，制作成 30 秒竖屏剧情带货视频。执行流程是：输入验收 → 第 1 段生成 → 抽尾帧 → 第 2 段生成 → 连续性与合规检查 → 归一化拼接 → 成片交付。归属 `douyin-drama-video-expert`。",
+      "sha256": "3609b9bd7036d39c8e64f1e068a1aee57add6ecf53ffca098d00ebb4e6fa199e"
+    },
+    {
+      "id": "douyin-operations/douyin-3d-animation-short-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/剧情短片",
+      "title": "3D 动画短片",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/剧情短片/douyin-3d-animation-short-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认的剧情创作包制作成角色与世界观连续的 3D 动画短片。适用于故事驱动、角色关系、变身或风格化世界观；不用于旁白讲解、单图、真人写实或孤立镜头。",
+      "sha256": "31b967f3831c94f3672acd41534736121621b0fefdff864e76daadf4e0473344"
+    },
+    {
+      "id": "douyin-operations/douyin-chinese-style-short-drama-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/剧情短片",
+      "title": "国风短剧",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/剧情短片/douyin-chinese-style-short-drama-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认的单集剧情创作包制作成国风、仙侠、古风或东方美学真人感短剧。适用于需要稳定角色、古装妆造、关系冲突、表情正反切和连续剧情的脚本到成片任务；不用于只写剧本、单张古风图、数字人口播、纯讲解或仅剪辑已有片段。",
+      "sha256": "35ac698b71b7d4f25a22531c3d658a423e9e153df74ef8a7cc84007d6d44f49a"
+    },
+    {
+      "id": "douyin-operations/douyin-pov-short-film-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/剧情短片",
+      "title": "第一人称 POV 短片",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/剧情短片/douyin-pov-short-film-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认的创意、剧本、参考图或既有片段制作成严格第一人称 POV 沉浸式短片，所有镜头都是主角亲眼所见，只允许手、衣袖、鞋、局部倒影和手持物入画。适合悬疑、生存、恋爱、惊悚、职场与现实片段；不用于第三人称剧情、群像正反打、产品展示或长剧集统筹。",
+      "sha256": "a66131423e6abfd64bb790101bf268ae6088defe99f051cb7f6ceaf6b411f2b0"
+    },
+    {
+      "id": "douyin-operations/douyin-micro-expression-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/剧情短片",
+      "title": "微表情表演镜头",
+      "type": "辅助",
+      "path": "douyin-operations/references/03-创作/剧情短片/douyin-micro-expression-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认剧情中的一个人物情绪转折制作成克制、连续的微表情表演镜头。适合破防、犹豫、强撑、心动、愧疚等细腻表演；不用于完整编剧、面部绑定、口型修复或整片合成。",
+      "sha256": "8fdc3aa93bd1a977070d15bd5a0ae656462c67589f1457294cb6370b8de10999"
+    },
+    {
+      "id": "douyin-operations/douyin-suspense-title-sequence-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/剧情短片",
+      "title": "悬疑标题序列",
+      "type": "辅助",
+      "path": "douyin-operations/references/03-创作/剧情短片/douyin-suspense-title-sequence-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认剧情钩子制作成悬疑标题序列、开场氛围或转场短片。",
+      "sha256": "bd0b3f8200c283376c000d15a79ab0a41e1424b323d863547a2e791ede8cd5fd"
+    },
+    {
+      "id": "douyin-operations/douyin-drama-video-expert",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/剧情短片",
+      "title": "原剧情短片专家规程",
+      "type": "原专家规程",
+      "path": "douyin-operations/references/03-创作/剧情短片/原剧情短片专家规程.md",
+      "version": "2.3.1",
+      "summary": "Douyin drama short-film expert. Routes plot-driven work to microdrama commerce, 3D animation, POV, Chinese-style drama, micro-expression, or suspense-title workflow Skills, and enforces truth, continu",
+      "sha256": "1115df157aa1455818707a1ff48ff10f97868f6b89d91b52921936f99756a5ea"
+    },
+    {
+      "id": "douyin-operations/03-创作/动态视频通用工艺",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "动态视频通用工艺",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/动态视频通用工艺/目录.md",
+      "version": "2.3.1",
+      "summary": "产品页面的 2.5D 运镜、动态文字、数据演绎、旁白对齐这类代码渲染的动态视频，以及横屏数字人口播的默认做法，都在这里。它被数字人、品牌宣传、科普讲解等多类视频共用，全库只保留这一份。",
+      "sha256": "690a9dc23eeec7f5917cc07771c6fdfcb2aec2c4b5876cf33f20300ee928a520"
+    },
+    {
+      "id": "douyin-operations/dynamic-video-craft",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/动态视频通用工艺",
+      "title": "动态视频通用工艺",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/正文.md",
+      "version": "2.3.1",
+      "summary": "制作品牌、产品宣传和知识讲解动态视频；按需求检索 MotionGit 模板、Lemo 风格及 Shotcraft / Talkcraft 镜头，核查模板获取和素材许可，制作预览与可编辑成片。",
+      "sha256": "20b02f421ef8d152edf2c5b10048ffa5fd92d67da0ca5f9814946e9ed8c17d92"
+    },
+    {
+      "id": "douyin-operations/03-创作/品牌产品宣传",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "品牌与产品宣传视频",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/品牌产品宣传/目录.md",
+      "version": "2.3.1",
+      "summary": "要放大品牌气质、讲清产品卖点，或承接新品、活动时选这一类。",
+      "sha256": "a1081d55a6938acdcb7412355f4b7d8a85496647eec19e8ede9c8a613c3a0539"
+    },
+    {
+      "id": "douyin-operations/douyin-brand-promo-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/品牌产品宣传",
+      "title": "15–30 秒品牌宣传短片",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-brand-promo-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认的品牌主张、真实品牌资产和产品证据制作成 15–30 秒品牌宣传短片。适合新品、活动、网站、App、实体产品、服务与品牌形象传播；不用于虚构功能、仿制身份资产或长剧情。",
+      "sha256": "bb8161ba9c491b33016e6978a2bb4f8f8b64499b74900a6b9367c417d3af1962"
+    },
+    {
+      "id": "douyin-operations/douyin-silkscreen-illustration-short-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/品牌产品宣传",
+      "title": "丝印插画海报感短片",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-silkscreen-illustration-short-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认品牌创作包制作成丝印、装饰插画和海报感短片。",
+      "sha256": "d0220330f5bd40bb11fd78b6f14116f9fb61dbfc9ea0584743c3fb7f9c5a8ba0"
+    },
+    {
+      "id": "douyin-operations/douyin-digital-product-promo-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/品牌产品宣传",
+      "title": "数字产品功能宣传片",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-digital-product-promo-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将真实网页、App、SaaS、桌面产品或前端项目制作成电影感功能宣传片。适合发布片、功能演示与产品叙事；不用于虚构界面、无关动效或通用剪辑。",
+      "sha256": "944b1efb7503f9b6bebd5fd9ec50b61e58df2ca49b1302ba062404fd08e6baf3"
+    },
+    {
+      "id": "douyin-operations/douyin-minimalist-product-ad-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/品牌产品宣传",
+      "title": "极简高质感产品短片",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-minimalist-product-ad-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认的真实商品与广告创作包制作成 5/10/15 秒极简高质感产品短片，以三张独立产品锚图、产品专属叙事、精确节拍和一体化英文画面文案控制成片。适合食品、潮玩、数码、配件和小家电；不用于 KOC 口播、普通剪辑、纪录科普或复杂屏幕演示。",
+      "sha256": "c4ff8a709ce2bbc1b0e58f5f6eb6369477e346a6f92f3b0de4e6690550d36392"
+    },
+    {
+      "id": "douyin-operations/douyin-surreal-spot-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/品牌产品宣传",
+      "title": "超现实视觉广告",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-surreal-spot-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认品牌/产品创意包制作成超现实视觉广告短片，适合新品传播与强记忆点。",
+      "sha256": "4382d1514ce529e55e40b93f18fae56381a7c79ace143f793725b641c48556c7"
+    },
+    {
+      "id": "douyin-operations/douyin-promo-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/品牌产品宣传",
+      "title": "通用宣传与活动承接短片",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/品牌产品宣传/douyin-promo-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认主题、卖点和 CTA 制作成通用宣传或活动承接短片。",
+      "sha256": "339319f24e156833633afdb07c1262d6df304bf1f6a58ec1f01e80db40ce91c0"
+    },
+    {
+      "id": "douyin-operations/douyin-brand-promo-video-expert",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/品牌产品宣传",
+      "title": "原品牌广告视频专家规程",
+      "type": "原专家规程",
+      "path": "douyin-operations/references/03-创作/品牌产品宣传/原品牌广告视频专家规程.md",
+      "version": "2.3.1",
+      "summary": "Douyin brand and product promo video expert. Routes work to brand promo, minimalist product ad, silkscreen illustration, digital product, generic promo, and surreal spot workflow Skills.",
+      "sha256": "8c41f4218373b9d8e3e91f09c3a8a115127a65fb49a9bf6becd378ed04c7ff90"
+    },
+    {
+      "id": "douyin-operations/03-创作/带货视频",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "带货视频",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/带货视频/目录.md",
+      "version": "2.3.1",
+      "summary": "目标是让人下单的商品视频选这一类。短剧形式的带货在剧情短片的「30 秒短剧带货」。",
+      "sha256": "9163db1f21103fcd88a5dd101fdcfb9ba6ce34086a8648472fc1dfb6f34287fa"
+    },
+    {
+      "id": "douyin-operations/ai-commerce-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/带货视频",
+      "title": "带货视频",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/带货视频/ai-commerce-video/正文.md",
+      "version": "2.3.1",
+      "summary": "为电商商品做市场与人群研究、案例归类、选品和多结构带货短视频策划，按授权制作AI、实拍或混剪视频，支持一品多条和效果复盘。适用于商品带货及既有样片优化，不用于无商品知识讲解或单纯字幕处理。",
+      "sha256": "0cbc0b587ce3ac7efe165bcb91692937301c3061b08633be0218785a27a3e55f"
+    },
+    {
+      "id": "douyin-operations/03-创作/数字人视频",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "数字人视频",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/数字人视频/目录.md",
+      "version": "2.3.4",
+      "summary": "需要一个人把复杂信息讲明白、建立信任或稳定日更时选这一类。同一条任务只选一个主工艺。",
+      "sha256": "c871df2dba585c11184a8ed9a010494a87ad7a5f095c5c20dfd89dbd3afb4bd5"
+    },
+    {
+      "id": "douyin-operations/douyin-dh-landscape-html-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/数字人视频",
+      "title": "横屏数字人 + HTML 动态画面",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/数字人视频/douyin-dh-landscape-html-video/正文.md",
+      "version": "2.3.1",
+      "summary": "口播数字人 + 横屏 + HTML 动态视频。基于原始 `shiguang-daily-dh-html` 技能重构而来，用于把已成型口播文案制作成「数字人 A-roll + HTML 动态 B-roll」的横屏视频。适合互联网产品、付费产品、单概念解读、事件解读与速度优先的稳定交付。正式生产前必须先生成并确认 `DESIGN.md`、`STORYBOARD.md`、`demo.html`。",
+      "sha256": "4079a395d7c62a4ee444a3cdb455f4d9ebfa2d10c987130806ddeb8c827118c7"
+    },
+    {
+      "id": "douyin-operations/douyin-dh-landscape-remotion-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/数字人视频",
+      "title": "横屏数字人 + Remotion 高动态",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/数字人视频/douyin-dh-landscape-remotion-video/正文.md",
+      "version": "2.3.1",
+      "summary": "口播数字人 + 横屏 + Remotion 高动态视频。用于把已成型的口播内容制作成高质量横屏数字人口播视频：A-roll 仍是数字人，但允许透明背景贴边、缩位到角落或阶段性让位；B-roll 统一用 Remotion 渲出高质量动态效果，并按画面需要决定是否同时保留数字人。正式制作前必须先生成 `DESIGN.md`、`STORYBOARD.md`、`demo.html`，用户确认后再进入生产。",
+      "sha256": "3924fbe11c86629379d77cac15fa49073d29276ef9789ce3e7a8bced194a6e89"
+    },
+    {
+      "id": "douyin-operations/douyin-dh-vertical-abroll-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/数字人视频",
+      "title": "竖屏数字人 A/B 轨",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/数字人视频/douyin-dh-vertical-abroll-video/正文.md",
+      "version": "2.3.4",
+      "summary": "口播数字人 + 竖屏 + ABroll。基于原始 `talking-head-broll-video` 技能重构而来，用于把已成型口播内容制作成竖屏精细化数字人口播视频。强调配置文档先行、预览页与生产页同源、组件点名硬约束、门禁与验收闭环。适合互联网产品、付费产品、科普、教程、案例拆解等需要更强画面组织与镜头节奏的内容。",
+      "sha256": "80c5478ba38a05c0f740e73a06930f347fde709c8b1ad8a8bf1a80d0131645f5"
+    },
+    {
+      "id": "douyin-operations/douyin-transcript-broll-planner",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/数字人视频",
+      "title": "逐字稿拆 B-roll 与证据计划",
+      "type": "辅助",
+      "path": "douyin-operations/references/03-创作/数字人视频/douyin-transcript-broll-planner/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认的逐字稿、口播稿或数据型讲稿拆成可审阅的 B-roll、证据与素材计划，交接给主视频 Skill；不单独制作或发布成片。",
+      "sha256": "dec28fbe2c41187698cd1a6cc70f162fa11ac3d3e1ef05fa7d279cae43656f58"
+    },
+    {
+      "id": "douyin-operations/douyin-digital-human-video-expert",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/数字人视频",
+      "title": "原数字人视频专家规程",
+      "type": "原专家规程",
+      "path": "douyin-operations/references/03-创作/数字人视频/原数字人视频专家规程.md",
+      "version": "2.3.1",
+      "summary": "Douyin digital-human video expert. Routes tasks to digital-human workflow Skills including landscape HTML, landscape Remotion, dynamic-video-craft hybrid A-roll/B-roll, vertical ABroll, and transcript",
+      "sha256": "fba9e5568af4d99b9856ee56b4fcf780ee48985a4ce3a7398467ed6847ac9c8b"
+    },
+    {
+      "id": "douyin-operations/03-创作/流量工艺",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "流量工艺",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/流量工艺/目录.md",
+      "version": "2.3.4",
+      "summary": "平台只给两种流量：推荐流量让人刷到你，搜索流量让人搜到你。每条内容在选题时就定好主攻哪一种，创作、发布、复盘按对应的工艺做。",
+      "sha256": "e33917b52112b969147760240308332992cc1f9edd2900e3807b4326aa27f7b4"
+    },
+    {
+      "id": "douyin-operations/traffic-recommend-hook",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/流量工艺",
+      "title": "推荐流量：钩子与完播",
+      "type": "2.2 新增方法",
+      "path": "douyin-operations/references/03-创作/流量工艺/推荐流量：钩子与完播.md",
+      "version": "2.3.4",
+      "summary": "专业型、案例型、转化型等主要靠刷到的内容：开头结构、完播、按数据找问题。",
+      "sha256": "58a31f4034e36e70146f6ee6071108fa3045143c6e5b25032a9d54d70f4712d7"
+    },
+    {
+      "id": "douyin-operations/traffic-search-keyword",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/流量工艺",
+      "title": "搜索流量：关键词布局",
+      "type": "2.2 新增方法",
+      "path": "douyin-operations/references/03-创作/流量工艺/搜索流量：关键词布局.md",
+      "version": "2.3.1",
+      "summary": "需求型和希望长期被搜到的内容：关键词来源、分层、放在哪里、怎样判断有效。",
+      "sha256": "86e133871226b0b70213fcbd515053af30f2b1b308a396852f6ff9001bbd1249"
+    },
+    {
+      "id": "douyin-operations/03-创作/画布建项与调度",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "画布建项与创作调度",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/画布建项与调度/目录.md",
+      "version": "2.3.1",
+      "summary": "从营销日历把选题建成画布项目、判断这次的终点是脚本、预览、素材、成片还是修订、选择制作方式、记录生成作业，都在这里。",
+      "sha256": "c17897d506012016fd4ae4b1de700a23bd0bb88e2a2e74d0eea63b5950682776"
+    },
+    {
+      "id": "douyin-operations/creative-production-router",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/画布建项与调度",
+      "title": "画布建项与创作调度",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/画布建项与调度/creative-production-router/正文.md",
+      "version": "2.3.1",
+      "summary": "按脚本、目标和素材选择设计、商品视频、品牌剧情、数字人、图解或动态视频制作；不替代内容战略。",
+      "sha256": "52d4e35da4cf7d12359fc360188bb1c506dab561f76fcf02365a8b36e0ceea0a"
+    },
+    {
+      "id": "douyin-operations/03-创作/科普讲解",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "科普与讲解视频",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/科普讲解/目录.md",
+      "version": "2.3.1",
+      "summary": "要拆解概念、比较条件、解释数据，降低理解难度时选这一类。",
+      "sha256": "0fd61ac38f7a357803ec284c5204be4c68f962ed402586eb53899129913c6f22"
+    },
+    {
+      "id": "douyin-operations/douyin-vox-style-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/科普讲解",
+      "title": "Vox 风格数据解释",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/科普讲解/douyin-vox-style-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认论点、数据和证据包制作成 Vox 风格数据新闻/观点解释短片。",
+      "sha256": "0f041d9c8424a136020934bde5c93b473e639cb4ff3f3e16956f3bcb18dd86a1"
+    },
+    {
+      "id": "douyin-operations/douyin-paper-collage-explainer-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/科普讲解",
+      "title": "半调纸拼贴讲解",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/科普讲解/douyin-paper-collage-explainer-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认的观点、知识点、故事节点或旁白上下文制作成高级半调纸拼贴讲解/B-roll，以视觉隐喻、批准静帧和逐片停格组装表达含义，默认带触感纸音效、不加 BGM/旁白/字幕。不用于真人口播广告、写实产品片、复杂文字排版或需要精确可编辑图层的项目。",
+      "sha256": "e623f107c24624f9a6ea82ee7e4abf00f8b2eff3c88852dd27060c4d0279d37d"
+    },
+    {
+      "id": "douyin-operations/douyin-mg-voiceover-animation-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/科普讲解",
+      "title": "口播驱动 MG 动画",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/科普讲解/douyin-mg-voiceover-animation-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认的产品、App/SaaS、功能说明、发布展示、数据或抽象主题创作包制作成口播驱动 MG 动画。按输入组合产品 Hero、UI 演示、信息可视化、生活方式或抽象动效，不套固定模板；不用于真人口播、纯线条科普、静态幻灯片或未确认真实产品资料的仿官方广告。",
+      "sha256": "face1a59877134836aa312778531e8c24d0d34eba427b35bb2d779027441a333"
+    },
+    {
+      "id": "douyin-operations/douyin-papercraft-stop-motion-explainer-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/科普讲解",
+      "title": "纸艺定格讲解",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/科普讲解/douyin-papercraft-stop-motion-explainer-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认的科学、教育或泛知识创作包制作成微缩纸艺舞台定格讲解视频，包含纸偶、4–7 层纸雕布景、机关道具、预览图、分镜、纸片物理运镜转场、旁白与触感音效。适合纸雕、剪纸、立体书和微缩定格；不用于普通二维卡通、线稿涂鸦、真人写实或无纸材物理感的科普。",
+      "sha256": "e2596282d9b07f6c5970a32237144198151f6a421243f985b7a39e1bcbce8dec"
+    },
+    {
+      "id": "douyin-operations/douyin-line-doodle-explainer-video",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/科普讲解",
+      "title": "线条小人图解讲解",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/科普讲解/douyin-line-doodle-explainer-video/正文.md",
+      "version": "2.3.1",
+      "summary": "将已确认的科学、人文、历史、社会科学、教材或课程创作包制作成极简线条小人 + 信息图的完整讲解视频，覆盖口播、图解系统、主视觉、分镜、关键帧、动效、旁白、字幕与合成。不用于彩色儿童卡通、泛 MG、课堂测验或没有解释主线的装饰动画。",
+      "sha256": "3df3ae3d3370e067faa6268146d129a4178ebe7c086300f26004bcd07cf8f020"
+    },
+    {
+      "id": "douyin-operations/douyin-explainer-video-expert",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/科普讲解",
+      "title": "原科普讲解视频专家规程",
+      "type": "原专家规程",
+      "path": "douyin-operations/references/03-创作/科普讲解/原科普讲解视频专家规程.md",
+      "version": "2.3.1",
+      "summary": "Douyin explainer video expert. Routes work to paper collage, papercraft stop-motion, Vox-style, line doodle, and MG voiceover animation workflow Skills.",
+      "sha256": "8b8a676f2e75ccca885f4ddfa1bddaed8d31e79b5b89038259e7ebe95a663cc3"
+    },
+    {
+      "id": "douyin-operations/03-创作/逐镜复刻",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "参考视频逐镜复刻",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/逐镜复刻/目录.md",
+      "version": "2.3.1",
+      "summary": "用户给了参考视频，要求复刻、替换成自己的品牌，或改编成新片时选这一类。只需要分析不需要出片的，用参考作品拆解。",
+      "sha256": "33781c4238cf1d9df51c8f611198e4a8756fb89932ad3a477cb3a2d7fe5f5d88"
+    },
+    {
+      "id": "douyin-operations/video-recreation",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/逐镜复刻",
+      "title": "参考视频逐镜复刻",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/逐镜复刻/video-recreation/正文.md",
+      "version": "2.3.1",
+      "summary": "对参考视频进行完整观察、逐镜反推与品牌产品替换，形成高保真拆解、逐镜首帧与动态提示词；用户需要成片时衔接中台实际制作、对照和归档。适用于视频复刻、视频反推及逐镜重制。",
+      "sha256": "c063c91a6126257a06126e5c381f6ad54aedb7ae6bb403848533804df2ed24bc"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/视频工艺总览",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "视频工艺总览",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__video-creation__视频工艺总览.md",
+      "version": "2.4.0",
+      "summary": "按题材归纳的视频工艺：只学方法，不收外部作者原文。",
+      "sha256": "24461b44955875d88348959cd0a234aafed7bb33d3589f96b71eb215bb082cec"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/planning",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
+      "title": "视频方案与工艺选择",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/视频方案与工艺选择.md",
+      "version": "2.3.6",
+      "summary": "每条视频开工前：接单校验、选定一个主工艺、出方案、过确认闸、单点验证再放量。",
+      "sha256": "7e354e52bd0c8437ad28cc5ffb47194dc7ac4902f734c868042944f5a1fe8187"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/film-style",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
+      "title": "导演风格与影像美学",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/导演风格与影像美学.md",
+      "version": "2.3.6",
+      "summary": "要电影质感和品牌调性时：拆参考片成视觉 DNA，把控构图、光影、色彩、镜头运动和节奏。",
+      "sha256": "56aa0a5514f4d0cbd9963417c418a74aeb0f4215f23ee7979f50398ffd953926"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/story-drama",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
+      "title": "剧情短片与微短剧",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/剧情短片与微短剧.md",
+      "version": "2.3.6",
+      "summary": "有故事、冲突、反转或系列化需求时：一个冲突、转折支点、台词与竖屏语法。",
+      "sha256": "7eec08a98f72bc9f35bd6dd00257bdcf975128dd444e04946fabbf4551aec360"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/mv-dance",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
+      "title": "音乐 MV 与舞蹈舞台",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/音乐MV与舞蹈舞台.md",
+      "version": "2.3.6",
+      "summary": "有已授权音乐、舞蹈、打歌舞台或歌词贴字时：节拍切镜、卡点、队形与光位。",
+      "sha256": "d1d438b8d7307cae958c0d57ab9682989050ff86585593936742ebe9b68fb555"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/ads-brand",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
+      "title": "广告与品牌片",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/广告与品牌片.md",
+      "version": "2.3.6",
+      "summary": "讲主张、卖点和品牌势能时：单一主卖点、品牌融入四选一、真机为准、合规表述。",
+      "sha256": "73b5427624b2ae2d688ad63bf7fc262960c1133f5fe93dc6f3f9a7bbaab1aef7"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/ecommerce-product",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
+      "title": "电商与产品视觉",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/电商与产品视觉.md",
+      "version": "2.3.6",
+      "summary": "主图、详情页、产品展示、场景合成、换色和平台尺寸适配。",
+      "sha256": "3d8df026c70d0d1f5eefc6cb560f3e18a89a7f1eff9a515e4c53185f9b1a849e"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/design-social",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
+      "title": "平面与社媒视觉",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/平面与社媒视觉.md",
+      "version": "2.3.6",
+      "summary": "封面、海报、图文套件、朋友圈日签和公众号配图：信息层级、网格、字体与授权。",
+      "sha256": "a20aacb867c9b28b877a26b20dd4e6af2b6340445a98ad7937122006108be286"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/ip-character",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
+      "title": "IP 与角色设计",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/IP与角色设计.md",
+      "version": "2.3.6",
+      "summary": "角色设定、三视图、IP 延展、潮玩与周边：比例一致、标志物一致、授权清楚。",
+      "sha256": "bacaee32b461350e67be694a7d6a374f7cf6a050d7fa24bc329e1ccef01c71ad"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/game-anime",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
+      "title": "游戏与二次元",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/游戏与二次元.md",
+      "version": "2.3.6",
+      "summary": "游戏风、动漫化、像素风、变身与次元玩法：世界观规则、UI 规范、不侵权。",
+      "sha256": "48eaff5162fcc60ae9a656cf578c42750d4be6311b81eeda7d2f2df132aafbd0"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/lifestyle-vlog",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
+      "title": "生活 Vlog 与治愈内容",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/生活Vlog与治愈内容.md",
+      "version": "2.3.6",
+      "summary": "日常、旅行、萌宠、探店和治愈系独白：第一视角、真实感、旁白音色与自然植入。",
+      "sha256": "84c3275cf85eaf2e3c97d3da1361f853793ef253462b7c463ffe8e6172ef264f"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/documentary-explainer",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
+      "title": "纪录与科普",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/纪录与科普.md",
+      "version": "2.3.6",
+      "summary": "知识讲解、原理拆解、行业纪录和工艺流程：结论先行、证据、图解、数据来源。",
+      "sha256": "06e65bc8fa43da0882231f816c9be159a40d8ac760129d38cb9ce14136b2bae7"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/audio-podcast",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
+      "title": "音频与播客",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/音频与播客.md",
+      "version": "2.3.6",
+      "summary": "播客、有声书、广播剧：结构、问题清单、角色声音表、降噪与响度。",
+      "sha256": "1368de2979ea89dbf6ba4ea9da639f06abf94027f8d1f40270fdda92eba1da8a"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/tools",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
+      "title": "拉片复刻与素材工具",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/拉片复刻与素材工具.md",
+      "version": "2.3.6",
+      "summary": "有参考片要复刻结构，或要做素材清洗、拼接、修复和镜头表。",
+      "sha256": "26a5de2fca39d775442a1fb65cd8c9e87288469b10976685188f86f3573c0267"
+    },
+    {
       "id": "douyin-operations/04-发布承接",
       "level": "四级",
       "parent": "douyin-operations",
@@ -1914,7 +1716,7 @@
       "path": "douyin-operations/references/04-发布承接/目录.md",
       "version": "2.3.1",
       "summary": "成片确认后进入这一环节。草稿、公开发布、客户咨询、成交是四个不同的结果，分别记录。",
-      "sha256": "909871ddf972216423ac56d03af04c8a146166df9a18bc090837fc3a64fc5ff2"
+      "sha256": "63d19e8729e7ca893feaf13fb210fa5f375c6be5d196578f8e3bd7a7c94d3e3c"
     },
     {
       "id": "douyin-operations/04-发布承接/通用方法",
@@ -1925,7 +1727,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__04-发布承接__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "055b963d9a7b3b194dcd491b51e803ba63b73cd32245b8ae17d480f8b69d62cf"
+      "sha256": "e627747b947ffe2a1f6abf2536e67c84b9fd9b16d17250408d952524934721ae"
     },
     {
       "id": "douyin-operations/content-distribution",
@@ -1947,7 +1749,7 @@
       "path": "douyin-operations/references/05-数据复盘/目录.md",
       "version": "2.3.4",
       "summary": "每周一次，按固定顺序做：拉数据、多维分析、出下周动作单、更新策略优化记录、必要时更新品牌增长记忆。方法总纲在 `weekly-review-methodology.md`。",
-      "sha256": "61a788d3fec35a87b37fe19e45e899a7a115822dc9ac7c6632a681506c4add73"
+      "sha256": "97115475c364d28425e3236db8722dd264d82331cec5e1136f391f68a8031beb"
     },
     {
       "id": "douyin-operations/05-数据复盘/通用方法",
@@ -1958,7 +1760,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__05-数据复盘__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "bfd8980975186b3ed66895f68d13fa0f7ce50f03e0f193e0922f2c6ba1721c1d"
+      "sha256": "baa3b191376ab335381bd0011b77bec54bf470ef77003928bb3231664244b7f2"
     },
     {
       "id": "douyin-operations/review-goal-chain",
@@ -2057,7 +1859,7 @@
       "path": "douyin-operations/references/03-创作/内容任务成片规格.md",
       "version": "2.3.4",
       "summary": "五类内容（需求、流量、专业、案例、转化）各自的开头、结构、案例、画面和承接，让成片一眼看出是哪一类；案例典型性、承接合规、短视频画面规格和两道闸门。和各工艺正文冲突时以它为准。",
-      "sha256": "ee3f822090c368a96539d2b5c9411732fa3b1d5c36db37bf0bd788d6f8a095a7"
+      "sha256": "610c083dbd3a58f8b9d65118056db6703b68f4dc5c58439e1205fb1f878840b2"
     },
     {
       "id": "douyin-operations/content-task-film-spec/通用方法",
@@ -2071,6 +1873,17 @@
       "sha256": "a722490dbe30fa8053f578dc7785ea510b4125e456104abaf6dd4d6857852c91"
     },
     {
+      "id": "xiaohongshu-operations",
+      "level": "三级",
+      "parent": "nav-public-acquisition",
+      "title": "小红书运营",
+      "type": "技能",
+      "path": "xiaohongshu-operations/SKILL.md",
+      "version": "2.3.1",
+      "summary": "小红书的完整运营流程：接单、策略与营销方案、选题与营销日历、笔记创作（原创或二创）、配图与封面、发布承接、每周复盘。用户提到小红书的策略、账号定位、选题、写笔记、二创爆文、配图、封面、看笔记数据时使用；具体方法在本技能 references 内按环节读取。",
+      "sha256": "3acea45af2b8c062533daaca2c52f6c3ed3dd77636fe6f7b29f3a3cdd1627dc7"
+    },
+    {
       "id": "xiaohongshu-operations/00-统筹",
       "level": "四级",
       "parent": "xiaohongshu-operations",
@@ -2079,7 +1892,7 @@
       "path": "xiaohongshu-operations/references/00-统筹/目录.md",
       "version": "2.3.1",
       "summary": "接到委托先定三件事：办的是哪个品牌的哪件事、从哪个环节起步、做到哪里停。做法见板块 SKILL.md 第二节。",
-      "sha256": "7ec0e563ade8f8c7d9103993dd422fd8fd6f903b039ce89b4d805de687814cec"
+      "sha256": "d6bbfea06faaf98609705b9cf54f2f4d2933f059241c520f081038e9766ab2c0"
     },
     {
       "id": "xiaohongshu-operations/00-统筹/通用方法",
@@ -2090,7 +1903,7 @@
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__00-统筹__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "d0b49405c53fcbe7076b85021c2250594c9e02e6e9c2d78bd8064e5e4f744342"
+      "sha256": "8ad913231eb68b3b50a6f9461efa02faf104cc2ed17d9540ea80d089f07f9892"
     },
     {
       "id": "xiaohongshu-operations/xiaohongshu-fullflow-ops-team-lead",
@@ -2145,7 +1958,7 @@
       "path": "xiaohongshu-operations/references/01-策略/目录.md",
       "version": "2.3.1",
       "summary": "这一环节回答：品牌在小红书承担什么任务、服务哪类正在搜索和比较的人、内容怎样组合。",
-      "sha256": "89e49a9fb7a2b0083a99999c237e1bf4c6f1f5a434e97a5d016a3c3b5216ecfc"
+      "sha256": "4c10813232de9a2f0151f814c4f1e9684112dfc5952f0a79c919e2c800276b94"
     },
     {
       "id": "xiaohongshu-operations/01-策略/通用方法",
@@ -2156,7 +1969,7 @@
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__01-策略__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "42298e747671685bfca2cf5e4a43047643c6e1da962b23bb2043b2fbcbd25925"
+      "sha256": "d33c7a851438490136f68a6965354ff0630a3ed02bc51bb3fb7bbe3dcf94f0cf"
     },
     {
       "id": "xiaohongshu-operations/xiaohongshu-brand-marketing-plan",
@@ -2200,7 +2013,7 @@
       "path": "xiaohongshu-operations/references/02-选题/目录.md",
       "version": "2.3.1",
       "summary": "这一环节每次找出“现在最该发”的内容方向，并拿出依据，写成营销日历上的一张制作单。",
-      "sha256": "7440b0a1cda37b4e4d6eeed83ce0db7ca43529ce6756459541ed0dd6c4b564de"
+      "sha256": "514c03c4980d67bb6fb8abf64c815364c68595c3382e59c6ecf1dab5783e0829"
     },
     {
       "id": "xiaohongshu-operations/02-选题/通用方法",
@@ -2211,7 +2024,7 @@
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__02-选题__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "461fbc69dc671bf0e5835490a34f0f7470d2ef6379b5013e840e84b7ba94a62c"
+      "sha256": "9fe83e1b883a77fc6b5f62fb97310504627746fd11f105ccfc358b6cccf656ab"
     },
     {
       "id": "xiaohongshu-operations/xiaohongshu-topic-expert",
@@ -2233,7 +2046,95 @@
       "path": "xiaohongshu-operations/references/03-创作/目录.md",
       "version": "2.3.1",
       "summary": "这一环节交出能直接使用的成品：一篇笔记、一张封面、若干配图。",
-      "sha256": "4dff9f9531ca661625c48ae4d3744fbd01bb10a9786f88c8ccd3729afcda6503"
+      "sha256": "d80632b8db92eaf3606330d4b719cf65da7ed8620103a1405bfd38a38d87d324"
+    },
+    {
+      "id": "xiaohongshu-operations/03-创作/文案",
+      "level": "五级",
+      "parent": "xiaohongshu-operations/03-创作",
+      "title": "文案",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__03-创作__文案.md",
+      "version": "2.5.0",
+      "summary": "笔记文案总则、流量型与需求型两类写法。",
+      "sha256": "cc7d0320b297d58d59a7e70b31c62ca82987aba6e00e62a1aab1cef43ad81882"
+    },
+    {
+      "id": "xiaohongshu-operations/03-创作/文案/笔记文案总则",
+      "level": "六级",
+      "parent": "xiaohongshu-operations/03-创作/文案",
+      "title": "笔记文案总则",
+      "type": "主工艺",
+      "path": "xiaohongshu-operations/references/03-创作/文案/笔记文案总则.md",
+      "version": "2.5.0",
+      "summary": "四个变量、任务分类、标题与正文分工、正文结构、三版候选与交付清单。",
+      "sha256": "137966c7192a8342592c2a9cb2ff3aa411d508d76fa45c8c4bbb45a5151b5c94"
+    },
+    {
+      "id": "xiaohongshu-operations/03-创作/文案/流量型笔记文案",
+      "level": "六级",
+      "parent": "xiaohongshu-operations/03-创作/文案",
+      "title": "流量型笔记文案",
+      "type": "主工艺",
+      "path": "xiaohongshu-operations/references/03-创作/文案/流量型笔记文案.md",
+      "version": "2.5.0",
+      "summary": "进发现页的写法：具体人群、三种标题机制、开头两行、清单正文、收藏与互动设计。",
+      "sha256": "3d1a1732678992e0f3bfe4632b30848a9a3525eba72d462cbecca644016de56f"
+    },
+    {
+      "id": "xiaohongshu-operations/03-创作/文案/需求型笔记文案",
+      "level": "六级",
+      "parent": "xiaohongshu-operations/03-创作/文案",
+      "title": "需求型笔记文案",
+      "type": "主工艺",
+      "path": "xiaohongshu-operations/references/03-创作/文案/需求型笔记文案.md",
+      "version": "2.5.0",
+      "summary": "接搜索与咨询的写法：问题确认、原因拆解、证据对齐、异议前置、搜索词与单一行动。",
+      "sha256": "6550b28a04d3f3ea234f924ca4ccbf3690ac64a0855f0c15ed7f4521d766696d"
+    },
+    {
+      "id": "xiaohongshu-operations/03-创作/封面",
+      "level": "五级",
+      "parent": "xiaohongshu-operations/03-创作",
+      "title": "封面",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__03-创作__封面.md",
+      "version": "2.5.0",
+      "summary": "小红书 3:4 封面与双列缩略图规则。",
+      "sha256": "ef262fdee6a360b87d639f78f8b00415381f14509b4db6da7b523ff2873847ed"
+    },
+    {
+      "id": "xiaohongshu-operations/03-创作/封面/小红书封面图",
+      "level": "六级",
+      "parent": "xiaohongshu-operations/03-创作/封面",
+      "title": "小红书封面图",
+      "type": "主工艺",
+      "path": "xiaohongshu-operations/references/03-创作/封面/小红书封面图.md",
+      "version": "2.5.0",
+      "summary": "3:4 双列缩略图：四种版式、文字与底部遮挡、主体与色彩、A/B 与八项终检。",
+      "sha256": "f398828affa027782fc6c0739982241dff6a40b316efa818038857a483427430"
+    },
+    {
+      "id": "xiaohongshu-operations/03-创作/检查",
+      "level": "五级",
+      "parent": "xiaohongshu-operations/03-创作",
+      "title": "检查",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__03-创作__检查.md",
+      "version": "2.5.0",
+      "summary": "笔记、封面与标签的发布前检查。",
+      "sha256": "94681e6b8750ffc29e42ff45d9bde0974b4b0d4fa22cbaa4620d9b3c10babc3c"
+    },
+    {
+      "id": "xiaohongshu-operations/03-创作/检查/小红书违禁词检查",
+      "level": "六级",
+      "parent": "xiaohongshu-operations/03-创作/检查",
+      "title": "小红书违禁词检查",
+      "type": "主工艺",
+      "path": "xiaohongshu-operations/references/03-创作/检查/小红书违禁词检查.md",
+      "version": "2.5.0",
+      "summary": "功效、虚假种草、导流、绝对化与未授权素材，五处覆盖、三级判定与替换写法。",
+      "sha256": "33bb898b0059bcb456d97c75cf11b000471992297405c44705192db732c21c05"
     },
     {
       "id": "xiaohongshu-operations/03-创作/中台内置提示词",
@@ -2244,7 +2145,7 @@
       "path": "xiaohongshu-operations/references/03-创作/中台内置提示词/目录.md",
       "version": "2.3.1",
       "summary": "中台在生成小红书原创笔记和配图时使用的 6 份提示词。Agent 自己写笔记时可以参照它们的角色设定、结构要求和约束；通过中台生成时由中台调用。",
-      "sha256": "19a7699154e5be9341737b3fe753c993cd404ce319d73af81173f800ac5057ab"
+      "sha256": "30b2b0b3b7a90b77bd02a17e32d1174b674f4a8c86294b24e75b54edfe52e054"
     },
     {
       "id": "xiaohongshu-operations/rewrite_image_generation",
@@ -2321,7 +2222,7 @@
       "path": "xiaohongshu-operations/references/03-创作/补写提示词/目录.md",
       "version": "2.3.1",
       "summary": "配图规划（原创）、二创笔记文案、二创配图规划这 3 份提示词，原文件在本机、插件目录和中台里都没有找到。中台里对应的三条提示词目前各只有一句话，也就是说中台自己生成二创笔记和规划配图时，实际用的是一句话的提示词。",
-      "sha256": "5cac1e2520b483797f488237dee0b549133d2691d4b562fc9b7c2199e23b90cd"
+      "sha256": "4cebfa3d2fdc7a25016cd026453a639f1acd083919094263d3816485f09fc5fc"
     },
     {
       "id": "xiaohongshu-operations/rewrite_copy",
@@ -2365,29 +2266,7 @@
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__03-创作__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的通用方法与参考资料。",
-      "sha256": "38e7d5463700c89530ee1f28761e81604987e35b55cecc36e62e98945aa25115"
-    },
-    {
-      "id": "xiaohongshu-operations/xiaohongshu-creation-expert",
-      "level": "六级",
-      "parent": "xiaohongshu-operations/03-创作/通用方法",
-      "title": "原创作专家规程（毕言心）",
-      "type": "原专家规程",
-      "path": "xiaohongshu-operations/references/03-创作/原创作专家规程（毕言心）.md",
-      "version": "2.3.1",
-      "summary": "Xiaohongshu note creation expert. Reads the daily topic report and produces publish-ready notes via two flows - original creation (general/science/review/pitfall-avoidance prompt types) and remix crea",
-      "sha256": "9cd7ab40ac2cddad1b301586cb5c84c62cf53c6171e8b7a05629e234288c0d5d"
-    },
-    {
-      "id": "xiaohongshu-operations/03-创作/prompt-library-index",
-      "level": "六级",
-      "parent": "xiaohongshu-operations/03-创作/通用方法",
-      "title": "提示词库索引与硬性输出规范",
-      "type": "方法资料",
-      "path": "xiaohongshu-operations/references/03-创作/prompt-library-index.md",
-      "version": "2.3.1",
-      "summary": "提示词源目录：`D:\\workbuddyproject\\新媒体\\运营资料\\小红书运营\\小红书提示词` 本文件是提示词的**调用索引与核心约束摘要**。执行创作任务时，必须用 Read 工具读取对应 `.txt` 原文再执行，不得凭本摘要臆测细节。",
-      "sha256": "255e927f79e4e543dc89f67e1c96537c01bd5759112bd162d9825a884286719c"
+      "sha256": "d01d03596034721524dc14425a2d4ce0dae68d6e0317c175d3cf1fbaf1557212"
     },
     {
       "id": "xiaohongshu-operations/04-发布承接",
@@ -2398,7 +2277,7 @@
       "path": "xiaohongshu-operations/references/04-发布承接/目录.md",
       "version": "2.3.1",
       "summary": "笔记确认后进入这一环节。存草稿、平台受理、实际公开、客户咨询是不同的结果，分别记录。",
-      "sha256": "3b6c3ac96b6bc745daae86d7eb9320e3f837e724ae288d806b5d6353c4b48981"
+      "sha256": "d16f5858041c52645eb003ba0c3cef1d9b22b60f2539622b9d8b5de3f5f13c19"
     },
     {
       "id": "xiaohongshu-operations/04-发布承接/通用方法",
@@ -2420,7 +2299,7 @@
       "path": "xiaohongshu-operations/references/05-数据复盘/目录.md",
       "version": "2.3.1",
       "summary": "每周一次，分两个维度：选题内容；笔记内容与配图。每月评估一次营销方案是否需要调整。",
-      "sha256": "a20ea48f970ecd7e270af919d2807042cc95c7cf05ab97323f02af26632809f8"
+      "sha256": "035e64cca853c5244a9a03b3f0a8c27517768c67c42106eabcd29d72ffd7510b"
     },
     {
       "id": "xiaohongshu-operations/05-数据复盘/通用方法",
@@ -2434,6 +2313,17 @@
       "sha256": "a722490dbe30fa8053f578dc7785ea510b4125e456104abaf6dd4d6857852c91"
     },
     {
+      "id": "wechat-content-operations",
+      "level": "三级",
+      "parent": "nav-public-acquisition",
+      "title": "公众号运营",
+      "type": "技能",
+      "path": "wechat-content-operations/SKILL.md",
+      "version": "2.3.1",
+      "summary": "公众号的完整运营流程：接单、账号策略、每日选题策划、文章创作、配图与排版、推送草稿箱与发布、每日和每周复盘。用户提到公众号的选题、写文章、长文、排版、封面、存草稿、发布、看阅读数据时使用；具体方法在本技能 references 内按环节读取。",
+      "sha256": "ac8c5e8a8b8dae875e2428c81fcb4cad3d5251168e95b9c5f39d5fdfd83b74ac"
+    },
+    {
       "id": "wechat-content-operations/00-统筹",
       "level": "四级",
       "parent": "wechat-content-operations",
@@ -2442,7 +2332,7 @@
       "path": "wechat-content-operations/references/00-统筹/目录.md",
       "version": "2.3.1",
       "summary": "接到委托先定三件事：办的是哪个账号的哪件事、从哪个环节起步、做到哪里停。做法见板块 SKILL.md 第二节。",
-      "sha256": "00b411ea64b02a8afe1af6c2cd2e1d54a86c1e353efc9a5190d9863ffc50f063"
+      "sha256": "ee5cd0a9ed3123a049725bef4bf5b43afbc3b8b42fd77f00fd45c06f701f344d"
     },
     {
       "id": "wechat-content-operations/00-统筹/通用方法",
@@ -2453,7 +2343,7 @@
       "path": "brand-omni-growth-expert/references/导航/wechat-content-operations__00-统筹__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "2a423f8468e6697e14c16adaef8dd67c06796979db436fdfa5a09acda3ddd32e"
+      "sha256": "3e82ccc58cabd921bc3b2069e2c2feaa29e040e60e4059148193b4f8a02818b9"
     },
     {
       "id": "wechat-content-operations/00-统筹/53. 铁律解读纪律",
@@ -2629,7 +2519,7 @@
       "path": "wechat-content-operations/references/01-策略/目录.md",
       "version": "2.3.1",
       "summary": "这一环节回答：这个公众号写给谁、帮他们解决哪类判断、内容怎样分栏和配比、用什么语气说话。",
-      "sha256": "cb90f914e77ae87d501fa4281d171150467545d186cb767c1906e5ec9247622e"
+      "sha256": "fd3b20fd7eeb05745d9bf3cfa0cc5c786ccebabe9035a589e3f6fe9104c1b761"
     },
     {
       "id": "wechat-content-operations/01-策略/通用方法",
@@ -2651,7 +2541,7 @@
       "path": "wechat-content-operations/references/02-选题/目录.md",
       "version": "2.3.1",
       "summary": "这一环节每天定出一个主选题和一批候选选题，写成计划报告。",
-      "sha256": "fb21cbb9074205a33064fb08952acb0f092077c9f5d108f36908e9c910d6ac85"
+      "sha256": "b119ac06dc413bad303d386921556609fffa046ea7a3ed23a4faca0cb5daeb87"
     },
     {
       "id": "wechat-content-operations/02-选题/通用方法",
@@ -2662,7 +2552,7 @@
       "path": "brand-omni-growth-expert/references/导航/wechat-content-operations__02-选题__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "0769e7962ae7264a99ec0e0eed0297dd9edfda43c44c5d7be37ff4796e43576d"
+      "sha256": "f1ebc045f05e86845228454c2192575e893f8d4312199980a012089cafbf94dd"
     },
     {
       "id": "wechat-content-operations/02-选题/33. 国外大模型选题限流合规铁律",
@@ -2739,7 +2629,7 @@
       "path": "wechat-content-operations/references/03-创作/目录.md",
       "version": "2.3.1",
       "summary": "这一环节交出一篇可以进草稿箱的文章：正文、封面、正文配图、排版好的 HTML。",
-      "sha256": "9d30f953af2a019c93dcd3f34e9853d12bb86a29ca21aa3f91737ece2ff092a0"
+      "sha256": "c56d8ed23b95d4e710d724c2e515c8d4173489db3113143045e15898e90f3ee1"
     },
     {
       "id": "wechat-content-operations/03-创作/写作",
@@ -2750,7 +2640,7 @@
       "path": "wechat-content-operations/references/03-创作/写作/目录.md",
       "version": "2.3.1",
       "summary": "「工作流二」是从计划到成稿再到推送草稿箱的完整步骤。写作方法在「深度吸引人文章方法论」：内容洁癖、开头公式（话题、钩子、可信度）、一段内容只有一个核心、五维共鸣诊断、标题公式。",
-      "sha256": "a31dfa3ff5b3bb60e89c21ec41f74254a1351681925e1b2ccc860432a6eae4bc"
+      "sha256": "eccef9f812e062fd9cdcb3296f8e4e25db9411d59c8d9016047c8c8bf0f899fa"
     },
     {
       "id": "wechat-content-operations/03-创作/写作/35. 文章末尾「核心链接  延伸阅读」区块铁律",
@@ -2827,7 +2717,7 @@
       "path": "wechat-content-operations/references/03-创作/排版/目录.md",
       "version": "2.3.1",
       "summary": "公众号对 HTML 有自己的兼容规则，发布前要按清单自检；行内强调有密度上限，避免满屏加粗。四套排版提示词（通用、极简、通知类、空间艺术）是中台渲染 HTML 时使用的。",
-      "sha256": "d8b2b80a7242572459144a220d4785caf72a97936aaecc8bb832fc41c0cef848"
+      "sha256": "bd65959fb80353317b6c9d15ea029b6f8fdfb9ebcd5b6342f7b34cf198b65f2f"
     },
     {
       "id": "wechat-content-operations/03-创作/排版/44. 微信公众号 HTML 兼容性铁律",
@@ -2915,7 +2805,7 @@
       "path": "wechat-content-operations/references/03-创作/配图/目录.md",
       "version": "2.3.1",
       "summary": "封面要让人停下来；正文插图要服务内容，不是装饰；真实截图和 AI 生成的图配合使用，并写明每张图的来源；图片内容要目视核对，不能把无关的图混进正文；不用带水印的图；文件名不重复。",
-      "sha256": "9e6b38d15c184e344eefd572769a449f8cf8c2d18c235733aed65102ba0b1752"
+      "sha256": "0ef59c3966c2dd5657629e76b66e2378aadacf2a588b54d6d04d5919a254712c"
     },
     {
       "id": "wechat-content-operations/03-创作/配图/28. 正文插图美学铁律",
@@ -3036,7 +2926,7 @@
       "path": "wechat-content-operations/references/04-发布承接/目录.md",
       "version": "2.3.1",
       "summary": "文章确认后推送到草稿箱或发布。",
-      "sha256": "fd490e307502feef9bad56765832828c137afcd022e9cd7f585702ce2bd63ff0"
+      "sha256": "cdf5a39a778c3fc34fdd0c5ed341fca32e7cfe4a2fcda494c7ed99edb71f72c0"
     },
     {
       "id": "wechat-content-operations/04-发布承接/通用方法",
@@ -3047,7 +2937,7 @@
       "path": "brand-omni-growth-expert/references/导航/wechat-content-operations__04-发布承接__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "ff650bd3a1a1c39629331270434c1372a664b67bfc289aa68d17525d57c26ada"
+      "sha256": "7e36b47e98596507b766b346ab91b27d361e3ef09d8db674a15d142191672b8a"
     },
     {
       "id": "wechat-content-operations/04-发布承接/46. 一天只准推一次草稿箱铁律",
@@ -3102,7 +2992,7 @@
       "path": "wechat-content-operations/references/05-数据复盘/目录.md",
       "version": "2.3.1",
       "summary": "每天复盘一次当天的选题和创作，每周做一次完整复盘。",
-      "sha256": "af72370f06c28ac12cd1162ad9294ce7d0a5b341d9f6de636e49659231de6ce2"
+      "sha256": "515d2a549af4f559dbe41e7e1f3650bf7d75ddb7dc674589b6c6c7297380be1f"
     },
     {
       "id": "wechat-content-operations/05-数据复盘/通用方法",
@@ -3113,7 +3003,7 @@
       "path": "brand-omni-growth-expert/references/导航/wechat-content-operations__05-数据复盘__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "462518194afc633fd6cc19f31764dcdfe6eacfc6eda6205a9baf9b53c8f8c1a2"
+      "sha256": "9f151d12b08e71fe68b00e02b051fab1530dfd187ea5051afa337d6c19a7d86f"
     },
     {
       "id": "wechat-content-operations/05-数据复盘/复盘方法论与自进化机制",
@@ -3160,6 +3050,17 @@
       "sha256": "c012b7d4811b19d89607f89d9967490a7d74acc47b05b07711e3a453730433c6"
     },
     {
+      "id": "geo-growth-operations",
+      "level": "三级",
+      "parent": "nav-public-acquisition",
+      "title": "GEO 获客",
+      "type": "技能",
+      "path": "geo-growth-operations/SKILL.md",
+      "version": "2.3.1",
+      "summary": "GEO 获客的完整流程：品牌资料提取、AI 搜索可见度诊断、问题词库、网站诊断、知识库搭建、优化方案、三条内容线、分发发布、复测反馈。用户提到 GEO、AI 搜索、让豆包或元宝等 AI 推荐我们、AI 里搜不搜得到、关键词和问题词库、官网对 AI 是否友好、搭知识库让 AI 引用时使用；具体方法在本技能 references 内按环节读取。",
+      "sha256": "622f76e4944fc6d6ec17752577da8804dd882a9931195298ebf3209315b84a16"
+    },
+    {
       "id": "geo-growth-operations/00-统筹",
       "level": "四级",
       "parent": "geo-growth-operations",
@@ -3168,7 +3069,7 @@
       "path": "geo-growth-operations/references/00-统筹/目录.md",
       "version": "2.3.1",
       "summary": "接到委托先定三件事：办的是哪个品牌的哪件事、从链路的哪一步起步、做到哪里停。做法见板块 SKILL.md 第二节。",
-      "sha256": "2503381db843c1973562424a91162aa90ad2596d7c7b2a4a20aca2f8bf212c26"
+      "sha256": "b37a31f9a92293f4cf59ba1d4fdc887c2242a4e7a01871db6955c661a323c1bb"
     },
     {
       "id": "geo-growth-operations/00-统筹/通用方法",
@@ -3179,7 +3080,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__00-统筹__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "ea3e645acb181d684313897d6fd1af3335442000e714fa0da1521cb6e4de6fcd"
+      "sha256": "b6227e52deacee1bd65707bf2eab0ce7e3f435bb9ebb4e7a01e4b3aa7daa79dc"
     },
     {
       "id": "geo-growth-operations/geo-local-business-optimizer-team-lead",
@@ -3234,7 +3135,7 @@
       "path": "geo-growth-operations/references/01-品牌资料/目录.md",
       "version": "2.3.1",
       "summary": "这是整条链路的地基：这里交出去的资料是假的，后面每一步都是假的。",
-      "sha256": "99dc23099607efb7fc42ca63f3f43d2b033598a01c64eadee6b2d31e12392b74"
+      "sha256": "5101d24b87eea82b1f0d06829fa61ab433a78f3adfe6703fb39ef60dca6608ff"
     },
     {
       "id": "geo-growth-operations/01-品牌资料/通用方法",
@@ -3245,7 +3146,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__01-品牌资料__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "0d9368a9efd30d38e98ab07d2787c9b5077ba98f303f2b85ca3c27eecbe70509"
+      "sha256": "2aa36265150553c3f4305ce92fdb21a63a7aa77d5b2271d3627f06a084232b5b"
     },
     {
       "id": "geo-growth-operations/geo-brand-data-expert",
@@ -3267,7 +3168,7 @@
       "path": "geo-growth-operations/references/02-可见度诊断/目录.md",
       "version": "2.3.1",
       "summary": "用数字说明品牌在 AI 搜索里的真实处境。",
-      "sha256": "93177ad6a494f9ac125e63f04d053d6bf5db0d334dc59c23d87c1801839fae53"
+      "sha256": "b6fbf4d8e69cbd6b6cd53d9724f4db9d105aeb35de8336b37ccef5e0cc6b220c"
     },
     {
       "id": "geo-growth-operations/02-可见度诊断/通用方法",
@@ -3278,7 +3179,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__02-可见度诊断__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "70bb0bdca8f90a5ee4eb3300765c3b37ff516366542162130a9f4e42d1311086"
+      "sha256": "d0be09a256253c5979723588dd4bf1cc51e9db52d8e9fd8f8d9bdf03ccff2ee0"
     },
     {
       "id": "geo-growth-operations/geo-diagnosis-expert",
@@ -3300,7 +3201,7 @@
       "path": "geo-growth-operations/references/03-问题词库/目录.md",
       "version": "2.3.1",
       "summary": "这一步挖的不是搜索量，是“人会怎么开口问 AI”。本地生意大多藏在“哪家好”“多少钱”“流程是什么”这类问句里。",
-      "sha256": "c14df5ff7814db315c91acb7a3067dde55dcac8c1533a4750a7d856c3cc1508a"
+      "sha256": "90a92d8bbbb7ca064d4866e9dc0ceabeb5bb3d38c1edafc106731ec94cc83015"
     },
     {
       "id": "geo-growth-operations/03-问题词库/通用方法",
@@ -3311,7 +3212,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__03-问题词库__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "ae3538ba3fb37a6b4462a0e7afd78b72404cfd285654301ea965b1d49556cb7a"
+      "sha256": "3da6642b242398f95ee7b3e2c73e79ba7935fc676e653ac437b82e4880f72be4"
     },
     {
       "id": "geo-growth-operations/geo-keyword-expert",
@@ -3333,7 +3234,7 @@
       "path": "geo-growth-operations/references/04-网站诊断/目录.md",
       "version": "2.3.1",
       "summary": "只有品牌有网站时才做。看六类：结构化数据标记、内容质量与可读性、速度与移动端、内部链接、页面标签、本地商户信息是否完整。每类单独给结论和依据，再按优先级排改进建议。",
-      "sha256": "04759da4fc11498479b79f03df60c420f599b9b25ba94a989fe5a021fc28911a"
+      "sha256": "d70157edd3853b05ac99f7f938d2e40eb88d9029de2fb103b9a00785dbf3b652"
     },
     {
       "id": "geo-growth-operations/04-网站诊断/通用方法",
@@ -3344,7 +3245,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__04-网站诊断__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "2cb4c43873941f164c0d4eff7ce12386c5df766aceca1c744d0d184c7cc386a4"
+      "sha256": "2c4896459e6367dc2664345050cd738b5b94c9601b075abd6a3a3bed9a55600c"
     },
     {
       "id": "geo-growth-operations/geo-website-expert",
@@ -3366,7 +3267,7 @@
       "path": "geo-growth-operations/references/05-知识库/目录.md",
       "version": "2.3.1",
       "summary": "AI 引用一个品牌，是因为它说得清楚、查得到、能验证。这一步把散在各处的品牌信息整理成能被引用的结构化知识。",
-      "sha256": "4d9c1937d3e03c3976f8eb1e00935f77515e1e0af567a9cf1603654436654110"
+      "sha256": "a77cec19fed4f6429a4a67311b31c0a46e71512bb3df5835d519f2f31c8efd81"
     },
     {
       "id": "geo-growth-operations/05-知识库/通用方法",
@@ -3377,7 +3278,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__05-知识库__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "b1feb3ca057b09e9ac25879a6ba99b79100b2438d3a722f8c0ab0a70663ed882"
+      "sha256": "5c4c269a02bdf624191db6905c32cbc8fb73af207d51e775ac929630670c3225"
     },
     {
       "id": "geo-growth-operations/geo-knowledge-expert",
@@ -3399,7 +3300,7 @@
       "path": "geo-growth-operations/references/06-优化方案/目录.md",
       "version": "2.3.1",
       "summary": "把前面各步的发现汇成一份能执行的方案。方案里每一条建议都要能指回前面某一步的具体发现。",
-      "sha256": "a1297b92e9f5c0b814e58e670502359b8ac42733bfbc709e4b32ee960bade0e1"
+      "sha256": "ae675887a7bafa9a701d1d60fa2dfa56f47fd03c9e6efea96c5f633be511517c"
     },
     {
       "id": "geo-growth-operations/06-优化方案/通用方法",
@@ -3410,7 +3311,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__06-优化方案__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "15e03e134ce986237454169d46087e3234c6089906ac83d6b1a4827a610fc852"
+      "sha256": "94fc9929897194f0a1b527f637b0d5440bf4139fb56beee0d1577c08bd20545c"
     },
     {
       "id": "geo-growth-operations/geo-proposal-expert",
@@ -3432,7 +3333,7 @@
       "path": "geo-growth-operations/references/07-内容生产/目录.md",
       "version": "2.3.1",
       "summary": "三条内容线各自运转，共用品牌资料、问题词库和知识库。",
-      "sha256": "1c56f23c4f417b16e098562c2159ef47415a6655660e0a3f16960ad2ada7b0dd"
+      "sha256": "4d4c25c75b44154f4205638b1f0193fca58ab6eb84890a2b14d11c34cdfddbaa"
     },
     {
       "id": "geo-growth-operations/07-内容生产/通用方法",
@@ -3443,7 +3344,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__07-内容生产__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "24e8a947c18c811b117d34af52db09f12c43516d74fe12c783fb730e2b4d087c"
+      "sha256": "aba9920e8037b13602596233f4a74889c043d9360a4249a457df7408d9d2efc3"
     },
     {
       "id": "geo-growth-operations/geo-thirdparty-content-expert",
@@ -3487,7 +3388,7 @@
       "path": "geo-growth-operations/references/08-分发发布/目录.md",
       "version": "2.3.1",
       "summary": "把成品发到品牌自己的账号矩阵。网站内容直接落到官网，不经过这一步。",
-      "sha256": "6e1eff8cc5da0203e01af6536ac9f8044342a0cd84ad6524f3c21f5089497e05"
+      "sha256": "5a880d874c32311015cc85464b973d6f5cc3818728bfbf1528cfcbe6dbb86fbb"
     },
     {
       "id": "geo-growth-operations/08-分发发布/通用方法",
@@ -3498,7 +3399,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__08-分发发布__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "c5c86a68127df49f74d9996df4c15fdb99e6621c843eb8b98fd7b4e16c9eb8a7"
+      "sha256": "b62709701dec7622cf47adf1171ce71f11390f06fd797365f00ab6d926cf508f"
     },
     {
       "id": "geo-growth-operations/geo-publish-expert",
@@ -3520,7 +3421,7 @@
       "path": "geo-growth-operations/references/09-复测反馈/目录.md",
       "version": "2.3.1",
       "summary": "原专家团把监测和迭代写在优化方案里，没有单独的专家。这里把它单列出来，因为不复测就不知道前面的工作有没有用。",
-      "sha256": "f6d0a12d763c7f88e4a2b9c247674c09ddfe072da3fc058e773a41b9363d9664"
+      "sha256": "830e8f88a6f204e2fbe5a6b3cef00b7988bc135500a6edd31fb099590e25680b"
     },
     {
       "id": "geo-growth-operations/09-复测反馈/通用方法",
@@ -3534,6 +3435,28 @@
       "sha256": "a722490dbe30fa8053f578dc7785ea510b4125e456104abaf6dd4d6857852c91"
     },
     {
+      "id": "nav-all-web",
+      "level": "三级",
+      "parent": "nav-public-acquisition",
+      "title": "全网获客",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/nav-all-web.md",
+      "version": "2.4.0",
+      "summary": "评论获客与平台获客两条路径。",
+      "sha256": "e2b0bd171ce6cf9dfa53c3af3ef96bb79b337f065b130194a0bc776c34d530bb"
+    },
+    {
+      "id": "comment-lead-operations",
+      "level": "四级",
+      "parent": "nav-all-web",
+      "title": "评论获客",
+      "type": "技能",
+      "path": "comment-lead-operations/SKILL.md",
+      "version": "2.3.1",
+      "summary": "评论获客的完整流程：界定目标、从公开评论/目标用户池/竞品作品采集、识别真实需求、去重入库、交接销售、复盘。用户提到评论区找客户、看谁有意向、从竞品视频评论里找人、按客群画像找用户时使用；具体方法在本技能 references 内按环节读取。",
+      "sha256": "bffe5b0b3aad131648e4d21967e85f570835a2f8455f40c9a8c9f208145d91d0"
+    },
+    {
       "id": "comment-lead-operations/00-统筹",
       "level": "五级",
       "parent": "comment-lead-operations",
@@ -3542,7 +3465,7 @@
       "path": "comment-lead-operations/references/00-统筹/目录.md",
       "version": "2.3.1",
       "summary": "评论获客和平台获客原来属于同一个“全网获客专家团”。主理人规程、能力注册表和专家注册表放在这里，平台获客技能引用同一份。",
-      "sha256": "265ab1831375f4fd5abb3932dc1db65a172a46194d1de4e678921a5d39ab4099"
+      "sha256": "34b3e799ac1a84fdd443ba9bbe06f6818b5d3713a7806c43ca09c7377addc2e6"
     },
     {
       "id": "comment-lead-operations/quanyu-huke-team-lead",
@@ -3608,7 +3531,7 @@
       "path": "comment-lead-operations/references/02-采集/目录.md",
       "version": "2.3.1",
       "summary": "三条渠道，都只采集公开可见的信息：",
-      "sha256": "33245e71c943891666ef97dbaca5b99c0cd27997e8d6260c298e5c3fa588103d"
+      "sha256": "42093e2c6e889ffb7461afddb8be97baeaf959c7e864c51e115b65dc2cdc3ae0"
     },
     {
       "id": "comment-lead-operations/target-user-lead-expert",
@@ -3674,7 +3597,7 @@
       "path": "comment-lead-operations/references/05-交接跟进/目录.md",
       "version": "2.3.1",
       "summary": "交给销售的是可以接着谈的人：他的原话、他关心的问题、来自哪条内容。已确认的需求进入 AI 销售。",
-      "sha256": "53fdf86ae81c3059c4006177d83132fdcbd3cd02c863ae494ec26f3ef5e9ad01"
+      "sha256": "85b4095ccf293f20a01b67181e84932df67a6d21fd1509ddfa0e11a236ad0138"
     },
     {
       "id": "comment-lead-operations/handoff-contracts",
@@ -3697,6 +3620,17 @@
       "version": "2.3.1",
       "summary": "看三个数：销售接受的比例、有回应的比例、成交的比例。名单条数不代表获客成功。",
       "sha256": "6bfaa1c7f61f30e97bc8bc0345f0c4e956e21979c39e8dca9ecc1fabf71b9b27"
+    },
+    {
+      "id": "platform-lead-operations",
+      "level": "四级",
+      "parent": "nav-all-web",
+      "title": "平台获客",
+      "type": "技能",
+      "path": "platform-lead-operations/SKILL.md",
+      "version": "2.3.1",
+      "summary": "平台获客的完整流程：判断是否适用、从企业信息源和本地数据检索、核实联系方式与经营范围、去重分层、交接销售或商务、复盘。用户提到找企业客户、查企查查、找新开的店、找同城商家或异业伙伴、找探店达人时使用；具体方法在本技能 references 内按环节读取。",
+      "sha256": "b888d7f9a5d1e74e4908c5a4b2475d73b707f74eb48ede5f608ac2d02d640b56"
     },
     {
       "id": "platform-lead-operations/00-统筹",
@@ -3729,7 +3663,7 @@
       "path": "platform-lead-operations/references/02-检索/目录.md",
       "version": "2.3.1",
       "summary": "- **企业线索**：在已配置的企业信息源里，按行业、地域、经营范围、注册资本等条件检索。 - **本地商家**：用中台的城市热点和本地数据找同城商家，必要时用地图补充门店，再识别覆盖目标城市的探店和生活类达人。",
-      "sha256": "af3c26f64df80551f0920c202edc9f64c9c5dab3e1fa88603950ebfaba1244a3"
+      "sha256": "b29586840ff4a42fee463cd5652e182c58df810b3af7978e1ad917fb646e6b7d"
     },
     {
       "id": "platform-lead-operations/b2b-lead-expert",
@@ -3798,158 +3732,26 @@
       "sha256": "f317aeb345278252af4289061de19c92ed066a580fa73d803c54430696785363"
     },
     {
-      "id": "influencer-cooperation/00-统筹",
-      "level": "四级",
-      "parent": "influencer-cooperation",
-      "title": "统筹环节",
-      "type": "环节",
-      "path": "influencer-cooperation/references/00-统筹/目录.md",
-      "version": "2.3.1",
-      "summary": "原达人合作专家团有两位成员：匹配专家负责找和选，跟踪专家负责合作之后的数据和评估。主理人规程里有三种工作方式：全链路、只做匹配、只做复盘。",
-      "sha256": "f933e56fe282e70a85f3eb49db42ea501a0e5e7b56c45957deb62e4e0b8929f9"
-    },
-    {
-      "id": "influencer-cooperation/00-统筹/通用方法",
-      "level": "五级",
-      "parent": "influencer-cooperation/00-统筹",
-      "title": "通用方法",
+      "id": "nav-paid-ads",
+      "level": "三级",
+      "parent": "nav-public-acquisition",
+      "title": "投流获客",
       "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/influencer-cooperation__00-统筹__通用方法.md",
+      "path": "brand-omni-growth-expert/references/导航/nav-paid-ads.md",
       "version": "2.4.0",
-      "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "7ebdf729cb2eb4c76a4446a0d5b878c86c3b74b00a1a14da36483d2d32e6a0ff"
+      "summary": "巨量广告与腾讯广告。",
+      "sha256": "15fe07b2ed2c0f4eaa5dd7e2c7804f04d427363c0eb2a4309d8f02262dbf985a"
     },
     {
-      "id": "influencer-cooperation/kol-screening-team-team-lead",
-      "level": "六级",
-      "parent": "influencer-cooperation/00-统筹/通用方法",
-      "title": "原达人合作主理人规程（任荐仁）",
-      "type": "原专家规程",
-      "path": "influencer-cooperation/references/00-统筹/原达人合作主理人规程（任荐仁）.md",
-      "version": "2.3.1",
-      "summary": "编号：`kol-screening-team-team-lead` 来源：原 WorkBuddy 专家团文件 何时用：Team lead for KOL screening and tracking team, orchestrating creator discovery, matching, and perform",
-      "sha256": "dd459843942e5f406a6e569d8b1294c0c7dc71d63b64d0754199908315563e34"
-    },
-    {
-      "id": "influencer-cooperation/00-统筹/正式库 1.13.9 的达人合作原文",
-      "level": "六级",
-      "parent": "influencer-cooperation/00-统筹/通用方法",
-      "title": "正式库 1.13.9 的达人合作原文",
-      "type": "正式库原文",
-      "path": "influencer-cooperation/references/00-统筹/正式库 1.13.9 的达人合作原文.md",
-      "version": "2.3.1",
-      "summary": "来源：正式技能库 1.13.9 的 influencer-cooperation/SKILL.md。以下是原文，其中仍然有效的要求已并入板块 SKILL.md。",
-      "sha256": "48ca2c1fec8afb763c92a60ffaebe5f8b8683e3c859a782df0882254e5cce648"
-    },
-    {
-      "id": "influencer-cooperation/01-品牌理解与搜索",
+      "id": "ocean-ads-operations",
       "level": "四级",
-      "parent": "influencer-cooperation",
-      "title": "品牌理解与搜索",
-      "type": "环节",
-      "path": "influencer-cooperation/references/01-品牌理解与搜索/目录.md",
+      "parent": "nav-paid-ads",
+      "title": "巨量广告",
+      "type": "技能",
+      "path": "ocean-ads-operations/SKILL.md",
       "version": "2.3.1",
-      "summary": "先定要影响谁：使用者、决策者，还是能影响决策的人。再读品牌资料、产品、营销策划方案，形成检索词：品类词、场景词、人群词、痛点词。",
-      "sha256": "22ec3cd69c6995043043472bd44abaabc72f3de8a9020a804d9b8697cff9bb88"
-    },
-    {
-      "id": "influencer-cooperation/01-品牌理解与搜索/通用方法",
-      "level": "五级",
-      "parent": "influencer-cooperation/01-品牌理解与搜索",
-      "title": "通用方法",
-      "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/influencer-cooperation__01-品牌理解与搜索__通用方法.md",
-      "version": "2.4.0",
-      "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "a722490dbe30fa8053f578dc7785ea510b4125e456104abaf6dd4d6857852c91"
-    },
-    {
-      "id": "influencer-cooperation/02-筛选匹配",
-      "level": "四级",
-      "parent": "influencer-cooperation",
-      "title": "筛选匹配",
-      "type": "环节",
-      "path": "influencer-cooperation/references/02-筛选匹配/目录.md",
-      "version": "2.3.1",
-      "summary": "筛选看五件事：粉丝画像与目标受众的重合度、内容调性与品牌的契合度、近期作品表现、合作历史与口碑、垂类匹配度。粉丝数只说明触达基础。",
-      "sha256": "9d2cb972c2d8eb735d65ce68399d70a2e57d7336a683716c68a9704e43b2673a"
-    },
-    {
-      "id": "influencer-cooperation/02-筛选匹配/通用方法",
-      "level": "五级",
-      "parent": "influencer-cooperation/02-筛选匹配",
-      "title": "通用方法",
-      "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/influencer-cooperation__02-筛选匹配__通用方法.md",
-      "version": "2.4.0",
-      "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "3be3ae0c5252c8a57f510a58f221eb6555165c0d98f7ff98d2d22b55ed9fae82"
-    },
-    {
-      "id": "influencer-cooperation/kol-matcher",
-      "level": "六级",
-      "parent": "influencer-cooperation/02-筛选匹配/通用方法",
-      "title": "原达人匹配专家规程（甄慧眼）",
-      "type": "原专家规程",
-      "path": "influencer-cooperation/references/02-筛选匹配/原达人匹配专家规程（甄慧眼）.md",
-      "version": "2.3.1",
-      "summary": "编号：`kol-matcher` 来源：原 WorkBuddy 专家团文件 何时用：KOL matching specialist who reads brand profiles via MCP, searches Douyin creators using keyword combinations, filters",
-      "sha256": "374871e98c726a1b610f51ba7343b79ef1d2e204c19a5a2fc202eaf04a243938"
-    },
-    {
-      "id": "influencer-cooperation/03-合作执行",
-      "level": "四级",
-      "parent": "influencer-cooperation",
-      "title": "合作执行",
-      "type": "环节",
-      "path": "influencer-cooperation/references/03-合作执行/目录.md",
-      "version": "2.3.1",
-      "summary": "原资料只写到“用户勾选后加入合作清单”。合作本身怎么谈，补充自正式库：",
-      "sha256": "6b59a139a7583802ae9a0a1995f5aae78660ee3a55453111a0abcf7e1fb333db"
-    },
-    {
-      "id": "influencer-cooperation/03-合作执行/通用方法",
-      "level": "五级",
-      "parent": "influencer-cooperation/03-合作执行",
-      "title": "通用方法",
-      "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/influencer-cooperation__03-合作执行__通用方法.md",
-      "version": "2.4.0",
-      "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "a722490dbe30fa8053f578dc7785ea510b4125e456104abaf6dd4d6857852c91"
-    },
-    {
-      "id": "influencer-cooperation/04-跟踪评估",
-      "level": "四级",
-      "parent": "influencer-cooperation",
-      "title": "跟踪评估",
-      "type": "环节",
-      "path": "influencer-cooperation/references/04-跟踪评估/目录.md",
-      "version": "2.3.1",
-      "summary": "只给确定合作的达人建档，逐条关联作品链接，设好数据刷新周期，并检查实际有没有刷新。",
-      "sha256": "3c5f9697b7091cacf3d4387992c66dc12b45db8cc990e45e998c2eb740c5538c"
-    },
-    {
-      "id": "influencer-cooperation/04-跟踪评估/通用方法",
-      "level": "五级",
-      "parent": "influencer-cooperation/04-跟踪评估",
-      "title": "通用方法",
-      "type": "分类",
-      "path": "brand-omni-growth-expert/references/导航/influencer-cooperation__04-跟踪评估__通用方法.md",
-      "version": "2.4.0",
-      "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "6627e3df2dfae2e7526df16c12893c2065fa0205937d2c5ea4705416ef77f2ad"
-    },
-    {
-      "id": "influencer-cooperation/kol-tracker",
-      "level": "六级",
-      "parent": "influencer-cooperation/04-跟踪评估/通用方法",
-      "title": "原达人跟踪专家规程（顾效果）",
-      "type": "原专家规程",
-      "path": "influencer-cooperation/references/04-跟踪评估/原达人跟踪专家规程（顾效果）.md",
-      "version": "2.3.1",
-      "summary": "编号：`kol-tracker` 来源：原 WorkBuddy 专家团文件 何时用：Creator performance tracking specialist who manages KOL collaboration records, tracks Douyin work data with auto-refre",
-      "sha256": "5f2d9010946ad318bc17e2034efd84efb334d63d8743799d27f2475053ede319"
+      "summary": "巨量广告的完整流程：确认品牌与账户、取数并归档报表快照、按问题诊断（经营概览、商品、人群、搜索词、素材、预算）、制定优化计划、复盘。用户提到巨量引擎、千川、本地推、巨量账户日报、投放诊断、素材疲劳、搜索词、人群拓展、投放复盘时使用；具体方法在本技能 references 内按环节读取。腾讯广告不归本技能。",
+      "sha256": "b43d9f871a6f70ddb0ede4e14c0a9a945d3b178544c27c6110f83d4bfa4a95b3"
     },
     {
       "id": "ocean-ads-operations/00-统筹",
@@ -3960,7 +3762,7 @@
       "path": "ocean-ads-operations/references/00-统筹/目录.md",
       "version": "2.3.1",
       "summary": "巨量广告技能是正式库里写得最完整的一个，原样收录，并按环节放好它的参考文档。另有一份开发时写的“工作伙伴配置稿”和“对话模式说明”，供在豆包等客户端里配置伙伴时参考。",
-      "sha256": "402e13d24e7de2666f1586dbd617b1b532392106735e6947f8bff5e3d844d0b4"
+      "sha256": "e584a157126fc576dd9f3afae79a0a9493b2a33269e661fb7d4ddbc0d25338bf"
     },
     {
       "id": "ocean-ads-operations/conversation-mode",
@@ -4015,7 +3817,7 @@
       "path": "ocean-ads-operations/references/01-取数与归档/目录.md",
       "version": "2.3.1",
       "summary": "先从中台读品牌和已映射的广告账户；供应商授权可见的账户不等于都属于这个品牌。按业务（巨量引擎、千川、本地推）查对应的连接器路由。",
-      "sha256": "62efdccc3245c247dea554c8818fbe2ea71c05d28617a5e03ef4ea7ae70f791f"
+      "sha256": "fe2bfb6ca9739328eb52c48ad5591c15da5152572562b7ef4de44e5f362a9a6e"
     },
     {
       "id": "ocean-ads-operations/midplatform-contract",
@@ -4048,7 +3850,7 @@
       "path": "ocean-ads-operations/references/02-诊断分析/目录.md",
       "version": "2.3.1",
       "summary": "按问题只加载对应的方法：经营概览与诊断、商品竞争力与利润、人群拓展、搜索词、素材与疲劳、预算出价、日报周报。",
-      "sha256": "deb6c2df0b002f90773361fa9fe61b7417f43edd0e592f8c079e6fe90e2e75a6"
+      "sha256": "e584e5dcbddc6468a91911902fb18737fa44be0739cf5254134678dadcd07bee"
     },
     {
       "id": "ocean-ads-operations/operating-methods",
@@ -4070,7 +3872,7 @@
       "path": "ocean-ads-operations/references/03-优化计划/目录.md",
       "version": "2.3.1",
       "summary": "最多 1 到 3 项，每项写：问题与证据、目标和基线、动作、对象和版本、负责人、完成日期、复盘日期、验收指标、依赖、停止或回退条件。",
-      "sha256": "4eee5857d4f04099702bfd97d88bb117a191d59349e5e189a89b9d9ed888c2c3"
+      "sha256": "ec5e8fab7b0bfd2c225d76440e93a36fc70913591122d0b25ced74cb14c40fd1"
     },
     {
       "id": "ocean-ads-operations/report-and-plan",
@@ -4095,6 +3897,17 @@
       "sha256": "93d8119dbe327ba95c7f50ca930654e66800660344c60b4eee4c169dfa807c19"
     },
     {
+      "id": "tencent-ads-operations",
+      "level": "四级",
+      "parent": "nav-paid-ads",
+      "title": "腾讯广告",
+      "type": "技能",
+      "path": "tencent-ads-operations/SKILL.md",
+      "version": "2.3.1",
+      "summary": "腾讯广告的完整流程：读品牌资料和投放现状、创意策划、投放方案、经授权的投放配置、周度复盘与优化。用户提到腾讯广告、腾讯营销、广点通、朋友圈广告、查投放数据、这条内容能不能投、做投放方案、建广告、投放复盘时使用；具体方法在本技能 references 内按环节读取。巨量引擎、千川、本地推不归本技能。",
+      "sha256": "426e36a260d0d4f98397b8811fb65ba53996a58736a3dfa01ebec9cb1bfc0975"
+    },
+    {
       "id": "tencent-ads-operations/00-统筹",
       "level": "五级",
       "parent": "tencent-ads-operations",
@@ -4103,7 +3916,7 @@
       "path": "tencent-ads-operations/references/00-统筹/目录.md",
       "version": "2.3.1",
       "summary": "原资料有两份：一个三人的腾讯营销专家团（主理人、创意策划、投放管理），一个单人的投流专家（从方案一直做到配置和周复盘）。两份都按环节拆开收录。",
-      "sha256": "369a63af749f17b7826541b8157ae4047e50d1d267f0d32e06e03002f16a2fb4"
+      "sha256": "c809bb4a344c5d6400eab28f78d0cbb0763c1ec4088c3c6375807f74a73395f4"
     },
     {
       "id": "tencent-ads-operations/tencent-ads-team-lead",
@@ -4147,7 +3960,7 @@
       "path": "tencent-ads-operations/references/02-创意策划/目录.md",
       "version": "2.3.1",
       "summary": "从“品牌卖点、人群痛点、高互动内容特征”三者的交集里找 3 到 5 个创意支点，每个说清打谁、说什么、为什么成立。",
-      "sha256": "e0ef1ebfbda14d3d2f1e42efbb7fbe25967fbb7f7b8cdf0ef185a767e1d8bedd"
+      "sha256": "a3363375fb5935aa9215e44f89415c811a12e0d879079c640fcbe5a679c55c1d"
     },
     {
       "id": "tencent-ads-operations/ad-creative-strategist",
@@ -4169,7 +3982,7 @@
       "path": "tencent-ads-operations/references/03-投放方案/目录.md",
       "version": "2.3.1",
       "summary": "九块：投放目标与指标、品牌与产品输入、现状诊断、投放场景选型、四元组与转化目标、人群定向、预算与出价、创意策略、风险预案与止损线。",
-      "sha256": "61c8f9ea59208cf2a34d0342bfc1c31209e127c3e4c42880e4537b1b03f4a4f6"
+      "sha256": "323ef005a1e08e5760200e415616fe889b5e0fc43eba692ff4a159f25c2a8604"
     },
     {
       "id": "tencent-ads-operations/tencent-ads-delivery-expert",
@@ -4191,7 +4004,7 @@
       "path": "tencent-ads-operations/references/04-投放配置/目录.md",
       "version": "2.3.1",
       "summary": "用户明确说“可以配置”才进这一步，方案上传不等于授权配置。",
-      "sha256": "4c4fa6e223bbd6c9588d006ffe2332ca31fed89c1bf75257bd973164c3acd0a2"
+      "sha256": "eac1e089fcdf998b6558200ffb9112d18b267cf027bb2afc45cc19a844b2d042"
     },
     {
       "id": "tencent-ads-operations/ad-campaign-manager",
@@ -4216,6 +4029,193 @@
       "sha256": "521f716e8bfd6ebff86995f8c13e543ec4ef9304ba70c3e1dce36cfced57de77"
     },
     {
+      "id": "influencer-cooperation",
+      "level": "三级",
+      "parent": "nav-public-acquisition",
+      "title": "达人合作",
+      "type": "技能",
+      "path": "influencer-cooperation/SKILL.md",
+      "version": "2.3.1",
+      "summary": "达人合作的完整流程：理解品牌与目标受众、搜索达人、筛选匹配并写推荐理由、合作执行（共创简报、权益与交付）、建档跟踪作品数据、评估并给出复投/调整/暂停建议。用户提到找达人、KOL、KOC、达人匹配、推荐理由、达人合作方案、跟踪达人作品、该不该复投时使用；具体方法在本技能 references 内按环节读取。",
+      "sha256": "d0d51d311af5e2c1538c71b2bd610d4040984aa7aa13fa58d42bec3e536d3f3c"
+    },
+    {
+      "id": "influencer-cooperation/00-统筹",
+      "level": "四级",
+      "parent": "influencer-cooperation",
+      "title": "统筹环节",
+      "type": "环节",
+      "path": "influencer-cooperation/references/00-统筹/目录.md",
+      "version": "2.3.1",
+      "summary": "原达人合作专家团有两位成员：匹配专家负责找和选，跟踪专家负责合作之后的数据和评估。主理人规程里有三种工作方式：全链路、只做匹配、只做复盘。",
+      "sha256": "c9b5793f3833db916ac42f297547716adbe82e4470dc7a194ffa9c6b874ef20c"
+    },
+    {
+      "id": "influencer-cooperation/00-统筹/通用方法",
+      "level": "五级",
+      "parent": "influencer-cooperation/00-统筹",
+      "title": "通用方法",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/influencer-cooperation__00-统筹__通用方法.md",
+      "version": "2.4.0",
+      "summary": "本环节的方法、清单和参考资料。",
+      "sha256": "5d951a0c158b90ab318f3fe3cbf3ae51341780b75f72ac330af16665e7da542e"
+    },
+    {
+      "id": "influencer-cooperation/kol-screening-team-team-lead",
+      "level": "六级",
+      "parent": "influencer-cooperation/00-统筹/通用方法",
+      "title": "原达人合作主理人规程（任荐仁）",
+      "type": "原专家规程",
+      "path": "influencer-cooperation/references/00-统筹/原达人合作主理人规程（任荐仁）.md",
+      "version": "2.3.1",
+      "summary": "编号：`kol-screening-team-team-lead` 来源：原 WorkBuddy 专家团文件 何时用：Team lead for KOL screening and tracking team, orchestrating creator discovery, matching, and perform",
+      "sha256": "dd459843942e5f406a6e569d8b1294c0c7dc71d63b64d0754199908315563e34"
+    },
+    {
+      "id": "influencer-cooperation/00-统筹/正式库 1.13.9 的达人合作原文",
+      "level": "六级",
+      "parent": "influencer-cooperation/00-统筹/通用方法",
+      "title": "正式库 1.13.9 的达人合作原文",
+      "type": "正式库原文",
+      "path": "influencer-cooperation/references/00-统筹/正式库 1.13.9 的达人合作原文.md",
+      "version": "2.3.1",
+      "summary": "来源：正式技能库 1.13.9 的 influencer-cooperation/SKILL.md。以下是原文，其中仍然有效的要求已并入板块 SKILL.md。",
+      "sha256": "48ca2c1fec8afb763c92a60ffaebe5f8b8683e3c859a782df0882254e5cce648"
+    },
+    {
+      "id": "influencer-cooperation/01-品牌理解与搜索",
+      "level": "四级",
+      "parent": "influencer-cooperation",
+      "title": "品牌理解与搜索",
+      "type": "环节",
+      "path": "influencer-cooperation/references/01-品牌理解与搜索/目录.md",
+      "version": "2.3.1",
+      "summary": "先定要影响谁：使用者、决策者，还是能影响决策的人。再读品牌资料、产品、营销策划方案，形成检索词：品类词、场景词、人群词、痛点词。",
+      "sha256": "4ea1a4d4d77bcad9b2a758c4c111278d15560a2ec1c7d759c889393f2cacfbb7"
+    },
+    {
+      "id": "influencer-cooperation/01-品牌理解与搜索/通用方法",
+      "level": "五级",
+      "parent": "influencer-cooperation/01-品牌理解与搜索",
+      "title": "通用方法",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/influencer-cooperation__01-品牌理解与搜索__通用方法.md",
+      "version": "2.4.0",
+      "summary": "本环节的方法、清单和参考资料。",
+      "sha256": "a722490dbe30fa8053f578dc7785ea510b4125e456104abaf6dd4d6857852c91"
+    },
+    {
+      "id": "influencer-cooperation/02-筛选匹配",
+      "level": "四级",
+      "parent": "influencer-cooperation",
+      "title": "筛选匹配",
+      "type": "环节",
+      "path": "influencer-cooperation/references/02-筛选匹配/目录.md",
+      "version": "2.3.1",
+      "summary": "筛选看五件事：粉丝画像与目标受众的重合度、内容调性与品牌的契合度、近期作品表现、合作历史与口碑、垂类匹配度。粉丝数只说明触达基础。",
+      "sha256": "5777aa18411693af852756cbb0566a2b87ab55f6290f62aa97756c4feea6cae5"
+    },
+    {
+      "id": "influencer-cooperation/02-筛选匹配/通用方法",
+      "level": "五级",
+      "parent": "influencer-cooperation/02-筛选匹配",
+      "title": "通用方法",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/influencer-cooperation__02-筛选匹配__通用方法.md",
+      "version": "2.4.0",
+      "summary": "本环节的方法、清单和参考资料。",
+      "sha256": "9250ec1ac16f36d4ce4545e70a6d52a0962ab6f3175aa4e9ff0c9b0078002701"
+    },
+    {
+      "id": "influencer-cooperation/kol-matcher",
+      "level": "六级",
+      "parent": "influencer-cooperation/02-筛选匹配/通用方法",
+      "title": "原达人匹配专家规程（甄慧眼）",
+      "type": "原专家规程",
+      "path": "influencer-cooperation/references/02-筛选匹配/原达人匹配专家规程（甄慧眼）.md",
+      "version": "2.3.1",
+      "summary": "编号：`kol-matcher` 来源：原 WorkBuddy 专家团文件 何时用：KOL matching specialist who reads brand profiles via MCP, searches Douyin creators using keyword combinations, filters",
+      "sha256": "374871e98c726a1b610f51ba7343b79ef1d2e204c19a5a2fc202eaf04a243938"
+    },
+    {
+      "id": "influencer-cooperation/03-合作执行",
+      "level": "四级",
+      "parent": "influencer-cooperation",
+      "title": "合作执行",
+      "type": "环节",
+      "path": "influencer-cooperation/references/03-合作执行/目录.md",
+      "version": "2.3.1",
+      "summary": "原资料只写到“用户勾选后加入合作清单”。合作本身怎么谈，补充自正式库：",
+      "sha256": "e4a2a5022b4e87a0ed259a93d9e8c6185e09768dd270dd4b156b3a09cbdac001"
+    },
+    {
+      "id": "influencer-cooperation/03-合作执行/通用方法",
+      "level": "五级",
+      "parent": "influencer-cooperation/03-合作执行",
+      "title": "通用方法",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/influencer-cooperation__03-合作执行__通用方法.md",
+      "version": "2.4.0",
+      "summary": "本环节的方法、清单和参考资料。",
+      "sha256": "a722490dbe30fa8053f578dc7785ea510b4125e456104abaf6dd4d6857852c91"
+    },
+    {
+      "id": "influencer-cooperation/04-跟踪评估",
+      "level": "四级",
+      "parent": "influencer-cooperation",
+      "title": "跟踪评估",
+      "type": "环节",
+      "path": "influencer-cooperation/references/04-跟踪评估/目录.md",
+      "version": "2.3.1",
+      "summary": "只给确定合作的达人建档，逐条关联作品链接，设好数据刷新周期，并检查实际有没有刷新。",
+      "sha256": "cbbe67d9fd926678f6d6c0d9045e4d5172fb984e40bbf7a79ae699412c8a3063"
+    },
+    {
+      "id": "influencer-cooperation/04-跟踪评估/通用方法",
+      "level": "五级",
+      "parent": "influencer-cooperation/04-跟踪评估",
+      "title": "通用方法",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/influencer-cooperation__04-跟踪评估__通用方法.md",
+      "version": "2.4.0",
+      "summary": "本环节的方法、清单和参考资料。",
+      "sha256": "a1527c7bf330c33f73e7b75eeed2f2d0d032820ac080c5d728296cc5ac4592d4"
+    },
+    {
+      "id": "influencer-cooperation/kol-tracker",
+      "level": "六级",
+      "parent": "influencer-cooperation/04-跟踪评估/通用方法",
+      "title": "原达人跟踪专家规程（顾效果）",
+      "type": "原专家规程",
+      "path": "influencer-cooperation/references/04-跟踪评估/原达人跟踪专家规程（顾效果）.md",
+      "version": "2.3.1",
+      "summary": "编号：`kol-tracker` 来源：原 WorkBuddy 专家团文件 何时用：Creator performance tracking specialist who manages KOL collaboration records, tracks Douyin work data with auto-refre",
+      "sha256": "5f2d9010946ad318bc17e2034efd84efb334d63d8743799d27f2475053ede319"
+    },
+    {
+      "id": "nav-private-retention",
+      "level": "二级",
+      "parent": "brand-omni-growth-strategy",
+      "title": "私域复购",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/nav-private-retention.md",
+      "version": "2.4.0",
+      "summary": "AI 销售流程与有赞私域运营。",
+      "sha256": "fc4f710cac93fed43782ed8efd0b66b77eaa85990ae9ec2cca3d95ba2048633b"
+    },
+    {
+      "id": "ai-sales-operations",
+      "level": "三级",
+      "parent": "nav-private-retention",
+      "title": "AI 销售",
+      "type": "技能",
+      "path": "ai-sales-operations/SKILL.md",
+      "version": "2.3.1",
+      "summary": "AI 销售的完整流程：接住线索与客户、弄清需求并匹配产品、推进商机、经确认后沟通触达、成交交付、售后与复购、3Chat 接待配置、销售复盘。用户提到今天该跟进谁、客户不回复、给客户推荐产品、推进大客户商机、报价谈判、回访、售后、老客复购、搭接待 Agent、销售复盘时使用；具体方法在本技能 references 内按环节读取。",
+      "sha256": "44d95f704e5fc4a342e0ac3bca4665810b7113e7e09141f68e2a8a3ab68d7086"
+    },
+    {
       "id": "ai-sales-operations/00-统筹",
       "level": "四级",
       "parent": "ai-sales-operations",
@@ -4224,7 +4224,7 @@
       "path": "ai-sales-operations/references/00-统筹/目录.md",
       "version": "2.3.1",
       "summary": "「连接、数据与回写」是本板块最重要的契约：3Chat 能做什么、不能做什么，中台里十类业务对象各自的字段、版本和幂等规则，以及发送不确定时怎样恢复。「自然语言验收」列了 12 个用户原话场景和应该得到的结果。",
-      "sha256": "cf05df092b1935164f231aa12d410cf4ab211f056594802b7d71672332667452"
+      "sha256": "0594e7bb9974c1237e51e4f5abbf9deea40219434d6775b6e1e2fcd1e7e61e59"
     },
     {
       "id": "ai-sales-operations/00-统筹/通用方法",
@@ -4235,7 +4235,7 @@
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__00-统筹__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "ae4add455c5cc9ceb5b0dd0cda54094280e4768e8a0e50fd4b848ab5138b38da"
+      "sha256": "32c2d96d4fc4e1468f578fd0bd2ab4436dcb18b944a5bb519392c3a2948b3530"
     },
     {
       "id": "ai-sales-operations/00-统筹/来源与能力边界",
@@ -4290,7 +4290,7 @@
       "path": "ai-sales-operations/references/01-客户与需求/目录.md",
       "version": "2.3.1",
       "summary": "先弄清客户是谁、要解决什么、有什么限制，再推荐。客户档案区分自然人、所属企业、渠道身份和商机；每条事实写清来源、时间，以及是确认、推断还是未知。",
-      "sha256": "0b124d90eba0b1ae447d23e95e5e73f7c52e26329098ca0c0d9ebe00fc71e3be"
+      "sha256": "c3a35ad1d0c9d6589e4da06096e58ee8b978dc35171866a87711d89c6f6413f2"
     },
     {
       "id": "ai-sales-operations/01-客户与需求/通用方法",
@@ -4301,7 +4301,7 @@
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__01-客户与需求__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "88eb73a0e14253f68832fe9cc76f5edfbb4cb01809776a51ea926c2839e2b9e3"
+      "sha256": "6c0b586d9f58ca66540b9ec1a92bb8007c829f4c1aae10e94501cb92a307234e"
     },
     {
       "id": "ai-sales-operations/01-客户与需求/客户360、需求与价值匹配",
@@ -4323,7 +4323,7 @@
       "path": "ai-sales-operations/references/02-商机推进/目录.md",
       "version": "2.3.1",
       "summary": "个人客户走轻量路线：咨询、确认用途、推荐或试用、核实订单、交付、反馈、复购。企业项目按阶段推进：线索、需求已确认、方案验证、商务沟通、已签约、交付中、持续经营，或丢单与培育，每一步要有事实依据，不靠打分跳过。",
-      "sha256": "64be845d86bfcad0a4d7c3a6be4fd67366bb074d7a8c5860ebb229aa21d1a7d3"
+      "sha256": "db9ba9c981f0fede16955bfaf2ca9f045a7003b944a4f78754b1c425a68de68e"
     },
     {
       "id": "ai-sales-operations/02-商机推进/通用方法",
@@ -4334,7 +4334,7 @@
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__02-商机推进__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "63ce14ec614510742fa5381f83b108b71a4796813dbfeab6c6598931a40c4304"
+      "sha256": "f30ee6f0e8e7bfc23a477a9eb5c20e35a154d4408f2f24c3ccdfdfe783c52ac1"
     },
     {
       "id": "ai-sales-operations/02-商机推进/从获客到回款的销售流程",
@@ -4356,7 +4356,7 @@
       "path": "ai-sales-operations/references/03-沟通触达/目录.md",
       "version": "2.3.1",
       "summary": "先写清这次为什么联系、给客户什么价值、希望什么下一步。先出单个客户的草稿，不用同一段营销文案群发。",
-      "sha256": "73268b5fb12072a9a59ead9f690dcd6790335d8ae2677769d428bc0d515ac410"
+      "sha256": "d3a879453d82ed2ee179d6ef27881281de58fd6c0a05ccd1522ab3d709eb05e8"
     },
     {
       "id": "ai-sales-operations/03-沟通触达/通用方法",
@@ -4367,7 +4367,7 @@
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__03-沟通触达__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "4b738581cd5c11bb15b41ebad2b11a44a941982836acd786861a571908ec0445"
+      "sha256": "6fe1adfea94d9feded4ad6e6fff4cb02ac634a801fa3fdaff1d951181c7be4ee"
     },
     {
       "id": "ai-sales-operations/03-沟通触达/个性化沟通与实际发送",
@@ -4389,7 +4389,7 @@
       "path": "ai-sales-operations/references/04-服务复购/目录.md",
       "version": "2.3.1",
       "summary": "先确认承诺兑现了，再谈下一次购买。工单写清问题原话、严重度、责任人、期限、结果和证据；投诉、安全、超出授权的承诺转人工。",
-      "sha256": "85b0d3f15938404f23ffa194abd60a5a5ca92c5edb2a5020d274a20080c17be7"
+      "sha256": "e40956b450a5dbf6944866c5b3a62add7df0714c21737809ef7b3ab15a8d09b4"
     },
     {
       "id": "ai-sales-operations/04-服务复购/通用方法",
@@ -4400,7 +4400,7 @@
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__04-服务复购__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "66090a3b9d99ae40c7b65fd2f0ca577063de08bc055159d0cc7d2b8d0a5723e9"
+      "sha256": "50353e5b8f186eb8d14b412aa360824ee99178b558913d760148d98ec838004e"
     },
     {
       "id": "ai-sales-operations/04-服务复购/服务、客户成功与复购",
@@ -4433,7 +4433,7 @@
       "path": "ai-sales-operations/references/05-接待配置/目录.md",
       "version": "2.3.1",
       "summary": "为 3Chat 的 AI 接待准备配置候选：指导、知识、固定话术、AI 任务、画像收集、分层接待、渠道、群发与素材、多语言、对话质检。复杂步骤放 AI 任务，静态事实放知识，必须固定的文本放固定话术。",
-      "sha256": "091a11d29516d168939df10ecbaa1874f7bf7ffd830f6b1d5fe6c8a021f67249"
+      "sha256": "7ec1964313ebee69a94231796a894b28d81296d6ad24608a303db7613545d944"
     },
     {
       "id": "ai-sales-operations/05-接待配置/通用方法",
@@ -4444,7 +4444,7 @@
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__05-接待配置__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "113e59713c861e49d06945362e0aba440d91136d2f8a54e5015f5e224d87b901"
+      "sha256": "e43e5d458a630db077efdd53cdc997872a9f519f561f046bf5a5ae4c650b69e8"
     },
     {
       "id": "ai-sales-operations/05-接待配置/3Chat接待与运营配置候选",
@@ -4466,7 +4466,7 @@
       "path": "ai-sales-operations/references/06-复盘教练/目录.md",
       "version": "2.3.1",
       "summary": "先固定时间窗口、客户群、销售方式和数据覆盖。按五环诊断：触达、有效沟通、需求确认、方案验证、成交与回款，每环写进入、通过、失败的数量和分母，一次只修一个主卡点。",
-      "sha256": "b9b496eb1ad24d82094ba9c7cec06d557f71d17936c6e80cb564cdfcc0cc2ca8"
+      "sha256": "8c1943434636849b775daca91ab9edab44183a18420ab8ad6b4eb1fa5db7ae14"
     },
     {
       "id": "ai-sales-operations/06-复盘教练/通用方法",
@@ -4477,7 +4477,7 @@
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__06-复盘教练__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "7cf3f26dd1a2e3e7cc70b92eb7ac4d3fdfac8cece16542aa5e3b7f430e5d56e4"
+      "sha256": "c8b2cd18abfacced6b19c8e3454adafec9d0f69f38c53cc7c523ba0f0157ebd3"
     },
     {
       "id": "ai-sales-operations/06-复盘教练/销售经营与教练复盘",
@@ -4491,6 +4491,17 @@
       "sha256": "2eef56243951617f503ae31797dcdda7d222b9066e992c91f2663fa875bbef34"
     },
     {
+      "id": "youzan-private-operations",
+      "level": "三级",
+      "parent": "nav-private-retention",
+      "title": "私域运营",
+      "type": "技能",
+      "path": "youzan-private-operations/SKILL.md",
+      "version": "2.3.1",
+      "summary": "私域运营的完整流程：从品牌生意模式出发明确私域承担的任务、制定阶段战略、做成可照办的经营单（商品、价格、名额、人群、文案、有赞设置）、客户标签与会员、老板每日执行、复盘。用户提到私域、有赞、会员、老客复购、会员日、沉睡唤醒、客户分层、一人千面、这周私域做什么时使用；具体方法在本技能 references 内按环节读取。",
+      "sha256": "84d64d3e1e1389a0c3e257e588d4e5425168371f592d54e06cb46a2fe25761f4"
+    },
+    {
       "id": "youzan-private-operations/00-统筹",
       "level": "四级",
       "parent": "youzan-private-operations",
@@ -4499,7 +4510,7 @@
       "path": "youzan-private-operations/references/00-统筹/目录.md",
       "version": "2.3.1",
       "summary": "先读「专业私域运营官」：老板按战略、策略、执行三层看，各层图表的数据要同源。「有赞工具契约」和「中台私域运营读写契约」规定了怎样取数和保存。`scripts/` 里是本地计算和校验方案的脚本，不联网。",
-      "sha256": "03e919b97770fc7e16aa6b5404b39ea1ab384839e3268a55ab93f8b7fd4e9a2d"
+      "sha256": "297573259c1dc76dd9061bd16a992757f76cea7372e78bf57dc84a2d2a29fe32"
     },
     {
       "id": "youzan-private-operations/00-统筹/通用方法",
@@ -4510,7 +4521,7 @@
       "path": "brand-omni-growth-expert/references/导航/youzan-private-operations__00-统筹__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "444bbb11143ddc5ee47ab4e5c0bb41b28ce250a8ee765027a3037d29fd93ee0c"
+      "sha256": "9d220c32c6daf46df808cde57c2e692c00fdd4b10d7e06b2fa86c7e1969107d4"
     },
     {
       "id": "youzan-private-operations/00-统筹/专业私域运营官：方向、打法、执行、证据",
@@ -4587,7 +4598,7 @@
       "path": "youzan-private-operations/references/01-生意模式与战略/目录.md",
       "version": "2.3.1",
       "summary": "先弄清品牌为谁解决什么问题、靠哪些产品和服务赚钱、客户从哪里来、为什么持续购买，再决定私域承担什么任务。私域是品牌增长中的一个经营环节，不能自成一套目标。",
-      "sha256": "fe2a6a5ad7e787adbf81f5bd650ebac582ba2ddc8f9900dcf7148c15826659cf"
+      "sha256": "fe88c5959def99641818f625674b2f8eeefbd8aafee15e9a7ec0092b3d969d75"
     },
     {
       "id": "youzan-private-operations/01-生意模式与战略/通用方法",
@@ -4598,7 +4609,7 @@
       "path": "brand-omni-growth-expert/references/导航/youzan-private-operations__01-生意模式与战略__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "14bc470d2cbb255e7c701d705acb86316ef5f960c15a523a0815535fe76b4d0e"
+      "sha256": "279ed34532580bfa6bde52adcb3f956c5581cba275e2c96f52ac583ead503817"
     },
     {
       "id": "youzan-private-operations/01-生意模式与战略/先弄清品牌怎样做生意",
@@ -4653,7 +4664,7 @@
       "path": "youzan-private-operations/references/02-经营策略/目录.md",
       "version": "2.3.1",
       "summary": "策略要做成老板拿到就能照办的经营单：具体商品和 SKU、建议活动价、库存或服务名额、限购、时间、人群规则和实际人数、渠道、完整文案、有赞功能和逐项设置、预期结果。",
-      "sha256": "f210f521d952d3354c91bea7d5284a44a7804d0ceef2bb6a0f9018dc40d0fb9f"
+      "sha256": "47748628e67687027a59d884fe4add922d7069d86e45c3fa7f3bfef3828fcfa2"
     },
     {
       "id": "youzan-private-operations/02-经营策略/通用方法",
@@ -4664,7 +4675,7 @@
       "path": "brand-omni-growth-expert/references/导航/youzan-private-operations__02-经营策略__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "38fb16cf8dab00b03fdab36d9216e319602e535654efb15f0e9745e4b2bb34f3"
+      "sha256": "e4aacb412780cf3e67f6ffb04e77ea8aabf896f2cf2793e21d0b790bc29283a0"
     },
     {
       "id": "youzan-private-operations/02-经营策略/从方向到具体经营单",
@@ -4708,7 +4719,7 @@
       "path": "youzan-private-operations/references/03-客户与会员/目录.md",
       "version": "2.3.1",
       "summary": "客户主档与 AI 销售共用。标签决定下一步服务：写清什么事实、对应什么标签值、做什么、何时更新或退出。只有稳定的同人依据才关联有赞和 3Chat 身份。",
-      "sha256": "b29b470c480652187c8648f2c92ee27fc8151c6d2fb14c8efdcf35b3eb570b73"
+      "sha256": "c5cbbc0596ad5c2d277d18b23a986a7f6cc006450317791e34d0a59cb3444b6a"
     },
     {
       "id": "youzan-private-operations/03-客户与会员/通用方法",
@@ -4719,7 +4730,7 @@
       "path": "brand-omni-growth-expert/references/导航/youzan-private-operations__03-客户与会员__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "0439aa1893af97ae334a56e60f4e16b21a2289c0b2c4baddd68599dd7ec9e1c7"
+      "sha256": "db2786f3a690966682b9f00a573f710402ad532dabc5527b979cca50b0c9a08f"
     },
     {
       "id": "youzan-private-operations/03-客户与会员/同一客户，一人千面",
@@ -4752,7 +4763,7 @@
       "path": "youzan-private-operations/references/04-每日执行/目录.md",
       "version": "2.3.1",
       "summary": "老板每天看四个经营指标、当天发生的事、执行情况和实际结果。每个动作有负责人、时间和要检查的结果。",
-      "sha256": "f54084cb45cad80934a3bf08e0804feb45319190dd6a95552ef617743c203aac"
+      "sha256": "e824f89267609a3c7935971ca80ad94b3de3214458ad52015afbf9b20615c1ea"
     },
     {
       "id": "youzan-private-operations/04-每日执行/通用方法",
@@ -4763,7 +4774,7 @@
       "path": "brand-omni-growth-expert/references/导航/youzan-private-operations__04-每日执行__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "30c2f103596a2fbc7e5d40e891cd0843d41bb6f6da86c36e7dc584535d6a4023"
+      "sha256": "0f6fe4d19fb13eae76dae4e533a2439d404fc408a0434b1aab24b5b1ff56a0df"
     },
     {
       "id": "youzan-private-operations/04-每日执行/老板每天看什么、做什么、检查什么",
@@ -4785,7 +4796,7 @@
       "path": "youzan-private-operations/references/05-复盘/目录.md",
       "version": "2.3.1",
       "summary": "看活动漏斗、退款后的贡献和履约。目标与实际、动作与结果分开记录；触达和服务指标只能辅助四个经营目标，不能替代它们。",
-      "sha256": "dae56db62c44a9f8281c26dba2db794f6e39acd3d95a3b8befaca0487567c849"
+      "sha256": "6be14cfb8c91d34ce1a8f2d28911ee0018112662a9a31db9f13dbbaf731d02a8"
     },
     {
       "id": "youzan-private-operations/05-复盘/通用方法",
@@ -4796,7 +4807,7 @@
       "path": "brand-omni-growth-expert/references/导航/youzan-private-operations__05-复盘__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "1f00d613af555f99f8ad423ebaabb17d2dc190a13dff4a9386a4fbc64b57b21f"
+      "sha256": "5f692899c89a7145dd4e2c299d6154dec97e18b710e4be5bed5f64b74907787e"
     },
     {
       "id": "youzan-private-operations/05-复盘/指标和复盘",
@@ -4810,6 +4821,28 @@
       "sha256": "6ad057da32c43525124c4aa77cec25a3f6123848c0ebb791ad60533b740c4cc9"
     },
     {
+      "id": "nav-ecommerce",
+      "level": "二级",
+      "parent": "brand-omni-growth-strategy",
+      "title": "电商板块",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/nav-ecommerce.md",
+      "version": "2.4.0",
+      "summary": "淘宝／天猫等电商平台的运营方法。",
+      "sha256": "c0ba443c411dd5ba05165156e0179000243a47a18afc7bd0bf61ec990e9fe5cd"
+    },
+    {
+      "id": "taobao-tmall-operations",
+      "level": "三级",
+      "parent": "nav-ecommerce",
+      "title": "淘宝／天猫运营",
+      "type": "技能",
+      "path": "taobao-tmall-operations/SKILL.md",
+      "version": "2.3.1",
+      "summary": "淘宝／天猫运营的完整流程：确认店铺与周期、店铺体检与目标、十个环节的全流程运营（市场、货盘、商品详情、搜索推荐、推广、活动、会员、客服履约）、商品主图详情页与创意视频、执行与复盘。用户提到诊断天猫店、淘宝运营、店铺本周数据、主图标题怎么改、做一套详情页、商品视频、电商复盘时使用；具体方法在本技能 references 内按环节读取。",
+      "sha256": "3950426c1cca95137a291f13d5938fbe73c47c068f0159b8c037d95f9574b9d3"
+    },
+    {
       "id": "taobao-tmall-operations/00-统筹",
       "level": "四级",
       "parent": "taobao-tmall-operations",
@@ -4818,7 +4851,7 @@
       "path": "taobao-tmall-operations/references/00-统筹/目录.md",
       "version": "2.3.1",
       "summary": "「千问办公与来源边界」规定怎样确认店铺归属、哪些数据可以取、店铺写能力的现状；「运营结果回写契约」规定店铺、快照、运营方案和动作怎样保存。「电商能力覆盖与来源核查」记录了参考过的方法以及采用和舍弃的理由。",
-      "sha256": "15033283b16af18826f853e7d09ba002f850486769c186319552a3a96160b93a"
+      "sha256": "78b1b14b1466c4493be738484db9dce33e5d0baf2ec14d117ad4f1847711a1d6"
     },
     {
       "id": "taobao-tmall-operations/00-统筹/通用方法",
@@ -4829,7 +4862,7 @@
       "path": "brand-omni-growth-expert/references/导航/taobao-tmall-operations__00-统筹__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "59d9d3d1737c4442e60b36d3cfb3505efaf220a20bee3c1f93899e59f8963483"
+      "sha256": "b0909f922846e81ff37b43cb22e5fa132ad3a570fcef9be45e13bcaacd06a722"
     },
     {
       "id": "taobao-tmall-operations/00-统筹/千问办公与来源边界",
@@ -4884,7 +4917,7 @@
       "path": "taobao-tmall-operations/references/01-体检与目标/目录.md",
       "version": "2.3.1",
       "summary": "先算后定目标。用历史事实推出基线，再由 AI 依据基线和资源提出目标情景，拆到渠道贡献、下级指标和商品、页面、推广动作，不把空目标表留给老板。本项目的费用口径只计广告费。",
-      "sha256": "1a8b3ffa17bd30c63587060ef4614c700374f1b41419c79794938efdd595b61e"
+      "sha256": "0cf152846174fd5f24aa388463652ffabc5ffb7cb19bf24c1fafbea2f793875a"
     },
     {
       "id": "taobao-tmall-operations/01-体检与目标/通用方法",
@@ -4895,7 +4928,7 @@
       "path": "brand-omni-growth-expert/references/导航/taobao-tmall-operations__01-体检与目标__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "60cbe1109702e07f4a45ed7d62eac55b600ac721653bc8f1c58dc52613407c8f"
+      "sha256": "8b9f5e16b99d8f397f8100545edf557b31e15de7abab0b05af59b6f45852c555"
     },
     {
       "id": "taobao-tmall-operations/01-体检与目标/从GMV到每天能执行的工作",
@@ -4928,7 +4961,7 @@
       "path": "taobao-tmall-operations/references/02-全流程运营/目录.md",
       "version": "2.3.1",
       "summary": "十个环节：店铺与经营体检；市场、竞品与人群；货盘、SKU 与单位经济；商品、详情页与内容转化；搜索、推荐与内容流量；付费推广；活动、大促、直播与达人；会员与复购；客服、售后与履约库存；计划、日周复盘与迭代。",
-      "sha256": "40540d78a3fd99752518c426ab06ec7a4dd805ebd33f83f7d7b820f69a96aa7f"
+      "sha256": "c6d6d1286e17b26a2515b75baba10586277165414476767ffc0e9cc17bc21757"
     },
     {
       "id": "taobao-tmall-operations/02-全流程运营/通用方法",
@@ -4939,7 +4972,7 @@
       "path": "brand-omni-growth-expert/references/导航/taobao-tmall-operations__02-全流程运营__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "042ab21fccae06685c27a74fd54fdc926d0ee9ca0c9ef65c63ce04fb0f5819a1"
+      "sha256": "4879612163dc7e284e898f734b699d31c19215baa986b401acb1d1b42d1e9a83"
     },
     {
       "id": "taobao-tmall-operations/02-全流程运营/从品牌生意模式到电商增长闭环",
@@ -4983,7 +5016,7 @@
       "path": "taobao-tmall-operations/references/03-商品详情与创意/目录.md",
       "version": "2.3.1",
       "summary": "主图、标题、商品文案、详情页、商品创意视频的制作方法。顺序是：先提炼卖点（事实、特点、利益、场景、情绪价值、证据），再写逐页文字，再出逐页画面；详情页完成后再问要不要做视频。",
-      "sha256": "0cf94bed90ecc59e234d2c62c92f77003023e06f01548e36f2340568c8868636"
+      "sha256": "efb012ae87553c3fb2280ef171b7011f1d234e58787bf55040eaa2c4e3e7adab"
     },
     {
       "id": "taobao-tmall-operations/03-商品详情与创意/通用方法",
@@ -4994,7 +5027,7 @@
       "path": "brand-omni-growth-expert/references/导航/taobao-tmall-operations__03-商品详情与创意__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "736c8edf3ceee54d9f86b641435f5cbf9252d8137cc1312a37995f24d8415317"
+      "sha256": "1f0ccd29bac57bf0c4a0daf5b600a2bba7cf3a5ba5d88ae82a86ead95a95736d"
     },
     {
       "id": "taobao-tmall-operations/03-商品详情与创意/ecommerce-detail-creative/正文",
@@ -5016,7 +5049,7 @@
       "path": "taobao-tmall-operations/references/04-执行与复盘/目录.md",
       "version": "2.3.1",
       "summary": "财务目标要能追到驱动指标、具体行动、资源与排期、真实数据和未达标时的优化。复盘用同口径数据复算，保留事实、计算、推断、假设和待核验项；不能把支付等同下单、把投产比大于 1 当成盈利。`scripts/commerce_metrics.py` 用于本地复算指标。",
-      "sha256": "22128810e44bbdb3a4c15bbda4c5ec2d9aa5be235911d52431cfc4059c59fce5"
+      "sha256": "293871f32931cf99c1dbb54d9b2bfc32bb0b8032b47ceb84ab6bddeeff7c18d6"
     },
     {
       "id": "taobao-tmall-operations/04-执行与复盘/通用方法",
@@ -5027,7 +5060,7 @@
       "path": "brand-omni-growth-expert/references/导航/taobao-tmall-operations__04-执行与复盘__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "ed17c9895113624eaa8a41290c925ea2fa58ecf364b14cd76aa37775666a64c9"
+      "sha256": "2a571a65cd095c7b0050d8409164733d7787cedb4002131b59fb61a7c8f0a0be"
     },
     {
       "id": "taobao-tmall-operations/04-执行与复盘/指标与证据",
@@ -5061,6 +5094,116 @@
       "version": "2.3.1",
       "summary": "来源：正式技能库 1.13.9 的 `taobao-tmall-operations/references/operation-workbenches.md`。以下是原文；文中的相对路径按旧路径对照查找。",
       "sha256": "07a07285d705449d63d43e5d78efdbd54e760da427a3b8e185471b254ab0fc7c"
+    },
+    {
+      "id": "nav-support",
+      "level": "二级",
+      "parent": "brand-omni-growth-strategy",
+      "title": "系统与支持",
+      "type": "分类",
+      "path": "brand-omni-growth-expert/references/导航/nav-support.md",
+      "version": "2.4.0",
+      "summary": "系统安装、品牌资料、持续学习、经营复盘和技能维护。",
+      "sha256": "6a6b29f224c12125ae6c03324581d63d151ceea25dd9e130e85ef95689b84f4e"
+    },
+    {
+      "id": "00-omni-system-setup",
+      "level": "三级",
+      "parent": "nav-support",
+      "title": "安装与更新 AI 全域运营系统",
+      "type": "技能",
+      "path": "00-omni-system-setup/SKILL.md",
+      "version": "1.1.10",
+      "summary": "从官网下载 Windows 原生安装包安装或安全更新 AI 全域运营中台，或仅安装配套技能、接入已有实例；验证 Codex、WorkBuddy 和品牌 MCP，不用于日常业务执行。",
+      "sha256": "8630c8682c337666b3f61f9d70894a3d19c627c6e8956ad145fdcfb2872bf690"
+    },
+    {
+      "id": "omni-business-context",
+      "level": "三级",
+      "parent": "nav-support",
+      "title": "品牌资料与业务上下文",
+      "type": "技能",
+      "path": "omni-business-context/SKILL.md",
+      "version": "1.1.1",
+      "summary": "整理品牌、产品、IP、知识与素材，核来源和冲突并经本品牌MCP归档；不自行改业务事实。",
+      "sha256": "88e8ea4e91eb416ad2672d3c3455c366ccb39d91be1740886160d7f144ed74ee"
+    },
+    {
+      "id": "omni-growth-learning",
+      "level": "三级",
+      "parent": "nav-support",
+      "title": "品牌增长持续学习与验证",
+      "type": "技能",
+      "path": "omni-growth-learning/SKILL.md",
+      "version": "1.1.1",
+      "summary": "基于品牌经营数据、实际任务和用户反馈主动发现增长问题，研究影响因素、提出可验证优化，汇报待用户选择的实验并跟踪结果、归档经验及改进对应技能；适用于内容、公域、电商、私域、销售及系统执行链。",
+      "sha256": "3ae20c5ccac59d2fddc3d68d0873d589e6540e338336b697d51fcf0f839fb840"
+    },
+    {
+      "id": "omni-growth-review",
+      "level": "三级",
+      "parent": "nav-support",
+      "title": "品牌增长复盘与经营分析",
+      "type": "技能",
+      "path": "omni-growth-review/SKILL.md",
+      "version": "1.0.2",
+      "summary": "跨内容、获客、电商、私域与销售比较目标、执行和结果，生成老板能采取动作的日周复盘。",
+      "sha256": "0ac66173896bb3e92e86e9ebe812dc196f921d6a437b7672eb24ff7d5983f9b7"
+    },
+    {
+      "id": "omni-skill-maintenance",
+      "level": "三级",
+      "parent": "nav-support",
+      "title": "技能测试与版本维护",
+      "type": "技能",
+      "path": "omni-skill-maintenance/SKILL.md",
+      "version": "1.2.1",
+      "summary": "运行遇到能力缺口、收到用户反馈或新资料时，从现有技能、WorkBuddy和GitHub查证并分类优化本技能库，验证后同步Git；保持主业务框架，框架变更先确认。",
+      "sha256": "6b42991f6a8abc649da0785391efbff560b54d85ceea00c5de219512158a9172"
+    },
+    {
+      "id": "douyin-operations/03-创作/画布交付与资产结构",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/video-creation/制作方案",
+      "title": "画布交付与资产结构",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/画布建项与调度/画布交付与资产结构.md",
+      "version": "2.5.0",
+      "summary": "两平台共用：作品只在画布完成，按固定八节点结构（说明书/选题/文案/封面/成片/违禁词/发布信息/发布记录）交付。",
+      "sha256": "990459a9dd52ecce5867f0e6b7bdba690fc2197317f776c2e7164b4946878288"
+    },
+    {
+      "id": "xiaohongshu-operations/03-创作/画布交付与资产结构",
+      "level": "六级",
+      "parent": "xiaohongshu-operations/03-创作/通用方法",
+      "title": "画布交付与资产结构",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/画布建项与调度/画布交付与资产结构.md",
+      "version": "2.5.0",
+      "summary": "两平台共用：作品只在画布完成，按固定八节点结构交付，图文同样要过文案、封面与违禁词。",
+      "sha256": "990459a9dd52ecce5867f0e6b7bdba690fc2197317f776c2e7164b4946878288"
+    },
+    {
+      "id": "xiaohongshu-operations/xiaohongshu-creation-expert",
+      "level": "六级",
+      "parent": "xiaohongshu-operations/03-创作/通用方法",
+      "title": "原创作专家规程（毕言心）",
+      "type": "原专家规程",
+      "path": "xiaohongshu-operations/references/03-创作/原创作专家规程（毕言心）.md",
+      "version": "2.3.1",
+      "summary": "Xiaohongshu note creation expert. Reads the daily topic report and produces publish-ready notes via two flows - original creation (general/science/review/pitfall-avoidance prompt types) and remix crea",
+      "sha256": "9cd7ab40ac2cddad1b301586cb5c84c62cf53c6171e8b7a05629e234288c0d5d"
+    },
+    {
+      "id": "xiaohongshu-operations/03-创作/prompt-library-index",
+      "level": "六级",
+      "parent": "xiaohongshu-operations/03-创作/通用方法",
+      "title": "提示词库索引与硬性输出规范",
+      "type": "方法资料",
+      "path": "xiaohongshu-operations/references/03-创作/prompt-library-index.md",
+      "version": "2.3.1",
+      "summary": "提示词源目录：`D:\\workbuddyproject\\新媒体\\运营资料\\小红书运营\\小红书提示词` 本文件是提示词的**调用索引与核心约束摘要**。执行创作任务时，必须用 Read 工具读取对应 `.txt` 原文再执行，不得凭本摘要臆测细节。",
+      "sha256": "255e927f79e4e543dc89f67e1c96537c01bd5759112bd162d9825a884286719c"
     }
   ]
 }
