@@ -33,7 +33,7 @@
       "path": "brand-omni-growth-expert/references/导航/nav-brand-operations.md",
       "version": "2.4.0",
       "summary": "品牌整体经营：增长策略、经营台账、目标倒推和板块任务书。",
-      "sha256": "66d15f01468d08ebfdad99474ef6999d80cf572d8aa277700dde2442de64720a"
+      "sha256": "0bc0a66c30bf7f56a79b249a1012b088e59c3d16d7956185895ce77d9b1b094d"
     },
     {
       "id": "nav-public-acquisition",
@@ -44,7 +44,7 @@
       "path": "brand-omni-growth-expert/references/导航/nav-public-acquisition.md",
       "version": "2.4.0",
       "summary": "抖音／视频号、小红书、公众号、GEO、全网、投流和达人合作。",
-      "sha256": "aba8c837212b011c7a73fd097e923f742fd855cf5db74d3e719ea6ef0e7a671f"
+      "sha256": "7de8070b7041a3a4afc1b01aebd7d9912817a2680078147ab33ba770c9617566"
     },
     {
       "id": "nav-private-retention",
@@ -55,7 +55,7 @@
       "path": "brand-omni-growth-expert/references/导航/nav-private-retention.md",
       "version": "2.4.0",
       "summary": "AI 销售流程与有赞私域运营。",
-      "sha256": "4fc3b50dfb095a670e828a6a884a97d55ee4a308b568e3ba406e72aa79fbb884"
+      "sha256": "55a3d31b49e089077cbd92ec40469da90e8a5f8a7d955f995ba548266408c5b9"
     },
     {
       "id": "nav-ecommerce",
@@ -66,7 +66,7 @@
       "path": "brand-omni-growth-expert/references/导航/nav-ecommerce.md",
       "version": "2.4.0",
       "summary": "淘宝／天猫等电商平台的运营方法。",
-      "sha256": "3715b6f8cd8a8ceb08eda4b308e1d994a0cfc8f3922f7beebe33f12468523512"
+      "sha256": "b4bd61cdb0c42c884f0cd15fe06dfbaafdcfa83ee89bac81f4b78054318212a8"
     },
     {
       "id": "nav-support",
@@ -77,7 +77,7 @@
       "path": "brand-omni-growth-expert/references/导航/nav-support.md",
       "version": "2.4.0",
       "summary": "系统安装、品牌资料、持续学习、经营复盘和技能维护。",
-      "sha256": "bcf6ecdf02539d268d3e8543fdb995c4b7af157ab7a7f670658e7b7a8945166a"
+      "sha256": "1fcfa453403197e5494cf166b4152652d65259c941fdd5121a63de6d95810b9c"
     },
     {
       "id": "brand-omni-growth-expert",
@@ -99,7 +99,7 @@
       "path": "brand-omni-growth-expert/references/导航/brand-omni-growth-expert__00-统筹.md",
       "version": "2.4.0",
       "summary": "品牌统筹的整体方法与经营台账。",
-      "sha256": "b1d4197b40837be68272a837605650b0e4b3e0a0f7ab4ff42cda10996de7199b"
+      "sha256": "c533abd96757f738598dd485e92e549911962e370217fc103a727cd822d5cb2c"
     },
     {
       "id": "nav-brand-methods",
@@ -110,7 +110,7 @@
       "path": "brand-omni-growth-expert/references/导航/nav-brand-methods.md",
       "version": "2.4.0",
       "summary": "增长策略、经营台账、目标倒推、板块任务书等方法文件。",
-      "sha256": "300de5c8c1520a422f4662dae46f62c0fbfaa127ea556c20dd78c83486e1675c"
+      "sha256": "59771adf69eff78b8aa305497312e8c362ff79f9cdecacb2b2772daa081001b6"
     },
     {
       "id": "brand-omni-growth-strategy/中台经营台账",
@@ -297,7 +297,7 @@
       "path": "brand-omni-growth-expert/references/导航/nav-all-web.md",
       "version": "2.4.0",
       "summary": "评论获客与平台获客两条路径。",
-      "sha256": "4a6bf00f0292d4897b1ea67b07dfa28bacb0c978f4c7b5c21cf26981c788a56d"
+      "sha256": "c243753835fef8d65971de5aa51513014b8604f4ff4995203b2f615c8f66f3a2"
     },
     {
       "id": "nav-paid-ads",
@@ -308,7 +308,7 @@
       "path": "brand-omni-growth-expert/references/导航/nav-paid-ads.md",
       "version": "2.4.0",
       "summary": "巨量广告与腾讯广告。",
-      "sha256": "161dda36558b19e983fad195aaa1adb6c9a5fde2e2f27ff6664e3e45a58a9e08"
+      "sha256": "bd5db93ad4e63814c05c4b362a7e540669da99a7327ad48e22250cd8746cb49d"
     },
     {
       "id": "comment-lead-operations",
@@ -440,7 +440,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__文案.md",
       "version": "2.4.0",
       "summary": "文案相关方法。",
-      "sha256": "e45e75eb20a52dd172dd8e15a853dad4fa2f8b9d9688c213c35d7f439a0ceecb"
+      "sha256": "b45ac31b130594c3d4bb9dc833ac6e7fa05503f373007b5b1d6be1dd2f6b6313"
     },
     {
       "id": "douyin-operations/douyin-digital-human-copywriting",
@@ -528,7 +528,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__封面.md",
       "version": "2.4.0",
       "summary": "封面相关方法。",
-      "sha256": "2afc6aec5640267eff6a43b8b4817f8ec95ced75f00e41d5eb75e66232ce0684"
+      "sha256": "3b536eb53e8b106f95c1b7dd727fac1565e7e0f0f2bdaba4f2ece1612af2946c"
     },
     {
       "id": "douyin-operations/03-创作/创作包/cover-image",
@@ -550,7 +550,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__检查.md",
       "version": "2.4.0",
       "summary": "检查相关方法。",
-      "sha256": "7f030569d0d7c9fcac14feade2d42dfc7331c939834e85183dd3cc681696821a"
+      "sha256": "937b2a09831c25802459db92893018848854696cee0a1b608f58193e14d605a5"
     },
     {
       "id": "douyin-operations/03-创作/创作包/precheck",
@@ -572,7 +572,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__内容简报.md",
       "version": "2.4.0",
       "summary": "内容简报相关方法。",
-      "sha256": "11038b2ba599d5e6380b349552afa9c4d2fc4e1642bcdf3719474b98f350145f"
+      "sha256": "faee2b6d65f59d26309ff5f6cb33c200c0fda32ea4e8a44947bd0e2a33cd6c77"
     },
     {
       "id": "douyin-operations/ft-douyin-cinema-creative-brief",
@@ -638,7 +638,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__方法资料.md",
       "version": "2.4.0",
       "summary": "方法资料相关方法。",
-      "sha256": "77b408f1b1f207372da4b12277d1d7954a7c75d271ce08331f3b25c420bbe3fb"
+      "sha256": "56a7e4b1f1f49d36062810f83329f112aa7d38cd250fdb3930e05bd025b94873"
     },
     {
       "id": "douyin-operations/douyin-copywriting-expert",
@@ -1364,7 +1364,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__video-creation__视频工艺总览.md",
       "version": "2.4.0",
       "summary": "按题材归纳的视频工艺：只学方法，不收外部作者原文。",
-      "sha256": "b50619324ab9aa580d4eb23a8d0ebc94af850261a2bba18f72723c3651cd571f"
+      "sha256": "29355d19af1e7901cf12fd842db22f2f437b1962be5f628740563341196c26a8"
     },
     {
       "id": "douyin-operations/03-创作/video-creation/planning",
@@ -1529,7 +1529,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__00-统筹__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "98b6a901a4b392c5a7cf09aee00d1d9bde173c9f244aa302f27f1e6df5d9bd9c"
+      "sha256": "6efdfc8cdee85b829658b7499eac5329a0f901bcf5c89bb3c2d35f1824a3d26c"
     },
     {
       "id": "douyin-operations/douyin-version-governance",
@@ -1705,7 +1705,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__01-策略__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "03baefceaf4261a63b0f293cfe87a9a7d87cb97fa68b90c05430d19233dd1cf1"
+      "sha256": "2a02d909945f4518d55e96e709b4ebd3ed0288a0717efbe83d6e3cb7a330e8cc"
     },
     {
       "id": "douyin-operations/strategy-goal-backcast",
@@ -1804,7 +1804,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__02-选题__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "f7f06609f4175be6599cec90021e1eb5a958c9e4f976577888add771e776889a"
+      "sha256": "f6285f8c48d34edf43dfa3bd1ffe4eab1ef6a549a97f596b156bd3aff29f782a"
     },
     {
       "id": "douyin-operations/ft-douyin-topic-cinema-planning",
@@ -1925,7 +1925,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__04-发布承接__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "aafe963c45e5c53c683778dc8c180e23e4f5e76c04d6bc6d8b102f2acd593830"
+      "sha256": "055b963d9a7b3b194dcd491b51e803ba63b73cd32245b8ae17d480f8b69d62cf"
     },
     {
       "id": "douyin-operations/content-distribution",
@@ -1958,7 +1958,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__05-数据复盘__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "f88c3268d9046d5ec883cd752383e76cd5a29cbe1b5ee5ba435927698a97637c"
+      "sha256": "bfd8980975186b3ed66895f68d13fa0f7ce50f03e0f193e0922f2c6ba1721c1d"
     },
     {
       "id": "douyin-operations/review-goal-chain",
@@ -2068,7 +2068,7 @@
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__content-task-film-spec__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "7c1162941825b0529c554854bf8cc6f4695b0eb21aacd170b9e18e12fa7c7368"
+      "sha256": "a722490dbe30fa8053f578dc7785ea510b4125e456104abaf6dd4d6857852c91"
     },
     {
       "id": "xiaohongshu-operations/00-统筹",
@@ -2090,7 +2090,7 @@
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__00-统筹__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "1f6e90a5930d7cf455107949feb42b9c7403c5a1b5bff016899ac1a343b9abaf"
+      "sha256": "d0b49405c53fcbe7076b85021c2250594c9e02e6e9c2d78bd8064e5e4f744342"
     },
     {
       "id": "xiaohongshu-operations/xiaohongshu-fullflow-ops-team-lead",
@@ -2156,7 +2156,7 @@
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__01-策略__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "50b02a50956da9f429ec6ec38550106bc1d33356bc871726521bc5191ba584f5"
+      "sha256": "42298e747671685bfca2cf5e4a43047643c6e1da962b23bb2043b2fbcbd25925"
     },
     {
       "id": "xiaohongshu-operations/xiaohongshu-brand-marketing-plan",
@@ -2211,7 +2211,7 @@
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__02-选题__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "a3e5e1fc2920d3e5540d6c7fd2ff115740b21f0862b8873c82835bde66b1eb7c"
+      "sha256": "461fbc69dc671bf0e5835490a34f0f7470d2ef6379b5013e840e84b7ba94a62c"
     },
     {
       "id": "xiaohongshu-operations/xiaohongshu-topic-expert",
@@ -2365,7 +2365,7 @@
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__03-创作__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的通用方法与参考资料。",
-      "sha256": "97084b592964dd46921c9917c8836c4daff766ab30eb0ca14a37b086efe0c3fd"
+      "sha256": "38e7d5463700c89530ee1f28761e81604987e35b55cecc36e62e98945aa25115"
     },
     {
       "id": "xiaohongshu-operations/xiaohongshu-creation-expert",
@@ -2409,7 +2409,7 @@
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__04-发布承接__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "7c1162941825b0529c554854bf8cc6f4695b0eb21aacd170b9e18e12fa7c7368"
+      "sha256": "a722490dbe30fa8053f578dc7785ea510b4125e456104abaf6dd4d6857852c91"
     },
     {
       "id": "xiaohongshu-operations/05-数据复盘",
@@ -2431,7 +2431,7 @@
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__05-数据复盘__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "7c1162941825b0529c554854bf8cc6f4695b0eb21aacd170b9e18e12fa7c7368"
+      "sha256": "a722490dbe30fa8053f578dc7785ea510b4125e456104abaf6dd4d6857852c91"
     },
     {
       "id": "wechat-content-operations/00-统筹",
@@ -2453,7 +2453,7 @@
       "path": "brand-omni-growth-expert/references/导航/wechat-content-operations__00-统筹__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "089a5cb9ab8983406be4aa82252df04ba1b6ff01aedf9aa6975f0a6f5c99c7b5"
+      "sha256": "2a423f8468e6697e14c16adaef8dd67c06796979db436fdfa5a09acda3ddd32e"
     },
     {
       "id": "wechat-content-operations/00-统筹/53. 铁律解读纪律",
@@ -2640,7 +2640,7 @@
       "path": "brand-omni-growth-expert/references/导航/wechat-content-operations__01-策略__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "7c1162941825b0529c554854bf8cc6f4695b0eb21aacd170b9e18e12fa7c7368"
+      "sha256": "a722490dbe30fa8053f578dc7785ea510b4125e456104abaf6dd4d6857852c91"
     },
     {
       "id": "wechat-content-operations/02-选题",
@@ -2662,7 +2662,7 @@
       "path": "brand-omni-growth-expert/references/导航/wechat-content-operations__02-选题__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "42d0be9ee091c7b74caf1bc67b6a09debd8fbe28bb22a57b7c24b39b3d689343"
+      "sha256": "0769e7962ae7264a99ec0e0eed0297dd9edfda43c44c5d7be37ff4796e43576d"
     },
     {
       "id": "wechat-content-operations/02-选题/33. 国外大模型选题限流合规铁律",
@@ -3047,7 +3047,7 @@
       "path": "brand-omni-growth-expert/references/导航/wechat-content-operations__04-发布承接__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "4292fee01da69da391e81ca58aeb1fc40dd9baf2787eb17a26f45efc8a58be04"
+      "sha256": "ff650bd3a1a1c39629331270434c1372a664b67bfc289aa68d17525d57c26ada"
     },
     {
       "id": "wechat-content-operations/04-发布承接/46. 一天只准推一次草稿箱铁律",
@@ -3113,7 +3113,7 @@
       "path": "brand-omni-growth-expert/references/导航/wechat-content-operations__05-数据复盘__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "0003741a05d429475211057b9838bb3c089c7b7c5f2fa8bf8159aa7c7551eb8e"
+      "sha256": "462518194afc633fd6cc19f31764dcdfe6eacfc6eda6205a9baf9b53c8f8c1a2"
     },
     {
       "id": "wechat-content-operations/05-数据复盘/复盘方法论与自进化机制",
@@ -3179,7 +3179,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__00-统筹__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "44cc08880deb528a7aedf14f4bd721bcdbd2116d8aec1729c5b57b7227230857"
+      "sha256": "ea3e645acb181d684313897d6fd1af3335442000e714fa0da1521cb6e4de6fcd"
     },
     {
       "id": "geo-growth-operations/geo-local-business-optimizer-team-lead",
@@ -3245,7 +3245,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__01-品牌资料__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "56fdba9546d0b0508877ee2bb903abf10677ac7f74453eb4eee6b5e56bca182a"
+      "sha256": "0d9368a9efd30d38e98ab07d2787c9b5077ba98f303f2b85ca3c27eecbe70509"
     },
     {
       "id": "geo-growth-operations/geo-brand-data-expert",
@@ -3278,7 +3278,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__02-可见度诊断__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "9f0ca578e110b81f3b6c7e6950053ea64ed0afb75937b2cf742149082074f58b"
+      "sha256": "70bb0bdca8f90a5ee4eb3300765c3b37ff516366542162130a9f4e42d1311086"
     },
     {
       "id": "geo-growth-operations/geo-diagnosis-expert",
@@ -3311,7 +3311,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__03-问题词库__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "fa49e7df8660a5c468f5a1b8846b733b842a782ca2d265c96755344ef0eba2be"
+      "sha256": "ae3538ba3fb37a6b4462a0e7afd78b72404cfd285654301ea965b1d49556cb7a"
     },
     {
       "id": "geo-growth-operations/geo-keyword-expert",
@@ -3344,7 +3344,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__04-网站诊断__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "428458e53fbcab51c0f5a9496e6cf1c499086588831fd4c9c60324ba08af4e65"
+      "sha256": "2cb4c43873941f164c0d4eff7ce12386c5df766aceca1c744d0d184c7cc386a4"
     },
     {
       "id": "geo-growth-operations/geo-website-expert",
@@ -3377,7 +3377,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__05-知识库__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "c6908da98b6f657d661aa3c735af0b493f70ddecbc2b1bb0df2a21a719298193"
+      "sha256": "b1feb3ca057b09e9ac25879a6ba99b79100b2438d3a722f8c0ab0a70663ed882"
     },
     {
       "id": "geo-growth-operations/geo-knowledge-expert",
@@ -3410,7 +3410,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__06-优化方案__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "48e70931c621d7bcaeb23ee1a11994a418b0720ab85c4fb40406de794d35c4fe"
+      "sha256": "15e03e134ce986237454169d46087e3234c6089906ac83d6b1a4827a610fc852"
     },
     {
       "id": "geo-growth-operations/geo-proposal-expert",
@@ -3443,7 +3443,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__07-内容生产__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "41383342c26c59b6bf361dcff3493f6342c227c6d977b886894c4e10cceb52d4"
+      "sha256": "24e8a947c18c811b117d34af52db09f12c43516d74fe12c783fb730e2b4d087c"
     },
     {
       "id": "geo-growth-operations/geo-thirdparty-content-expert",
@@ -3498,7 +3498,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__08-分发发布__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "8bbf6019dd4584dee1f9b801f1c824cff1df8ea0525d9a7b071fc58234e85a6c"
+      "sha256": "c5c86a68127df49f74d9996df4c15fdb99e6621c843eb8b98fd7b4e16c9eb8a7"
     },
     {
       "id": "geo-growth-operations/geo-publish-expert",
@@ -3531,7 +3531,7 @@
       "path": "brand-omni-growth-expert/references/导航/geo-growth-operations__09-复测反馈__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "7c1162941825b0529c554854bf8cc6f4695b0eb21aacd170b9e18e12fa7c7368"
+      "sha256": "a722490dbe30fa8053f578dc7785ea510b4125e456104abaf6dd4d6857852c91"
     },
     {
       "id": "comment-lead-operations/00-统筹",
@@ -3817,7 +3817,7 @@
       "path": "brand-omni-growth-expert/references/导航/influencer-cooperation__00-统筹__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "d8753dd6c9ff31e7d97073bf4d3bb9cfb0aabede7738af4a0f90f1e925372e36"
+      "sha256": "7ebdf729cb2eb4c76a4446a0d5b878c86c3b74b00a1a14da36483d2d32e6a0ff"
     },
     {
       "id": "influencer-cooperation/kol-screening-team-team-lead",
@@ -3861,7 +3861,7 @@
       "path": "brand-omni-growth-expert/references/导航/influencer-cooperation__01-品牌理解与搜索__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "7c1162941825b0529c554854bf8cc6f4695b0eb21aacd170b9e18e12fa7c7368"
+      "sha256": "a722490dbe30fa8053f578dc7785ea510b4125e456104abaf6dd4d6857852c91"
     },
     {
       "id": "influencer-cooperation/02-筛选匹配",
@@ -3883,7 +3883,7 @@
       "path": "brand-omni-growth-expert/references/导航/influencer-cooperation__02-筛选匹配__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "02b7ca16a44336aa13abc652ab018207d3830fa49493c4d3c3654780a10819bf"
+      "sha256": "3be3ae0c5252c8a57f510a58f221eb6555165c0d98f7ff98d2d22b55ed9fae82"
     },
     {
       "id": "influencer-cooperation/kol-matcher",
@@ -3916,7 +3916,7 @@
       "path": "brand-omni-growth-expert/references/导航/influencer-cooperation__03-合作执行__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "7c1162941825b0529c554854bf8cc6f4695b0eb21aacd170b9e18e12fa7c7368"
+      "sha256": "a722490dbe30fa8053f578dc7785ea510b4125e456104abaf6dd4d6857852c91"
     },
     {
       "id": "influencer-cooperation/04-跟踪评估",
@@ -3938,7 +3938,7 @@
       "path": "brand-omni-growth-expert/references/导航/influencer-cooperation__04-跟踪评估__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "516d02c259eba10e145700f3be036bf37b961dac7d2803cbe03c57bfef93ca6a"
+      "sha256": "6627e3df2dfae2e7526df16c12893c2065fa0205937d2c5ea4705416ef77f2ad"
     },
     {
       "id": "influencer-cooperation/kol-tracker",
@@ -4235,7 +4235,7 @@
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__00-统筹__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "b0fc37a63bb39f4e1f6cff91701865b2c91caeb1c4583f5c66c2055aa6bcba26"
+      "sha256": "ae4add455c5cc9ceb5b0dd0cda54094280e4768e8a0e50fd4b848ab5138b38da"
     },
     {
       "id": "ai-sales-operations/00-统筹/来源与能力边界",
@@ -4301,7 +4301,7 @@
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__01-客户与需求__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "6d79ba9f6f7556c8ff52fa3ed4dee54da8bf335fbed8fa82cc4c0af63074a961"
+      "sha256": "88eb73a0e14253f68832fe9cc76f5edfbb4cb01809776a51ea926c2839e2b9e3"
     },
     {
       "id": "ai-sales-operations/01-客户与需求/客户360、需求与价值匹配",
@@ -4334,7 +4334,7 @@
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__02-商机推进__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "d7a0d6de1bb39be2747d1a86f936440103ce1ade011434d1866856c280923b30"
+      "sha256": "63ce14ec614510742fa5381f83b108b71a4796813dbfeab6c6598931a40c4304"
     },
     {
       "id": "ai-sales-operations/02-商机推进/从获客到回款的销售流程",
@@ -4367,7 +4367,7 @@
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__03-沟通触达__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "12e5f20a8d1205078fd65acba0c9b6a56264eebb1ff804133260ff8bb879d05a"
+      "sha256": "4b738581cd5c11bb15b41ebad2b11a44a941982836acd786861a571908ec0445"
     },
     {
       "id": "ai-sales-operations/03-沟通触达/个性化沟通与实际发送",
@@ -4400,7 +4400,7 @@
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__04-服务复购__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "a33f7f44a30454090f81f78a37ed69d4786d8b835e679cb3e6d242d4925ceeba"
+      "sha256": "66090a3b9d99ae40c7b65fd2f0ca577063de08bc055159d0cc7d2b8d0a5723e9"
     },
     {
       "id": "ai-sales-operations/04-服务复购/服务、客户成功与复购",
@@ -4444,7 +4444,7 @@
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__05-接待配置__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "527e5813a425365b84da8c74143ed71641351be6e4aaaffd95543fd289fde82d"
+      "sha256": "113e59713c861e49d06945362e0aba440d91136d2f8a54e5015f5e224d87b901"
     },
     {
       "id": "ai-sales-operations/05-接待配置/3Chat接待与运营配置候选",
@@ -4477,7 +4477,7 @@
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__06-复盘教练__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "616151791d806ff44d48f24add822363f80bcbfd6fd5dabb4f669900d485d5ed"
+      "sha256": "7cf3f26dd1a2e3e7cc70b92eb7ac4d3fdfac8cece16542aa5e3b7f430e5d56e4"
     },
     {
       "id": "ai-sales-operations/06-复盘教练/销售经营与教练复盘",
@@ -4510,7 +4510,7 @@
       "path": "brand-omni-growth-expert/references/导航/youzan-private-operations__00-统筹__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "391c898dc6ba15eff201780f3adb58b931534111903039fd6f8cbb0f1d7076f7"
+      "sha256": "444bbb11143ddc5ee47ab4e5c0bb41b28ce250a8ee765027a3037d29fd93ee0c"
     },
     {
       "id": "youzan-private-operations/00-统筹/专业私域运营官：方向、打法、执行、证据",
@@ -4598,7 +4598,7 @@
       "path": "brand-omni-growth-expert/references/导航/youzan-private-operations__01-生意模式与战略__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "1be8ceaa2112de426424f6755ed5b6525567c8c25d0f826fa8059fba18664573"
+      "sha256": "14bc470d2cbb255e7c701d705acb86316ef5f960c15a523a0815535fe76b4d0e"
     },
     {
       "id": "youzan-private-operations/01-生意模式与战略/先弄清品牌怎样做生意",
@@ -4664,7 +4664,7 @@
       "path": "brand-omni-growth-expert/references/导航/youzan-private-operations__02-经营策略__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "f85b994e3c44237d751e70446b0847c0088cfef2669b9d7c0278de25b6b26c1a"
+      "sha256": "38fb16cf8dab00b03fdab36d9216e319602e535654efb15f0e9745e4b2bb34f3"
     },
     {
       "id": "youzan-private-operations/02-经营策略/从方向到具体经营单",
@@ -4719,7 +4719,7 @@
       "path": "brand-omni-growth-expert/references/导航/youzan-private-operations__03-客户与会员__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "52001979864e12f947d0ed8feef5da402637858806e835a7412516ec6567cf29"
+      "sha256": "0439aa1893af97ae334a56e60f4e16b21a2289c0b2c4baddd68599dd7ec9e1c7"
     },
     {
       "id": "youzan-private-operations/03-客户与会员/同一客户，一人千面",
@@ -4763,7 +4763,7 @@
       "path": "brand-omni-growth-expert/references/导航/youzan-private-operations__04-每日执行__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "1b87b3f182cd925191d39d961f9b02094b4d96886f79585d29e1f0d38920e774"
+      "sha256": "30c2f103596a2fbc7e5d40e891cd0843d41bb6f6da86c36e7dc584535d6a4023"
     },
     {
       "id": "youzan-private-operations/04-每日执行/老板每天看什么、做什么、检查什么",
@@ -4796,7 +4796,7 @@
       "path": "brand-omni-growth-expert/references/导航/youzan-private-operations__05-复盘__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "aa078dd191c662590e0588b723b5ae400d05adac28a0e5be2bce5b83b6d55893"
+      "sha256": "1f00d613af555f99f8ad423ebaabb17d2dc190a13dff4a9386a4fbc64b57b21f"
     },
     {
       "id": "youzan-private-operations/05-复盘/指标和复盘",
@@ -4829,7 +4829,7 @@
       "path": "brand-omni-growth-expert/references/导航/taobao-tmall-operations__00-统筹__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "69807170fca2d1066901b651513519e77111ab9304456d66b4b690cbb5516ebe"
+      "sha256": "59d9d3d1737c4442e60b36d3cfb3505efaf220a20bee3c1f93899e59f8963483"
     },
     {
       "id": "taobao-tmall-operations/00-统筹/千问办公与来源边界",
@@ -4895,7 +4895,7 @@
       "path": "brand-omni-growth-expert/references/导航/taobao-tmall-operations__01-体检与目标__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "5fe7650012aef36254c8fe3a8d0953a9091511fc5c6473dcb681038ec3ae5e45"
+      "sha256": "60cbe1109702e07f4a45ed7d62eac55b600ac721653bc8f1c58dc52613407c8f"
     },
     {
       "id": "taobao-tmall-operations/01-体检与目标/从GMV到每天能执行的工作",
@@ -4939,7 +4939,7 @@
       "path": "brand-omni-growth-expert/references/导航/taobao-tmall-operations__02-全流程运营__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "56dbdb665ef8084164e56cc6c7846233115e333f3661bee681b31ab35a872c6f"
+      "sha256": "042ab21fccae06685c27a74fd54fdc926d0ee9ca0c9ef65c63ce04fb0f5819a1"
     },
     {
       "id": "taobao-tmall-operations/02-全流程运营/从品牌生意模式到电商增长闭环",
@@ -4994,7 +4994,7 @@
       "path": "brand-omni-growth-expert/references/导航/taobao-tmall-operations__03-商品详情与创意__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "4d66ea61fd2b907d69c4ea8c1c03a248f42acd3137094aa079b9eec699aa1873"
+      "sha256": "736c8edf3ceee54d9f86b641435f5cbf9252d8137cc1312a37995f24d8415317"
     },
     {
       "id": "taobao-tmall-operations/03-商品详情与创意/ecommerce-detail-creative/正文",
@@ -5027,7 +5027,7 @@
       "path": "brand-omni-growth-expert/references/导航/taobao-tmall-operations__04-执行与复盘__通用方法.md",
       "version": "2.4.0",
       "summary": "本环节的方法、清单和参考资料。",
-      "sha256": "0ca80b61aceab76afaec49c7c65e17f0708ec6083da5975e290c890659cd8d88"
+      "sha256": "ed17c9895113624eaa8a41290c925ea2fa58ecf364b14cd76aa37775666a64c9"
     },
     {
       "id": "taobao-tmall-operations/04-执行与复盘/指标与证据",
