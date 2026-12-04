@@ -539,7 +539,7 @@
       "path": "douyin-operations/SKILL.md",
       "version": "2.3.4",
       "summary": "抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。",
-      "sha256": "478714a5347fe513c4d64f5bc2d82012010bad385f3155a8bc4452f82f573f14"
+      "sha256": "8d33cecebb7bc4213c71e728929c2595788c45a64fcd963f9fb63062f7df0dbb"
     },
     {
       "id": "douyin-operations/00-统筹",
@@ -693,7 +693,7 @@
       "path": "douyin-operations/references/00-统筹/expert-registry.md",
       "version": "2.3.1",
       "summary": "本文件是 `douyin-fullflow-ops` 的专家层单一真源。 只回答四件事： 1. 现行有哪些专家； 2. 每个专家属于哪一层； 3. 每个专家接什么输入、交什么输出； 4. 每个专家的下游是谁。",
-      "sha256": "12ce67827783bdfff29084e1e2262dcc35e8b8a68aa4f2eacbe74fb71cd89c04"
+      "sha256": "bbdb0d209028d7ef264274662cf5a075d4bc995632f1ba4ce2ca469e3e19e9b9"
     },
     {
       "id": "douyin-operations/00-统筹/skill-registry",
@@ -704,7 +704,7 @@
       "path": "douyin-operations/references/00-统筹/skill-registry.md",
       "version": "2.3.1",
       "summary": "本文件是 `douyin-fullflow-ops` 的 Skill 层单一真源。 只回答五件事： 1. 当前团队有哪些 Skill； 2. 每个 Skill 归哪个专家负责； 3. 什么时候该用它； 4. 最低输入是什么； 5. 产出什么。",
-      "sha256": "57a61476f0ddf412e20de8a582e87394ace996e52dce78279c3e525a411c0516"
+      "sha256": "6872e36137fd2aa7cb44ebb49cc6cb591d6654f6de7c9a3076269e24fea463e7"
     },
     {
       "id": "douyin-operations/01-策略",
@@ -792,7 +792,7 @@
       "path": "douyin-operations/references/01-策略/content-form-routing.md",
       "version": "2.3.1",
       "summary": "本文件是 `douyin-fullflow-ops` 从策略层到选题层到创作层的内容形态真源。 这次不再只分“数字人 vs 剧情”，而是扩成 6 个视频能力家族（第 6 类为 电影质感创意型）。 上游先交付内容家族与能力需求；最终主视频 Skill 在制作方案阶段确定，除非用户已明确指定。",
-      "sha256": "d21e8789726519740fee2fec1dda114200e51df5a2c444aa98ddbfd690fd0a0c"
+      "sha256": "56cc520b5e781dc4e71f8df1dd1a03ac2b094c6a144604d6f0dad7d0e445b370"
     },
     {
       "id": "douyin-operations/02-选题",
@@ -814,7 +814,7 @@
       "path": "douyin-operations/references/02-选题/ft-douyin-topic-cinema-planning/正文.md",
       "version": "2.3.1",
       "summary": "电影质感创意型选题规划。用于选题层判定该不该交给影质（`ft-douyin-cinema-video-expert`），并产出呈现形式簇（F1–F8）、品牌融入身份与画幅要求。归属 douyin-topic-expert。",
-      "sha256": "ef28b0b348695dc7b5c11806a624d30a3ec8ab442deb2c89ef8a78d8fe33376c"
+      "sha256": "b7c09c1dd69a12700cf898892ff15585e6d39e26f5a93f62f35327aacc4f7248"
     },
     {
       "id": "douyin-operations/douyin-topic-creative-planning",
@@ -891,7 +891,7 @@
       "path": "douyin-operations/references/02-选题/cinema-form-catalog.md",
       "version": "2.3.1",
       "summary": "本文件是**上游三层（策略 / 选题 / 创作）共享的真源**，只回答一个问题： **什么情况下应该把这条内容交给影质（`ft-douyin-cinema-video-expert`）？** 上游不需要记住 165 个技能，只需要认得下面 **8 种呈现形式簇** 和 **6 条选它的信号**。 具体到 `skill_i",
-      "sha256": "99e2d8a8cd99be0a3b65d5807db279f1153e4a95b8afe3228fe152ec5286bcf1"
+      "sha256": "70a7bff9d7f62ebf2d72808c67042d1c10579522c75793209e0f4907f1d5c812"
     },
     {
       "id": "douyin-operations/02-选题/douyin-topic-method",
@@ -924,7 +924,7 @@
       "path": "douyin-operations/references/03-创作/创作包/ft-douyin-cinema-creative-brief/正文.md",
       "version": "2.3.1",
       "summary": "电影质感创意型创作简报。用于把 电影质感家族选题转成视觉方向、品牌融入镜头、画幅时长与音频方案，交付给影质执行。归属 douyin-copywriting-expert。",
-      "sha256": "6c7600cb9d6df1b521c30713852f307cb1e39a6394022cf1179c7f1db8741607"
+      "sha256": "9c23efd681e690dfabda39df5d552f95c91f6aa4548165c80665a349ba01eda3"
     },
     {
       "id": "douyin-operations/douyin-creative-video-creative-brief",
@@ -1056,7 +1056,7 @@
       "path": "douyin-operations/references/03-创作/创意剧情视频/目录.md",
       "version": "2.3.1",
       "summary": "要新鲜感、记忆点和转发欲，或者要把品牌做进一个有创意的故事里时选这一类。",
-      "sha256": "2c21a931e15b84f34ea01d636360b09db416cd632c301c1da1ac533c4f4aaac6"
+      "sha256": "4e4c25af5aa7536b051139125744a2e2e7fe941f4ba10145b1d83fa060d17ded"
     },
     {
       "id": "douyin-operations/ft-douyin-cinema-video-production",
@@ -1067,7 +1067,7 @@
       "path": "douyin-operations/references/03-创作/创意剧情视频/ft-douyin-cinema-video-production/正文.md",
       "version": "2.3.1",
       "summary": "外部 AI 视频平台视频生产主 Skill。封装 165 技能矩阵与 MCP 调用链，按需求选技能、预判画幅与中文乱码风险，驱动到出片。归属 ft-douyin-cinema-video-expert。",
-      "sha256": "d7fece072dfd839f84e5a05e92d1c6ca2494aaf001539e3b970eb0db39c0e1ca"
+      "sha256": "fd9d479f7c62971de9abd680680baea7e99330fbd8b32928b5aaff13ea54d783"
     },
     {
       "id": "douyin-operations/douyin-ip-toy-grid-motion-video",
@@ -1155,7 +1155,7 @@
       "path": "douyin-operations/references/03-创作/创意剧情视频/原电影质感视频专家规程（影质）.md",
       "version": "2.3.1",
       "summary": "Douyin cinematic AI video expert. Produces cinematic auteur-style films, short dramas, and high-concept creative videos through external AI video platforms, embedding brand and product content into them for bra",
-      "sha256": "2dfc9a9eff0b0faada8bcd5641e6fa92078a9b8d987c5cc0b8b36c2477f851ae"
+      "sha256": "12c4af7381657df5c3f2698de424cb99660bc340716269a45cb5ab445ee6b8dc"
     },
     {
       "id": "douyin-operations/douyin-creative-video-expert",
@@ -1188,7 +1188,7 @@
       "path": "douyin-operations/references/03-创作/制作方案/external-video-platform-integration.md",
       "version": "2.3.1",
       "summary": "外部 AI 视频技能平台（外部视频平台 AI，外部平台连接器工具）与本地 Skill 体系的接入方法论。 适用场景：需要评估某个外部视频生成平台的技能能否纳入生产链路时。",
-      "sha256": "2a5195da2019bd79eb52ee6c9801d51861486f527886d43e901066701f7fff1f"
+      "sha256": "7c1f0b184e45f2590b7371cf982d337db3d9dda9bf9fb0b677f7701bb1ae79c1"
     },
     {
       "id": "douyin-operations/03-创作/制作方案/video-skill-production-contract",
@@ -1199,7 +1199,7 @@
       "path": "douyin-operations/references/03-创作/制作方案/video-skill-production-contract.md",
       "version": "2.3.1",
       "summary": "适用于 `douyin-fullflow-ops` 中全部**成片生成型**视频 Skill（第 8 节为 电影质感路线的专门例外）。它把 MiniMaxDesign 的创作方法迁入专家团，但不迁入其旧的工具调用方式。唯一例外是“视觉参考提示词”和“B-roll 规划”两类预生产辅助 Skill：它们交付给主视频 ",
-      "sha256": "fb9ff3e14d6371270142c088f2be630d0ff43bf556b46eb5a4f6eb0e12253356"
+      "sha256": "dfe6e79ee66b2948d3d3aa46cc5d2dd6fc888ee7f952459386f635111f666615"
     },
     {
       "id": "douyin-operations/03-创作/制作方案/video-production-playbook",
@@ -1254,7 +1254,7 @@
       "path": "douyin-operations/references/03-创作/制作方案/video-skill-routing.md",
       "version": "2.3.1",
       "summary": "本文件是 `douyin-fullflow-ops` 视频层的单一真源。 只回答三件事： 1. 现在有哪些视频专家； 2. 每个专家下面有哪些 Skill； 3. 什么业务场景该走哪个专家和 Skill。 选中视频 Skill 后，直接读取该 Skill 根部唯一的 `SKILL.md`。只有当主流程走到明确标注的制作",
-      "sha256": "4f467dd39dc89b0a764c8dddc4bc3795bd6fb581c511b0b8623a2b0e9264c54e"
+      "sha256": "86655fb5cc68a3eb26af9e59cb16739640dd9467e75e302be3bbe37b3c651192"
     },
     {
       "id": "douyin-operations/03-创作/剧情短片",
