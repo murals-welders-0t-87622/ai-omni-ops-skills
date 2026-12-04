@@ -28,6 +28,19 @@ def validate(root=ROOT):
     if len(rows)!=len(reg['skills']):errors.append('Duplicate registry skills')
     lock=json.loads((root/'registry/architecture-lock.json').read_text(encoding='utf-8'))
     errors+=architecture_errors(reg,lock)
+    # 六级导航：每个节点的上级必须存在，且不能成环。
+    nodes=json.loads((root/'registry/skill-nodes.json').read_text(encoding='utf-8'))['nodes']
+    node_ids={n['id'] for n in nodes}
+    if len(node_ids)!=len(nodes):errors.append('Duplicate skill nodes')
+    for n in nodes:
+        if n.get('parent') is not None and n['parent'] not in node_ids:
+            errors.append('Missing parent node: '+n['id']+' -> '+str(n['parent']))
+    parent_of={n['id']:n.get('parent') for n in nodes}
+    for start in node_ids:
+        seen,cur=set(),start
+        while cur is not None and cur in parent_of:
+            if cur in seen:errors.append('Skill node cycle: '+start);break
+            seen.add(cur);cur=parent_of[cur]
     discovered={p.parent.name for p in (root/'skills').rglob('SKILL.md')}
     if discovered!=set(rows):errors.append('Unexpected or missing nested SKILL.md entrypoints')
     def visit(n,stack=()):
