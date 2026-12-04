@@ -3,6 +3,7 @@
 
 import argparse
 from bisect import bisect_left
+import hashlib
 import json
 import math
 from pathlib import Path
@@ -10,7 +11,14 @@ import shutil
 import subprocess
 import sys
 
-from evidence_contract import file_digest
+
+def file_digest(path):
+    """SHA-256 of a file, read in chunks so long videos are not loaded at once."""
+    hasher = hashlib.sha256()
+    with Path(path).open("rb") as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+            hasher.update(chunk)
+    return hasher.hexdigest()
 
 
 def frame_times(frames):

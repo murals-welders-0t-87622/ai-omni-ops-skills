@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-25",
+  "date": "2026-12-04",
   "policy": "来源是证据和方法，不是授权；文档核查、代码验证、真实渲染和业务验收分开。",
   "sources": [
     {
@@ -42,18 +42,20 @@
       "title": "视频逆向观察与品牌复刻方案",
       "readAt": "2026-11-02",
       "coverage": "核读 gnipbao/minimax-h3-video-reverse-skill 的 README、SKILL、观察、证据、声音、输出及 H3 适配文档，版本 2fd1cc182606b81b69e0a9dca31c6cc7c2e973af；未运行其代码或生成视频。",
-      "distribution": "MIT 许可；仅独立编写通用方法并链接来源，不分发其代码或原文。",
+      "distribution": "MIT 许可；沿用其观察方法与抽帧、探测、联系表三个脚本并保留 LICENSE 署名；2.6.0 起移除其面向特定模型的字段、格式、编译与校验部分。",
       "status": "partially-reviewed",
       "adoptions": [
         "skills/douyin-operations/references/03-创作/逐镜复刻/video-recreation/正文.md",
         "skills/douyin-operations/references/03-创作/逐镜复刻/video-recreation/references/analysis-and-storyboard.md",
         "skills/douyin-operations/references/03-创作/逐镜复刻/video-recreation/references/mcp-handoff.md",
-        "skills/douyin-operations/references/03-创作/逐镜复刻/video-recreation/references/recreation-guide.md"
+        "skills/douyin-operations/references/03-创作/逐镜复刻/video-recreation/references/recreation-guide.md",
+        "skills/douyin-operations/references/03-创作/逐镜复刻/video-recreation/references/provenance.md"
       ],
       "notAdopted": [
         "把静态抽帧、元数据或转写当成连续画面和声音的实际观察",
         "把逆向提示词当成原提示词或生成完毕的视频",
-        "将某模型字段和参数限制推广到其他模型"
+        "将某模型字段和参数限制推广到其他模型",
+        "2.6.0 起：特定视频模型的提示词字段、生成模式、事实契约编译器、提示词校验脚本和模型专属示例"
       ],
       "verification": "本轮只读实测中台作品拆解请求、结果与平台字典；未新建拆解请求、未付费生成或回写业务数据。"
     },
@@ -4982,6 +4984,24 @@
         "把单机验收推广为对所有客户环境的保证"
       ],
       "verification": "网页导入与外部 MCP 读回同一文件，审核、同步及重启通过。上线状态以客户安装版本和实时连接为准。"
+    },
+    {
+      "id": "competitor-video-copy-rewrite-20261204",
+      "kind": "user-material",
+      "title": "竞品视频文案仿写：本库提示词与中台二创流程归纳",
+      "readAt": "2026-12-04",
+      "coverage": "核读本库抖音提示词库中的二创与拆解开头、正文、结尾四份提示词，小红书二创笔记文案补写稿，以及中台抖音二创文案开头、正文、结尾、生成四段流程的阶段定义（只读）；未运行中台生成。",
+      "distribution": "本库自有方法整理，不含第三方原文；不收录任何品牌或竞品的真实文案。",
+      "status": "reviewed",
+      "adoptions": [
+        "skills/douyin-operations/references/03-创作/创作包/文案/竞品视频文案仿写.md"
+      ],
+      "notAdopted": [
+        "要求必须融入固定参考短语列表",
+        "只输出文案、不附拆解与仿写说明",
+        "按百分比衡量原创度（改为逐句对照与连续 10 字上限）"
+      ],
+      "verification": "仅文档核读与本库校验；尚未用真实采集作品走通仿写到逐镜复刻的完整业务流程。"
     }
   ]
 }

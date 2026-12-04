@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "from": "2.5.0",
+  "to": "2.6.0",
+  "added": [
+    "douyin-operations/03-创作/创作包/文案/竞品视频文案仿写"
+  ],
+  "mapping": []
+}

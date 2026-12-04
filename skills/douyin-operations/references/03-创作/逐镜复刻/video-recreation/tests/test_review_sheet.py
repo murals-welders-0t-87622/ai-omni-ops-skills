@@ -156,8 +156,8 @@ class ReviewSheetTests(unittest.TestCase):
                 self.assertEqual(sheet.getpixel((right - 3, bottom - 3)), (0, 255, 0))
                 label = sheet.crop(frame["label_box"])
                 self.assertGreater(len(label.getcolors(label.width * label.height)), 1)
-            self.assertIn(frame["original_path"], unquote((output / "review.md").read_text()))
-        self.assertEqual(json.loads((output / "review.json").read_text()), index)
+            self.assertIn(frame["original_path"], unquote((output / "review.md").read_text(encoding="utf-8")))
+        self.assertEqual(json.loads((output / "review.json").read_text(encoding="utf-8")), index)
         for name, original in before.items():
             self.assertEqual((self.root / name).read_bytes(), original)
 

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.5.0",
-  "generatedFrom": "六级导航 v2.5：创作一补文案分类（流量型/需求型/口播/旁白）、封面与违禁词，小红书同步补齐",
+  "version": "2.6.0",
+  "generatedFrom": "六级导航 v2.6：新增视频复刻（F8）配比与竞品视频文案仿写，参考视频逐镜复刻改为与模型无关",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
@@ -10,7 +10,7 @@
     "三级": 16,
     "四级": 58,
     "五级": 101,
-    "六级": 291
+    "六级": 292
   },
   "nodes": [
     {
@@ -185,9 +185,9 @@
       "title": "抖音／视频号运营",
       "type": "技能",
       "path": "douyin-operations/SKILL.md",
-      "version": "2.3.4",
+      "version": "2.6.0",
       "summary": "抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。",
-      "sha256": "8ceaf412b833d67f116b5510d9b25df61b55ee084949e335c2b6bf9fef634cf0"
+      "sha256": "227e3aab0fdee1eec55a7a32b4ee93505edeccdc43b3d06289ef234b49339206"
     },
     {
       "id": "douyin-operations/00-统筹",
@@ -394,9 +394,9 @@
       "title": "目标倒推与内容排兵布阵",
       "type": "2.2 新增方法",
       "path": "douyin-operations/references/01-策略/目标倒推与内容排兵布阵.md",
-      "version": "2.3.4",
+      "version": "2.6.0",
       "summary": "策略第一步：从有效客资目标倒推播放和每周条数，再分给需求、专业、案例、转化四类内容，定比例和主看指标。",
-      "sha256": "ea0636a0e03fa7675ea11efd49b70353273a55c9b112cc0886e9323ea10d4657"
+      "sha256": "36be0ccc4254762d2cc574d13c990bb286325adfc0d9763b848387731d4950d5"
     },
     {
       "id": "douyin-operations/douyin-content-form-mix-planning",
@@ -460,9 +460,9 @@
       "title": "内容形态分流表（content-form-routing）",
       "type": "方法资料",
       "path": "douyin-operations/references/01-策略/content-form-routing.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "本文件是 `douyin-fullflow-ops` 从策略层到选题层到创作层的内容形态真源。 这次不再只分“数字人 vs 剧情”，而是扩成 6 个视频能力家族（第 6 类为 电影质感创意型）。 上游先交付内容家族与能力需求；最终主视频 Skill 在制作方案阶段确定，除非用户已明确指定。",
-      "sha256": "56cc520b5e781dc4e71f8df1dd1a03ac2b094c6a144604d6f0dad7d0e445b370"
+      "sha256": "3d82ee4a2025fd6367e060e028c03c44815ca8b54565787ca168a769fd08555a"
     },
     {
       "id": "douyin-operations/02-选题",
@@ -592,9 +592,9 @@
       "title": "创作一：文案与封面",
       "type": "环节",
       "path": "douyin-operations/references/03-创作/创作包/目录.md",
-      "version": "2.3.6",
+      "version": "2.6.0",
       "summary": "选题确认后，先写文案和封面：四变量锁定、按内容任务起稿、三版自检，再出封面图，最后过违禁词与发布前检查。",
-      "sha256": "76375a0ba6f488bf8d203c486d12b99fbd3c0d6a0c06e0428d4c161ccaaec6b1"
+      "sha256": "705039d33b6d92e3238ccfb816c2506fbcd0c37ff23db5b3f64d7d42e5a07141"
     },
     {
       "id": "douyin-operations/03-创作/创作包/文案",
@@ -603,9 +603,9 @@
       "title": "文案",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__文案.md",
-      "version": "2.4.0",
+      "version": "2.6.0",
       "summary": "文案相关方法。",
-      "sha256": "56bfee824ce86f073c2a6090453b7d8c07589e04d33e5aab4bf88fa5bd340da2"
+      "sha256": "8446f515137421510a1f2a7953d5491e345b7e16324121d1d5ca477f7612b106"
     },
     {
       "id": "douyin-operations/03-创作/创作包/copywriting-general",
@@ -672,6 +672,17 @@
       "version": "2.5.0",
       "summary": "画面为主时的旁白写法：定旁白身份、三个职责、短句与声画对位、镜头级交付格式。",
       "sha256": "8cc4be151e0230c123801b5b8e1647391e1264032fe5d80bd8147847acbe8f67"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/文案/竞品视频文案仿写",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "竞品视频文案仿写",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/文案/竞品视频文案仿写.md",
+      "version": "2.6.0",
+      "summary": "视频复刻或爆款复刻时，把竞品爆款视频的口播和字幕改写成本品牌的：拆开头、正文、结尾的机制，做替换映射，按原节奏重写，过抄袭、事实和违禁词检查。",
+      "sha256": "c8981f5c346e659bb4cde9e4d0e7987d4b118c897bbdb1becdfc1ec88fb19e24"
     },
     {
       "id": "douyin-operations/03-创作/创作包/drama-dialogue",
@@ -1450,9 +1461,9 @@
       "title": "画布建项与创作调度",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/画布建项与调度/creative-production-router/正文.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "按脚本、目标和素材选择设计、商品视频、品牌剧情、数字人、图解或动态视频制作；不替代内容战略。",
-      "sha256": "52d4e35da4cf7d12359fc360188bb1c506dab561f76fcf02365a8b36e0ceea0a"
+      "sha256": "1532d6ac35a34e5339bd834db3946bd54e2abee204c99bcf0d1e985889fe986f"
     },
     {
       "id": "douyin-operations/03-创作/科普讲解",
@@ -1538,9 +1549,9 @@
       "title": "参考视频逐镜复刻",
       "type": "环节",
       "path": "douyin-operations/references/03-创作/逐镜复刻/目录.md",
-      "version": "2.3.1",
+      "version": "2.6.0",
       "summary": "用户给了参考视频，要求复刻、替换成自己的品牌，或改编成新片时选这一类。只需要分析不需要出片的，用参考作品拆解。",
-      "sha256": "33781c4238cf1d9df51c8f611198e4a8756fb89932ad3a477cb3a2d7fe5f5d88"
+      "sha256": "b8a129c736becd230b21c915bade1dacb4f5ec526fecaa0632daf6c6362426ff"
     },
     {
       "id": "douyin-operations/video-recreation",
@@ -1549,9 +1560,9 @@
       "title": "参考视频逐镜复刻",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/逐镜复刻/video-recreation/正文.md",
-      "version": "2.3.1",
-      "summary": "对参考视频进行完整观察、逐镜反推与品牌产品替换，形成高保真拆解、逐镜首帧与动态提示词；用户需要成片时衔接中台实际制作、对照和归档。适用于视频复刻、视频反推及逐镜重制。",
-      "sha256": "c063c91a6126257a06126e5c381f6ad54aedb7ae6bb403848533804df2ed24bc"
+      "version": "2.6.0",
+      "summary": "智能体自己看原片画面和转写，逐镜拆解；用户确认后做产品植入与改编方案，写出与模型无关的逐镜制作提示词；要成片时按品牌已设置的制作应用生成、逐镜对照并归档。适用于视频复刻、爆款复刻和参考片换品牌重制。",
+      "sha256": "346331e850122473615f2d599370f27d6f2201ede629076f65ac873635872f4f"
     },
     {
       "id": "douyin-operations/03-创作/video-creation/视频工艺总览",
