@@ -36,7 +36,7 @@
 | `douyin-topic-brand-promo-planning` | `douyin-topic-expert` | 需要走品牌广告型选题 | 品牌主张、产品卖点、活动目标、策略优化记录 | 品牌广告型主选题/备选题 | 进入创作前需用户确认 |
 | `douyin-topic-explainer-planning` | `douyin-topic-expert` | 需要走科普讲解型选题 | 概念主题、数据/案例、用户疑问、策略优化记录 | 科普讲解型主选题/备选题 | 进入创作前需用户确认 |
 | `douyin-topic-creative-planning` | `douyin-topic-expert` | 需要走创意吸睛型选题 | 品牌目标、视觉概念、传播点、策略优化记录 | 创意吸睛型主选题/备选题 | 进入创作前需用户确认 |
-| `ft-douyin-topic-flova-planning` | `douyin-topic-expert` | 需要走 Flova 影师创意型选题 | 品牌资料、视觉钩子、呈现形式簇判定、竞品与评论素材、策略优化记录 | Flova 影师创意型主选题/备选题 + 呈现形式簇（F1–F8）+ 品牌融入身份 + 画幅要求 | 进入创作前需用户确认；与叙镜/灵场/岚序重叠时须报出对比由用户定 |
+| `ft-douyin-topic-cinema-planning` | `douyin-topic-expert` | 需要走 电影质感创意型选题 | 品牌资料、视觉钩子、呈现形式簇判定、竞品与评论素材、策略优化记录 | 电影质感创意型主选题/备选题 + 呈现形式簇（F1–F8）+ 品牌融入身份 + 画幅要求 | 进入创作前需用户确认；与叙镜/灵场/岚序重叠时须报出对比由用户定 |
 
 ---
 
@@ -49,7 +49,7 @@
 | `douyin-brand-promo-creative-brief` | `douyin-copywriting-expert` | 品牌广告型创作包 | 已确认选题、品牌主张、卖点层级、资产、策略优化记录 | 广告简报、镜头语言、风格参考 | 选题需已确认 |
 | `douyin-explainer-creative-brief` | `douyin-copywriting-expert` | 科普讲解型创作包 | 已确认选题、讲解目标、案例或数据、策略优化记录 | 讲解结构、旁白、图解规划 | 选题需已确认 |
 | `douyin-creative-video-creative-brief` | `douyin-copywriting-expert` | 创意吸睛型创作包 | 已确认选题、创意目标、参考风格、策略优化记录 | 创意概念包、场景/转场说明 | 选题需已确认 |
-| `ft-douyin-flova-creative-brief` | `douyin-copywriting-expert` | Flova 影师创意型创作包 | 已确认选题（含呈现形式簇 F1–F8 与品牌融入身份）、视觉方向、画幅与时长、真实产品资产、策略优化记录 | 六项齐全的 Flova 创作简报：视觉方向 / 品牌融入点（逐镜）/ 画幅与时长 / 真实产品资产清单 / 禁止事项 / 音频方案 | 选题需已确认；缺任一项浮影可退回 |
+| `ft-douyin-cinema-creative-brief` | `douyin-copywriting-expert` | 电影质感创意型创作包 | 已确认选题（含呈现形式簇 F1–F8 与品牌融入身份）、视觉方向、画幅与时长、真实产品资产、策略优化记录 | 六项齐全的 电影质感创作简报：视觉方向 / 品牌融入点（逐镜）/ 画幅与时长 / 真实产品资产清单 / 禁止事项 / 音频方案 | 选题需已确认；缺任一项影质可退回 |
 
 ---
 
@@ -119,15 +119,15 @@
 
 ---
 
-## 十、视频层 Skill：Flova 影师创意型
+## 十、视频层 Skill：电影质感创意型
 
 | Skill ID | 归属专家 | 适用场景 | 最低输入 | 输出产物 | 前置确认 |
 |---|---|---|---|---|---|
-| `ft-douyin-flova-video-production` | `ft-douyin-flova-video-expert` | Flova 平台 165 技能选型与 MCP 调用主入口（三层选型：Priority 卡→分类地图→明细矩阵） | 已确认 Flova 创作简报、画幅/时长/风格需求、品牌融入点、策略优化记录 | 技能选型结论（`skill_id` + 预期画幅 + 预期时长 + 中文乱码风险等级）、成片、定级结论 | **生成前必须过配置确认闸**（技能与理由 / 画幅 / 品牌融入方式 / 音频方案 / 预估额度），未获确认不提交 |
+| `ft-douyin-cinema-video-production` | `ft-douyin-cinema-video-expert` | 按品牌制作偏好选生成应用与风格方向（画幅、文字、音色三项先验 + 五条铁律） | 已确认电影质感创作简报、画幅/时长/风格需求、品牌融入点、策略优化记录 | 应用与风格选型结论（应用 + 预期画幅 + 预期时长 + 画面文字风险）、成片、定级结论 | **生成前必须过配置确认闸**（技能与理由 / 画幅 / 品牌融入方式 / 音频方案 / 预估额度），未获确认不提交 |
 
-> **三件套的适用口径**：Flova 路线不产出本地 Remotion 工程，因此不适用 `DESIGN.md / STORYBOARD.md / demo.html` 的本地工程三件套；它以**配置确认闸 + 简报版本**替代，确认对象必须绑定到「选定的 `skill_id` + 画幅 + 品牌融入描述 + 音频方案」这一组具体参数。详见 `references/video-skill-production-contract.md` 第 8 节。
+> **三件套的适用口径**：电影质感路线不产出本地 Remotion 工程，因此不适用 `DESIGN.md / STORYBOARD.md / demo.html` 的本地工程三件套；它以**配置确认闸 + 简报版本**替代，确认对象必须绑定到「所选应用与风格方向 + 画幅 + 品牌融入描述 + 音频方案」这一组具体参数。详见 `references/video-skill-production-contract.md` 第 8 节。
 >
-> **通道互斥**：Flova 出片走 Flova MCP 连接器（`upload_ticket` → `upload_complete` → `run` → `run_status` → `run_result` → `export_video` → `download_all`），不走 `manage_douyin_video_production`；数字人对口型仍唯一走 LTX2.3。
+> **通道互斥**：电影质感路线经品牌 MCP 在画布出片，不走 `manage_douyin_video_production`；数字人对口型仍唯一走 LTX2.3。
 
 ## 十一、数据分析与复盘层 Skill
 

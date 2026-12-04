@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "from": "2.3.5",
+  "to": "2.3.6",
+  "added": [
+    "douyin-operations/03-创作/创作包/copywriting-general",
+    "douyin-operations/03-创作/创作包/task-copywriting",
+    "douyin-operations/03-创作/创作包/spoken-script",
+    "douyin-operations/03-创作/创作包/drama-dialogue",
+    "douyin-operations/03-创作/创作包/title-and-hook",
+    "douyin-operations/03-创作/创作包/cover-image",
+    "douyin-operations/03-创作/创作包/precheck",
+    "douyin-operations/03-创作/video-creation/planning",
+    "douyin-operations/03-创作/video-creation/film-style",
+    "douyin-operations/03-创作/video-creation/story-drama",
+    "douyin-operations/03-创作/video-creation/mv-dance",
+    "douyin-operations/03-创作/video-creation/ads-brand",
+    "douyin-operations/03-创作/video-creation/ecommerce-product",
+    "douyin-operations/03-创作/video-creation/design-social",
+    "douyin-operations/03-创作/video-creation/ip-character",
+    "douyin-operations/03-创作/video-creation/game-anime",
+    "douyin-operations/03-创作/video-creation/lifestyle-vlog",
+    "douyin-operations/03-创作/video-creation/documentary-explainer",
+    "douyin-operations/03-创作/video-creation/audio-podcast",
+    "douyin-operations/03-创作/video-creation/tools",
+    "douyin-operations/03-创作/video-creation"
+  ],
+  "rule": "2.3.6 新增创作一文案与封面 7 项、创作二视频创作 13 项；创作包改名为创作一：文案与封面；原有节点编号不变。",
+  "mapping": []
+}

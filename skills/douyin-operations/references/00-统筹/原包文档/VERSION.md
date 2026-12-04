@@ -7,11 +7,11 @@
 ## Version Meaning
 
 - `3.5.0`（2026-10-10）
-  - 新增第 6 位视频专家「浮影」`ft-douyin-flova-video-expert`，内容家族由 5 类扩为 **6 类**（新增 Flova 影师创意型）
-  - 新增 3 个 Skill：`ft-douyin-flova-video-production`（主生产）、`ft-douyin-flova-creative-brief`（创作层简报）、`ft-douyin-topic-flova-planning`（选题层）
-  - 新增 2 份共享真源：`references/flova-form-catalog.md`、`references/flova-skill-integration.md`
-  - 上下游四位专家（策略 / 选题 / 创作 / 复盘）与主理人全部接入 Flova 路由
-  - 明确 Flova 三件套例外：不产本地工程，以「配置确认闸 + 简报版本」替代，确认强度不放宽
+  - 新增第 6 位视频专家「影质」`ft-douyin-cinema-video-expert`，内容家族由 5 类扩为 **6 类**（新增 电影质感创意型）
+  - 新增 3 个 Skill：`ft-douyin-cinema-video-production`（主生产）、`ft-douyin-cinema-creative-brief`（创作层简报）、`ft-douyin-topic-cinema-planning`（选题层）
+  - 新增 2 份共享真源：`references/cinema-form-catalog.md`、`references/external-video-platform-integration.md`
+  - 上下游四位专家（策略 / 选题 / 创作 / 复盘）与主理人全部接入 外部视频平台 路由
+  - 明确 外部视频平台 三件套例外：不产本地工程，以「配置确认闸 + 简报版本」替代，确认强度不放宽
   - 修正 `video-skill-routing.md` 中被误带入的 `ft-douyin-*` 命名，归一为本包实际 ID
 
 - `3.3.0`

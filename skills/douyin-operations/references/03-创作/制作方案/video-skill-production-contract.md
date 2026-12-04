@@ -1,6 +1,6 @@
 # 抖音视频 Skill 生产契约（video-skill-production-contract）
 
-> 适用于 `douyin-fullflow-ops` 中全部**成片生成型**视频 Skill（第 8 节为 Flova 路线的专门例外）。它把 MiniMaxDesign 的创作方法迁入专家团，但不迁入其旧的工具调用方式。唯一例外是“视觉参考提示词”和“B-roll 规划”两类预生产辅助 Skill：它们交付给主视频 Skill，不可自行越过成片确认闸口。
+> 适用于 `douyin-fullflow-ops` 中全部**成片生成型**视频 Skill（第 8 节为 电影质感路线的专门例外）。它把 MiniMaxDesign 的创作方法迁入专家团，但不迁入其旧的工具调用方式。唯一例外是“视觉参考提示词”和“B-roll 规划”两类预生产辅助 Skill：它们交付给主视频 Skill，不可自行越过成片确认闸口。
 
 ## 1. 固定业务时序
 
@@ -60,36 +60,36 @@
 
 原始资料统一保留在工作区顶层 `minimaxdesign`，只用于迁移审计，不复制到每个目标 Skill 内，也不参与运行时加载。
 
-## 7. Flova 路线的专门例外（2026-10-10 注册浮影时增补）
+## 7. 电影质感路线的专门例外（2026-10-10 注册影质时增补）
 
-Flova 影师创意型（`ft-douyin-flova-video-expert` + `ft-douyin-flova-video-production`）**不产出本地 Remotion 工程**，因此本契约第 3 节的工程三件套按下列口径替换，**不放宽确认强度**：
+电影质感创意型（`ft-douyin-cinema-video-expert` + `ft-douyin-cinema-video-production`）**不产出本地 Remotion 工程**，因此本契约第 3 节的工程三件套按下列口径替换，**不放宽确认强度**：
 
-| 项 | 本地工程路线 | Flova 路线 |
+| 项 | 本地工程路线 | 电影质感路线 |
 |---|---|---|
-| 制作方案载体 | `DESIGN.md` + `STORYBOARD.md` + `demo.html` | **Flova 创作简报**（由 `ft-douyin-flova-creative-brief` 产出）+ 技能选型结论 |
-| 确认对象绑定到 | 三件套的确切修订版 | **`skill_id` + 画幅 + 品牌融入描述 + 音频方案 + 预估额度**这一组确切参数 |
+| 制作方案载体 | `DESIGN.md` + `STORYBOARD.md` + `demo.html` | **电影质感创作简报**（由 `ft-douyin-cinema-creative-brief` 产出）+ 应用与风格选型结论 |
+| 确认对象绑定到 | 三件套的确切修订版 | **所选应用与风格方向 + 画幅 + 品牌融入描述 + 音频方案 + 预估额度**这一组确切参数 |
 | 展示时必须询问 | 确认 / 修改 / 换路由 / 停止 | 同左，四项出口不变 |
 | 修改后 | 三件套重出并重过闸 | 参数变更即重过配置确认闸 |
 
-Flova 路线的额外硬约束：
+电影质感路线的额外硬约束：
 
-1. **画面内不承载任何中文文字** —— 标题、字幕、数据标签、招牌一律后期叠加，不写进 prompt。
+1. **画面内不承载任何中文文字** —— 标题、字幕、数据标签、招牌一律后期叠加，不写进提示词；画面内中文的表现待在画布生成工具上实测，实测前按不可靠处理。
 2. **音色按叙述者身份定** —— 先判断旁白里的「我」是谁；一线操作员 / 客户方视角**禁用**攀哥音色。原音若已与镜头切点逐镜同步则不得重铺。
-3. **不得承载精确数值与参数** —— Flova 是概率生成，会改写画面里的数字；ROI 算账、机型参数、价格对照仍走 Remotion。
+3. **不得承载精确数值与参数** —— 生成式画面是概率生成，会改写画面里的数字；ROI 算账、机型参数、价格对照仍走 Remotion。
 4. **不得生成数字人对口型** —— 唯一通道仍是 LTX2.3。
-5. **不得虚构真实产品外观** —— 有真机图时以真机为准，Flova 只做场景、氛围、情绪镜头。
-6. **单点验证再放量** —— 首次使用的 `skill_id` 先跑 1 条，验画幅 / 时长 / 风格一致性 / 中文乱码，通过后才纳入排期。
-7. **旁白截断必检** —— 平台按画面时间线导出，不保证音频念完；每次导出后比对旁白单轨时长与成片时长，并检查尾部人声能量是否骤停。
-8. **音轨削峰必检** —— 平台 TTS 输出源头可能已削峰（实测 `max_volume = 0.0 dB`），直接用会爆音。
-9. **项目纪律** —— 同一条视频复用同一个 Flova 项目，不因生成慢而重建；中断用 `run_resume`，不重新 `run`。
+5. **不得虚构真实产品外观** —— 有真机图时以真机为准，电影质感路线只做场景、氛围、情绪镜头。
+6. **单点验证再放量** —— 首次使用的应用或风格模板先跑 1 条，验画幅 / 时长 / 风格一致性 / 画面文字，通过后才纳入排期。
+7. **旁白截断必检** —— 生成应用按画面时间线导出，不保证音频念完；每次导出后比对旁白单轨时长与成片时长，并检查尾部人声能量是否骤停。
+8. **音轨削峰必检** —— 配音输出源头可能已削峰（实测 `max_volume = 0.0 dB`），直接用会爆音。
+9. **项目纪律** —— 同一条视频复用同一个画布工程，不因生成慢而重建；中断在原任务上续跑，不重新提交。
 
-> 生图仍走第 4 节的唯一通道（`create_design_work` + `gpt-image-2.0` + `injectBrandProfile=false`），不因走 Flova 而改用其他生图工具。
+> 生图仍走第 4 节的唯一通道（`create_design_work` + `gpt-image-2.0` + `injectBrandProfile=false`），不因走电影质感路线而改用其他生图工具。
 
 ## 8. 运行前必读
 
 - `references/video-skill-routing.md`
 - `references/video-skill-migration-registry.md`
-- `references/flova-form-catalog.md`
-- `references/flova-skill-integration.md`
+- `references/cinema-form-catalog.md`
+- `references/external-video-platform-integration.md`
 - `示例品牌-operator-skill/docs/01-MCP工具矩阵.md`
 - `示例品牌-operator-skill/docs/02-高频任务路由手册.md`

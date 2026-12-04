@@ -539,7 +539,7 @@
       "path": "douyin-operations/SKILL.md",
       "version": "2.3.4",
       "summary": "抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。",
-      "sha256": "95b30adea3818adc17473a02c9ecd0a85b04b5839bbe561849e1e057eaaba3cd"
+      "sha256": "478714a5347fe513c4d64f5bc2d82012010bad385f3155a8bc4452f82f573f14"
     },
     {
       "id": "douyin-operations/00-统筹",
@@ -583,7 +583,7 @@
       "path": "douyin-operations/references/00-统筹/原主理人规程（拾光）.md",
       "version": "2.3.1",
       "summary": "Lead of the Douyin full-flow operations team. Orchestrates strategy, topic, copywriting, digital-human video, drama short-film, brand promo, explainer, creative video, and weekly data-review experts o",
-      "sha256": "7a4626c852280b153d492fb0a7af0a0734684d4de929d9649e7be7d8da16249c"
+      "sha256": "5ad528d00bf944b7b249e8d1204f8f94a1d100575ffc9838582d551da5189814"
     },
     {
       "id": "douyin-operations/douyin-video-expert",
@@ -693,7 +693,7 @@
       "path": "douyin-operations/references/00-统筹/expert-registry.md",
       "version": "2.3.1",
       "summary": "本文件是 `douyin-fullflow-ops` 的专家层单一真源。 只回答四件事： 1. 现行有哪些专家； 2. 每个专家属于哪一层； 3. 每个专家接什么输入、交什么输出； 4. 每个专家的下游是谁。",
-      "sha256": "2cccf6326c96a9e7e5ecd9f58fff439ceaf8f184b76b026b9855fcdaf84e7672"
+      "sha256": "12ce67827783bdfff29084e1e2262dcc35e8b8a68aa4f2eacbe74fb71cd89c04"
     },
     {
       "id": "douyin-operations/00-统筹/skill-registry",
@@ -704,7 +704,7 @@
       "path": "douyin-operations/references/00-统筹/skill-registry.md",
       "version": "2.3.1",
       "summary": "本文件是 `douyin-fullflow-ops` 的 Skill 层单一真源。 只回答五件事： 1. 当前团队有哪些 Skill； 2. 每个 Skill 归哪个专家负责； 3. 什么时候该用它； 4. 最低输入是什么； 5. 产出什么。",
-      "sha256": "889e4ee5bb4404584e8a42a969779a7131b78ad603463d233c809a1bdb3adf6b"
+      "sha256": "57a61476f0ddf412e20de8a582e87394ace996e52dce78279c3e525a411c0516"
     },
     {
       "id": "douyin-operations/01-策略",
@@ -726,7 +726,7 @@
       "path": "douyin-operations/references/01-策略/目标倒推与内容排兵布阵.md",
       "version": "2.3.4",
       "summary": "策略第一步：从有效客资目标倒推播放和每周条数，再分给需求、专业、案例、转化四类内容，定比例和主看指标。",
-      "sha256": "a7d7dc0c49bcb0629253d40e06e50c31730b5648adf145c19530312c9dfdd2df"
+      "sha256": "ea0636a0e03fa7675ea11efd49b70353273a55c9b112cc0886e9323ea10d4657"
     },
     {
       "id": "douyin-operations/douyin-content-form-mix-planning",
@@ -759,7 +759,7 @@
       "path": "douyin-operations/references/01-策略/原策略专家规程（顾远策）.md",
       "version": "2.3.1",
       "summary": "Douyin content strategy expert. Builds and maintains the brand's Douyin marketing plan by reading brand archives from the AI Omni-Growth platform, auditing data sufficiency, generating strategy output",
-      "sha256": "4acf018fa5a2d446011b7516999595b949cf8eca9f2cbd964cc1bf19c0a4fe99"
+      "sha256": "0065a3db8b79b5e28fedfdc4247f9f97ed2652ae26574b37fb5b9e9c60582307"
     },
     {
       "id": "douyin-operations/01-策略/douyin-commerce-local",
@@ -791,8 +791,8 @@
       "type": "方法资料",
       "path": "douyin-operations/references/01-策略/content-form-routing.md",
       "version": "2.3.1",
-      "summary": "本文件是 `douyin-fullflow-ops` 从策略层到选题层到创作层的内容形态真源。 这次不再只分“数字人 vs 剧情”，而是扩成 6 个视频能力家族（第 6 类为 Flova 影师创意型）。 上游先交付内容家族与能力需求；最终主视频 Skill 在制作方案阶段确定，除非用户已明确指定。",
-      "sha256": "38a7777b63c22488a0f68c2e5242b3717a0077818f6c8218cef2565d3d1eb307"
+      "summary": "本文件是 `douyin-fullflow-ops` 从策略层到选题层到创作层的内容形态真源。 这次不再只分“数字人 vs 剧情”，而是扩成 6 个视频能力家族（第 6 类为 电影质感创意型）。 上游先交付内容家族与能力需求；最终主视频 Skill 在制作方案阶段确定，除非用户已明确指定。",
+      "sha256": "d21e8789726519740fee2fec1dda114200e51df5a2c444aa98ddbfd690fd0a0c"
     },
     {
       "id": "douyin-operations/02-选题",
@@ -803,18 +803,18 @@
       "path": "douyin-operations/references/02-选题/目录.md",
       "version": "2.3.4",
       "summary": "这一环节把方向变成一次具体的沟通，并写成营销日历上的一张制作单。",
-      "sha256": "28ec26286b47afa4326cfc373e7ce77a890e81a88ee1ac56491b1344b5a0101f"
+      "sha256": "70a2155dd7af0686aa9c1dd0c18ca332443b79d1747bfd7dbe0e263cf11a6c59"
     },
     {
-      "id": "douyin-operations/ft-douyin-topic-flova-planning",
+      "id": "douyin-operations/ft-douyin-topic-cinema-planning",
       "level": "工艺",
       "parent": "douyin-operations/02-选题",
-      "title": "Flova 影师创意型选题规划",
+      "title": "电影质感创意型选题规划",
       "type": "主工艺",
-      "path": "douyin-operations/references/02-选题/ft-douyin-topic-flova-planning/正文.md",
+      "path": "douyin-operations/references/02-选题/ft-douyin-topic-cinema-planning/正文.md",
       "version": "2.3.1",
-      "summary": "Flova 影师创意型选题规划。用于选题层判定该不该交给浮影（`ft-douyin-flova-video-expert`），并产出呈现形式簇（F1–F8）、品牌融入身份与画幅要求。归属 douyin-topic-expert。",
-      "sha256": "8185f3346c8aae61570314a28a678fa06c0d1928a512806085ebcbdedf98e517"
+      "summary": "电影质感创意型选题规划。用于选题层判定该不该交给影质（`ft-douyin-cinema-video-expert`），并产出呈现形式簇（F1–F8）、品牌融入身份与画幅要求。归属 douyin-topic-expert。",
+      "sha256": "ef28b0b348695dc7b5c11806a624d30a3ec8ab442deb2c89ef8a78d8fe33376c"
     },
     {
       "id": "douyin-operations/douyin-topic-creative-planning",
@@ -880,18 +880,18 @@
       "path": "douyin-operations/references/02-选题/原选题专家规程（甄一鸣）.md",
       "version": "2.3.1",
       "summary": "Douyin topic selection expert. Produces evidence-backed topic candidates, judges the best-fit content family and capability needs, and writes structured topic items into the brand growth topic library",
-      "sha256": "182d9942ed2c90d1227b54de39e7431d82184d2865d1a725e2c3f63c4c65c020"
+      "sha256": "fab09167f020f779df5b16e4b7c87d7e73185728eeaadd375f1a2e2e4d8cb9df"
     },
     {
-      "id": "douyin-operations/02-选题/flova-form-catalog",
+      "id": "douyin-operations/02-选题/cinema-form-catalog",
       "level": "工艺",
       "parent": "douyin-operations/02-选题",
-      "title": "Flova 视频呈现形式目录（flova-form-catalog）",
+      "title": "电影质感呈现形式目录（cinema-form-catalog）",
       "type": "方法资料",
-      "path": "douyin-operations/references/02-选题/flova-form-catalog.md",
+      "path": "douyin-operations/references/02-选题/cinema-form-catalog.md",
       "version": "2.3.1",
-      "summary": "本文件是**上游三层（策略 / 选题 / 创作）共享的真源**，只回答一个问题： **什么情况下应该把这条内容交给浮影（`ft-douyin-flova-video-expert`）？** 上游不需要记住 165 个技能，只需要认得下面 **8 种呈现形式簇** 和 **6 条选它的信号**。 具体到 `skill_i",
-      "sha256": "5f0a8b19718e6242bd5c319c6c1f25b52c3a321a1bc68be34406926e7890cec0"
+      "summary": "本文件是**上游三层（策略 / 选题 / 创作）共享的真源**，只回答一个问题： **什么情况下应该把这条内容交给影质（`ft-douyin-cinema-video-expert`）？** 上游不需要记住 165 个技能，只需要认得下面 **8 种呈现形式簇** 和 **6 条选它的信号**。 具体到 `skill_i",
+      "sha256": "99e2d8a8cd99be0a3b65d5807db279f1153e4a95b8afe3228fe152ec5286bcf1"
     },
     {
       "id": "douyin-operations/02-选题/douyin-topic-method",
@@ -908,23 +908,23 @@
       "id": "douyin-operations/03-创作/创作包",
       "level": "环节",
       "parent": "douyin-operations",
-      "title": "创作包",
+      "title": "创作一：文案与封面",
       "type": "环节",
       "path": "douyin-operations/references/03-创作/创作包/目录.md",
-      "version": "2.3.1",
-      "summary": "选题确认后，按内容家族产出能交给制作的创作包。每个家族的最低交付物不同，见板块 SKILL.md 第三节环节 3。",
-      "sha256": "95d6b29aa78d5d47cb0c26129c909583cdfce914d5f54c41fac56c08cff263f4"
+      "version": "2.3.6",
+      "summary": "选题确认后，先写文案和封面：四变量锁定、按内容任务起稿、三版自检，再出封面图，最后过违禁词与发布前检查。",
+      "sha256": "da6eac1874a931018426e1f8698cbeff7fc882d8153931bd9ad1b30c7ed9d249"
     },
     {
-      "id": "douyin-operations/ft-douyin-flova-creative-brief",
+      "id": "douyin-operations/ft-douyin-cinema-creative-brief",
       "level": "工艺",
       "parent": "douyin-operations/03-创作/创作包",
-      "title": "Flova 创作简报",
+      "title": "电影质感创作简报",
       "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创作包/ft-douyin-flova-creative-brief/正文.md",
+      "path": "douyin-operations/references/03-创作/创作包/ft-douyin-cinema-creative-brief/正文.md",
       "version": "2.3.1",
-      "summary": "Flova 影师创意型创作简报。用于把 Flova 家族选题转成视觉方向、品牌融入镜头、画幅时长与音频方案，交付给浮影执行。归属 douyin-copywriting-expert。",
-      "sha256": "7361cb69b44d4249480d57c07683c1b423d48f45b9df9c9364d2eeca960d90ee"
+      "summary": "电影质感创意型创作简报。用于把 电影质感家族选题转成视觉方向、品牌融入镜头、画幅时长与音频方案，交付给影质执行。归属 douyin-copywriting-expert。",
+      "sha256": "6c7600cb9d6df1b521c30713852f307cb1e39a6394022cf1179c7f1db8741607"
     },
     {
       "id": "douyin-operations/douyin-creative-video-creative-brief",
@@ -990,7 +990,7 @@
       "path": "douyin-operations/references/03-创作/创作包/原创作专家规程（文见深）.md",
       "version": "2.3.1",
       "summary": "Douyin creative expert. Converts confirmed topics into the correct family-specific creation package, preserves any user-selected compatible method, and hands off capability needs for the video expert ",
-      "sha256": "f0e1ea0c5e2d72f6378569cdf8e8d87785f6a3091d6fa52be6aff1015d57defb"
+      "sha256": "b1347896bdbf635ef895b35c02470a3af4836d81a7eb5fcfcfc4c515dcddb99c"
     },
     {
       "id": "douyin-operations/03-创作/创作包/douyin-script-structure",
@@ -1056,18 +1056,18 @@
       "path": "douyin-operations/references/03-创作/创意剧情视频/目录.md",
       "version": "2.3.1",
       "summary": "要新鲜感、记忆点和转发欲，或者要把品牌做进一个有创意的故事里时选这一类。",
-      "sha256": "0e5d845b89c792e095f2c70e815f9ef835a883392ec20287777c9c79cb475cc0"
+      "sha256": "2c21a931e15b84f34ea01d636360b09db416cd632c301c1da1ac533c4f4aaac6"
     },
     {
-      "id": "douyin-operations/ft-douyin-flova-video-production",
+      "id": "douyin-operations/ft-douyin-cinema-video-production",
       "level": "工艺",
       "parent": "douyin-operations/03-创作/创意剧情视频",
-      "title": "Flova 平台出片",
+      "title": "电影质感出片",
       "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/创意剧情视频/ft-douyin-flova-video-production/正文.md",
+      "path": "douyin-operations/references/03-创作/创意剧情视频/ft-douyin-cinema-video-production/正文.md",
       "version": "2.3.1",
-      "summary": "Flova AI 平台视频生产主 Skill。封装 165 技能矩阵与 MCP 调用链，按需求选技能、预判画幅与中文乱码风险，驱动到出片。归属 ft-douyin-flova-video-expert。",
-      "sha256": "a19f2c8ce8338e9f96e4b2f294bd0c4f460fbb6d84a07aad6bbc5da530b89b7b"
+      "summary": "外部 AI 视频平台视频生产主 Skill。封装 165 技能矩阵与 MCP 调用链，按需求选技能、预判画幅与中文乱码风险，驱动到出片。归属 ft-douyin-cinema-video-expert。",
+      "sha256": "d7fece072dfd839f84e5a05e92d1c6ca2494aaf001539e3b970eb0db39c0e1ca"
     },
     {
       "id": "douyin-operations/douyin-ip-toy-grid-motion-video",
@@ -1147,15 +1147,15 @@
       "sha256": "582a6954bb2ccd21b377c84f3663b55aefc53285dba686b60d8b754bd43a8abd"
     },
     {
-      "id": "douyin-operations/ft-douyin-flova-video-expert",
+      "id": "douyin-operations/ft-douyin-cinema-video-expert",
       "level": "工艺",
       "parent": "douyin-operations/03-创作/创意剧情视频",
-      "title": "原 Flova 视频专家规程（浮影）",
+      "title": "原电影质感视频专家规程（影质）",
       "type": "原专家规程",
-      "path": "douyin-operations/references/03-创作/创意剧情视频/原 Flova 视频专家规程（浮影）.md",
+      "path": "douyin-operations/references/03-创作/创意剧情视频/原电影质感视频专家规程（影质）.md",
       "version": "2.3.1",
-      "summary": "Douyin Flova AI video expert. Produces cinematic auteur-style films, short dramas, and high-concept creative videos through the Flova AI platform, embedding brand and product content into them for bra",
-      "sha256": "51321944f21c4c8a9e3909ec43f797ddcaeccbf1904a45082d9b4a15b7b65a7c"
+      "summary": "Douyin cinematic AI video expert. Produces cinematic auteur-style films, short dramas, and high-concept creative videos through external AI video platforms, embedding brand and product content into them for bra",
+      "sha256": "2dfc9a9eff0b0faada8bcd5641e6fa92078a9b8d987c5cc0b8b36c2477f851ae"
     },
     {
       "id": "douyin-operations/douyin-creative-video-expert",
@@ -1177,18 +1177,18 @@
       "path": "douyin-operations/references/03-创作/制作方案/目录.md",
       "version": "2.3.1",
       "summary": "进入生成前，由负责这条片子的工艺产出 `DESIGN.md`、`STORYBOARD.md`、`demo.html`，并记录选了哪个主工艺、为什么、依赖什么、缺什么。",
-      "sha256": "2dfe7c4bde71533cd79709cd4f99df01d09b0e6de927701a637228d991dbf361"
+      "sha256": "de13b4c10d4621533e6b7a82a0daf8b682bb72a05a5d8b1c2c89ec67d7a49eb5"
     },
     {
-      "id": "douyin-operations/03-创作/制作方案/flova-skill-integration",
+      "id": "douyin-operations/03-创作/制作方案/external-video-platform-integration",
       "level": "工艺",
       "parent": "douyin-operations/03-创作/制作方案",
-      "title": "Flova AI 视频技能盘点与融合评估",
+      "title": "外部视频平台技能盘点与融合评估",
       "type": "方法资料",
-      "path": "douyin-operations/references/03-创作/制作方案/flova-skill-integration.md",
+      "path": "douyin-operations/references/03-创作/制作方案/external-video-platform-integration.md",
       "version": "2.3.1",
-      "summary": "外部 AI 视频技能平台（Flova AI，`mcp__flova__*`）与本地 Skill 体系的接入方法论。 适用场景：需要评估某个外部视频生成平台的技能能否纳入生产链路时。",
-      "sha256": "762de2b4f241d7ab6cd13fcfeb514f213ea5e0b884a76c495b29ead412a00575"
+      "summary": "外部 AI 视频技能平台（外部视频平台 AI，外部平台连接器工具）与本地 Skill 体系的接入方法论。 适用场景：需要评估某个外部视频生成平台的技能能否纳入生产链路时。",
+      "sha256": "2a5195da2019bd79eb52ee6c9801d51861486f527886d43e901066701f7fff1f"
     },
     {
       "id": "douyin-operations/03-创作/制作方案/video-skill-production-contract",
@@ -1198,8 +1198,8 @@
       "type": "方法资料",
       "path": "douyin-operations/references/03-创作/制作方案/video-skill-production-contract.md",
       "version": "2.3.1",
-      "summary": "适用于 `douyin-fullflow-ops` 中全部**成片生成型**视频 Skill（第 8 节为 Flova 路线的专门例外）。它把 MiniMaxDesign 的创作方法迁入专家团，但不迁入其旧的工具调用方式。唯一例外是“视觉参考提示词”和“B-roll 规划”两类预生产辅助 Skill：它们交付给主视频 ",
-      "sha256": "e3df06513289c89008a7005f29af27c238cc97f73899b08550a67b01b43142ab"
+      "summary": "适用于 `douyin-fullflow-ops` 中全部**成片生成型**视频 Skill（第 8 节为 电影质感路线的专门例外）。它把 MiniMaxDesign 的创作方法迁入专家团，但不迁入其旧的工具调用方式。唯一例外是“视觉参考提示词”和“B-roll 规划”两类预生产辅助 Skill：它们交付给主视频 ",
+      "sha256": "fb9ff3e14d6371270142c088f2be630d0ff43bf556b46eb5a4f6eb0e12253356"
     },
     {
       "id": "douyin-operations/03-创作/制作方案/video-production-playbook",
@@ -1254,7 +1254,7 @@
       "path": "douyin-operations/references/03-创作/制作方案/video-skill-routing.md",
       "version": "2.3.1",
       "summary": "本文件是 `douyin-fullflow-ops` 视频层的单一真源。 只回答三件事： 1. 现在有哪些视频专家； 2. 每个专家下面有哪些 Skill； 3. 什么业务场景该走哪个专家和 Skill。 选中视频 Skill 后，直接读取该 Skill 根部唯一的 `SKILL.md`。只有当主流程走到明确标注的制作",
-      "sha256": "41fcbbdac16762a3544b51dd45b5c53bd333d567fb4ee74dab00c09d86626b41"
+      "sha256": "4f467dd39dc89b0a764c8dddc4bc3795bd6fb581c511b0b8623a2b0e9264c54e"
     },
     {
       "id": "douyin-operations/03-创作/剧情短片",
@@ -1595,7 +1595,7 @@
       "path": "douyin-operations/references/03-创作/画布建项与调度/creative-production-router/正文.md",
       "version": "2.3.1",
       "summary": "按脚本、目标和素材选择设计、商品视频、品牌剧情、数字人、图解或动态视频制作；不替代内容战略。",
-      "sha256": "15857d84f635493ca58fe50b81e489c0e9a484288c26b5da5b15802841c95a7e"
+      "sha256": "52d4e35da4cf7d12359fc360188bb1c506dab561f76fcf02365a8b36e0ceea0a"
     },
     {
       "id": "douyin-operations/03-创作/科普讲解",
@@ -1815,7 +1815,7 @@
       "path": "douyin-operations/references/05-数据复盘/原数据复盘专家规程（复衡）.md",
       "version": "2.3.1",
       "summary": "Douyin data review expert. Pulls recent weekly work data, analyzes performance across strategy, topic, copywriting, script, video format, material, editing, and conversion dimensions, then turns the f",
-      "sha256": "fc1a3d1b727b33577732a0788e056cf9c7737fda4b230676bd9d60c4a46ef112"
+      "sha256": "78ec45cf12480b3e748a2f6cf467aac74387cf39a66081adf7d5a43bab6a6686"
     },
     {
       "id": "douyin-operations/05-数据复盘/weekly-review-methodology",
@@ -4115,6 +4115,237 @@
       "version": "2.3.1",
       "summary": "来源：正式技能库 1.13.9 的 `youzan-private-operations/references/06-metrics-review.md`。以下是原文；文中的相对路径按旧路径对照查找。",
       "sha256": "6ad057da32c43525124c4aa77cec25a3f6123848c0ebb791ad60533b740c4cc9"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation",
+      "level": "环节",
+      "parent": "douyin-operations",
+      "title": "创作二：视频创作",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/视频创作/目录.md",
+      "version": "2.3.6",
+      "summary": "文案与封面确定后，在这里选视频工艺、定方案、做画面、配音剪辑和成片自检；画布社区技能的办法按类别归纳在这里，只学方法，不收原文。",
+      "sha256": "c851f6be76663799614805e1476759b9c112a340269284e42a4bde9b3d04ba94"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/copywriting-general",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/创作包",
+      "title": "文案总则",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/文案总则.md",
+      "version": "2.3.6",
+      "summary": "任何一条短视频文案动笔之前：锁定人群、诉求、目标、平台四个变量，按内容任务起稿，三版自检。",
+      "sha256": "a2e422972a650d9ea599afda268b2f9d3452942a9c2b0166aab6a0593868d95d"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/task-copywriting",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/创作包",
+      "title": "五类内容任务文案",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/五类内容任务文案.md",
+      "version": "2.3.6",
+      "summary": "按需求、流量、专业、案例、转化五类内容任务分别写开头、结构、结尾承接。",
+      "sha256": "67e15ca7d642f2b87eee7d07c5e2503bca164f344bd70b09e07a1dbb34562f81"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/spoken-script",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/创作包",
+      "title": "口播稿与旁白稿",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/口播稿与旁白稿.md",
+      "version": "2.3.6",
+      "summary": "数字人口播、真人出镜和视频旁白的写法：角度、三秒钩子、口语断句、时长换算、结尾承接。",
+      "sha256": "5709a4709de955d158f3c25da8f67b5cca0a1583eb7b408aa2aa66c990a392aa"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/drama-dialogue",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/创作包",
+      "title": "剧情台词",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/剧情台词.md",
+      "version": "2.3.6",
+      "summary": "剧情短片与短剧的台词写法：人物动机、冲突转折、短句潜台词、节奏与合规。",
+      "sha256": "9f93c84b0333bd1b43de3828ba7d6c0814173a1e36a4b61733daa007edb476d9"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/title-and-hook",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/创作包",
+      "title": "标题与前三秒钩子",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/标题与前三秒钩子.md",
+      "version": "2.3.6",
+      "summary": "每条短视频定稿前：标题三种机制各一版，首句钩子至少命中两项，避开开场禁忌。",
+      "sha256": "708281fccc0e14d57ba7c148bad2b5f36e50bd91def0d9c815d3f0b73daa9d98"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/cover-image",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/创作包",
+      "title": "封面图",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/封面图.md",
+      "version": "2.3.6",
+      "summary": "每条作品发布前：先在 200px 下设计、三秒可读、对比够强，按平台规格和品牌 AI 图片偏好出图。",
+      "sha256": "c4d2beb6ec866101ff6ba74672bf709a33912b7a4a6cc3247897670c1e981559"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/precheck",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/创作包",
+      "title": "违禁词与发布前检查",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/创作包/违禁词与发布前检查.md",
+      "version": "2.3.6",
+      "summary": "文案、口播稿、封面文字和字幕定稿后逐平台审查，给出结论、问题清单、保意修复稿和检查单。",
+      "sha256": "c486d75566b02c998daa52106174f22bf13b4b9fa73dc5504c7c7a71b2f9da4a"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/planning",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "视频方案与工艺选择",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/视频方案与工艺选择.md",
+      "version": "2.3.6",
+      "summary": "每条视频开工前：接单校验、选定一个主工艺、出方案、过确认闸、单点验证再放量。",
+      "sha256": "7e354e52bd0c8437ad28cc5ffb47194dc7ac4902f734c868042944f5a1fe8187"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/film-style",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "导演风格与影像美学",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/导演风格与影像美学.md",
+      "version": "2.3.6",
+      "summary": "要电影质感和品牌调性时：拆参考片成视觉 DNA，把控构图、光影、色彩、镜头运动和节奏。",
+      "sha256": "56aa0a5514f4d0cbd9963417c418a74aeb0f4215f23ee7979f50398ffd953926"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/story-drama",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "剧情短片与微短剧",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/剧情短片与微短剧.md",
+      "version": "2.3.6",
+      "summary": "有故事、冲突、反转或系列化需求时：一个冲突、转折支点、台词与竖屏语法。",
+      "sha256": "7eec08a98f72bc9f35bd6dd00257bdcf975128dd444e04946fabbf4551aec360"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/mv-dance",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "音乐 MV 与舞蹈舞台",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/音乐MV与舞蹈舞台.md",
+      "version": "2.3.6",
+      "summary": "有已授权音乐、舞蹈、打歌舞台或歌词贴字时：节拍切镜、卡点、队形与光位。",
+      "sha256": "d1d438b8d7307cae958c0d57ab9682989050ff86585593936742ebe9b68fb555"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/ads-brand",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "广告与品牌片",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/广告与品牌片.md",
+      "version": "2.3.6",
+      "summary": "讲主张、卖点和品牌势能时：单一主卖点、品牌融入四选一、真机为准、合规表述。",
+      "sha256": "73b5427624b2ae2d688ad63bf7fc262960c1133f5fe93dc6f3f9a7bbaab1aef7"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/ecommerce-product",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "电商与产品视觉",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/电商与产品视觉.md",
+      "version": "2.3.6",
+      "summary": "主图、详情页、产品展示、场景合成、换色和平台尺寸适配。",
+      "sha256": "3d8df026c70d0d1f5eefc6cb560f3e18a89a7f1eff9a515e4c53185f9b1a849e"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/design-social",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "平面与社媒视觉",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/平面与社媒视觉.md",
+      "version": "2.3.6",
+      "summary": "封面、海报、图文套件、朋友圈日签和公众号配图：信息层级、网格、字体与授权。",
+      "sha256": "a20aacb867c9b28b877a26b20dd4e6af2b6340445a98ad7937122006108be286"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/ip-character",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "IP 与角色设计",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/IP与角色设计.md",
+      "version": "2.3.6",
+      "summary": "角色设定、三视图、IP 延展、潮玩与周边：比例一致、标志物一致、授权清楚。",
+      "sha256": "bacaee32b461350e67be694a7d6a374f7cf6a050d7fa24bc329e1ccef01c71ad"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/game-anime",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "游戏与二次元",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/游戏与二次元.md",
+      "version": "2.3.6",
+      "summary": "游戏风、动漫化、像素风、变身与次元玩法：世界观规则、UI 规范、不侵权。",
+      "sha256": "48eaff5162fcc60ae9a656cf578c42750d4be6311b81eeda7d2f2df132aafbd0"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/lifestyle-vlog",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "生活 Vlog 与治愈内容",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/生活Vlog与治愈内容.md",
+      "version": "2.3.6",
+      "summary": "日常、旅行、萌宠、探店和治愈系独白：第一视角、真实感、旁白音色与自然植入。",
+      "sha256": "84c3275cf85eaf2e3c97d3da1361f853793ef253462b7c463ffe8e6172ef264f"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/documentary-explainer",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "纪录与科普",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/纪录与科普.md",
+      "version": "2.3.6",
+      "summary": "知识讲解、原理拆解、行业纪录和工艺流程：结论先行、证据、图解、数据来源。",
+      "sha256": "06e65bc8fa43da0882231f816c9be159a40d8ac760129d38cb9ce14136b2bae7"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/audio-podcast",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "音频与播客",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/音频与播客.md",
+      "version": "2.3.6",
+      "summary": "播客、有声书、广播剧：结构、问题清单、角色声音表、降噪与响度。",
+      "sha256": "1368de2979ea89dbf6ba4ea9da639f06abf94027f8d1f40270fdda92eba1da8a"
+    },
+    {
+      "id": "douyin-operations/03-创作/video-creation/tools",
+      "level": "工艺",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "拉片复刻与素材工具",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/视频创作/拉片复刻与素材工具.md",
+      "version": "2.3.6",
+      "summary": "有参考片要复刻结构，或要做素材清洗、拼接、修复和镜头表。",
+      "sha256": "26a5de2fca39d775442a1fb65cd8c9e87288469b10976685188f86f3573c0267"
     }
   ]
 }

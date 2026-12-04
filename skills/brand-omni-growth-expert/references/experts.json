@@ -384,7 +384,7 @@
     "responsibility": "抖音和视频号的策略、采集研究、营销日历、选题、制作交接、账号运营及复盘；纯视频加工使用制作技能。"
   },
   {
-    "id": "project-experts/douyin-fullflow-ops-s302z-2026-10-04/ft-douyin-flova-video-expert",
+    "id": "project-experts/douyin-fullflow-ops-s302z-2026-10-04/ft-douyin-cinema-video-expert",
     "domainSkill": "douyin-operations",
     "scope": "historical",
     "sourceCard": "skills/brand-omni-growth-expert/references/knowledge/project-experts/douyin-fullflow-ops-s302z-2026-10-04/README.md",
@@ -472,7 +472,7 @@
     "responsibility": "抖音和视频号的策略、采集研究、营销日历、选题、制作交接、账号运营及复盘；纯视频加工使用制作技能。"
   },
   {
-    "id": "project-experts/fengtian-tannen-douyin-ops/ft-douyin-flova-video-expert",
+    "id": "project-experts/fengtian-tannen-douyin-ops/ft-douyin-cinema-video-expert",
     "domainSkill": "douyin-operations",
     "scope": "brand-specific",
     "sourceCard": "skills/brand-omni-growth-expert/references/knowledge/project-experts/fengtian-tannen-douyin-ops/README.md",
@@ -544,10 +544,10 @@
     "responsibility": "小红书品牌策略、搜索种草、账号矩阵、选题笔记、达人和效果复盘。"
   },
   {
-    "id": "project-experts/flova-video-expert/flova-video-expert",
+    "id": "project-experts/cinema-video-expert/cinema-video-expert",
     "domainSkill": "creative-production-router",
     "scope": "general-reference",
-    "sourceCard": "skills/brand-omni-growth-expert/references/knowledge/project-experts/flova-video-expert/README.md",
+    "sourceCard": "skills/brand-omni-growth-expert/references/knowledge/project-experts/cinema-video-expert/README.md",
     "distribution": "catalog-only-original-not-public",
     "responsibility": "按脚本、目标和素材选择设计、商品视频、品牌剧情、数字人、图解或动态视频制作；不替代内容战略。"
   },

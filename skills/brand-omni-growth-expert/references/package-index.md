@@ -15,7 +15,7 @@
 |[project-experts/fengtian-kol-team](knowledge/project-experts/fengtian-kol-team/README.md)|brand-specific|influencer-cooperation|
 |[project-experts/fengtian-tannen-douyin-ops](knowledge/project-experts/fengtian-tannen-douyin-ops/README.md)|brand-specific|douyin-operations|
 |[project-experts/fengtian-tannen-xiaohongshu-ops](knowledge/project-experts/fengtian-tannen-xiaohongshu-ops/README.md)|brand-specific|xiaohongshu-operations|
-|[project-experts/flova-video-expert](knowledge/project-experts/flova-video-expert/README.md)|general-reference|creative-production-router|
+|[project-experts/cinema-video-expert](knowledge/project-experts/cinema-video-expert/README.md)|general-reference|creative-production-router|
 |[project-experts/geo-full-funnel-optimizer](knowledge/project-experts/geo-full-funnel-optimizer/README.md)|general-reference|geo-growth-operations|
 |[project-experts/geo-local-business-optimizer](knowledge/project-experts/geo-local-business-optimizer/README.md)|general-reference|geo-growth-operations|
 |[project-experts/hubei-tannen-huke-team](knowledge/project-experts/hubei-tannen-huke-team/README.md)|brand-specific|public-lead-operations|

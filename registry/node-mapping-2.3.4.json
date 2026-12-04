@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "from": "2.3.4",
+  "to": "2.3.5",
+  "added": [],
+  "rule": "2.3.5 去掉外部平台名称：6 个节点改编号与标题（旧编号到新编号见 mapping），技能本身保留；品牌对旧编号的补充、改写、停用跟到新编号，找不到去处的放进待归位，不删除。",
+  "mapping": [
+    {
+      "old": "douyin-operations/ft-douyin-topic-flova-planning",
+      "new": "douyin-operations/ft-douyin-topic-cinema-planning",
+      "status": "改名"
+    },
+    {
+      "old": "douyin-operations/02-选题/flova-form-catalog",
+      "new": "douyin-operations/02-选题/cinema-form-catalog",
+      "status": "改名"
+    },
+    {
+      "old": "douyin-operations/ft-douyin-flova-creative-brief",
+      "new": "douyin-operations/ft-douyin-cinema-creative-brief",
+      "status": "改名"
+    },
+    {
+      "old": "douyin-operations/ft-douyin-flova-video-production",
+      "new": "douyin-operations/ft-douyin-cinema-video-production",
+      "status": "改名"
+    },
+    {
+      "old": "douyin-operations/ft-douyin-flova-video-expert",
+      "new": "douyin-operations/ft-douyin-cinema-video-expert",
+      "status": "改名"
+    },
+    {
+      "old": "douyin-operations/03-创作/制作方案/flova-skill-integration",
+      "new": "douyin-operations/03-创作/制作方案/external-video-platform-integration",
+      "status": "改名"
+    }
+  ]
+}

@@ -4,31 +4,31 @@
 
 ### Added
 
-- **新增第 6 位视频专家「浮影」** `ft-douyin-flova-video-expert`：调用 Flova 平台 165 个成品级技能，做影师级美学、AI 短剧、热门创意玩法、视频拉片复刻的一站式出片；**允许横屏 16:9 直接发布**
-- **内容家族由 5 类扩为 6 类**：新增「Flova 影师创意型」。`content-form-routing.md` 全面更新（家族清单 / 策略层输出 / 行业基线表 / 选题层题型 / 创作层交付物 / 上游 Skill 清单）
+- **新增第 6 位视频专家「影质」** `ft-douyin-cinema-video-expert`：调用 外部视频平台 165 个成品级技能，做影师级美学、AI 短剧、热门创意玩法、视频拉片复刻的一站式出片；**允许横屏 16:9 直接发布**
+- **内容家族由 5 类扩为 6 类**：新增「电影质感创意型」。`content-form-routing.md` 全面更新（家族清单 / 策略层输出 / 行业基线表 / 选题层题型 / 创作层交付物 / 上游 Skill 清单）
 - 新增 Skill：
-  - `ft-douyin-flova-video-production`（视频层主生产，归属浮影）
-  - `ft-douyin-flova-creative-brief`（创作层简报，归属 `douyin-copywriting-expert`）
-  - `ft-douyin-topic-flova-planning`（选题层，归属 `douyin-topic-expert`）
-- 新增共享真源：`references/flova-form-catalog.md`（8 簇目录 + 六条命中信号 + 四条排除条件 + 上游三层分工）、`references/flova-skill-integration.md`（外部平台接入方法论）
-- `expert-registry.md` 新增浮影行 + 视频专家层差异表 + 三条硬边界
-- `skill-registry.md` 新增 Flova 视频层章节（第十节），原第十~十二节顺延为十一~十三节
-- `video-skill-production-contract.md` 新增第 7 节「Flova 路线的专门例外」，明确三件套替换口径与 9 条额外硬约束
-- 上下游四位专家接入：`douyin-strategy-expert`（6 类配比）、`douyin-topic-expert`（6 类判定 + F1–F8）、`douyin-copywriting-expert`（第 6 类创作包）、`douyin-data-review-expert`（Flova 复盘维度）；主理人团队结构与视频层路由同步
+  - `ft-douyin-cinema-video-production`（视频层主生产，归属影质）
+  - `ft-douyin-cinema-creative-brief`（创作层简报，归属 `douyin-copywriting-expert`）
+  - `ft-douyin-topic-cinema-planning`（选题层，归属 `douyin-topic-expert`）
+- 新增共享真源：`references/cinema-form-catalog.md`（8 簇目录 + 六条命中信号 + 四条排除条件 + 上游三层分工）、`references/external-video-platform-integration.md`（外部平台接入方法论）
+- `expert-registry.md` 新增影质行 + 视频专家层差异表 + 三条硬边界
+- `skill-registry.md` 新增 外部视频平台 视频层章节（第十节），原第十~十二节顺延为十一~十三节
+- `video-skill-production-contract.md` 新增第 7 节「电影质感路线的专门例外」，明确三件套替换口径与 9 条额外硬约束
+- 上下游四位专家接入：`douyin-strategy-expert`（6 类配比）、`douyin-topic-expert`（6 类判定 + F1–F8）、`douyin-copywriting-expert`（第 6 类创作包）、`douyin-data-review-expert`（外部视频平台 复盘维度）；主理人团队结构与视频层路由同步
 
 ### Fixed
 
-- **修正命名冲突**：先前粘贴进 `video-skill-routing.md` 的路由表来自 `ft-douyin-*` 命名的另一份包，导致约 30 个 Skill / 专家 ID 在本包不存在。现已全部归一为本包实际 ID（`douyin-*`），仅保留浮影相关的 3 个 `ft-douyin-*` 新 ID
+- **修正命名冲突**：先前粘贴进 `video-skill-routing.md` 的路由表来自 `ft-douyin-*` 命名的另一份包，导致约 30 个 Skill / 专家 ID 在本包不存在。现已全部归一为本包实际 ID（`douyin-*`），仅保留影质相关的 3 个 `ft-douyin-*` 新 ID
 - 修复两个悬空引用：`ft-douyin-microdrama-screenwriting` → `douyin-microdrama-script-package`；`ft-douyin-line-doodle-explainer-video` → `douyin-line-doodle-explainer-video`
-- 修正浮影专家 frontmatter 的 `skills` 清单（补 `ft-douyin-flova-creative-brief`，`ft-douyin-film-reference-prompt-writer` → `douyin-film-reference-prompt-writer`）
-- 修正 `flova` 的定位表述：本机不存在 `~/.workbuddy/connectors/skills/connector-flova` 目录，实际入口是已连接的 **Flova MCP 连接器**
+- 修正影质专家 frontmatter 的 `skills` 清单（补 `ft-douyin-cinema-creative-brief`，`ft-douyin-film-reference-prompt-writer` → `douyin-film-reference-prompt-writer`）
+- 修正 `external-video` 的定位表述：本机不存在 `~/.workbuddy/connectors/skills/connector-external-video` 目录，实际入口是已连接的 **外部视频平台连接器**
 
 ### Compatibility
 
 - 新增专家与 Skill 为**增量注册**，不改变既有 5 位视频专家的路由与确认闸
-- Flova 路线与 RunningHub / LTX2.3 通道互斥，不共用 `manage_douyin_video_production`
-- ⚠️ 浮影的 Ontology 契约节点尚未在 `published_contract`（versionNo 195）中出现，执行路线与连线规则待下一次 Ontology 发布后绑定，**本次未本地伪造契约块**
-- ⚠️ 浮影头像 `avatars/ft-douyin-flova-video-expert.png` **尚未生成**（须走唯一生图通道 `create_design_work` + `gpt-image-2.0`，不使用 ImageGen / PIL）
+- 电影质感路线与 RunningHub / LTX2.3 通道互斥，不共用 `manage_douyin_video_production`
+- ⚠️ 影质的 Ontology 契约节点尚未在 `published_contract`（versionNo 195）中出现，执行路线与连线规则待下一次 Ontology 发布后绑定，**本次未本地伪造契约块**
+- ⚠️ 影质头像 `avatars/ft-douyin-cinema-video-expert.png` **尚未生成**（须走唯一生图通道 `create_design_work` + `gpt-image-2.0`，不使用 ImageGen / PIL）
 
 ## 3.4.0
 

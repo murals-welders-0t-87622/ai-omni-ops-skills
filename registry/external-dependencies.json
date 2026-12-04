@@ -17,11 +17,6 @@
       "install": "按原官方发布来源/skill-installer发现；不从本机私有缓存直接分发可执行程序"
     },
     {
-      "name": "flova",
-      "kind": "existing-host-skill",
-      "install": "按原官方发布来源/skill-installer发现；不从本机私有缓存直接分发可执行程序"
-    },
-    {
       "name": "general-video",
       "kind": "existing-host-skill",
       "install": "按原官方发布来源/skill-installer发现；不从本机私有缓存直接分发可执行程序"

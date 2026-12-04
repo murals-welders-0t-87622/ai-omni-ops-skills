@@ -1,7 +1,7 @@
 {
   "name": "douyin-fullflow-ops-s302z-2026-10-04",
   "version": "3.3.0-s302z-20261004",
-  "description": "Douyin full-flow operations team: one lead orchestrates strategy, topic, copywriting, six video-family experts (digital-human, drama, brand promo, explainer, creative, Flova cinematic) and a weekly data-review expert, delivering a closed loop from strategy to production to weekly review and strategy optimization records.\n\n[S3-02Z STAGING 2026-10-04] 隔离联调副本，已注入 Ontology 启动桥接，仅用于真实 WorkBuddy 客户端只读联调，不替换现有正式包。",
+  "description": "Douyin full-flow operations team: one lead orchestrates strategy, topic, copywriting, six video-family experts (digital-human, drama, brand promo, explainer, creative, cinematic) and a weekly data-review expert, delivering a closed loop from strategy to production to weekly review and strategy optimization records.\n\n[S3-02Z STAGING 2026-10-04] 隔离联调副本，已注入 Ontology 启动桥接，仅用于真实 WorkBuddy 客户端只读联调，不替换现有正式包。",
   "author": {
     "name": "王笑东",
     "email": "wangxiaodong@17ai.site"
@@ -16,7 +16,7 @@
     "./agents/douyin-brand-promo-video-expert.md",
     "./agents/douyin-explainer-video-expert.md",
     "./agents/douyin-creative-video-expert.md",
-    "./agents/ft-douyin-flova-video-expert.md",
+    "./agents/ft-douyin-cinema-video-expert.md",
     "./agents/douyin-data-review-expert.md"
   ],
   "skills": [
@@ -65,9 +65,9 @@
     "./skills/douyin-weekly-optimization-plan",
     "./skills/douyin-weekly-review-analysis",
     "./skills/douyin-weekly-work-data-fetch",
-    "./skills/ft-douyin-flova-creative-brief",
-    "./skills/ft-douyin-flova-video-production",
-    "./skills/ft-douyin-topic-flova-planning"
+    "./skills/ft-douyin-cinema-creative-brief",
+    "./skills/ft-douyin-cinema-video-production",
+    "./skills/ft-douyin-topic-cinema-planning"
   ],
   "expertType": "team",
   "agentName": "douyin-fullflow-ops-team-lead",
@@ -82,7 +82,7 @@
       "douyin-brand-promo-video-expert",
       "douyin-explainer-video-expert",
       "douyin-creative-video-expert",
-      "ft-douyin-flova-video-expert",
+      "ft-douyin-cinema-video-expert",
       "douyin-data-review-expert"
     ]
   },
@@ -189,10 +189,10 @@
       "role": "member"
     },
     {
-      "id": "ft-douyin-flova-video-expert",
-      "displayName": { "en": "Fuying", "zh": "浮影" },
-      "profession": { "en": "Flova AI Cinematic Video Expert", "zh": "抖音影师级 AI 视频专家" },
-      "avatar": "avatars/ft-douyin-flova-video-expert.png",
+      "id": "ft-douyin-cinema-video-expert",
+      "displayName": { "en": "Yingzhi", "zh": "影质" },
+      "profession": { "en": "AI Cinematic Video Expert", "zh": "抖音影师级 AI 视频专家" },
+      "avatar": "avatars/ft-douyin-cinema-video-expert.png",
       "role": "member"
     },
     {

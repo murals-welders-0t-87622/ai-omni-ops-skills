@@ -143,10 +143,10 @@
     "originalText": "private-authorized-source-not-redistributed"
   },
   {
-    "id": "project-experts/flova-video-expert",
-    "name": "flova-video-expert",
+    "id": "project-experts/cinema-video-expert",
+    "name": "cinema-video-expert",
     "scope": "general-reference",
-    "entry": "skills/brand-omni-growth-expert/references/knowledge/project-experts/flova-video-expert",
+    "entry": "skills/brand-omni-growth-expert/references/knowledge/project-experts/cinema-video-expert",
     "domainSkill": "creative-production-router",
     "originalRoleCount": 1,
     "originalSkillCount": 1,

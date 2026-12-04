@@ -17,7 +17,7 @@
 3. `douyin-brand-promo-video-expert`
 4. `douyin-explainer-video-expert`
 5. `douyin-creative-video-expert`
-6. `ft-douyin-flova-video-expert`
+6. `ft-douyin-cinema-video-expert`
 
 ## 二、专家层职责边界
 
@@ -28,25 +28,25 @@
 | `douyin-brand-promo-video-expert` | 品牌广告、产品广告、数字产品宣传片 | 品牌势能、卖点表达、活动传播、销售转化 | 纯知识讲解和剧情短剧 |
 | `douyin-explainer-video-expert` | 图解、拼贴、定格、MG、Vox 风格 | 讲清机制、科普、干货、数据解释 | 纯剧情转化和高实验创意片 |
 | `douyin-creative-video-expert` | 手绘融合、FPV、动态显影等高概念创意 | 抓眼、点赞、记忆点、品牌新鲜感 | 需要强事实讲解的标准内容 |
-| `ft-douyin-flova-video-expert` | **Flova 平台 165 技能**：影师级美学、AI 短剧、热门创意玩法、视频拉片复刻、商业广告短片、动漫化、音乐 MV | 品牌势能、破圈传播、转发欲、高质感记忆点 | 画面内需要中文信息的内容、真人出镜口播、逐帧精控需求、纪实类内容、低成本日更 |
+| `ft-douyin-cinema-video-expert` | **电影质感路线**：用画布生成应用和风格模板做影师级美学、短剧、热门创意形式、视频拉片复刻、商业广告、动漫化、音乐 MV | 品牌势能、破圈传播、转发欲、高质感记忆点 | 画面内需要中文信息的内容、真人出镜口播、逐帧精控需求、纪实类内容、低成本日更 |
 
-### 2.1 浮影（Flova）与其他视频专家的关键差异
+### 2.1 影质（电影质感路线）与其他视频专家的关键差异
 
-| 维度 | 其他 5 位 | 浮影 |
+| 维度 | 其他 5 位 | 影质 |
 |---|---|---|
-| 生产方式 | 本地 Skill + Remotion / RunningHub 逐镜控制 | Flova 平台成品级技能一站式出片 |
+| 生产方式 | 本地 Skill + Remotion / RunningHub 逐镜控制 | 画布生成应用与风格模板一站式出片 |
 | 可控性 | 高（逐帧可调、可迭代） | 中（提示词驱动，风格由技能定） |
 | 质感上限 | 中 | **高**（电影级光影、真实材质、空间纵深） |
-| 画面内中文 | 完全可控、像素级清晰 | **不可用**（逐帧幻觉成乱码） |
-| 画幅 | 默认竖屏优先 | **允许横屏 16:9 直接出片**（全库仅 17 条支持竖屏） |
-| 成本 | 无外部额度 | 消耗平台额度，不适合日更打底 |
+| 画面内中文 | 完全可控、像素级清晰 | **默认不可靠**（待在画布生成工具上实测；实测前文字一律后期叠加） |
+| 画幅 | 默认竖屏优先 | **允许横屏 16:9 直接出片**（竖屏可用范围以实测为准） |
+| 成本 | 无外部额度 | 消耗生成额度，不适合日更打底 |
 
 ### 2.2 三组重叠场景的选择题
 
-| 场景 | 选浮影 | 选本地专家 |
+| 场景 | 选影质 | 选本地专家 |
 |---|---|---|
 | 剧情短片 | 一站式快出、电影质感、可接受横屏 | **叙镜**：逐镜精控、要竖屏、复用本地资产 |
-| 创意视频 | Flova 现成风格上限高 | **灵场**：手绘/FPV/显影本地可控 |
+| 创意视频 | 生成应用现成风格上限高 | **灵场**：手绘/FPV/显影本地可控 |
 | 品牌产品片 | 气质导向，靠视觉建调性 | **岚序**：卖点导向，讲清参数价值 |
 
 **同一条任务只选一个主视频专家，不并行混用。**
@@ -83,23 +83,23 @@
 | `douyin-ip-toy-grid-motion-video` | 创意 | IP 玩具、角色集合、宫格动态陈列 | IP 记忆、周边展示 | 授权 IP 图、格局、材质与动效 |
 | `douyin-music-video-subtitle-video` | 创意 | 音乐节拍、歌词/字幕动效 | 情绪、互动、完播 | 已授权音频/文本、节拍与字幕规则 |
 | `douyin-film-reference-prompt-writer` | 创意（辅助） | 拆解影视/广告视觉参考 | 提升主 Skill 的视觉一致性 | 参考来源、可借鉴范围；不单独成片 |
-| `flova`（连接器能力） | 剧情短片 / 品牌广告 / 创意（跨域共享） | 剧本→分镜→成片一体的 AI 生成链路：短剧、漫剧、微电影、商品 TVC、概念广告、超现实镜头、无实拍素材的场景重建 | 出片速度、镜头想象力、无实拍条件下的画面供给 | 创作目标、时长、画幅、参考风格、已有素材；项目制运行，需人工评审确认点 |
-| `ft-douyin-flova-video-production` | Flova（主生产） | Flova 平台 165 技能选型与 MCP 调用主入口；三层选型（Priority 卡→分类地图→明细矩阵）+ 决策树 + 五条铁律 | 正确选型、合规调用、额度管理 | 创作包、画幅/时长/风格需求；详见 `skills/ft-douyin-flova-video-production/SKILL.md` |
-| `ft-douyin-flova-creative-brief` | Flova（预生产辅助） | Flova 影师级创作简报：视觉方向、品牌融入镜头、画幅时长与音频方案 | 交付给浮影执行的标准化输入 | 由创作专家输出，浮影签收并确认；不单独成片 |
+| `external-video`（连接器能力） | 剧情短片 / 品牌广告 / 创意（跨域共享） | 剧本→分镜→成片一体的 AI 生成链路：短剧、漫剧、微电影、商品 TVC、概念广告、超现实镜头、无实拍素材的场景重建 | 出片速度、镜头想象力、无实拍条件下的画面供给 | 创作目标、时长、画幅、参考风格、已有素材；项目制运行，需人工评审确认点 |
+| `ft-douyin-cinema-video-production` | 电影质感路线（主生产） | 按品牌制作偏好选生成应用与风格方向；画幅、文字、音色三项先验 + 五条铁律 | 正确选型、合规调用、额度管理 | 创作包、画幅/时长/风格需求；详见 `skills/ft-douyin-cinema-video-production/SKILL.md` |
+| `ft-douyin-cinema-creative-brief` | 电影质感路线（预生产辅助） | 影师级创作简报：视觉方向、品牌融入镜头、画幅时长与音频方案 | 交付给影质执行的标准化输入 | 由创作专家输出，影质签收并确认；不单独成片 |
 
-### 备注：Flova 的跨域定位与硬边界
+### 备注：电影质感路线的跨域定位与硬边界
 
-`flova` 是**连接器级能力**，通过 WorkBuddy 的 Flova MCP 连接器（`flova`）提供，不隶属单一专家，剧情、品牌广告、创意三域均可调用，科普域仅可用于取概念镜头素材。
+电影质感路线是**跨域共享能力**：剧情、品牌广告、创意三域都可调用，科普域只取概念镜头素材；具体入口以当前品牌 MCP 的连接器工具定义为准。
 
-> **口径修正（2026-10-10 注册时核验）**：本机不存在 `~/.workbuddy/connectors/skills/connector-flova` 这一 Skill 目录；实际可用入口是已连接的 **Flova MCP 连接器**。本表统一按「连接器能力」表述，不再引用该 Skill 路径。具体调用链以 `skills/ft-douyin-flova-video-production/references/production-workflow.md` 为准。
+> **口径**：本表按「跨域共享能力」表述，不引用具体连接器路径。具体链路以 `skills/ft-douyin-cinema-video-production/references/production-workflow.md` 为准。
 
 **它解决的问题**：本地无实拍素材、无演员、无场地时，仍要出剧情片 / TVC / 概念广告。传统链路此时会卡死在素材缺口上。
 
 **它不能碰的三件事**（与 RunningHub H3 同源约束）：
 
-1. **不得承载画面内的精确数值与参数** —— Flova 是概率生成，同 prompt 两次结果不同，会改写画面里的数字。凡是 ROI 算账、机型参数、价格对照，一律走 Remotion 确定性路线（见 `douyin-line-doodle-explainer-video` 第 7 节 A 路线）。
-2. **不得生成数字人对口型** —— 数字人说话唯一通道是 LTX2.3（2026-09-04 东哥定版铁律），Flova 不在授权通道内。
-3. **不得虚构真实产品外观** —— 有真机图时必须以真机为准，Flova 只做场景、氛围、情绪镜头，产品主体镜头走实拍或真图驱动。
+1. **不得承载画面内的精确数值与参数** —— 生成式画面是概率生成，同一提示词两次结果不同，会改写画面里的数字。凡是 ROI 算账、机型参数、价格对照，一律走 Remotion 确定性路线（见 `douyin-line-doodle-explainer-video` 第 7 节 A 路线）。
+2. **不得生成数字人对口型** —— 数字人说话唯一通道是 LTX2.3（2026-09-04 东哥定版铁律），电影质感路线不在授权通道内。
+3. **不得虚构真实产品外观** —— 有真机图时必须以真机为准，电影质感路线只做场景、氛围、情绪镜头，产品主体镜头走实拍或真图驱动。
 
 **与既有路线的分工**：
 
@@ -108,10 +108,10 @@
 | 画面里有数字要算给观众看 | Remotion | 确定性，同代码必同帧 |
 | 人物开口说话 | LTX2.3 | 团队定版唯一通道 |
 | 有真机、有场地、能拍 | 实拍 | 可信度不可替代 |
-| 无素材要出剧情 / TVC / 概念镜头 | **Flova** | 项目制编排，从剧本到成片一体 |
+| 无素材要出剧情 / TVC / 概念镜头 | **电影质感路线** | 在画布建项编排，从剧本到成片一体 |
 | 单镜头首帧生视频、空镜补充 | RunningHub | 已有链路，单镜头成本更低 |
 
-**项目纪律**：同一条视频始终复用同一个 Flova 项目，不因生成慢或会话中断而重建；遇到评审点必须停下等东哥确认，不代批；交付时原样输出 Flova 返回的项目链接，不改写 URL。
+**项目纪律**：同一条视频始终复用同一个画布工程，不因生成慢或会话中断而重建；遇到评审点必须停下等用户确认，不代批；交付时原样回填工程与作品编号，不改写链接。
 
 ### 备注：横屏 Remotion 数字人链路的两个 Skill 如何择一
 
@@ -135,13 +135,13 @@
 
 | 行业 / 业务 | 优先专家 | 典型次选 |
 |---|---|---|
-| 互联网产品 / SaaS / AI 工具 / 课程 | 数字人、品牌广告、科普讲解 | 创意、**浮影**（品牌调性片 / 拉片复刻） |
-| 实体商家 / 家居日用 / 家清 / 快消 | 剧情短片、品牌广告 | 创意、**浮影**（无实拍素材时的场景重建） |
-| 本地生活 / 门店活动 | 剧情短片、品牌广告、创意 | 数字人、**浮影**（横屏品牌片） |
-| 强监管行业 | 数字人、科普讲解 | 品牌广告（需更克制）；**浮影仅作 B-roll，不承载事实与数值** |
-| 品牌升级 / 新品发布 | 品牌广告、创意、**浮影** | 数字人 |
+| 互联网产品 / SaaS / AI 工具 / 课程 | 数字人、品牌广告、科普讲解 | 创意、**影质**（品牌调性片 / 拉片复刻） |
+| 实体商家 / 家居日用 / 家清 / 快消 | 剧情短片、品牌广告 | 创意、**影质**（无实拍素材时的场景重建） |
+| 本地生活 / 门店活动 | 剧情短片、品牌广告、创意 | 数字人、**影质**（横屏品牌片） |
+| 强监管行业 | 数字人、科普讲解 | 品牌广告（需更克制）；**影质仅作 B-roll，不承载事实与数值** |
+| 品牌升级 / 新品发布 | 品牌广告、创意、**影质** | 数字人 |
 
-> 浮影的进入条件：命中 `references/flova-form-catalog.md` 第三节「六条信号」任意一条，且未命中其第四节「四条排除条件」。命中排除条件时一律回退本地专家。
+> 影质的进入条件：命中 `references/cinema-form-catalog.md` 第三节「六条信号」任意一条，且未命中其第四节「四条排除条件」。命中排除条件时一律回退本地专家。
 
 ## 五、路由铁律
 
@@ -203,9 +203,9 @@
 10. douyin-topic-brand-promo-planning：最低输入：品牌主张、产品卖点、活动目标、策略优化记录；输出：品牌广告型主选题/备选题。（绑定：skill:douyin-topic-brand-promo-planning）
 11. douyin-topic-explainer-planning：最低输入：概念主题、数据/案例、用户疑问、策略优化记录；输出：科普讲解型主选题/备选题。（绑定：skill:douyin-topic-explainer-planning）
 12. douyin-topic-creative-planning：最低输入：品牌目标、视觉概念、传播点、策略优化记录；输出：创意吸睛型主选题/备选题。（绑定：skill:douyin-topic-creative-planning）
-13. ft-douyin-topic-flova-planning：最低输入：品牌资料、视觉钩子、呈现形式簇判定、竞品与评论素材、策略优化记录；输出：Flova 影师创意型主选题/备选题 + 呈现形式簇（F1–F8）+ 品牌融入身份 + 画幅要求。（绑定：skill:ft-douyin-topic-flova-planning）
+13. ft-douyin-topic-cinema-planning：最低输入：品牌资料、视觉钩子、呈现形式簇判定、竞品与评论素材、策略优化记录；输出：电影质感创意型主选题/备选题 + 呈现形式簇（F1–F8）+ 品牌融入身份 + 画幅要求。（绑定：skill:ft-douyin-topic-cinema-planning）
 14. 创作层：把已确认选题转成适配内容家族的创作包，保留用户指定的方法；读取策略优化记录（绑定：expert:创作层）
-15. ft-douyin-flova-creative-brief：最低输入：已确认选题（含呈现形式簇 F1–F8 与品牌融入身份）、视觉方向、画幅与时长、真实产品资产、策略优化记录；输出：六项齐全的 Flova 创作简报：视觉方向 / 品牌融入点（逐镜）/ 画幅与时长 / 真实产品资产清单 / 禁止事项 / 音频方案。（绑定：skill:ft-douyin-flova-creative-brief）
+15. ft-douyin-cinema-creative-brief：最低输入：已确认选题（含呈现形式簇 F1–F8 与品牌融入身份）、视觉方向、画幅与时长、真实产品资产、策略优化记录；输出：六项齐全的 电影质感创作简报：视觉方向 / 品牌融入点（逐镜）/ 画幅与时长 / 真实产品资产清单 / 禁止事项 / 音频方案。（绑定：skill:ft-douyin-cinema-creative-brief）
 16. douyin-digital-human-copywriting：最低输入：已确认选题、目标人群、卖点或案例、策略优化记录；输出：口播文案、逐段证据 / B-roll 规划、资产缺口、制作能力需求。（绑定：skill:douyin-digital-human-copywriting）
 17. douyin-microdrama-script-package：最低输入：已确认选题、产品图、角色关系、冲突方向、策略优化记录；输出：短剧脚本、分镜提示词、证据位/POV/世界观说明。（绑定：skill:douyin-microdrama-script-package）
 18. douyin-brand-promo-creative-brief：最低输入：已确认选题、品牌主张、卖点层级、资产、策略优化记录；输出：广告简报、镜头语言、风格参考。（绑定：skill:douyin-brand-promo-creative-brief）
@@ -250,9 +250,9 @@
 57. douyin-ip-toy-grid-motion-video：最低输入：已确认选题、授权角色图、身份约束、标题/音频要求；输出：静态海报、6 秒动态海报、QA 报告。（绑定：skill:douyin-ip-toy-grid-motion-video）
 58. douyin-music-video-subtitle-video：最低输入：授权 Master Audio、锁定歌词、人物/场景资产、目标时长与画幅；输出：音乐美学 MV、节拍/歌词映射与 QA。（绑定：skill:douyin-music-video-subtitle-video）
 59. douyin-film-reference-prompt-writer：最低输入：参考名称/图片、主视频 Skill、目标镜头、来源约束；输出：`FILM-REFERENCE-BRIEF.md` 与可执行提示词。（绑定：skill:douyin-film-reference-prompt-writer）
-60. Flova 影师创意型：通过 Flova 平台 165 技能做影师级美学、AI 短剧、热门创意玩法、拉片复刻的一站式出片，把品牌融进内容本体；允许横屏 16:9 直接出片 下游：ft-douyin-flova-video-production（绑定：expert:Flova 影师创意型）
-61. ft-douyin-flova-video-production：最低输入：已确认 Flova 创作简报、画幅/时长/风格需求、品牌融入点、策略优化记录；输出：技能选型结论（`skill_id` + 预期画幅 + 预期时长 + 中文乱码风险等级）、成片、定级结论。（绑定：skill:ft-douyin-flova-video-production）
-62. flova：最低输入：创作目标、时长、画幅、参考风格、已有素材；项目制运行，需人工评审确认点；输出：出片速度、镜头想象力、无实拍条件下的画面供给。（绑定：prompt:flova）
+60. 电影质感创意型：用画布生成应用和风格模板做影师级美学、短剧、热门创意形式、拉片复刻的一站式出片，把品牌融进内容本体；允许横屏 16:9 直接出片 下游：ft-douyin-cinema-video-production（绑定：expert:电影质感创意型）
+61. ft-douyin-cinema-video-production：最低输入：已确认电影质感创作简报、画幅/时长/风格需求、品牌融入点、策略优化记录；输出：应用与风格选型结论（应用 + 画幅 + 时长 + 画面文字风险）、成片、定级结论。（绑定：skill:ft-douyin-cinema-video-production）
+62. 电影质感路线：最低输入：创作目标、时长、画幅、参考风格、已有素材；在画布项目里运行，需人工评审确认点；输出：出片速度、镜头想象力、无实拍条件下的画面供给。（绑定：prompt:external-video）
 
 ### 连线规则
 
@@ -285,17 +285,17 @@
 - douyin-creative-video-expert -> douyin-music-video-subtitle-video：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["由已确认音乐、节拍与歌词驱动的音乐美学 MV"],"branch":"skill","failureAction":[]}
 - douyin-creative-video-expert -> douyin-film-reference-prompt-writer：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["把影视/广告参考转译为有证据边界的视觉与运镜提示"],"branch":"skill","failureAction":[]}
 - douyin-strategy-expert -> douyin-content-form-mix-planning：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["规划 5 类内容家族的月度/周度占比"],"branch":"skill","failureAction":[]}
-- ft-douyin-flova-video-expert -> ft-douyin-flova-video-production：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["Flova 平台 165 技能选型与 MCP 调用主入口（三层选型：Priority 卡→分类地图→明细矩阵）"],"branch":"skill","failureAction":[]}
+- ft-douyin-cinema-video-expert -> ft-douyin-cinema-video-production：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["按品牌制作偏好选生成应用与风格方向（画幅、文字、音色三项先验 + 五条铁律）"],"branch":"skill","failureAction":[]}
 - douyin-topic-expert -> douyin-topic-digital-human-planning：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["需要走数字人口播型选题"],"branch":"skill","failureAction":[]}
 - douyin-topic-expert -> douyin-topic-microdrama-planning：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["需要走剧情短片型选题"],"branch":"skill","failureAction":[]}
-- douyin-copywriting-expert -> ft-douyin-flova-creative-brief：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["Flova 影师创意型创作包"],"branch":"skill","failureAction":[]}
+- douyin-copywriting-expert -> ft-douyin-cinema-creative-brief：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["电影质感创意型创作包"],"branch":"skill","failureAction":[]}
 - douyin-topic-expert -> douyin-topic-brand-promo-planning：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["需要走品牌广告型选题"],"branch":"skill","failureAction":[]}
 - douyin-topic-expert -> douyin-topic-explainer-planning：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["需要走科普讲解型选题"],"branch":"skill","failureAction":[]}
 - douyin-topic-expert -> douyin-topic-creative-planning：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["需要走创意吸睛型选题"],"branch":"skill","failureAction":[]}
 - douyin-copywriting-expert -> douyin-digital-human-copywriting：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["数字人口播型创作包"],"branch":"skill","failureAction":[]}
 - douyin-copywriting-expert -> douyin-microdrama-script-package：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["剧情短片型创作包"],"branch":"skill","failureAction":[]}
 - douyin-copywriting-expert -> douyin-brand-promo-creative-brief：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["品牌广告型创作包"],"branch":"skill","failureAction":[]}
-- douyin-topic-expert -> ft-douyin-topic-flova-planning：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["需要走 Flova 影师创意型选题"],"branch":"skill","failureAction":[]}
+- douyin-topic-expert -> ft-douyin-topic-cinema-planning：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["需要走 电影质感创意型选题"],"branch":"skill","failureAction":[]}
 - douyin-copywriting-expert -> douyin-explainer-creative-brief：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["科普讲解型创作包"],"branch":"skill","failureAction":[]}
 - douyin-copywriting-expert -> douyin-creative-video-creative-brief：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["创意吸睛型创作包"],"branch":"skill","failureAction":[]}
 - douyin-data-review-expert -> douyin-weekly-work-data-fetch：调用 Skill；条件：{"mode":"expert_team_registry_compiler","when":["拉取最近一周品牌作品信息及数据"],"branch":"skill","failureAction":[]}
