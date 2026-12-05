@@ -118,9 +118,9 @@
 | 维度 | `ft-douyin-dh-landscape-remotion-video` | `dynamic-video-craft` |
 |---|---|---|
 | 位置 | 本插件 `skills/` 内 | 用户级 `~/.workbuddy/skills/dynamic-video-craft/` |
-| B-roll 实现 | 78 张 talkcraft 卡片源码，逐镜标注卡片动效 ID，必须照抄 `template/cards/<slug>.tsx` | 原创 Remotion 工程骨架 + shotcraft/talkcraft 镜头词汇索引，按镜头语义自写场景组件 |
+| B-roll 实现 | 78 张解说卡片动作，逐镜标注卡片动效 ID，按动作说明自写组件（来源非商业许可，不复制其代码） | 原创 Remotion 工程骨架 + 镜头词汇索引，按镜头语义自写场景组件 |
 | 适合 | 需要卡片级精确复刻、证据截图巡游、高信息密度评测 | 需要一套工程同时覆盖数字人片与纯 B-roll 片、镜头结构较自由、产品页面 2.5D 运镜 |
-| 额外能力 | 卡片索引与校验脚本 | 同一技能可退化为纯 B-roll 动态视频，`video.json` 去掉 `host` 即可 |
+| 额外能力 | 卡片动作菜单 | 同一技能可退化为纯 B-roll 动态视频，`video.json` 去掉 `host` 即可 |
 
 选型口径：
 

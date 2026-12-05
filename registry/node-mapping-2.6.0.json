@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "from": "2.6.0",
+  "to": "2.7.0",
+  "added": [
+    "douyin-operations/03-创作/数字人与动态视频",
+    "douyin-operations/douyin-dh-dynamic-video",
+    "douyin-operations/03-创作/创作包/文案/钩子公式库",
+    "douyin-operations/03-创作/创作包/文案/标题公式库",
+    "douyin-operations/03-创作/创作包/文案/结构模板库",
+    "douyin-operations/03-创作/创作包/文案/文案方法论",
+    "douyin-operations/03-创作/创作包/文案/改稿与诊断手册",
+    "douyin-operations/03-创作/创作包/文案/平台适配",
+    "douyin-operations/03-创作/创作包/文案/交付模板",
+    "douyin-operations/03-创作/创作包/文案/自检清单",
+    "douyin-operations/03-创作/创作包/文案/数据迭代与复盘",
+    "douyin-operations/03-创作/创作包/文案/示例库"
+  ],
+  "rule": "2.7.0 把创作二的“数字人视频”和“动态视频通用工艺”两个五级分类合并为“数字人+动态视频”；原五个数字人六级节点合并进新六级节点“数字人+动态视频”。`douyin-operations/dynamic-video-craft` 编号不变，改挂到新分类下并改名“动态视频”。品牌对旧编号的补充、改写、停用跟到新编号；多个旧编号合到同一新编号时逐条保留，冲突的放进待归位，不删除。创作一的封面图、违禁词检查和文案各工艺编号不变，只扩充正文并新增十个文案共享参考节点（只新增，不改名不删除）。",
+  "mapping": [
+    {
+      "old": "douyin-operations/03-创作/数字人视频",
+      "new": "douyin-operations/03-创作/数字人与动态视频",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/03-创作/动态视频通用工艺",
+      "new": "douyin-operations/03-创作/数字人与动态视频",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-dh-landscape-html-video",
+      "new": "douyin-operations/douyin-dh-dynamic-video",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-dh-landscape-remotion-video",
+      "new": "douyin-operations/douyin-dh-dynamic-video",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-dh-vertical-abroll-video",
+      "new": "douyin-operations/douyin-dh-dynamic-video",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-transcript-broll-planner",
+      "new": "douyin-operations/douyin-dh-dynamic-video",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-digital-human-video-expert",
+      "new": "douyin-operations/douyin-dh-dynamic-video",
+      "status": "合并"
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # 抖音视频制作参考手册（旧结构映射 + 历史踩坑清单）
 
+> **2.7.0 合并说明**：本文写到的 `douyin-dh-landscape-html-video`、`douyin-dh-landscape-remotion-video`、`douyin-dh-vertical-abroll-video`、`douyin-transcript-broll-planner` 以及 `dynamic-video-craft` 的数字人形态，已合并为 [数字人+动态视频](../数字人与动态视频/douyin-dh-dynamic-video/正文.md)（`douyin-dh-dynamic-video`）；没有人物出镜的代码渲染视频是 [动态视频](../数字人与动态视频/dynamic-video-craft/正文.md)（`dynamic-video-craft`）。原横屏 HTML、横屏 Remotion、竖屏 A/B 轨成为新工艺里的三种做法，下文针对它们的规则按做法对应适用；画幅、引擎和数字人状态怎么选，以新工艺正文第二、三、六节为准。
+
 > 本文件是抖音视频层的深度技术参考。现行结构已经改成
 > **数字人视频专家 / 剧情视频专家 + 具体 Skill**，
 > 本文件保留旧生产经验、完整命令和踩坑清单，供新 Skill 继承。

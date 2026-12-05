@@ -55,16 +55,12 @@
 
 ## 五、视频层 Skill：数字人口播型
 
+> 2.7.0 起，原 `douyin-dh-landscape-html-video`、`douyin-dh-landscape-remotion-video`、`douyin-dh-vertical-abroll-video`、`douyin-transcript-broll-planner` 与 `dynamic-video-craft` 的数字人形态合并为 `douyin-dh-dynamic-video`；`dynamic-video-craft` 改为只做无人物出镜的动态视频。两者都在本技能 `references/03-创作/数字人与动态视频/` 内，不再是外部技能。
+
 | Skill ID | 归属专家 | 适用场景 | 最低输入 | 输出产物 | 前置确认 |
 |---|---|---|---|---|---|
-| `douyin-dh-landscape-html-video` | `douyin-digital-human-video-expert` | 横屏数字人口播、讲解、产品说明 | 创作包 + 策略优化记录；由视频专家在制作方案阶段先生成三件套 | 已确认配置包 + 横屏数字人成片 | 完整视频三件套需绑定版本确认 |
-| `douyin-dh-landscape-remotion-video` | `douyin-digital-human-video-expert` | 横屏高质量口播、产品评测、复杂讲解、证据巡游 | 已确认创作包、逐段证据 / B-roll 规划、资产清单、任务目录、策略优化记录；由 Skill 先生成三件套 | 已确认配置包 + 横屏 Remotion 数字人成片 + 验收记录 | 完整视频三件套需绑定版本确认；详见 `remotion-landscape-production-contract.md` |
-| `douyin-dh-vertical-abroll-video` | `douyin-digital-human-video-expert` | 竖屏数字人口播、ABroll 信息表达 | 创作包 + 策略优化记录；由视频专家在制作方案阶段先生成三件套 | 已确认配置包 + 竖屏数字人成片 | 完整视频三件套需绑定版本确认 |
-| `douyin-transcript-broll-planner` | `douyin-digital-human-video-expert` | 口播已有、需要镜头和 Broll 规划 | 口播文案、结构重点、素材约束、策略优化记录 | Broll 规划、镜头说明、素材清单 | 视任务情况而定 |
-| `dynamic-video-craft` | `douyin-digital-human-video-expert` | 数字人 A-roll + Remotion B-roll 混合成片；也可只做纯 B-roll 动态视频（产品片 / 解说片 / 单镜头复刻） | 已确认创作包、逐段证据 / B-roll 规划、资产清单、任务目录、策略优化记录；数字人路线另需透明背景人物图与配音 | `DESIGN.md` / `STORYBOARD.md` / `demo.html` + 横屏或竖屏成片 + 验收记录 | 所有完整视频路线均走三件套版本确认；独立片段或纯规划交付不自动触发 |
-
-> `dynamic-video-craft` 是通用外部技能，不在本插件 `skills/` 目录内，安装位置为用户级 `~/.workbuddy/skills/dynamic-video-craft/`。
-> 它与 `douyin-dh-landscape-remotion-video` 同属数字人家族横屏 Remotion 链路，二者择一使用，不并行。选型口径见 `video-skill-routing.md` 第三节备注。
+| `douyin-dh-dynamic-video` | `douyin-digital-human-video-expert` | 数字人口播，横屏或竖屏；B-roll 用镜头库、解说卡片、真实证据和生成画面；含逐字稿拆 B-roll 与证据计划 | 已确认口播稿或创作包、制作单、证据与素材清单、策略优化记录 | BROLL-PLAN、已确认三件套、数字人片段、成片（含无音乐版）、工程与验收记录 | 三件套经用户确认后才配音、生成和渲染 |
+| `dynamic-video-craft` | 按内容家族（品牌广告、科普讲解等） | 无人物出镜的产品片、解说片、数据片、单镜头动效 | 内容或产品简报、真实素材、旁白（如有） | 镜头表、预览、成片、工程与验收记录 | 按用户约定的确认点；营销日历作品过制作方案确认闸 |
 
 ---
 

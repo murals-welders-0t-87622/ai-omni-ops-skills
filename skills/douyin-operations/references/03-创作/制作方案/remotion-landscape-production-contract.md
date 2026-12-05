@@ -1,5 +1,7 @@
 # 横屏 Remotion 数字人口播生产契约
 
+> **2.7.0 合并说明**：本文写到的 `douyin-dh-landscape-html-video`、`douyin-dh-landscape-remotion-video`、`douyin-dh-vertical-abroll-video`、`douyin-transcript-broll-planner` 以及 `dynamic-video-craft` 的数字人形态，已合并为 [数字人+动态视频](../数字人与动态视频/douyin-dh-dynamic-video/正文.md)（`douyin-dh-dynamic-video`）；没有人物出镜的代码渲染视频是 [动态视频](../数字人与动态视频/dynamic-video-craft/正文.md)（`dynamic-video-craft`）。原横屏 HTML、横屏 Remotion、竖屏 A/B 轨成为新工艺里的三种做法，下文针对它们的规则按做法对应适用；画幅、引擎和数字人状态怎么选，以新工艺正文第二、三、六节为准。
+
 > 适用 Skill：`douyin-dh-landscape-remotion-video`  
 > 适用链路：策略 → 选题 → 创作 → 数字人视频专家 → 本 Skill → 复盘。  
 > 本文件是该 Skill 的上游输入、配置闸口、生产工程与验收回流的唯一真源。
@@ -83,7 +85,7 @@
 | 字级时间戳 | 是 | `timestamps.json`；句级匹配低于 0.90 必须人工听核 |
 | 工程状态 | 是 | 可解析的 Remotion 工程、Composition 与渲染命令已验证 |
 
-时间戳必须使用本 Skill 本地脚本完成：先运行 `scripts/timestamps_cpu.py`，再运行 `scripts/make_timing.py`；`timing.json` 是字幕、动效、SHOTBOOK 锚点的唯一时间来源。配音 / 数字人生成不属于本 Skill 本体；它只消费已确认的生产素材。
+时间戳用本库自写或通用工具完成（真实识别或静音检测对齐，按字数均分只能当占位）；`timing.json` 是字幕、动效、SHOTBOOK 锚点的唯一时间来源。配音 / 数字人生成不属于本 Skill 本体；它只消费已确认的生产素材。
 
 ## 六、Remotion 工程契约
 
@@ -107,7 +109,7 @@
 └── out/
 ```
 
-将本 Skill 的 `template/cards/` 与 `template/motion-systems/` 作为可复制母本；按 `STORYBOARD.md` 选择性引入，不得把 78 张卡全部塞进单条视频。开始场景制作前先实现 CameraRig、视差、生命周期 / 让位和环境系统；每个边界必须有明确的运动承接或轻量转场。
+卡片组件和底层系统由本库自写：按 `STORYBOARD.md` 标注的解说卡片动作编号选择性实现，不得把 78 张卡全部塞进单条视频；解说卡片来源为非商业许可，只学动作，不复制其代码。开始场景制作前先实现 CameraRig、视差、生命周期 / 让位和环境系统；每个边界必须有明确的运动承接或轻量转场。
 
 工程就绪的最低证明：可列出 Composition、可加载本地素材、可成功执行一次低分辨率预览渲染。做不到时报告阻断原因和替代方案，等待用户裁决。
 
@@ -115,9 +117,9 @@
 
 ### 必跑验收
 
-1. `scripts/motion_check.py`：不得存在 `≥0.8s` 的非设计性静止段；
-2. `scripts/sfx_check.py`：使用 SFX 单轨确认 cue 文件和音量有效；
-3. `scripts/qa_extract.py`：每句 2 帧、每个动效锚点帧、关键段连续 3 帧；
+1. 静止段检测：不得存在 `≥0.8s` 的非设计性静止段；
+2. 音效核对：使用 SFX 单轨确认 cue 文件和音量有效；
+3. 关键帧抽取：每句 2 帧、每个动效锚点帧、关键段连续 3 帧；
 4. 独立审查：按可读性、构图、信息传达、质感、事实一致性给出 P0 / P1 / P2；
 5. 手机宽度复看：缩至约 390px，确认字幕与关键文字可读；
 6. 人脸安全区、A/B 让位、来源证据、字幕与最终口播稿逐项核验。

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "policy": "来源是证据和方法，不是授权；文档核查、代码验证、真实渲染和业务验收分开。",
   "sources": [
     {
@@ -279,7 +279,7 @@
       "adoptions": [
         "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/references/code-video-methods.md",
         "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/references/style-and-purpose.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/remotion-and-hybrid.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/remotion-and-hybrid.md"
       ],
       "notAdopted": [
         "固定星级/成本/7秒48秒性能外推",
@@ -350,10 +350,10 @@
       "adoptions": [
         "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/references/code-video-methods.md",
         "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/references/style-and-purpose.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/remotion-and-hybrid.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/template-sources.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/layered-paper.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/assets/style-sources.json"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/remotion-and-hybrid.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/template-sources.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/layered-paper.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/assets/style-sources.json"
       ],
       "execution": "not-installed-or-executed-this-turn"
     },
@@ -436,7 +436,7 @@
       "adoptions": [
         "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/references/code-video-methods.md",
         "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/references/style-and-purpose.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/remotion-and-hybrid.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/remotion-and-hybrid.md"
       ],
       "execution": "not-installed-or-executed-this-turn"
     },
@@ -549,7 +549,7 @@
       "coverage": "本机已安装remotion-video-toolkit、remotion-windows-render、remotion-storyboard-video-rebuild、html-video-layout-probe的SKILL相关段落与真实故障建议；原文件不公开。",
       "status": "selectively-adapted",
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/remotion-and-hybrid.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/remotion-and-hybrid.md"
       ],
       "adopted": [
         "帧/音轨/字幕对齐",
@@ -576,7 +576,7 @@
       "coverage": "官方帧/局部时间、固定种子随机与许可页面已打开并核对应段落。",
       "status": "verified-documentation",
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/remotion-and-hybrid.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/remotion-and-hybrid.md"
       ]
     },
     {
@@ -586,7 +586,7 @@
       "coverage": "用户要求的四种非品牌样片真实制作；原生检查、4组乱序定位、媒体/播放器回读及抽帧，未人工完整听审。",
       "status": "adapted-after-real-render",
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/sample-validation.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/sample-validation.md"
       ],
       "verification": "4×18秒 1280×720 24fps H.264/AAC；白板/数据/Three.js商品/国风水墨；完整解码通过，合集72.021333秒；不是品牌增长验收。",
       "distribution": "只公开通用纠错方法；本地项目/字体/成片不并入技能Git。"
@@ -597,11 +597,10 @@
       "url": "https://github.com/motiontemplates/all",
       "readAt": "2026-10-26",
       "coverage": "README35971字符/catalog完整读取；29模板+14预览并含1画幅变体=44条；登录官网45模板目录、纸雕598和多屏拼贴2.6.4详情实读。598仍未开放下载。",
-      "status": "catalog-and-methods-adapted",
-      "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/template-sources.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/assets/style-sources.json"
-      ],
+      "status": "superseded-20261205",
+      "supersededBy": "openmotion-repo-20261205",
+      "supersededNote": "2026-12-05 用户决定：库内 MotionGit 模板站内容整体替换为 OpenMotion；本条只作历史记录。",
+      "adoptions": [],
       "license": "Root LICENSE not found; current individual page/package governs, no redistribution of template code",
       "verification": "Read-only catalog tests; no claim all templates installed/rendered; paper film independently authored"
     },
@@ -611,10 +610,10 @@
       "url": "https://motiongit.com/skill",
       "readAt": "2026-10-26",
       "coverage": "官方ZIP实际下载，SKILL与html-canvas/motion-coverage完整读，authoring按模板提炼相关部分读；BUILD/SHA大小核对。网页1.3.2、包元数据1.3.4、工具BUILD rc.50的差异保留。个人多屏模板准备成功，ZIP传输超时未取得，不称已安装。",
-      "status": "official-skill-read-and-adapted",
-      "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/template-sources.md"
-      ],
+      "status": "superseded-20261205",
+      "supersededBy": "openmotion-repo-20261205",
+      "supersededNote": "2026-12-05 用户决定：库内 MotionGit 模板站内容整体替换为 OpenMotion；本条只作历史记录。",
+      "adoptions": [],
       "distribution": "Official code/tool license not established; keep archive local, publish own methods and links only",
       "archiveSha256": "933ed1cf31649ad8c43a393c8432cd447ddbdf812f4afeb7f66f6c01d5d6e2cb"
     },
@@ -625,7 +624,7 @@
       "coverage": "原创58.276秒中文纸雕科普；实际测旁白、八场及转场抽帧/字体/乱序seek、原生检查与完整渲染；未人工全程听审，不代表原模板复刻或全部外部风格验收。",
       "status": "adapted-after-real-render",
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/layered-paper.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/layered-paper.md"
       ],
       "verification": "1920x1080 24fps local Canvas2.5D/H.264/AAC; science sources EPA/USGS; separate final media QA evidence locally",
       "distribution": "No fonts, account files, original template code or rendered media in public skills repo"
@@ -848,11 +847,10 @@
       "url": "https://github.com/motiontemplates/all",
       "readAt": "2026-10-28",
       "coverage": "机器读取作者 catalog.json 的72条模板、1个附加画幅和1条仅预览项目；官网目录当前44项，数量与合集不同。逐包许可及是否可以下载未全部核实。",
-      "status": "catalog-index",
-      "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/assets/style-sources.json",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/template-sources.md"
-      ],
+      "status": "superseded-20261205",
+      "supersededBy": "openmotion-repo-20261205",
+      "supersededNote": "2026-12-05 用户决定：库内 MotionGit 模板站内容整体替换为 OpenMotion；本条只作历史记录。",
+      "adoptions": [],
       "notAdopted": [
         "个人包内账号 Key",
         "未经逐项核清许可的模板代码、音乐及字体",
@@ -1075,7 +1073,7 @@
       "distribution": "登记要点并映射既有技能，不复制原文",
       "status": "partial-package-read-runtime-unverified",
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/product-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/product-video.md",
         "skills/douyin-operations/references/03-创作/带货视频/ai-commerce-video/正文.md",
         "skills/douyin-operations/references/03-创作/创意剧情视频/brand-creative-video/正文.md",
         "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/references/production-handoff.md"
@@ -1097,7 +1095,7 @@
       "status": "partial-package-read-runtime-unverified",
       "adoptions": [
         "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/references/visual-craft-patterns.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/layered-paper.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/layered-paper.md"
       ],
       "notAdopted": [
         "特定形式的时长、英文文案和音轨默认值作为全局规则",
@@ -1117,7 +1115,7 @@
       "adoptions": [
         "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/references/production-handoff.md",
         "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/references/visual-craft-patterns.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md",
         "skills/douyin-operations/references/03-创作/创意剧情视频/brand-creative-video/references/edit-audio-qa.md"
       ],
       "notAdopted": [
@@ -1174,8 +1172,8 @@
       "distribution": "仅归纳通用方法，不复制原文与素材",
       "status": "partial-package-read-runtime-unverified",
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "把模板画风、时长及单一模型当所有项目默认",
@@ -1274,8 +1272,8 @@
       "status": "compared-existing-methods",
       "distribution": "未复制第三方内容或品牌示例",
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/sources.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/sources.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "历史素材源授权、价格与限额作为当前事实",
@@ -1312,7 +1310,7 @@
       "distribution": "只保留独立归纳方法与来源记录",
       "adoptions": [
         "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/references/production-handoff.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "对所有任务强制额外确认",
@@ -1384,10 +1382,10 @@
       "status": "analyzed-and-adapted",
       "distribution": "仅沉淀通用方法，不复制第三方原文或品牌数据",
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/remotion-and-hybrid.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/recipe-library.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/remotion-and-hybrid.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/recipe-library.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "旧项目强制画风、动效、字幕和参数",
@@ -1476,7 +1474,7 @@
       "status": "partially-analyzed-and-adapted",
       "adoptions": [
         "skills/douyin-operations/references/03-创作/创意剧情视频/brand-creative-video/references/prompt-directing.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "固定POV风格与时长、固定六帧和强制确认",
@@ -1581,7 +1579,7 @@
       "status": "partially-analyzed-and-adapted",
       "distribution": "仅整理通用方法，不分发原文及第三方资源",
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "固定镜头时长、画幅、色板、组件和强制确认流程",
@@ -1630,7 +1628,7 @@
       "status": "partially-analyzed-and-adapted",
       "distribution": "公开库仅整理通用方法，不包含原始案例、敏感内容或第三方素材",
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "按专家文件名推定正文为全域战略",
@@ -1679,8 +1677,8 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/product-video.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/product-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "示例截图、数字、固定时长、强制动效及未经核实的真实操作",
@@ -1828,8 +1826,8 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "原脚本代码和固定阈值",
@@ -1857,8 +1855,8 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/remotion-and-hybrid.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/remotion-and-hybrid.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "固定账号、人物、样式、每次审批和历史项目数据",
@@ -1917,7 +1915,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/recipe-library.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/recipe-library.md"
       ],
       "notAdopted": [
         "固定镜头次数与时间、强制运动",
@@ -1976,7 +1974,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "项目固定画幅、配色、条数和动作时长",
@@ -2035,7 +2033,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "固定行数、秒数、强制漂移和全部品牌单一视觉规则",
@@ -2095,8 +2093,8 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "固定项目尺寸和动画参数",
@@ -2171,7 +2169,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md",
         "skills/douyin-operations/references/03-创作/创意剧情视频/brand-creative-video/references/brand-story.md"
       ],
       "notAdopted": [
@@ -2222,7 +2220,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md",
         "skills/douyin-operations/references/03-创作/创意剧情视频/brand-creative-video/references/brand-story.md",
         "skills/douyin-operations/references/03-创作/带货视频/ai-commerce-video/references/production.md"
       ],
@@ -2274,8 +2272,8 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/recipe-library.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/recipe-library.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md",
         "skills/douyin-operations/references/03-创作/创意剧情视频/brand-creative-video/references/project-engineering.md"
       ],
       "notAdopted": [
@@ -2326,8 +2324,8 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "固定审批节拍、自动多代理和运行参数",
@@ -2357,7 +2355,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "全静音回退为语音",
@@ -2417,8 +2415,8 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/product-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/product-video.md"
       ],
       "notAdopted": [
         "拟真终端或成功动画当作真实执行证据",
@@ -2467,8 +2465,8 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/product-video.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/engineering.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/product-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/engineering.md"
       ],
       "notAdopted": [
         "无条件持续漂移及固定镜头参数",
@@ -2512,9 +2510,9 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/engineering.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/engineering.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "项目固定镜头数和画幅参数作为通用标准",
@@ -2558,7 +2556,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "零检测对象视为通过",
@@ -2608,7 +2606,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "缺镜头时依据无遮挡结论判通过",
@@ -2657,8 +2655,8 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/engineering.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/engineering.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "缺页面自动过滤后以零失败认定成功",
@@ -2703,7 +2701,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "背景不能满足肤色规则",
@@ -2753,9 +2751,9 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/正文.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/engineering.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/正文.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/engineering.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "旧项目固定镜数与人物位置",
@@ -2820,9 +2818,9 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/product-video.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/remotion-and-hybrid.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/product-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/remotion-and-hybrid.md"
       ],
       "notAdopted": [
         "固定品牌素材和时长",
@@ -2902,9 +2900,9 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/product-video.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/remotion-and-hybrid.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/product-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/remotion-and-hybrid.md"
       ],
       "notAdopted": [
         "固定模板人物文字与画幅",
@@ -2984,8 +2982,8 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/remotion-and-hybrid.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/remotion-and-hybrid.md"
       ],
       "notAdopted": [
         "固定品牌文案与动效参数",
@@ -3095,8 +3093,8 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/remotion-and-hybrid.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/remotion-and-hybrid.md"
       ],
       "notAdopted": [
         "虚构示例弹幕作为真实客户评价",
@@ -3187,7 +3185,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "固定画幅和参考品牌的单项目审美及阈值",
@@ -3258,8 +3256,8 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/remotion-and-hybrid.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/remotion-and-hybrid.md"
       ],
       "notAdopted": [
         "缺失口播锚点时默认为0秒",
@@ -3315,7 +3313,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/remotion-and-hybrid.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/remotion-and-hybrid.md"
       ],
       "notAdopted": [
         "示例声音许可声明直接视为商用或再分发许可",
@@ -3350,7 +3348,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "全长比例缩放默认等于逐句同步",
@@ -3377,7 +3375,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/recipe-library.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/recipe-library.md"
       ],
       "notAdopted": [
         "固定配色、时长与动效优先级作为所有项目硬规则",
@@ -3412,7 +3410,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/recipe-library.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/recipe-library.md"
       ],
       "notAdopted": [
         "固定示例画幅、数量、帧率及配色作为所有项目规则",
@@ -3471,7 +3469,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "固定示例标题、数值和箭头作为真实经营数据",
@@ -3510,7 +3508,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "将模拟界面当作真实执行证据",
@@ -3600,7 +3598,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/product-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/product-video.md"
       ],
       "notAdopted": [
         "预设日志、状态图标作为真实工具调用证据",
@@ -3649,7 +3647,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "固定章节、当前节点、动画节奏和配色作为所有项目规则",
@@ -3718,7 +3716,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "示例未经核实的引用和商品卖点",
@@ -3787,7 +3785,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/recipe-library.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/recipe-library.md"
       ],
       "notAdopted": [
         "固定素材、风格、帧率、强制运动或项目专属转场限制",
@@ -3846,7 +3844,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/product-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/product-video.md"
       ],
       "notAdopted": [
         "固定示例坐标、色彩、人物及素材作为全局规则",
@@ -3905,7 +3903,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/product-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/product-video.md"
       ],
       "notAdopted": [
         "固定示例坐标、曲线参数及布局作为全局规则",
@@ -3969,8 +3967,8 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/remotion-and-hybrid.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/remotion-and-hybrid.md"
       ],
       "notAdopted": [
         "固定的设计颜色、段落时点及强制持续运动作为全局规则",
@@ -4019,7 +4017,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/product-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/product-video.md"
       ],
       "notAdopted": [
         "示例中虚构的界面状态、日志和合同内容作为事实",
@@ -4078,7 +4076,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "示例数字、色彩和固定镜头时长作为真实数据或全局规则"
@@ -4116,7 +4114,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "示例数字、品牌名称、虚拟案例及模型标识作为真实事实",
@@ -4175,7 +4173,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "演示人名、身份、新闻或声明作为事实",
@@ -4234,7 +4232,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "示例文案与人物占位作为品牌事实",
@@ -4293,7 +4291,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "示例文字及人物占位作为事实",
@@ -4342,7 +4340,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "示例聊天、地点及抽象地图作为实际业务事实",
@@ -4391,7 +4389,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "示例文案、价格及人物占位作为实际业务事实",
@@ -4440,7 +4438,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/remotion-and-hybrid.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/remotion-and-hybrid.md"
       ],
       "notAdopted": [
         "演示数据、人物占位作为业务事实",
@@ -4489,7 +4487,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/narrated-video.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/narrated-video.md"
       ],
       "notAdopted": [
         "演示成功提示作为真实业务回执",
@@ -4568,7 +4566,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "模板演示数据和固定尺寸作为品牌事实或全局约束",
@@ -4602,7 +4600,7 @@
         }
       ],
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/remotion-and-hybrid.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/remotion-and-hybrid.md"
       ],
       "notAdopted": [
         "演示库授权说明直接作为逐条音频商用或再分发许可",
@@ -4738,7 +4736,7 @@
       "distribution": "仅发布通用验收方法，不分发原素材和人物肖像",
       "status": "partially-reviewed",
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/quality.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/quality.md"
       ],
       "notAdopted": [
         "把扩展名、默认探针或单个解码器结果当作所有播放器的透明兼容证明",
@@ -4777,7 +4775,7 @@
       "adoptions": [
         "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/正文.md",
         "skills/douyin-operations/SKILL.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/正文.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/正文.md"
       ],
       "notAdopted": [
         "不将特定账号规则应用于其他品牌",
@@ -4795,8 +4793,8 @@
       "distribution": "自行编写共享流程与人物视频叠加基础功能，不分发原包的上游源码、卡片和示例素材。",
       "status": "superseded",
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/digital-human-production.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/assets/remotion-starter/src/Video.tsx"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/douyin-dh-dynamic-video/references/digital-human-production.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/assets/remotion-starter/src/Video.tsx"
       ],
       "notAdopted": [
         "不复制 Talkcraft 上游源码或卡片",
@@ -4812,16 +4810,17 @@
       "title": "用户指定的横竖屏数字人口播完整包",
       "readAt": "2026-11-03",
       "coverage": "校验用户来源包425项哈希；将两套数字人口播包365个文件按原目录整体收录，主入口重命名并修正旧专家团路径；具体所有代码未逐条审计。",
-      "distribution": "按用户明确要求纳入现有动态视频技能，保留原文件和第三方来源说明。",
+      "distribution": "按用户明确要求纳入现有动态视频技能，保留原文件和第三方来源说明。2026-12-05 起横屏包只保留本方编写的流程、交接模板和三件套示例；video-talkcraft（非商业许可、无商业授权）的代码、演示页、脚本、模板、素材和原文文档已移出公开库，卡片只留中文动作说明。",
       "status": "partially-reviewed",
       "adoptions": [
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/正文.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/digital-human/landscape/WORKFLOW.md",
-        "skills/douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/references/digital-human/portrait/WORKFLOW.md"
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/正文.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/douyin-dh-dynamic-video/references/digital-human/landscape-remotion/WORKFLOW.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/douyin-dh-dynamic-video/references/digital-human/portrait/WORKFLOW.md"
       ],
       "notAdopted": [
         "原包旧固定账号和历史平台参数不视为当前真实配置",
-        "原包中未附带的竖屏示例成片不得标为已存在"
+        "原包中未附带的竖屏示例成片不得标为已存在",
+        "video-talkcraft 的源码、演示页、脚本、模板、素材与原文文档（非商业许可，用户无商业授权，2026-12-05 移出，只学动作）"
       ],
       "verification": "校验原包文件数量和对应关系；技能安装、真实调用及成片需要另行测试。"
     },
@@ -5002,6 +5001,226 @@
         "按百分比衡量原创度（改为逐句对照与连续 10 字上限）"
       ],
       "verification": "仅文档核读与本库校验；尚未用真实采集作品走通仿写到逐镜复刻的完整业务流程。"
+    },
+    {
+      "id": "github-video-shotcraft-20261205",
+      "kind": "github",
+      "title": "video-shotcraft 镜头库、审美准则、制作流水线与终检",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "readAt": "2026-12-05",
+      "license": "Apache-2.0 (code and docs); Freesound/Mixkit audio and Remotion under their own terms",
+      "revision": "c358f0c84e17d731fd4b16a96b4389675c8dc4bd",
+      "coverage": "完整读取 README_CN.md、SKILL.md、LICENSE、references/pipeline.md、aesthetic-rules.md、final-review.md、sequences/promo-energy-arc.md、sound-design.md、shots/ATTRIBUTION.md，music-beat-sync.md 前半，镜头卡 blur-slide 与 shot-transitions 全文，以及 gallery/api/library.json 中全部 124 张卡、150 个样式的元数据。未逐张读完 124 张卡正文，未运行 demo、模板、动效工作台、剪映导出与发布脚本，未观看全部样片。",
+      "status": "adapted-methods",
+      "distribution": "中文改编并压缩的方法与卡片元数据，附 Apache-2.0 许可副本并在各文件注明来源与修改；不分发上游代码、样片、截图、音乐与音效。",
+      "adoptions": [
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/shot-library.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/aesthetic-rules.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/pacing-and-sound.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/final-review.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/recipe-index.json",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/sources.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/douyin-dh-dynamic-video/正文.md"
+      ],
+      "notAdopted": [
+        "交付后推荐作者账号、邀请投稿展示页、默认打开动效工作台的收尾话术",
+        "经上游脚本直接发布到社交平台",
+        "把 Ink Press 模板作为默认推荐",
+        "上游演示中的品牌素材、示例文案、BGM 与音效文件"
+      ],
+      "verification": "卡片元数据与菜单由脚本从 library.json 生成并抽查；镜头编号在两份菜单与索引中逐一核对存在；索引查询脚本与相关单元测试通过。未用这些镜头实际渲染样片。"
+    },
+    {
+      "id": "motiongit-personal-package-check-20261205",
+      "kind": "runtime-observation",
+      "title": "MotionGit 个人模板包与随包工具实测",
+      "url": "https://motiongit.com/templates",
+      "readAt": "2026-12-05",
+      "coverage": "列出 15 个个人下载包的条目；读取其中一个包的 00-START-HERE.md、motion.json、assistant/BUILD.json 与 guide.json 的公开部分（未展开 personal/ 与 content/）；对照官网运行时清单核对 motion.mjs 的 SHA-256 与大小；运行 start --summary、new、contract、run capabilities；读取一个模板页的许可说明。未运行 setup、plan、prepare、preview、render。",
+      "status": "superseded-20261205",
+      "supersededBy": "openmotion-repo-20261205",
+      "supersededNote": "2026-12-05 用户决定：库内 MotionGit 模板站内容整体替换为 OpenMotion；本条只作历史记录。",
+      "distribution": "只记录通用使用方法与核验结论；不分发模板包、随包工具、个人密钥或受保护内容。",
+      "adoptions": [],
+      "notAdopted": [
+        "把预览或成片渲染写成已验证",
+        "把模板包或个人密钥放进公开仓",
+        "把模板报价或积分余额当作付费授权"
+      ],
+      "verification": "工具完整性与账号身份校验通过，实例创建与路线合同读取通过；测试实例的临时目录已清理。"
+    },
+    {
+      "id": "openmotion-repo-20261205",
+      "kind": "github-repository",
+      "title": "OpenMotion 开源动效视频工作台、Motion.md 与模板库",
+      "url": "https://github.com/nexu-io/openmotion",
+      "commit": "c6e3feca2e6c2bd4a8f940d43b9792cc0c9eaa43",
+      "readAt": "2026-12-05",
+      "coverage": "浅克隆提交 c6e3fec 到隔离目录（未运行安装脚本、Studio、MCP 或渲染，用后删除）。全读 docs/README.zh-CN.md 的 Motion.md、模板库、Agent 接入、许可与致谢部分，docs/motion-md.zh-CN.md 前五节，library/templates/README.md 与 catalog/README.md，Presenter Tech 的 README、NOTICE、THIRD-PARTY-NOTICES、LICENSE 头部与 verification.json，template-library/NOTICE.md、欢迎片 NOTICE 与 TEMPLATE.md，design-remix NOTICE，六个改编与三个口播 MOTION_DESIGN.md 头部；读 openmotion、director、production、recreate、template-to-video、video-to-template、design、media 八个 Skill 的入口，recreate 全文；读 docs/mcp-phase1-tools.md 的工具名与 package.json 的引擎版本。机器读取 287 条 catalog template.json 与 timeline.json 生成索引，抽读 3 份 motion.md 全文；9 条可编辑候选只列出文件清单。未逐条观看参考片。",
+      "status": "catalog-and-methods-adapted",
+      "license": "应用 Apache-2.0；说明文字与原创示例 Apache-2.0；参考片、参考帧、品牌、字体、配乐保留原权利；HyperFrames 示例与积木 Apache-2.0；Presenter Tech（MotionGit/adunext Kinetic Tech 0.2.7-open-beta）代码 MIT、字体 OFL、MotionGit 标识另有条款，见其 NOTICE。",
+      "distribution": "只发布本库自写的中文方法和机读索引（标题、摘要、画幅、时长、用途、许可判断与原仓路径）；不收录模板源码、参考帧、媒体或字体。",
+      "adoptions": [
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/template-sources.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/openmotion-template-index.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/assets/style-sources.json",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/scripts/style_catalog.py",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/douyin-dh-dynamic-video/正文.md",
+        "skills/douyin-operations/references/03-创作/逐镜复刻/video-recreation/正文.md",
+        "tests/test_style_sources.py"
+      ],
+      "notAdopted": [
+        "默认安装其云端 MCP 并完成第三方 OAuth",
+        "复刻时保留参考片原配乐（其 Skill 的默认）或参考品牌",
+        "把 286 份参考拆解或 9 条未验收可编辑候选当作可商用模板",
+        "OpenMotion 的模型目录与推荐供应商（服从品牌制作应用首选与次选）"
+      ],
+      "verification": "索引由脚本从原仓元数据生成，数量与路径核对（287 份 catalog motion.md，12 份 MOTION_DESIGN.md，3 份 MOTION.md）；style_catalog 查询单元测试通过。未运行 OpenMotion、未渲染任何模板、未验证线上模板库与仓库快照是否一致。"
+    },
+    {
+      "id": "fengmian-dianji-lv-20261205",
+      "kind": "workbuddy-skill",
+      "title": "封面点击（村长老谢 · 才赋AI，fengmian-dianji-lv 1.0.1）整合：封面图主文件加 8 章参考",
+      "readAt": "2026-12-05",
+      "coverage": "SKILL.md、技能简介.txt、references/ch1-rule 至 ch8-check 全文核读，并逐章与本库对照补齐。",
+      "distribution": "用户 2026-12-05 确认授权本系统完整使用（决策清单第 95 条）；原作文字、表格、示例、参数按本系统结构和规则完整整合，保留作者与来源；原包没有许可文件，作者附注“内容仅供参考，不构成效果承诺”。",
+      "status": "reviewed",
+      "adoptions": [
+        "skills/douyin-operations/references/03-创作/创作包/封面/封面图.md",
+        "skills/douyin-operations/references/03-创作/创作包/封面/参考/01-缩略图法则与安全区.md",
+        "skills/douyin-operations/references/03-创作/创作包/封面/参考/02-十二种版式.md",
+        "skills/douyin-operations/references/03-创作/创作包/封面/参考/03-封面文字.md",
+        "skills/douyin-operations/references/03-创作/创作包/封面/参考/04-人物与表情.md",
+        "skills/douyin-operations/references/03-创作/创作包/封面/参考/05-明暗与配色.md",
+        "skills/douyin-operations/references/03-创作/创作包/封面/参考/06-AB测试与迭代.md",
+        "skills/douyin-operations/references/03-创作/创作包/封面/参考/07-平台规格与安全区.md",
+        "skills/douyin-operations/references/03-创作/创作包/封面/参考/08-终检与返工.md",
+        "skills/douyin-operations/references/03-创作/创作包/封面/参考/来源说明.md",
+        "skills/douyin-operations/references/03-创作/创作包/封面/scripts/cover_check.py",
+        "skills/xiaohongshu-operations/references/03-创作/封面/小红书封面图.md"
+      ],
+      "notAdopted": [
+        "以短剧为主的触发词清单（本库按节点调用）",
+        "出品署名推广语（署名改记在来源说明）",
+        "把 AI 生成人脸当普通选项（改为真人与数字人用原件参考并有授权）",
+        "“上下对比”版式把字放在底部 15%（与安全区冲突）"
+      ],
+      "verification": "文档与链接核对；cover_check.py 只在自造示例图上测过；未在真实账号做封面 A/B；平台像素值未重新实测。"
+    },
+    {
+      "id": "douyin-viral-script-20261205",
+      "kind": "workbuddy-skill",
+      "title": "抖音爆款文案（douyin-viral-script 1.1.0）整合：钩子、标题、结构、改稿、合规、示例与自查脚本",
+      "readAt": "2026-12-05",
+      "coverage": "SKILL.md、references 六份（hook-formulas、title-formulas、structures、rewrite-playbook、compliance、examples）、assets 两份模板、scripts/check_copy.py 全文核读。",
+      "distribution": "用户 2026-12-05 确认授权本系统完整使用（决策清单第 95 条）；包内无许可文件、未署名作者；原文按本系统规则改编后并入，脚本改编为 copy_check.py 并在文件头保留来源。",
+      "status": "reviewed",
+      "adoptions": [
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/钩子公式库.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/标题公式库.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/结构模板库.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/文案方法论.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/改稿与诊断手册.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/平台适配.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/交付模板.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/自检清单.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/数据迭代与复盘.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/示例库.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/来源说明.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/scripts/copy_check.py",
+        "tests/test_copy_check.py",
+        "skills/douyin-operations/references/03-创作/创作包/文案总则.md",
+        "skills/douyin-operations/references/03-创作/创作包/标题与前三秒钩子.md",
+        "skills/douyin-operations/references/03-创作/创作包/五类内容任务文案.md",
+        "skills/douyin-operations/references/03-创作/创作包/剧情台词.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/口播文案.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/旁白文案.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/流量型文案.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/需求型文案.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/竞品视频文案仿写.md",
+        "skills/xiaohongshu-operations/references/03-创作/文案/笔记文案总则.md",
+        "skills/xiaohongshu-operations/references/03-创作/文案/流量型笔记文案.md",
+        "skills/xiaohongshu-operations/references/03-创作/文案/需求型笔记文案.md"
+      ],
+      "notAdopted": [
+        "“家人们”开场和“评论区扣字”等写法（禁用开场、诱导互动）",
+        "无出处比例与冒用名义的示例"
+      ],
+      "verification": "文档核读、链接核对、6 项单元测试；未用真实作品校准脚本分数与完播、互动数据的关系。"
+    },
+    {
+      "id": "wenan-dashi-20261205",
+      "kind": "workbuddy-skill",
+      "title": "文案大师（慕凌晨，wenan-dashi 1.1.3）整合：四变量、多版自检、方法论、公式、平台适配、模板、示例与迭代",
+      "readAt": "2026-12-05",
+      "coverage": "SKILL.md 与 references 全部 10 份核读；两个案例库（瑞幸咖啡文案库、优质品牌文案案例库）只用于归纳写法。",
+      "distribution": "用户 2026-12-05 确认授权本系统完整使用（决策清单第 95 条）；包内无许可文件；方法、公式、模板、平台规范、示例按本系统规则改编后并入；第三方真实品牌文案和品牌名不收录，改为不带品牌名的写法示例与虚构品牌示范。",
+      "status": "reviewed",
+      "adoptions": [
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/钩子公式库.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/标题公式库.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/结构模板库.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/文案方法论.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/改稿与诊断手册.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/平台适配.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/交付模板.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/自检清单.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/数据迭代与复盘.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/示例库.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/参考/来源说明.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案总则.md",
+        "skills/douyin-operations/references/03-创作/创作包/标题与前三秒钩子.md",
+        "skills/douyin-operations/references/03-创作/创作包/五类内容任务文案.md",
+        "skills/douyin-operations/references/03-创作/创作包/剧情台词.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/口播文案.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/旁白文案.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/流量型文案.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/需求型文案.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/竞品视频文案仿写.md",
+        "skills/xiaohongshu-operations/references/03-创作/文案/笔记文案总则.md",
+        "skills/xiaohongshu-operations/references/03-创作/文案/流量型笔记文案.md",
+        "skills/xiaohongshu-operations/references/03-创作/文案/需求型笔记文案.md"
+      ],
+      "notAdopted": [
+        "瑞幸咖啡文案库与优质品牌文案案例库的真实品牌原句和品牌名",
+        "“识别二维码进群”“私信领取”等站外导流写法",
+        "用 SkillManage 改技能自身、版本 +0.1 的自迭代方式（改为品牌资料回中台、通用方法走技能维护）",
+        "原作者个人偏好库和技能市场上架经验"
+      ],
+      "verification": "文档核读与链接核对；未用真实品牌作品验证多平台改写效果。"
+    },
+    {
+      "id": "self-media-precheck-20261205",
+      "kind": "user-material",
+      "title": "发布前审（self-media-precheck 1.0.0，yuwen-cool 原作，MOYJ 适配）：发布前检查并入",
+      "readAt": "2026-12-05",
+      "coverage": "SKILL.md、README、LICENSE、CHANGELOG、references 全部 11 份、templates 4 份、scripts/scan.py 与 terms.json 全文核读。",
+      "distribution": "用户 2026-12-05 确认授权本系统完整使用（决策清单第 95 条）；来源许可为 CC BY-NC 4.0，按许可保留完整署名；规则要点、官方引文、手册、平台要点、词面规则和辟谣清单按本系统改编后并入，另依《广告法》等公开法规和平台规则补充行业与规则；来源 README 写明商业集成需原作者同意，是否另行联系原作者由用户决定。不含品牌资料。",
+      "status": "reviewed",
+      "adoptions": [
+        "skills/douyin-operations/references/03-创作/创作包/检查/违禁词检查.md",
+        "skills/douyin-operations/references/03-创作/创作包/检查/参考/01-判定方法.md",
+        "skills/douyin-operations/references/03-创作/创作包/检查/参考/02-通用底线规则.md",
+        "skills/douyin-operations/references/03-创作/创作包/检查/参考/03-商业广告规则.md",
+        "skills/douyin-operations/references/03-创作/创作包/检查/参考/04-行业规则-医疗健康美容食品.md",
+        "skills/douyin-operations/references/03-创作/创作包/检查/参考/05-行业规则-金融理财.md",
+        "skills/douyin-operations/references/03-创作/创作包/检查/参考/06-行业规则-教育招商房产及其他.md",
+        "skills/douyin-operations/references/03-创作/创作包/检查/参考/07-平台规则.md",
+        "skills/douyin-operations/references/03-创作/创作包/检查/参考/08-保意修复.md",
+        "skills/douyin-operations/references/03-创作/创作包/检查/参考/09-输出格式与发布检查单.md",
+        "skills/douyin-operations/references/03-创作/创作包/检查/参考/10-品牌自定规则与被罚复盘.md",
+        "skills/douyin-operations/references/03-创作/创作包/检查/参考/来源说明.md",
+        "skills/douyin-operations/references/03-创作/创作包/检查/scripts/precheck_scan.py",
+        "skills/douyin-operations/references/03-创作/创作包/检查/scripts/precheck_terms.json",
+        "tests/test_precheck_scan.py",
+        "skills/xiaohongshu-operations/references/03-创作/检查/小红书违禁词检查.md"
+      ],
+      "notAdopted": [
+        "个人 data/ 目录与不入 Git 的个人存档方式（改为品牌中台或品牌工作区）",
+        "ROADMAP 与 CONTRIBUTING 共建流程",
+        "scan.py 原代码（自写脚本并移植其做法）"
+      ],
+      "verification": "文档核读、14 项单元测试，联网核对《人工智能生成合成内容标识办法》、《互联网广告管理办法》第八、九条、《反不正当竞争法》2025 修订有奖销售条款；来源引文沿用其 2026-07-13 核验；未在真实品牌作品上走完审核、修复、复检、发布。"
     }
   ]
 }

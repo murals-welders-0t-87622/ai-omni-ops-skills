@@ -8,7 +8,7 @@
 
 1. **数字人口播型**
    - 面向：解释、教育、信任建立、稳定日更
-   - 对应视频专家：`douyin-digital-human-video-expert`
+   - 对应视频专家：`douyin-digital-human-video-expert`（2.7.0 起工艺统一为 `douyin-dh-dynamic-video`）
 
 2. **剧情短片型**
    - 面向：情绪卷入、停留、转化
@@ -234,12 +234,12 @@
 
 上游三层不维护完整视频 Skill 清单，也不必在选题阶段锁定具体 Skill。它们应说明内容家族、预期产物、特殊制作能力与用户指定的方法；制作专家在 `production_plan` 阶段依据完整输入和运行时能力选择一个主 Skill。
 
-以下是数字人横屏链路的参考选项，不构成选题阶段的强制绑定：
+以下是数字人口播与动态视频的参考选项（2.7.0 起合并为两条工艺），不构成选题阶段的强制绑定：
 
 | Skill | 何时推荐 |
 |---|---|
-| `dynamic-video-craft` | 数字人横屏链路的**默认推荐**。一套工程同时支持数字人 A-roll + B-roll 与纯 B-roll 动态视频；镜头结构自由，适合产品页面 2.5D 运镜、日更稳定产能 |
-| `douyin-dh-landscape-remotion-video` | 明确需要按 78 卡体系精确复刻、证据长页巡游、卡片级动效控制时推荐 |
+| `douyin-dh-dynamic-video` | 有数字人出镜的口播，横屏、竖屏都用它。A-roll 是数字人，B-roll 从镜头库、解说卡片、真实证据和生成画面里按语义选；引擎可选 HTML、Remotion 或 HyperFrames。原 `douyin-dh-landscape-html-video`、`douyin-dh-landscape-remotion-video`、`douyin-dh-vertical-abroll-video`、`douyin-transcript-broll-planner` 都并入这里 |
+| `dynamic-video-craft` | 没有人物出镜的代码渲染动态视频：产品页面 2.5D 运镜、功能演示、数据解读、旁白科普、单镜头动效 |
 
 规则：
 

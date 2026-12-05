@@ -25,7 +25,7 @@
 | 19 | silkscreen-decorative-illustration-short | douyin-silkscreen-illustration-short-video | 品牌广告 | 丝印插画与海报感短片 |
 | 20 | surreal-spot | douyin-surreal-spot-video | 品牌广告 | 超现实产品创意广告 |
 | 21 | suspense-title-sequence-generator | douyin-suspense-title-sequence-video | 剧情 | 悬疑开场、标题序列、氛围钩子 |
-| 22 | transcript-broll-planner | douyin-transcript-broll-planner | 数字人（共享预生产） | 口播分段、证据位和 B-roll 计划，不单独成片 |
+| 22 | transcript-broll-planner | douyin-transcript-broll-planner（2.7.0 并入 douyin-dh-dynamic-video） | 数字人（共享预生产） | 口播分段、证据位和 B-roll 计划，不单独成片 |
 | 23 | vox-style-video-generator | douyin-vox-style-video | 科普讲解 | 观点、数据、地图/图表解释 |
 
 ## 使用规则

@@ -2,7 +2,7 @@
 name: xiaohongshu-operations
 description: 小红书的完整运营流程：接单、策略与营销方案、选题与营销日历、笔记创作（原创或二创）、配图与封面、发布承接、每周复盘。用户提到小红书的策略、账号定位、选题、写笔记、二创爆文、配图、封面、看笔记数据时使用；具体方法在本技能 references 内按环节读取。
 metadata:
-  version: "2.3.1"
+  version: "2.7.0"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---

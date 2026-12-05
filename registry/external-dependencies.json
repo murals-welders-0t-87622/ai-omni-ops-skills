@@ -112,10 +112,10 @@
       "install": "按原官方发布来源/skill-installer发现；不从本机私有缓存直接分发可执行程序"
     },
     {
-      "name": "MotionGit official helper and individual .motion templates",
-      "kind": "optional-official-download",
-      "install": "Only when a chosen template requires it: obtain from https://motiongit.com/skill or the individual official page; inspect license and independently verify current tool metadata. Personal account packages remain local; helper not redistributed here.",
-      "status": "Public helper archive downloaded/read in 2026-10-26 practice; not globally installed or executed; paper598 preview only."
+      "name": "OpenMotion (nexu-io/openmotion) studio, HyperFrames 0.9.7 runtime and templates",
+      "kind": "optional-open-source",
+      "install": "Optional, only when a step needs the OpenMotion runtime (Studio, its export queue or the Presenter Tech runner) and the user agrees: clone https://github.com/nexu-io/openmotion at a reviewed commit into an isolated folder and run from source locally (npm start / npm run mcp, stdio). Do not install its hosted cloud MCP or complete its third-party OAuth by default. Reading Motion.md and template source for planning needs no install. Templates, media and fonts keep their own licences.",
+      "status": "Repository c6e3fec cloned read-only on 2026-12-05 to build the template index; install scripts, Studio, MCP and rendering not run."
     }
   ],
   "required": [

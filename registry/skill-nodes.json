@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.6.0",
-  "generatedFrom": "六级导航 v2.6：新增视频复刻（F8）配比与竞品视频文案仿写，参考视频逐镜复刻和各视频工艺改为与模型无关",
+  "version": "2.7.0",
+  "generatedFrom": "六级导航 v2.7：创作二的“数字人视频”与“动态视频通用工艺”合并为“数字人+动态视频”，下设数字人+动态视频、动态视频两项；创作一文案新增十份共享参考文档（方法资料），封面、违禁词检查和文案各工艺扩成完整技能",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
     "二级": 5,
     "三级": 16,
     "四级": 58,
-    "五级": 101,
-    "六级": 292
+    "五级": 100,
+    "六级": 298
   },
   "nodes": [
     {
@@ -185,9 +185,9 @@
       "title": "抖音／视频号运营",
       "type": "技能",
       "path": "douyin-operations/SKILL.md",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "summary": "抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。",
-      "sha256": "227e3aab0fdee1eec55a7a32b4ee93505edeccdc43b3d06289ef234b49339206"
+      "sha256": "125fca397f16ce57bc787666f69637818c6b7068b7999240628a90504d76b629"
     },
     {
       "id": "douyin-operations/00-统筹",
@@ -306,9 +306,9 @@
       "title": "MiniMaxDesign 视频 Skill 迁移注册表",
       "type": "方法资料",
       "path": "douyin-operations/references/00-统筹/video-skill-migration-registry.md",
-      "version": "2.3.1",
+      "version": "2.7.0",
       "summary": "覆盖 `minimaxdesign` 内发现的全部 23 个来源 `SKILL.md`。原始资料统一保留在工作区顶层 `minimaxdesign`；目标技能只保留一个可执行 `SKILL.md` 及其真正需要、且已经适配的阶段性 `references`。成片型统一受 `video-skill-production-",
-      "sha256": "d5e4ee09c7eaa8b5b7120f253941ee05b2d4d751bea4417696c674e239be9a4d"
+      "sha256": "25fda3282910dcd29e696a4dceb31c2844445288ea31311eb0d394a81c384146"
     },
     {
       "id": "douyin-operations/00-统筹/handoff-contracts",
@@ -361,9 +361,9 @@
       "title": "技能注册表（skill-registry）",
       "type": "方法资料",
       "path": "douyin-operations/references/00-统筹/skill-registry.md",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "summary": "本文件是 `douyin-fullflow-ops` 的 Skill 层单一真源。 只回答五件事： 1. 当前团队有哪些 Skill； 2. 每个 Skill 归哪个专家负责； 3. 什么时候该用它； 4. 最低输入是什么； 5. 产出什么。",
-      "sha256": "70d08be1f82f4481e89d68a8bea1bbbf84b92d1f6ca24989bd9353aaa2f4df48"
+      "sha256": "bc56be49a6259dd8e6b41788033ea4170ff860d8a40799ec350dd5600edd5c1a"
     },
     {
       "id": "douyin-operations/01-策略",
@@ -394,9 +394,9 @@
       "title": "目标倒推与内容排兵布阵",
       "type": "2.2 新增方法",
       "path": "douyin-operations/references/01-策略/目标倒推与内容排兵布阵.md",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "summary": "策略第一步：从有效客资目标倒推播放和每周条数，再分给需求、专业、案例、转化四类内容，定比例和主看指标。",
-      "sha256": "36be0ccc4254762d2cc574d13c990bb286325adfc0d9763b848387731d4950d5"
+      "sha256": "d95845cc16d0d85462eebdf7fedf6d71c3046c52a3d6528ab8ac90f99854effe"
     },
     {
       "id": "douyin-operations/douyin-content-form-mix-planning",
@@ -460,9 +460,9 @@
       "title": "内容形态分流表（content-form-routing）",
       "type": "方法资料",
       "path": "douyin-operations/references/01-策略/content-form-routing.md",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "summary": "本文件是 `douyin-fullflow-ops` 从策略层到选题层到创作层的内容形态真源。 这次不再只分“数字人 vs 剧情”，而是扩成 6 个视频能力家族（第 6 类为 电影质感创意型）。 上游先交付内容家族与能力需求；最终主视频 Skill 在制作方案阶段确定，除非用户已明确指定。",
-      "sha256": "3d82ee4a2025fd6367e060e028c03c44815ca8b54565787ca168a769fd08555a"
+      "sha256": "64a5135a0095dd4280fefbb9b77ab641e1d7b9cca9a6fd3b88e719b0b8f45642"
     },
     {
       "id": "douyin-operations/02-选题",
@@ -592,9 +592,9 @@
       "title": "创作一：文案与封面",
       "type": "环节",
       "path": "douyin-operations/references/03-创作/创作包/目录.md",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "summary": "选题确认后，先写文案和封面：四变量锁定、按内容任务起稿、三版自检，再出封面图，最后过违禁词与发布前检查。",
-      "sha256": "7d8b5515ea8f8c6a102cbcf7591d1442ba787d1389cadec4056725f31b3a5804"
+      "sha256": "351e6198f3a97d3f5a52d45c521d9c6fff5d582504e6a3de692628aa800d9684"
     },
     {
       "id": "douyin-operations/03-创作/创作包/文案",
@@ -603,9 +603,9 @@
       "title": "文案",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__文案.md",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "summary": "文案相关方法。",
-      "sha256": "8446f515137421510a1f2a7953d5491e345b7e16324121d1d5ca477f7612b106"
+      "sha256": "b44b8042c7af005e9c3ba3558311f464b8b1f05743686284ce081f9c6182c90c"
     },
     {
       "id": "douyin-operations/03-创作/创作包/copywriting-general",
@@ -614,9 +614,9 @@
       "title": "文案总则",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创作包/文案总则.md",
-      "version": "2.3.6",
-      "summary": "任何一条短视频文案动笔之前：锁定人群、诉求、目标、平台四个变量，按内容任务起稿，三版自检。",
-      "sha256": "a2e422972a650d9ea599afda268b2f9d3452942a9c2b0166aab6a0593868d95d"
+      "version": "2.7.0",
+      "summary": "任何短视频文案动笔之前：四变量、按内容任务分流、定角度到自查五步、3–5 版候选逐版自检、1–3 版精修交付，挂共享文案参考库。",
+      "sha256": "b2c19fe3be3763986996ca309035c16aa465d2ed01b02b7794ec9043889d807b"
     },
     {
       "id": "douyin-operations/03-创作/创作包/task-copywriting",
@@ -625,9 +625,9 @@
       "title": "五类内容任务文案",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创作包/五类内容任务文案.md",
-      "version": "2.3.6",
-      "summary": "按需求、流量、专业、案例、转化五类内容任务分别写开头、结构、结尾承接。",
-      "sha256": "67e15ca7d642f2b87eee7d07c5e2503bca164f344bd70b09e07a1dbb34562f81"
+      "version": "2.7.0",
+      "summary": "按需求、流量、专业、案例、转化五类内容任务起稿，附各类首句公式、结构和标题对照。",
+      "sha256": "1b174fe5a3684cf8a0650d173195d8089d41c3a470f90de830f190a915e0a3f6"
     },
     {
       "id": "douyin-operations/03-创作/创作包/文案/流量型文案",
@@ -636,9 +636,9 @@
       "title": "流量型文案",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创作包/文案/流量型文案.md",
-      "version": "2.5.0",
-      "summary": "拉曝光和完播的写法：圈具体人、五类首句、每 8–12 秒一个信息点、完播与互动设计。",
-      "sha256": "9f97c2320493b52d68a21eb8255fe6d227694739b37c60eba24cd6941c743428"
+      "version": "2.7.0",
+      "summary": "拉曝光和完播的写法：圈具体人、五类首句、每 8–12 秒一个信息点、完播与互动设计，配公式库与自查脚本。",
+      "sha256": "f01082ec9669545a3bc9976a427c1539195d9a64e2750696e718530ff182116a"
     },
     {
       "id": "douyin-operations/03-创作/创作包/文案/需求型文案",
@@ -647,9 +647,9 @@
       "title": "需求型文案",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创作包/文案/需求型文案.md",
-      "version": "2.5.0",
-      "summary": "接搜索和咨询需求的写法：认领问题、四段结构、证据对齐承诺、异议前置与单一行动。",
-      "sha256": "b99a24ee4129e6ad8c0bf86dd1628687628b3376bd9c447208167e76edb52ba4"
+      "version": "2.7.0",
+      "summary": "接搜索和咨询需求的写法：认领问题、四段结构、证据对齐承诺、异议前置与单一行动，配问答体与关键词标题。",
+      "sha256": "8ee9d6cd541b3c33e4f1f02fbf5c7ed165da974e8820486915e5197801121de4"
     },
     {
       "id": "douyin-operations/03-创作/创作包/spoken-script",
@@ -658,9 +658,9 @@
       "title": "口播文案",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创作包/文案/口播文案.md",
-      "version": "2.5.0",
-      "summary": "对镜头说话的写法：按语速定时长、前 3 秒钩子、两种主力结构、口播语言规则与交付格式。",
-      "sha256": "91c5f6e2e4c60994d7049fbaf5a10f74245a147a25a5517ef8b2582e3bf220cf"
+      "version": "2.7.0",
+      "summary": "对镜头说话的写法：时长字数表、16 公式选钩子、7 种结构、语言规则、结尾、交付格式、自查与失败回退。",
+      "sha256": "d409c51c77d538f831825a9fd7c675f5d2f3ddc8f876596c7cfeb9b2a529e8cb"
     },
     {
       "id": "douyin-operations/03-创作/创作包/旁白文案",
@@ -669,9 +669,9 @@
       "title": "旁白文案",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创作包/文案/旁白文案.md",
-      "version": "2.5.0",
-      "summary": "画面为主时的旁白写法：定旁白身份、三个职责、短句与声画对位、镜头级交付格式。",
-      "sha256": "8cc4be151e0230c123801b5b8e1647391e1264032fe5d80bd8147847acbe8f67"
+      "version": "2.7.0",
+      "summary": "画面为主时的旁白写法：定旁白身份、三个职责、短句与声画对位、4 字/秒时长、首句钩子与镜头级交付格式。",
+      "sha256": "de9fa3721d6afb0be8c7a9e0d99aa76a8b0e41a4ff06c9d08f2d1a2b8bf0bf7d"
     },
     {
       "id": "douyin-operations/03-创作/创作包/文案/竞品视频文案仿写",
@@ -680,9 +680,9 @@
       "title": "竞品视频文案仿写",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创作包/文案/竞品视频文案仿写.md",
-      "version": "2.6.0",
-      "summary": "视频复刻或爆款复刻时，把竞品爆款视频的口播和字幕改写成本品牌的：拆开头、正文、结尾的机制，做替换映射，按原节奏重写，过抄袭、事实和违禁词检查。",
-      "sha256": "c8981f5c346e659bb4cde9e4d0e7987d4b118c897bbdb1becdfc1ec88fb19e24"
+      "version": "2.7.0",
+      "summary": "视频复刻时把竞品爆款的口播和字幕改写成本品牌的：按公式库拆机制、替换映射、按原节奏重写，过抄袭、机制、事实和违禁词检查。",
+      "sha256": "4ebb2a24934e73dbae4eaf11da764f507727a74095dbe982ea0c0cfbd5813f31"
     },
     {
       "id": "douyin-operations/03-创作/创作包/drama-dialogue",
@@ -691,9 +691,9 @@
       "title": "剧情台词",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创作包/剧情台词.md",
-      "version": "2.3.6",
-      "summary": "剧情短片与短剧的台词写法：人物动机、冲突转折、短句潜台词、节奏与合规。",
-      "sha256": "9f93c84b0333bd1b43de3828ba7d6c0814173a1e36a4b61733daa007edb476d9"
+      "version": "2.7.0",
+      "summary": "剧情短片与短剧的台词：人物动机、冲突转折、短句潜台词、节奏、故事体骨架与虚构标注。",
+      "sha256": "3c786676a506aba2e2fe9d4ce9b6b2747151bf520b630844b42dabe14609abf4"
     },
     {
       "id": "douyin-operations/03-创作/创作包/title-and-hook",
@@ -702,9 +702,9 @@
       "title": "标题与前三秒钩子",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创作包/标题与前三秒钩子.md",
-      "version": "2.3.6",
-      "summary": "每条短视频定稿前：标题三种机制各一版，首句钩子至少命中两项，避开开场禁忌。",
-      "sha256": "708281fccc0e14d57ba7c148bad2b5f36e50bd91def0d9c815d3f0b73daa9d98"
+      "version": "2.7.0",
+      "summary": "标题三机制加关键词版、4U 检验、按任务选钩子公式、五信号与立靶子、开头禁忌、标题钩子封面分工与数据回看。",
+      "sha256": "df6883162d75a6e1c4cc315be89cab534b68867910979e534df9a6f0dde85718"
     },
     {
       "id": "douyin-operations/douyin-digital-human-copywriting",
@@ -729,15 +729,125 @@
       "sha256": "150847e550ef7c1e722f3f6385762f55e139c6cfb10222f5ad99368fb836bed6"
     },
     {
+      "id": "douyin-operations/03-创作/创作包/文案/钩子公式库",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "钩子公式库",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/创作包/文案/参考/钩子公式库.md",
+      "version": "2.7.0",
+      "summary": "前 3 秒 16 个钩子公式、三种短开头、立靶子、五信号、自检三问、禁用开场、平台改写与按任务选公式。",
+      "sha256": "1795c7ae9d7f486957ec53dc65334e8e80a50d40749f9b04d4e66fc68ea69022"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/文案/标题公式库",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "标题公式库",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/创作包/文案/参考/标题公式库.md",
+      "version": "2.7.0",
+      "summary": "标题硬规则、12 条公式、五种传播型模型、4U 检验、三版机制组合、低效写法、平台差异与标题封面分工。",
+      "sha256": "512a18986463059bb124899711526c92dcb08fc629ab3ab34e6ef421570c69b2"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/文案/结构模板库",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "结构模板库",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/创作包/文案/参考/结构模板库.md",
+      "version": "2.7.0",
+      "summary": "时长字数对照、7 种口播结构、节奏规则、AIDA/PAS/BAB/FAB、神经钩子、CTA 与心理触发器（只用真实信息）、提速流程。",
+      "sha256": "39cd4915619493f8ccd7e6bed1da6b68eb8eddfb2719503084eec0004761ecd3"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/文案/文案方法论",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "文案方法论",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/创作包/文案/参考/文案方法论.md",
+      "version": "2.7.0",
+      "summary": "超级符号与超级话语、X/Y 型文案与需求三角、冲突营销、经营先于营销、借势、六种风格派和共识。",
+      "sha256": "75d747ef9181559c8cf34091572aa1348453cdf4c5fa4f75f5722a061a15b07c"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/文案/改稿与诊断手册",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "改稿与诊断手册",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/创作包/文案/参考/改稿与诊断手册.md",
+      "version": "2.7.0",
+      "summary": "改稿四步与铁律、可改与重写判定、三档力度、13 种病症处方、删减优先级、禁区、前后对照、失败回退。",
+      "sha256": "d8074f9995ccd529403b47d7be5259cede90a35ced8c17551adacf16aebc72e1"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/文案/平台适配",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "平台适配",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/创作包/文案/参考/平台适配.md",
+      "version": "2.7.0",
+      "summary": "抖音、视频号、小红书的语气字数结构与标签，朋友圈、企微、社群、公众号、电商详情页规范参考，一稿多平台示例。",
+      "sha256": "8ec40cc76c501bb48fa66fe8461a52701244f9ca513f0df890108aa15712fb2a"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/文案/交付模板",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "交付模板",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/创作包/文案/参考/交付模板.md",
+      "version": "2.7.0",
+      "summary": "口播从零与改稿对照模板、多版候选四件套、各平台填空模板、口号与促销模板、需求快速定位表。",
+      "sha256": "2701de30beecbc5722050070fb9a0618b7226d319071b6f16d07ff125bd554ca"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/文案/自检清单",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "自检清单与写稿合规速查",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/创作包/文案/参考/自检清单.md",
+      "version": "2.7.0",
+      "summary": "逐版五维自检、四问、自查脚本与 85 分交付线、写稿合规速查（绝对化、功效、收益、诱导、导流、行业红线）。",
+      "sha256": "add6dfbf5ab2fed05608680b603aba83063319971122f49b34a7529402fb65db"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/文案/数据迭代与复盘",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "数据迭代与复盘",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/创作包/文案/参考/数据迭代与复盘.md",
+      "version": "2.7.0",
+      "summary": "按数据定位文案问题、复盘五问、品牌经验与偏好和通用方法三条沉淀通道、触发时机与质量红线。",
+      "sha256": "1c108632475448fe404f9829b03596e3c48cf4883403fcc2237ea16bc93adebc"
+    },
+    {
+      "id": "douyin-operations/03-创作/创作包/文案/示例库",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/创作包/文案",
+      "title": "示例库",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/创作包/文案/参考/示例库.md",
+      "version": "2.7.0",
+      "summary": "职场、带货、观点、需求型四条口播示范与拆解，多平台开业文案、口号、社群秒杀示范（虚构品牌）。",
+      "sha256": "5c75a69a69de389c11d776c3b3bcc331f6c313a21ff197aeec5dcaf4d77ee003"
+    },
+    {
       "id": "douyin-operations/03-创作/创作包/封面",
       "level": "五级",
       "parent": "douyin-operations/03-创作/创作包",
       "title": "封面",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__封面.md",
-      "version": "2.4.0",
+      "version": "2.7.0",
       "summary": "封面相关方法。",
-      "sha256": "73928869381eba9c65b3a60aa8ac03ddec989692bcff608b76aab2449282d974"
+      "sha256": "ecbb45faf49873c941a8ae8b66a1336fd55f9307525deda93ff71dff2f7b95ef"
     },
     {
       "id": "douyin-operations/03-创作/创作包/cover-image",
@@ -746,9 +856,9 @@
       "title": "封面图",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创作包/封面/封面图.md",
-      "version": "2.5.0",
-      "summary": "封面是缩略图工程：200px 测试、四种版式、文字与遮挡规则、A/B 与八项终检。",
-      "sha256": "699dad86cb0770b31a33767d3440d156dcf5c954dde94d231074435904453137"
+      "version": "2.7.0",
+      "summary": "封面是缩略图工程：200px 与信息流测试、十二版式、文字、人物、配色、A/B、平台安全区和十二项终检，按品牌 AI 图片生成。",
+      "sha256": "c447bb72f187bff32e151045654e952be21f9222483919c2f6d2c027607189d0"
     },
     {
       "id": "douyin-operations/03-创作/创作包/检查",
@@ -757,9 +867,9 @@
       "title": "检查",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__检查.md",
-      "version": "2.4.0",
+      "version": "2.7.0",
       "summary": "检查相关方法。",
-      "sha256": "f9b008234041589ee091f033e11274fd9ee9e8c7981a99e9ab09dffeca35d543"
+      "sha256": "365f42b0da8c79a9360bee51387feded424458fe940287e8fa32ee1c018aca31"
     },
     {
       "id": "douyin-operations/03-创作/创作包/precheck",
@@ -768,9 +878,9 @@
       "title": "违禁词检查",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创作包/检查/违禁词检查.md",
-      "version": "2.5.0",
-      "summary": "发布前逐平台检查：标题、口播、字幕、封面、标签七处覆盖，三级判定、语境判断与保意修复。",
-      "sha256": "e2fb0ef127f1a01418c611b652584576bb9e58c2a104c172d57aafa897f3798c"
+      "version": "2.7.0",
+      "summary": "发布前逐平台审七处：判定方法、通用/商业/行业/平台四层规则、保意修复、品牌自定规则、被罚复盘，配自建扫描脚本。",
+      "sha256": "74d1fa35b242d1157c784dd721295d660a6686e23f25f44d991c7ec4a16f3268"
     },
     {
       "id": "douyin-operations/03-创作/创作包/内容简报",
@@ -911,9 +1021,9 @@
       "title": "创作二：视频创作",
       "type": "环节",
       "path": "douyin-operations/references/03-创作/视频创作/目录.md",
-      "version": "2.3.6",
+      "version": "2.7.0",
       "summary": "文案与封面确定后，在这里选视频工艺、定方案、做画面、配音剪辑和成片自检；画布社区技能的办法按类别归纳在这里，只学方法，不收原文。",
-      "sha256": "0a7b644e0a8cfb9eb4a61897e955573bbce33fb387f3a0f6d4d4129cb4d6b83f"
+      "sha256": "2b6a3e004da29e4d46c7e926eb7cede682797c55648437790e1ae8714a0c03cb"
     },
     {
       "id": "douyin-operations/03-创作/创意剧情视频",
@@ -1043,9 +1153,9 @@
       "title": "制作方案与三件套",
       "type": "环节",
       "path": "douyin-operations/references/03-创作/制作方案/目录.md",
-      "version": "2.3.1",
+      "version": "2.7.0",
       "summary": "进入生成前，由负责这条片子的工艺产出 `DESIGN.md`、`STORYBOARD.md`、`demo.html`，并记录选了哪个主工艺、为什么、依赖什么、缺什么。",
-      "sha256": "42f01d9f04c90b45e6563f5aa722b3d41a455d89cdb0d9b7f9e5294921ef1a04"
+      "sha256": "2b816129fb2dd098ad442cba4a88b40f78e82f991652a5c1d7e2b2813901ab33"
     },
     {
       "id": "douyin-operations/03-创作/制作方案/external-video-platform-integration",
@@ -1076,9 +1186,9 @@
       "title": "抖音视频制作参考手册（旧结构映射 + 历史踩坑清单）",
       "type": "方法资料",
       "path": "douyin-operations/references/03-创作/制作方案/video-production-playbook.md",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "summary": "本文件是抖音视频层的深度技术参考。现行结构已经改成 **数字人视频专家 / 剧情视频专家 + 具体 Skill**， 本文件保留旧生产经验、完整命令和踩坑清单，供新 Skill 继承。 遇到问题先查本文件\"踩坑清单\"，大概率已经有答案。 **剧情类视频的完整规范不在本文件**，见 `microdrama-commerc",
-      "sha256": "21d16fcd474f7f390c69550b0a117fe1ec26ac6cbf78cf8d3f858093694f5932"
+      "sha256": "09a6f76792fd2d8362e9f0ff1eafb4d232383da51fa3a5b2164f016ef8232165"
     },
     {
       "id": "douyin-operations/03-创作/制作方案/digital-human-config-package-spec",
@@ -1087,9 +1197,9 @@
       "title": "数字人视频配置文档规范索引",
       "type": "方法资料",
       "path": "douyin-operations/references/03-创作/制作方案/digital-human-config-package-spec.md",
-      "version": "2.3.1",
+      "version": "2.7.0",
       "summary": "本文件是 `douyin-fullflow-ops` 专家团里所有**数字人类视频配置文档**的统一索引。 适用范围： - `douyin-dh-landscape-html-video` - `douyin-dh-landscape-remotion-video` - `douyin-dh-vertical-abro",
-      "sha256": "a07aa8744da2b0cb26dd410358aaecfac040ac4434b66d805e9058305a22b38d"
+      "sha256": "b954b2f308e0869c0f93acf60b22b8685919f728d09ef07f79add50dec99d3f4"
     },
     {
       "id": "douyin-operations/03-创作/制作方案/remotion-landscape-production-contract",
@@ -1098,9 +1208,9 @@
       "title": "横屏 Remotion 数字人口播生产契约",
       "type": "方法资料",
       "path": "douyin-operations/references/03-创作/制作方案/remotion-landscape-production-contract.md",
-      "version": "2.3.1",
+      "version": "2.7.0",
       "summary": "适用 Skill：`douyin-dh-landscape-remotion-video` 适用链路：策略 → 选题 → 创作 → 数字人视频专家 → 本 Skill → 复盘。 本文件是该 Skill 的上游输入、配置闸口、生产工程与验收回流的唯一真源。",
-      "sha256": "b29628de15392e7a8e0886963f95da876e23e954e136c36ccef5958b7dca0f4e"
+      "sha256": "ed604fc318cd6b7feb6cd51d700274db441af2f6ceb217bed3ab55f9102d5edf"
     },
     {
       "id": "douyin-operations/03-创作/制作方案/video-skill-business-workflow-framework",
@@ -1120,9 +1230,9 @@
       "title": "视频技能路由表（video-skill-routing）",
       "type": "方法资料",
       "path": "douyin-operations/references/03-创作/制作方案/video-skill-routing.md",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "summary": "本文件是 `douyin-fullflow-ops` 视频层的单一真源。 只回答三件事： 1. 现在有哪些视频专家； 2. 每个专家下面有哪些 Skill； 3. 什么业务场景该走哪个专家和 Skill。 选中视频 Skill 后，直接读取该 Skill 根部唯一的 `SKILL.md`。只有当主流程走到明确标注的制作",
-      "sha256": "48bb24d987d89494e627a133bb302cf0519b0e028679084f0924fffdee8f7438"
+      "sha256": "56a7e8dcec20ade9c4dfaeef8d896695d3a4cbfffd6f73c56ba96b30c4cd677b"
     },
     {
       "id": "douyin-operations/03-创作/剧情短片",
@@ -1211,28 +1321,6 @@
       "version": "2.6.0",
       "summary": "Douyin drama short-film expert. Routes plot-driven work to microdrama commerce, 3D animation, POV, Chinese-style drama, micro-expression, or suspense-title workflow Skills, and enforces truth, continu",
       "sha256": "1b090d092156b9a2ee838a8291f66621fc2f4d6e8964951df958a18c2fca7fea"
-    },
-    {
-      "id": "douyin-operations/03-创作/动态视频通用工艺",
-      "level": "五级",
-      "parent": "douyin-operations/03-创作/video-creation",
-      "title": "动态视频通用工艺",
-      "type": "环节",
-      "path": "douyin-operations/references/03-创作/动态视频通用工艺/目录.md",
-      "version": "2.3.1",
-      "summary": "产品页面的 2.5D 运镜、动态文字、数据演绎、旁白对齐这类代码渲染的动态视频，以及横屏数字人口播的默认做法，都在这里。它被数字人、品牌宣传、科普讲解等多类视频共用，全库只保留这一份。",
-      "sha256": "690a9dc23eeec7f5917cc07771c6fdfcb2aec2c4b5876cf33f20300ee928a520"
-    },
-    {
-      "id": "douyin-operations/dynamic-video-craft",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/动态视频通用工艺",
-      "title": "动态视频通用工艺",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/动态视频通用工艺/dynamic-video-craft/正文.md",
-      "version": "2.3.1",
-      "summary": "制作品牌、产品宣传和知识讲解动态视频；按需求检索 MotionGit 模板、Lemo 风格及 Shotcraft / Talkcraft 镜头，核查模板获取和素材许可，制作预览与可编辑成片。",
-      "sha256": "20b02f421ef8d152edf2c5b10048ffa5fd92d67da0ca5f9814946e9ed8c17d92"
     },
     {
       "id": "douyin-operations/03-创作/品牌产品宣传",
@@ -1345,70 +1433,37 @@
       "sha256": "0cbc0b587ce3ac7efe165bcb91692937301c3061b08633be0218785a27a3e55f"
     },
     {
-      "id": "douyin-operations/03-创作/数字人视频",
+      "id": "douyin-operations/03-创作/数字人与动态视频",
       "level": "五级",
       "parent": "douyin-operations/03-创作/video-creation",
-      "title": "数字人视频",
+      "title": "数字人+动态视频",
       "type": "环节",
-      "path": "douyin-operations/references/03-创作/数字人视频/目录.md",
-      "version": "2.3.4",
-      "summary": "需要一个人把复杂信息讲明白、建立信任或稳定日更时选这一类。同一条任务只选一个主工艺。",
-      "sha256": "c871df2dba585c11184a8ed9a010494a87ad7a5f095c5c20dfd89dbd3afb4bd5"
+      "path": "douyin-operations/references/03-创作/数字人与动态视频/目录.md",
+      "version": "2.7.0",
+      "summary": "画面由代码基于真实素材绘制、动起来讲清一件事的视频：有数字人出镜讲的选“数字人+动态视频”，没有人出镜的选“动态视频”；两者共用镜头库、审美准则、节奏与声音方法和导出规格。2.7.0 由原“数字人视频”与“动态视频通用工艺”合并。",
+      "sha256": "e6ed2bee4f9843e6d5085aaf867b279bc825e5961621c31c85d39500c24f6506"
     },
     {
-      "id": "douyin-operations/douyin-dh-landscape-html-video",
+      "id": "douyin-operations/douyin-dh-dynamic-video",
       "level": "六级",
-      "parent": "douyin-operations/03-创作/数字人视频",
-      "title": "横屏数字人 + HTML 动态画面",
+      "parent": "douyin-operations/03-创作/数字人与动态视频",
+      "title": "数字人+动态视频",
       "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/数字人视频/douyin-dh-landscape-html-video/正文.md",
-      "version": "2.6.0",
-      "summary": "口播数字人 + 横屏 + HTML 动态视频。基于原始 `shiguang-daily-dh-html` 技能重构而来，用于把已成型口播文案制作成「数字人 A-roll + HTML 动态 B-roll」的横屏视频。适合互联网产品、付费产品、单概念解读、事件解读与速度优先的稳定交付。正式生产前必须先生成并确认 `DESIGN.md`、`STORYBOARD.md`、`demo.html`。",
-      "sha256": "476de95135c8c833ee67ed4ff2ee1209318fd66a1ededf3c682c713bc4973e6e"
+      "path": "douyin-operations/references/03-创作/数字人与动态视频/douyin-dh-dynamic-video/正文.md",
+      "version": "2.7.0",
+      "summary": "数字人口播 + 动态 B-roll 视频。数字人做 A-roll（开场、转段、结论），B-roll 从镜头库、解说卡片、真实证据和生成画面里按语义选；覆盖横屏 16:9 与竖屏 9:16、HTML 与 Remotion/HyperFrames 两类渲染、逐字稿拆 B-roll 与证据计划、三件套确认闸和成片验收。合并原横屏 HTML、横屏 Remotion、竖屏 A/B 轨、逐字稿拆 B-roll 与原数字人视频专家规程。",
+      "sha256": "0c4c407d650e31191dc851126f0ded1536b42a4b59353368b1693f9a8ce545e5"
     },
     {
-      "id": "douyin-operations/douyin-dh-landscape-remotion-video",
+      "id": "douyin-operations/dynamic-video-craft",
       "level": "六级",
-      "parent": "douyin-operations/03-创作/数字人视频",
-      "title": "横屏数字人 + Remotion 高动态",
+      "parent": "douyin-operations/03-创作/数字人与动态视频",
+      "title": "动态视频",
       "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/数字人视频/douyin-dh-landscape-remotion-video/正文.md",
-      "version": "2.6.0",
-      "summary": "口播数字人 + 横屏 + Remotion 高动态视频。用于把已成型的口播内容制作成高质量横屏数字人口播视频：A-roll 仍是数字人，但允许透明背景贴边、缩位到角落或阶段性让位；B-roll 统一用 Remotion 渲出高质量动态效果，并按画面需要决定是否同时保留数字人。正式制作前必须先生成 `DESIGN.md`、`STORYBOARD.md`、`demo.html`，用户确认后再进入生产。",
-      "sha256": "f33ef608e684af1a4f88e23f023e2db64f90ecddcdf1ac7f592e920709e7c810"
-    },
-    {
-      "id": "douyin-operations/douyin-dh-vertical-abroll-video",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/数字人视频",
-      "title": "竖屏数字人 A/B 轨",
-      "type": "主工艺",
-      "path": "douyin-operations/references/03-创作/数字人视频/douyin-dh-vertical-abroll-video/正文.md",
-      "version": "2.3.4",
-      "summary": "口播数字人 + 竖屏 + ABroll。基于原始 `talking-head-broll-video` 技能重构而来，用于把已成型口播内容制作成竖屏精细化数字人口播视频。强调配置文档先行、预览页与生产页同源、组件点名硬约束、门禁与验收闭环。适合互联网产品、付费产品、科普、教程、案例拆解等需要更强画面组织与镜头节奏的内容。",
-      "sha256": "80c5478ba38a05c0f740e73a06930f347fde709c8b1ad8a8bf1a80d0131645f5"
-    },
-    {
-      "id": "douyin-operations/douyin-transcript-broll-planner",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/数字人视频",
-      "title": "逐字稿拆 B-roll 与证据计划",
-      "type": "辅助",
-      "path": "douyin-operations/references/03-创作/数字人视频/douyin-transcript-broll-planner/正文.md",
-      "version": "2.6.0",
-      "summary": "将已确认的逐字稿、口播稿或数据型讲稿拆成可审阅的 B-roll、证据与素材计划，交接给主视频 Skill；不单独制作或发布成片。",
-      "sha256": "f73facb40168d20e898a76358e60033353b2db48218eb673667a0739f3d865c8"
-    },
-    {
-      "id": "douyin-operations/douyin-digital-human-video-expert",
-      "level": "六级",
-      "parent": "douyin-operations/03-创作/数字人视频",
-      "title": "原数字人视频专家规程",
-      "type": "原专家规程",
-      "path": "douyin-operations/references/03-创作/数字人视频/原数字人视频专家规程.md",
-      "version": "2.6.0",
-      "summary": "Douyin digital-human video expert. Routes tasks to digital-human workflow Skills including landscape HTML, landscape Remotion, dynamic-video-craft hybrid A-roll/B-roll, vertical ABroll, and transcript",
-      "sha256": "bd44bc7e029f2b239deb9ad0819b841e0a276805089c736f1912f73a6abaf5c4"
+      "path": "douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/正文.md",
+      "version": "2.7.0",
+      "summary": "无数字人出镜的动态视频：产品宣传、功能演示、知识讲解、数据解读、品牌短片和单镜头；从 124 张镜头库镜头按语义选镜，按能量曲线排分镜，Remotion/HyperFrames 渲染，带审美准则、节奏与声音、成片终检与抖音／视频号导出规格；可选 OpenMotion 模板与 Motion.md、Lemo 风格。",
+      "sha256": "2376addbbd2a7b0720d270279c84f7c15f702eaa514044d97d2ded6d2dd1c4a0"
     },
     {
       "id": "douyin-operations/03-创作/流量工艺",
@@ -1461,9 +1516,9 @@
       "title": "画布建项与创作调度",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/画布建项与调度/creative-production-router/正文.md",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "summary": "按脚本、目标和素材选择设计、商品视频、品牌剧情、数字人、图解或动态视频制作；不替代内容战略。",
-      "sha256": "1609cc8b455aa38f96e9d0a7536b184cd5d09352e683b6e68f43607c1f632487"
+      "sha256": "c052a21b919a31101ee71cded39b4dd110d14a557ddb31ae261d1247a6e29c41"
     },
     {
       "id": "douyin-operations/03-创作/科普讲解",
@@ -1868,9 +1923,9 @@
       "title": "内容任务成片规格",
       "type": "环节",
       "path": "douyin-operations/references/03-创作/内容任务成片规格.md",
-      "version": "2.3.4",
+      "version": "2.7.0",
       "summary": "五类内容（需求、流量、专业、案例、转化）各自的开头、结构、案例、画面和承接，让成片一眼看出是哪一类；案例典型性、承接合规、短视频画面规格和两道闸门。和各工艺正文冲突时以它为准。",
-      "sha256": "610c083dbd3a58f8b9d65118056db6703b68f4dc5c58439e1205fb1f878840b2"
+      "sha256": "31aa6f0f37dc5457d689f455b91f06aec17230274953c36bbe4c81247cd74715"
     },
     {
       "id": "douyin-operations/content-task-film-spec/通用方法",
@@ -2055,9 +2110,9 @@
       "title": "创作环节",
       "type": "环节",
       "path": "xiaohongshu-operations/references/03-创作/目录.md",
-      "version": "2.3.1",
+      "version": "2.7.0",
       "summary": "这一环节交出能直接使用的成品：一篇笔记、一张封面、若干配图。",
-      "sha256": "d80632b8db92eaf3606330d4b719cf65da7ed8620103a1405bfd38a38d87d324"
+      "sha256": "6e43dda07ff6938f56a2c5541c4b97283c90134c0f02df5c39fdd1493041c2d4"
     },
     {
       "id": "xiaohongshu-operations/03-创作/文案",
@@ -2066,9 +2121,9 @@
       "title": "文案",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__03-创作__文案.md",
-      "version": "2.5.0",
+      "version": "2.7.0",
       "summary": "笔记文案总则、流量型与需求型两类写法。",
-      "sha256": "cc7d0320b297d58d59a7e70b31c62ca82987aba6e00e62a1aab1cef43ad81882"
+      "sha256": "663779be639049deb150965acb8fa7302711d51da3265efbe8ea3e2a7f33bec3"
     },
     {
       "id": "xiaohongshu-operations/03-创作/文案/笔记文案总则",
@@ -2077,9 +2132,9 @@
       "title": "笔记文案总则",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/03-创作/文案/笔记文案总则.md",
-      "version": "2.5.0",
-      "summary": "四个变量、任务分类、标题与正文分工、正文结构、三版候选与交付清单。",
-      "sha256": "137966c7192a8342592c2a9cb2ff3aa411d508d76fa45c8c4bbb45a5151b5c94"
+      "version": "2.7.0",
+      "summary": "小红书笔记动笔前：四变量、任务分流、语气、标题与开头两行、正文结构、关键词与标签、轻转化、自查与交付，共用文案参考库。",
+      "sha256": "65282eb5b6e9308d0a5980121ef766327ee1cfb8169272bcb16323042489bd00"
     },
     {
       "id": "xiaohongshu-operations/03-创作/文案/流量型笔记文案",
@@ -2088,9 +2143,9 @@
       "title": "流量型笔记文案",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/03-创作/文案/流量型笔记文案.md",
-      "version": "2.5.0",
-      "summary": "进发现页的写法：具体人群、三种标题机制、开头两行、清单正文、收藏与互动设计。",
-      "sha256": "3d1a1732678992e0f3bfe4632b30848a9a3525eba72d462cbecca644016de56f"
+      "version": "2.7.0",
+      "summary": "进发现页拿曝光和收藏：圈具体人、标题三机制、开头两行、清单正文、收藏与评论设计、标签，配共享公式库。",
+      "sha256": "38fa120bb339fb755edb2ef4fe8722602fc1a533c8b1679b9b6095a949e16309"
     },
     {
       "id": "xiaohongshu-operations/03-创作/文案/需求型笔记文案",
@@ -2099,9 +2154,9 @@
       "title": "需求型笔记文案",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/03-创作/文案/需求型笔记文案.md",
-      "version": "2.5.0",
-      "summary": "接搜索与咨询的写法：问题确认、原因拆解、证据对齐、异议前置、搜索词与单一行动。",
-      "sha256": "6550b28a04d3f3ea234f924ca4ccbf3690ac64a0855f0c15ed7f4521d766696d"
+      "version": "2.7.0",
+      "summary": "接搜索与咨询：认领问题、四段结构、证据对齐承诺、异议前置、搜索友好与单一行动，配问答体与行业自查。",
+      "sha256": "c8a06f93d0cb6fe7ccd86c4b3866f19dd6d9bbac8ec97fd3aad3fa0d7e72a561"
     },
     {
       "id": "xiaohongshu-operations/03-创作/封面",
@@ -2110,9 +2165,9 @@
       "title": "封面",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__03-创作__封面.md",
-      "version": "2.5.0",
+      "version": "2.7.0",
       "summary": "小红书 3:4 封面与双列缩略图规则。",
-      "sha256": "ef262fdee6a360b87d639f78f8b00415381f14509b4db6da7b523ff2873847ed"
+      "sha256": "40af3026b0fa37419293c1c0e2545648114d332220617f92365f8d8066eeebbc"
     },
     {
       "id": "xiaohongshu-operations/03-创作/封面/小红书封面图",
@@ -2121,9 +2176,9 @@
       "title": "小红书封面图",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/03-创作/封面/小红书封面图.md",
-      "version": "2.5.0",
-      "summary": "3:4 双列缩略图：四种版式、文字与底部遮挡、主体与色彩、A/B 与八项终检。",
-      "sha256": "f398828affa027782fc6c0739982241dff6a40b316efa818038857a483427430"
+      "version": "2.7.0",
+      "summary": "3:4 双列封面：约 180px 缩略测试、底部 13% 让位、去营销味、图文一致、A/B 与终检，共用抖音封面参考章节。",
+      "sha256": "bdddf854598e53aa0f39f1455584539867a0e2c910423dbf8047e0da0b438546"
     },
     {
       "id": "xiaohongshu-operations/03-创作/检查",
@@ -2132,9 +2187,9 @@
       "title": "检查",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__03-创作__检查.md",
-      "version": "2.5.0",
+      "version": "2.7.0",
       "summary": "笔记、封面与标签的发布前检查。",
-      "sha256": "94681e6b8750ffc29e42ff45d9bde0974b4b0d4fa22cbaa4620d9b3c10babc3c"
+      "sha256": "ac3de5dfdd813b695aff4bf0c0931deb2fcf7e91484c40eb7df23386a57f3da4"
     },
     {
       "id": "xiaohongshu-operations/03-创作/检查/小红书违禁词检查",
@@ -2143,9 +2198,9 @@
       "title": "小红书违禁词检查",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/03-创作/检查/小红书违禁词检查.md",
-      "version": "2.5.0",
-      "summary": "功效、虚假种草、导流、绝对化与未授权素材，五处覆盖、三级判定与替换写法。",
-      "sha256": "33bb898b0059bcb456d97c75cf11b000471992297405c44705192db732c21c05"
+      "version": "2.7.0",
+      "summary": "小红书导流、虚假种草、报备、踩一捧一、无资质建议和图内文字专查，共用抖音违禁词检查的规则和脚本。",
+      "sha256": "67df0d3c9d53be744e647e811a78f4a8656d9525900a8134045839fc131e296e"
     },
     {
       "id": "xiaohongshu-operations/03-创作/中台内置提示词",

@@ -1,5 +1,7 @@
 # 视频技能路由表（video-skill-routing）
 
+> **2.7.0 合并说明**：本文写到的 `douyin-dh-landscape-html-video`、`douyin-dh-landscape-remotion-video`、`douyin-dh-vertical-abroll-video`、`douyin-transcript-broll-planner` 以及 `dynamic-video-craft` 的数字人形态，已合并为 [数字人+动态视频](../数字人与动态视频/douyin-dh-dynamic-video/正文.md)（`douyin-dh-dynamic-video`）；没有人物出镜的代码渲染视频是 [动态视频](../数字人与动态视频/dynamic-video-craft/正文.md)（`dynamic-video-craft`）。原横屏 HTML、横屏 Remotion、竖屏 A/B 轨成为新工艺里的三种做法，下文针对它们的规则按做法对应适用；画幅、引擎和数字人状态怎么选，以新工艺正文第二、三、六节为准。
+
 > 本文件是 `douyin-fullflow-ops` 视频层的单一真源。
 > 只回答三件事：
 > 1. 现在有哪些视频专家；
@@ -113,23 +115,15 @@
 
 **项目纪律**：同一条视频始终复用同一个画布工程，不因生成慢或会话中断而重建；遇到评审点必须停下等用户确认，不代批；交付时原样回填工程与作品编号，不改写链接。
 
-### 备注：横屏 Remotion 数字人链路的两个 Skill 如何择一
+### 备注：数字人链路的工艺（2.7.0 起）
 
-数字人家族里 `douyin-dh-landscape-remotion-video` 与 `dynamic-video-craft` 都做「数字人 A-roll + Remotion B-roll」横屏成片。**同一条任务只能选一个，不并行。**
-
-| 维度 | `douyin-dh-landscape-remotion-video` | `dynamic-video-craft` |
-|---|---|---|
-| 位置 | 本插件 `skills/` 内 | 用户级 `~/.workbuddy/skills/dynamic-video-craft/` |
-| B-roll 实现 | 78 张 talkcraft 卡片源码，逐镜标注卡片动效 ID，必须照抄 `template/cards/<slug>.tsx` | 原创 Remotion 工程骨架 + shotcraft/talkcraft 镜头词汇索引，按镜头语义自写场景组件 |
-| 适合 | 需要卡片级精确复刻、证据截图巡游、高信息密度评测 | 需要一套工程同时覆盖数字人片与纯 B-roll 片、镜头结构较自由、产品页面 2.5D 运镜 |
-| 额外能力 | 卡片索引与校验脚本 | 同一技能可退化为纯 B-roll 动态视频，`video.json` 去掉 `host` 即可 |
+数字人口播只有一条工艺 `douyin-dh-dynamic-video`，横屏、竖屏都用它；原横屏 HTML、横屏 Remotion（78 张解说卡片）、竖屏 A/B 轨是它的三种做法，随包流程在该工艺的 `references/digital-human/` 下。没有人物出镜的动态视频用 `dynamic-video-craft`。两者共用镜头库、审美准则、节奏与声音、终检和导出规格，三件套确认闸和图像、视频接口约束不变。
 
 选型口径：
 
-1. 上游选题层或创作层已点名某一个，就按点名执行，不擅自换。
-2. 自动化流程或用户未点名时，抖音日更数字人横屏链路默认走 `dynamic-video-craft`。
-3. 明确要求「按卡名复刻」「证据长页巡游」「78 卡体系」时走 `douyin-dh-landscape-remotion-video`。
-4. 两者的三件套确认闸、图像与视频接口约束完全一致，不因换 Skill 而放松。
+1. 上游已点名做法或引擎的，按点名执行，不擅自换。
+2. 未点名时按新工艺正文第二节定画幅、第六节定引擎：单概念、速度优先用 HTML 动态画面；高质量口播、要按卡片动作自写组件和精确音画同步用 Remotion；已有 HyperFrames 环境可用 HyperFrames。
+3. 明确要求“按卡名复刻”“证据长页巡游”“78 卡体系”的，用 Remotion 做法并按卡片映射规范逐镜标注卡片编号。
 
 ## 四、行业到视频专家的优先关系
 
@@ -148,8 +142,8 @@
 1. 先判断业务目标，再判断视频专家
 2. 同一条任务只选一个主视频专家，避免并行混用
 3. 所有成片 Skill 均强制要求 `DESIGN.md / STORYBOARD.md / demo.html`，并在三件套确认后才生成；视觉参考和 B-roll 规划是辅助 Skill，不单独成片
-4. `douyin-dh-landscape-remotion-video` 的完整输入、三件套时序、生产工程和验收规则以 `remotion-landscape-production-contract.md` 为准；必须明确 A-roll 是否透明背景全高主持人、缩位让台主持人或纯 B-roll 段
-5. `dynamic-video-craft` 走同一份 `remotion-landscape-production-contract.md` 的上游输入与三件套时序；其工程内部规范以该 Skill 自带的 `references/digital-human-aroll.md` 为准，`video.json` 的 `host` 字段必填 `EDGE / CHIP / HIDDEN` 逐镜形态
+4. 数字人+动态视频 `douyin-dh-dynamic-video` 的 Remotion 做法（原 `douyin-dh-landscape-remotion-video`）的完整输入、三件套时序、生产工程和验收规则以 `remotion-landscape-production-contract.md` 为准；必须明确 A-roll 是否透明背景全高主持人、缩位让台主持人或纯 B-roll 段
+5. 动态视频 `dynamic-video-craft` 叠加人物时，走同一份 `remotion-landscape-production-contract.md` 的上游输入与三件套时序；其工程内部规范以该 Skill 自带的 `references/digital-human-aroll.md` 为准，`video.json` 的 `host` 字段必填 `EDGE / CHIP / HIDDEN` 逐镜形态
 6. 剧情类技能必须坚持真实产品图、人物一致性和证据位逻辑
 7. 品牌广告、科普讲解、创意视频按本品牌制作应用首选和次选逐镜生成，不要退回"大一统视频专家"
 8. **凡视频呈现形式是短剧/剧情类（短剧带货、漫剧、3D 剧情、POV 剧情、国风剧情、悬疑开场、微表情剧情、反转类、情感共鸣类），剧本必须先由创作层的 `douyin-microdrama-script-package` 产出并过东哥确认闸**，视频层才准接手。判据：片子里有人物在跟另一个人较劲 → 走编剧技能；纯口播/纯讲解/无人物冲突的产品展示 → 不走。视频层不得"边写剧本边出片"

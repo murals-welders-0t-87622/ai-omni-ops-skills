@@ -66,9 +66,9 @@ Codex 在品牌业务目录使用配套技能时，安装和 doctor 均传入同
 
 主框架、总职责和业务阶段受架构锁约束；需要改变时先向用户展示差异并确认，不能为了吸收新方法自行重构。此机制在执行委托时生效，不创建后台监控或定时任务。详见 [持续学习机制](docs/CONTINUOUS-LEARNING.md) 与 [维护技能](skills/omni-skill-maintenance/SKILL.md)。
 
-本次视频教程补入按用途选视觉/绘制/引擎、Remotion与真实/生成媒体混合、统一声画时钟、稳定随机/投影、字体/解码/短段性能及Windows恢复。现有Remotion方法继续保留；新路线按验证状态使用，未把阅读教程当作全部成片已实测。 后续已真实完成白板、动态数据、3D概念商品和国风水墨四种工艺练习；具体已验/未验及可复用纠错见 [真实出样方法](skills/dynamic-video-craft/references/sample-validation.md)，不外推其他路线或经营效果。见 [来源采用记录](registry/learning-sources.json)。
+本次视频教程补入按用途选视觉/绘制/引擎、Remotion与真实/生成媒体混合、统一声画时钟、稳定随机/投影、字体/解码/短段性能及Windows恢复。现有Remotion方法继续保留；新路线按验证状态使用，未把阅读教程当作全部成片已实测。 后续已真实完成白板、动态数据、3D概念商品和国风水墨四种工艺练习；具体已验/未验及可复用纠错见 [真实出样方法](skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/sample-validation.md)，不外推其他路线或经营效果。见 [来源采用记录](registry/learning-sources.json)。
 
-新增 [MotionGit/Lemo风格与模板使用](skills/dynamic-video-craft/references/template-sources.md)：MotionGit与Lemo来源索引、官方.motion读取/许可分离、纸雕科普与中文旁白方法。已经真实制作原创纸雕样片，未把公开预览冒称模板已下载。
+[OpenMotion/Lemo风格与模板使用](skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/template-sources.md)：2026-12-05 起外部模板来源改为开源的 OpenMotion。它的 300 多份 Motion.md 大多是第三方品牌宣传片的拆解说明（286 份），真正带源码、可商用的模板 12 个；[中文索引](skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/openmotion-template-index.md)按用途、画幅、时长、节奏和许可列出，“仅参考”条目只学结构不拿素材。本库只读了原仓，没有运行或渲染。Lemo风格索引和纸雕科普方法保留，已经真实制作原创纸雕样片。
 
 ## 更新、验证与回退
 
@@ -89,4 +89,6 @@ python scripts/manage.py rollback --transaction <安装回执中的transaction>
 
 第三方代码、样片、字体、音乐、人物、数据与云服务各自核使用条件；本仓公开可访问不替代第三方授权，也不承诺经营效果。详见 [公开范围与来源](docs/PUBLIC-DISTRIBUTION.md) 和 [验收边界](docs/VALIDATION.md)。曾克隆旧私有版的电脑应保留旧目录另克隆新版，避免把旧完整历史推到公开仓。
 
-MotionGit 官方模板入口及可获取状态已更新至视频技能目录；官网个人包含账号 Key，应保留本机，各用户使用自己的账号获取。目录不代表模板已下载或可商用。
+OpenMotion 模板与 Motion.md 索引已更新至视频技能目录；OpenMotion 是可选工具，不默认连接它的云端服务，目录不代表模板已安装或可商用。
+
+2.7.0：抖音／视频号“创作二”的数字人视频与动态视频通用工艺合并为「数字人+动态视频」一类，下设 [数字人+动态视频](skills/douyin-operations/references/03-创作/数字人与动态视频/douyin-dh-dynamic-video/正文.md) 与 [动态视频](skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/正文.md) 两项，补入 video-shotcraft（Apache-2.0）124 张镜头卡的中文菜单、审美准则、节奏与声音、成片终检和导出规格。
