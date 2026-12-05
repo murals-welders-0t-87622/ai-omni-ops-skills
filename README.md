@@ -92,3 +92,5 @@ python scripts/manage.py rollback --transaction <安装回执中的transaction>
 OpenMotion 模板与 Motion.md 索引已更新至视频技能目录；OpenMotion 是可选工具，不默认连接它的云端服务，目录不代表模板已安装或可商用。
 
 2.7.0：抖音／视频号“创作二”的数字人视频与动态视频通用工艺合并为「数字人+动态视频」一类，下设 [数字人+动态视频](skills/douyin-operations/references/03-创作/数字人与动态视频/douyin-dh-dynamic-video/正文.md) 与 [动态视频](skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/正文.md) 两项，补入 video-shotcraft（Apache-2.0）124 张镜头卡的中文菜单、审美准则、节奏与声音、成片终检和导出规格。
+
+2.8.0：抖音／视频号的策略、选题、复盘重排。策略分为目标与排兵布阵、[营销策划方案](skills/douyin-operations/references/01-策略/营销策划方案/douyin-marketing-plan/正文.md)（十四章）、[七日营销日历](skills/douyin-operations/references/01-策略/营销日历/douyin-calendar-7day/正文.md)；选题按五类内容任务 × 呈现形式组织；复盘后跑赢的作品进中台「案例库」（[案例入选与案例写作](skills/douyin-operations/references/05-数据复盘/资产沉淀/douyin-case-library/正文.md)），证据进全品牌共用的「品牌素材库」（[品牌素材库更新](skills/douyin-operations/references/05-数据复盘/资产沉淀/douyin-brand-material-library/正文.md)）。课程原文抽取已删除，只保留本库自己的提炼。

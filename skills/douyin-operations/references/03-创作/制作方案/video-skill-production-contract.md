@@ -88,7 +88,7 @@
 ## 8. 运行前必读
 
 - `references/video-skill-routing.md`
-- `references/video-skill-migration-registry.md`
+- [视频方案与工艺选择](../视频创作/视频方案与工艺选择.md)（原迁移注册表的现行规则已并入）
 - `references/cinema-form-catalog.md`
 - `references/external-video-platform-integration.md`
 - `示例品牌-operator-skill/docs/01-MCP工具矩阵.md`

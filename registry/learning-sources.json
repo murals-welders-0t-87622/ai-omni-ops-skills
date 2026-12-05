@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "policy": "来源是证据和方法，不是授权；文档核查、代码验证、真实渲染和业务验收分开。",
   "sources": [
     {
@@ -1735,7 +1735,8 @@
         "固定时长、全平台、强制出镜或必然爆款",
         "未经证实的跨领域因果与不当素材使用建议"
       ],
-      "verification": "结构检查无错误；53项测试52通过1跳过；内容增长及总统筹隔离安装current；未进行品牌真实业务或效果实验"
+      "verification": "结构检查无错误；53项测试52通过1跳过；内容增长及总统筹隔离安装current；未进行品牌真实业务或效果实验",
+      "supersededNote": "2.8.0（12-06）：库内的 douyin-positioning 原文抽取已删除，仍有效的定位与人设方法并入 skills/douyin-operations/references/01-策略/营销策划方案/账号定位与人设.md；本卡的阅读记录保留。"
     },
     {
       "id": "workbuddy-surreal-spot-reference-20261030-32",
@@ -5221,6 +5222,59 @@
         "scan.py 原代码（自写脚本并移植其做法）"
       ],
       "verification": "文档核读、14 项单元测试，联网核对《人工智能生成合成内容标识办法》、《互联网广告管理办法》第八、九条、《反不正当竞争法》2025 修订有奖销售条款；来源引文沿用其 2026-07-13 核验；未在真实品牌作品上走完审核、修复、复检、发布。"
+    },
+    {
+      "id": "tongcheng-brand-douyin-planning-20261206",
+      "kind": "user-material",
+      "title": "同城品牌商家抖音短视频策划资料包（付费课程整理稿）：营销策划方案、七日日历、选题、复盘与资产沉淀",
+      "readAt": "2026-12-06",
+      "status": "adapted-methods",
+      "coverage": "资料包 23 个文件全部通读：技能说明（SKILL.md）、AI Agent 执行 SOP、同城品牌商家抖音短视频获客方法论（32 节）、同城商家短视频选题库模板、周复盘表与数据看板字段表、脚本模板库、某烘焙连锁品牌的抖音营销策划方案（只读取通用做法），以及 reference_document 00–15 共 16 份专题提炼（定位与人设、爆款原创工作流与选题、表达基本功、数据复盘与漏斗、信息效率、钩子、骨架、情绪刺点、情境化与导演表达、叙事时间、本地生活、直播与投流、用户产品与营销、强 IP 训练营、AI 工具与变现）。",
+      "distribution": "来源是付费课程的整理稿（用户 12-06 决定）：公开库只放本库自己的提炼和重写，不收原文、原句模板和示例题；该品牌方案中的品牌名、门店数、价格、竞品名、报告数据和选题原句一律不收。同时删除库内旧的课程原文抽取（douyin-positioning、douyin-commerce-local、douyin-topic-method 和 douyin-script-structure 的原文部分），其中仍有效的方法以本库的话并入下列文件。",
+      "adopted": [
+        "判断顺序：订单（有效客资）价值 > 信任价值 > 相关性 > 可看性 > 表达技巧；账号在生意里的五个角色",
+        "营销策划方案按章生成、逐章回读；每章写判断加动作；结论标真实、推导、缺口",
+        "商业诊断卡、产品四分层（引流、利润、形象、复购）、成交路径、信任障碍、抖音放大切口",
+        "用户洞察写决策情境；五类问题（显性、隐性、错误认知、选择障碍、行动阻碍）；六个切口；反对意见与行动门槛；可感知表达替换",
+        "定位结构与先后顺序、六种本地人设、一主两辅、主页三件套、三条置顶、前 9 条",
+        "内容分工（同城七类内容归入本库五类内容任务）、栏目卡、节点战役四段链（预热、选择、转化、回响）、信任门槛高行业专业加案例到 40% 与活动周提高转化型的调整规则",
+        "竞品与同城市场扫描的对象、五个观察维度和三种差异机会",
+        "八类本地行业的适配要点与高风险类目的额外审核",
+        "选题：十类同城选题对到五类内容任务、十二个选题来源、七维评分及分档",
+        "脚本：五段结构、钩子六类、骨架、情绪刺点、信息效率、时间组织、脚本与画面联动、脚本卡与质检",
+        "发布与承接：按消费场景定时段、标题与钩子同口径、承接三层、评论区与门店协同、直播和投流只出建议",
+        "复盘：内容、信任、转化三层指标、漏斗六段诊断、每周十二问、看板四层、线索与失单、继续做／停止做／优化做",
+        "素材仓的分类与原子化 → 品牌素材库八个文件夹和证据卡片；复盘标签 → 案例入选类型",
+        "任务卡六字段（目标、输入、规则、输出、质检、确认点）作为新节点的写法"
+      ],
+      "adoptions": [
+        "skills/douyin-operations/references/01-策略/营销策划方案/douyin-marketing-plan/正文.md",
+        "skills/douyin-operations/references/01-策略/营销策划方案/商业诊断与用户洞察.md",
+        "skills/douyin-operations/references/01-策略/营销策划方案/账号定位与人设.md",
+        "skills/douyin-operations/references/01-策略/营销策划方案/内容战略与栏目矩阵.md",
+        "skills/douyin-operations/references/01-策略/营销策划方案/同城与行业适配.md",
+        "skills/douyin-operations/references/01-策略/营销策划方案/发布承接与投放建议.md",
+        "skills/douyin-operations/references/01-策略/营销策划方案/竞品与同城市场扫描.md",
+        "skills/douyin-operations/references/01-策略/营销日历/douyin-calendar-7day/正文.md",
+        "skills/douyin-operations/references/01-策略/营销日历/素材调用与缺口.md",
+        "skills/douyin-operations/references/01-策略/目标倒推与内容排兵布阵.md",
+        "skills/douyin-operations/references/02-选题/目录.md",
+        "skills/douyin-operations/references/03-创作/创作包/douyin-script-structure.md",
+        "skills/douyin-operations/references/05-数据复盘/目标与链路复盘.md",
+        "skills/douyin-operations/references/05-数据复盘/周复盘表与数据字段.md",
+        "skills/douyin-operations/references/05-数据复盘/资产沉淀/douyin-case-library/正文.md",
+        "skills/douyin-operations/references/05-数据复盘/资产沉淀/douyin-brand-material-library/正文.md"
+      ],
+      "notAdopted": [
+        "原文、原句模板、示例选题和示例脚本（只学结构，自行重写）",
+        "“私信我”“加微信”“发户型图给我”“私信自动回复”“企微和电话承接”等站外和私信承接（与本库承接合规冲突，改为评论区、系列关注和已开通的官方组件，咨询交 AI 销售）",
+        "某烘焙连锁品牌方案中的品牌名、门店数、价格、竞品名、行业报告数据和选题原句",
+        "“周选题池 30 个备选”等不建选题池的做法（改为营销日历加案例库）",
+        "固定的周一到周日分工和 90 天路线图的具体天数（改为七日一期、按方案周期排）",
+        "课程里关于直播必做、无人直播、具体投流操作的判断（本系统只出建议，投流交巨量广告）",
+        "未经验证的经营效果和行业数据"
+      ],
+      "verification": "文档通读与本库方法对照；新节点按技能库校验脚本和单元测试检查结构与链接；未在真实品牌上走通“营销策划方案 → 七日日历 → 制作 → 发布 → 复盘 → 案例入选”。"
     }
   ]
 }

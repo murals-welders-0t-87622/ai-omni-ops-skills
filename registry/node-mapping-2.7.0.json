@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "from": "2.7.0",
+  "to": "2.8.0",
+  "added": [
+    "douyin-operations/00-统筹/中台工具现行清单",
+    "douyin-operations/01-策略/目标与排兵布阵",
+    "douyin-operations/01-策略/营销策划方案",
+    "douyin-operations/douyin-marketing-plan",
+    "douyin-operations/01-策略/营销策划方案/商业诊断与用户洞察",
+    "douyin-operations/01-策略/营销策划方案/账号定位与人设",
+    "douyin-operations/01-策略/营销策划方案/内容战略与栏目矩阵",
+    "douyin-operations/01-策略/营销策划方案/同城与行业适配",
+    "douyin-operations/01-策略/营销策划方案/发布承接与投放建议",
+    "douyin-operations/01-策略/营销策划方案/竞品与同城市场扫描",
+    "douyin-operations/01-策略/营销日历",
+    "douyin-operations/douyin-calendar-7day",
+    "douyin-operations/01-策略/营销日历/案例复用与变体",
+    "douyin-operations/01-策略/营销日历/素材调用与缺口",
+    "douyin-operations/02-选题/流量型",
+    "douyin-operations/02-选题/流量型/创意剧情视频",
+    "douyin-operations/02-选题/流量型/剧情短片",
+    "douyin-operations/02-选题/流量型/品牌产品宣传",
+    "douyin-operations/02-选题/流量型/逐镜复刻",
+    "douyin-operations/02-选题/需求型",
+    "douyin-operations/02-选题/需求型/数字人与动态视频",
+    "douyin-operations/02-选题/需求型/科普讲解",
+    "douyin-operations/02-选题/专业型",
+    "douyin-operations/02-选题/专业型/科普讲解",
+    "douyin-operations/02-选题/专业型/数字人与动态视频",
+    "douyin-operations/02-选题/案例型",
+    "douyin-operations/02-选题/案例型/品牌产品宣传",
+    "douyin-operations/02-选题/案例型/剧情短片",
+    "douyin-operations/02-选题/案例型/数字人与动态视频",
+    "douyin-operations/02-选题/转化型",
+    "douyin-operations/02-选题/转化型/数字人与动态视频",
+    "douyin-operations/02-选题/转化型/品牌产品宣传",
+    "douyin-operations/02-选题/转化型/带货视频",
+    "douyin-operations/02-选题/转化型/剧情短片",
+    "douyin-operations/02-选题/转化型/逐镜复刻",
+    "douyin-operations/05-数据复盘/周复盘表与数据字段",
+    "douyin-operations/05-数据复盘/资产沉淀",
+    "douyin-operations/douyin-case-library",
+    "douyin-operations/douyin-brand-material-library"
+  ],
+  "rule": "2.8.0 重构抖音／视频号的策略、选题和复盘（用户 12-06 批准）。删除的节点各有唯一去处：原专家规程、注册表、治理、安装说明和路线文档并入「业务路线、交接字段与异常处理」或对应工艺；原策略的内容家族配比和内容形态分流表并入「目标倒推与内容排兵布阵」；课程原文抽取（douyin-positioning、douyin-commerce-local、douyin-topic-method）删除，仍有效的方法以本库自己的话并入营销策划方案的方法资料和选题环节；六份按内容家族写的选题规划并入“内容任务 × 呈现形式”的六级。编号不变、只换上级的：strategy-goal-backcast 与 content-decomposition 改挂「目标与排兵布阵」；02-选题/cinema-form-catalog 改挂 03-创作/创意剧情视频（文件随之移动）；douyin-strategy-optimization-record-manager 与 douyin-growth-memory-update 改挂「资产沉淀」。编号不变、只改标题的：00-统筹/通用方法 →「接单、路线与工具」，05-数据复盘/通用方法 →「周复盘与下周动作」，workflow-routes、douyin-task-records、douyin-script-structure 改为中文标题并重写正文；brand-omni-growth-strategy/品牌增长案例库 标题改为「企业原理案例」。品牌对旧编号的补充、改写、停用跟到新编号；多个旧编号合到同一新编号时逐条保留，冲突的放进待归位，不删除。",
+  "mapping": [
+    {
+      "old": "douyin-operations/douyin-version-governance",
+      "new": "douyin-operations/00-统筹/workflow-routes",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-fullflow-ops-team-lead",
+      "new": "douyin-operations/00-统筹/workflow-routes",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-video-expert",
+      "new": "douyin-operations/03-创作/video-creation/planning",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/00-统筹/platform-mcp-map",
+      "new": "douyin-operations/00-统筹/中台工具现行清单",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/00-统筹/exception-routing",
+      "new": "douyin-operations/00-统筹/workflow-routes",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/00-统筹/mcp-write-contract",
+      "new": "douyin-operations/00-统筹/workflow-routes",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/00-统筹/video-skill-migration-registry",
+      "new": "douyin-operations/03-创作/video-creation/planning",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/00-统筹/handoff-contracts",
+      "new": "douyin-operations/00-统筹/workflow-routes",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/00-统筹/team-install-and-confirmation",
+      "new": "douyin-operations/00-统筹/workflow-routes",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/00-统筹/expert-team-governance",
+      "new": "douyin-operations/00-统筹/workflow-routes",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/00-统筹/expert-registry",
+      "new": "douyin-operations/00-统筹/workflow-routes",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/00-统筹/skill-registry",
+      "new": "douyin-operations/00-统筹/workflow-routes",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/01-策略/通用方法",
+      "new": "douyin-operations/01-策略/营销策划方案",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-content-form-mix-planning",
+      "new": "douyin-operations/strategy-goal-backcast",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-strategy-expert",
+      "new": "douyin-operations/douyin-marketing-plan",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/01-策略/douyin-commerce-local",
+      "new": "douyin-operations/01-策略/营销策划方案/同城与行业适配",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/01-策略/douyin-positioning",
+      "new": "douyin-operations/01-策略/营销策划方案/账号定位与人设",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/01-策略/content-form-routing",
+      "new": "douyin-operations/strategy-goal-backcast",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/02-选题/通用方法",
+      "new": "douyin-operations/02-选题",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/ft-douyin-topic-cinema-planning",
+      "new": "douyin-operations/02-选题/流量型/创意剧情视频",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-topic-creative-planning",
+      "new": "douyin-operations/02-选题/流量型/创意剧情视频",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-topic-microdrama-planning",
+      "new": "douyin-operations/02-选题/转化型/剧情短片",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-topic-brand-promo-planning",
+      "new": "douyin-operations/02-选题/转化型/品牌产品宣传",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-topic-digital-human-planning",
+      "new": "douyin-operations/02-选题/需求型/数字人与动态视频",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-topic-explainer-planning",
+      "new": "douyin-operations/02-选题/专业型/科普讲解",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-topic-expert",
+      "new": "douyin-operations/02-选题",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/02-选题/douyin-topic-method",
+      "new": "douyin-operations/02-选题",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-copywriting-expert",
+      "new": "douyin-operations/03-创作/创作包/copywriting-general",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/ft-douyin-cinema-video-expert",
+      "new": "douyin-operations/ft-douyin-cinema-video-production",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-creative-video-expert",
+      "new": "douyin-operations/brand-creative-video",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-drama-video-expert",
+      "new": "douyin-operations/03-创作/video-creation/story-drama",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-brand-promo-video-expert",
+      "new": "douyin-operations/douyin-brand-promo-video",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-explainer-video-expert",
+      "new": "douyin-operations/03-创作/video-creation/documentary-explainer",
+      "status": "合并"
+    },
+    {
+      "old": "douyin-operations/douyin-data-review-expert",
+      "new": "douyin-operations/review-goal-chain",
+      "status": "合并"
+    }
+  ]
+}

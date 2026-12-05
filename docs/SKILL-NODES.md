@@ -20,7 +20,7 @@
 
 ## 数量
 
-2.7.0 共 478 个节点：
+2.8.0 共 483 个节点：
 
 | 层级 | 含义 | 节点数 |
 |---|---|---|
@@ -28,8 +28,20 @@
 | 二级 | 经营统筹、公域获客、私域复购、电商板块、系统与支持 | 5 |
 | 三级 | 各技能（统筹、12 个经营板块、公共支撑） | 16 |
 | 四级 | 板块内的环节（统筹、策略、选题、创作、发布承接、复盘等） | 58 |
-| 五级 | 环节下的分类或子环节 | 100 |
-| 六级 | 工艺、方法资料和原专家规程 | 298 |
+| 五级 | 环节下的分类或子环节 | 107 |
+| 六级 | 工艺、方法资料和原专家规程 | 296 |
+
+2.8.0 抖音／视频号的变化（旧编号去处见 `node-mapping-2.7.0.json`）：
+
+| 环节 | 五级 | 新的六级节点 |
+|---|---|---|
+| 统筹 | 「接单、路线与工具」（原“通用方法”，编号不变） | `douyin-operations/00-统筹/中台工具现行清单` |
+| 策略 | `douyin-operations/01-策略/目标与排兵布阵` | 原 `strategy-goal-backcast`、`content-decomposition` 改挂到这里 |
+| 策略 | `douyin-operations/01-策略/营销策划方案` | `douyin-operations/douyin-marketing-plan`（主工艺）；`douyin-operations/01-策略/营销策划方案/` 下的商业诊断与用户洞察、账号定位与人设、内容战略与栏目矩阵、同城与行业适配、发布承接与投放建议、竞品与同城市场扫描 |
+| 策略 | `douyin-operations/01-策略/营销日历` | `douyin-operations/douyin-calendar-7day`（主工艺）；`douyin-operations/01-策略/营销日历/案例复用与变体`、`…/素材调用与缺口` |
+| 选题 | `douyin-operations/02-选题/流量型`、`需求型`、`专业型`、`案例型`、`转化型` | `douyin-operations/02-选题/<内容任务>/<呈现形式>` 共 16 个 |
+| 复盘 | 「周复盘与下周动作」（原“通用方法”，编号不变） | `douyin-operations/05-数据复盘/周复盘表与数据字段` |
+| 复盘 | `douyin-operations/05-数据复盘/资产沉淀` | `douyin-operations/douyin-case-library`、`douyin-operations/douyin-brand-material-library`（主工艺）；策略优化记录管理、品牌增长记忆更新改挂到这里 |
 
 ## 正式库 1.13.9 → 2.3
 

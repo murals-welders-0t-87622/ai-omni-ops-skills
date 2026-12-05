@@ -607,7 +607,7 @@ description: 口播数字人 + 横屏 + Remotion 高动态视频。用于把已�
 
 所选应用是 RunningHub 类时，失败码 `errorCode=803 | JsonNull | RunningHub 未返回任务 ID` 表示**提交阶段被拒**（0.1 秒级失败），
 优先怀疑：① 同一时刻已有其他 RunningHub 任务在跑；② 上传节点残留 `example.png` 占位值。
-细节见 `../team-references/platform-mcp-map.md` §2.6。
+细节见[中台工具现行清单](../../../../../../00-统筹/中台工具现行清单.md)里 `manage_douyin_video_production` 一行。
 
 ### Stage 4：做 SHOTBOOK 思维的分镜
 
