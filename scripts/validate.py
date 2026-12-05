@@ -35,6 +35,13 @@ def validate(root=ROOT):
     for n in nodes:
         if n.get('parent') is not None and n['parent'] not in node_ids:
             errors.append('Missing parent node: '+n['id']+' -> '+str(n['parent']))
+    # 节点摘要必须与正文一致，否则中台打包技能目录时会拒绝（12-05 发现）。
+    for n in nodes:
+        body=root/'skills'/n['path']
+        if not body.is_file():
+            errors.append('Missing node body: '+n['id'])
+        elif hashlib.sha256(body.read_bytes()).hexdigest()!=n.get('sha256'):
+            errors.append('Stale node sha256: '+n['id'])
     parent_of={n['id']:n.get('parent') for n in nodes}
     for start in node_ids:
         seen,cur=set(),start

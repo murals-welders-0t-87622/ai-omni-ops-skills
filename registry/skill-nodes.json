@@ -242,7 +242,7 @@
       "path": "douyin-operations/references/00-统筹/原主理人规程（拾光）.md",
       "version": "2.6.0",
       "summary": "Lead of the Douyin full-flow operations team. Orchestrates strategy, topic, copywriting, digital-human video, drama short-film, brand promo, explainer, creative video, and weekly data-review experts o",
-      "sha256": "1e629e3bcbe51dc0cc89fca31ff926c37a1c73de6fedd6736f7393f9606d8f18"
+      "sha256": "2ff3302825498dc7010817bef5758a961e0fae2ab6b3c5539fccab0bd3ce858c"
     },
     {
       "id": "douyin-operations/douyin-video-expert",
@@ -1210,7 +1210,7 @@
       "path": "douyin-operations/references/03-创作/制作方案/remotion-landscape-production-contract.md",
       "version": "2.7.0",
       "summary": "适用 Skill：`douyin-dh-landscape-remotion-video` 适用链路：策略 → 选题 → 创作 → 数字人视频专家 → 本 Skill → 复盘。 本文件是该 Skill 的上游输入、配置闸口、生产工程与验收回流的唯一真源。",
-      "sha256": "ed604fc318cd6b7feb6cd51d700274db441af2f6ceb217bed3ab55f9102d5edf"
+      "sha256": "391e76573c7aba6ef72f82662ff18c2bebf19e3c65ee9f56aa29c0bd2640fba5"
     },
     {
       "id": "douyin-operations/03-创作/制作方案/video-skill-business-workflow-framework",
@@ -1232,7 +1232,7 @@
       "path": "douyin-operations/references/03-创作/制作方案/video-skill-routing.md",
       "version": "2.7.0",
       "summary": "本文件是 `douyin-fullflow-ops` 视频层的单一真源。 只回答三件事： 1. 现在有哪些视频专家； 2. 每个专家下面有哪些 Skill； 3. 什么业务场景该走哪个专家和 Skill。 选中视频 Skill 后，直接读取该 Skill 根部唯一的 `SKILL.md`。只有当主流程走到明确标注的制作",
-      "sha256": "56a7e8dcec20ade9c4dfaeef8d896695d3a4cbfffd6f73c56ba96b30c4cd677b"
+      "sha256": "c9d2863b7c4a628628ad20c42a41ae19aa34e7ae824a9f28cd6dcac80a0be72c"
     },
     {
       "id": "douyin-operations/03-创作/剧情短片",
@@ -1441,7 +1441,7 @@
       "path": "douyin-operations/references/03-创作/数字人与动态视频/目录.md",
       "version": "2.7.0",
       "summary": "画面由代码基于真实素材绘制、动起来讲清一件事的视频：有数字人出镜讲的选“数字人+动态视频”，没有人出镜的选“动态视频”；两者共用镜头库、审美准则、节奏与声音方法和导出规格。2.7.0 由原“数字人视频”与“动态视频通用工艺”合并。",
-      "sha256": "e6ed2bee4f9843e6d5085aaf867b279bc825e5961621c31c85d39500c24f6506"
+      "sha256": "2bde5fa52dab9edf4a3be6c08910378b32d3d557925e83785f6e02e97c9e16be"
     },
     {
       "id": "douyin-operations/douyin-dh-dynamic-video",
@@ -1452,7 +1452,7 @@
       "path": "douyin-operations/references/03-创作/数字人与动态视频/douyin-dh-dynamic-video/正文.md",
       "version": "2.7.0",
       "summary": "数字人口播 + 动态 B-roll 视频。数字人做 A-roll（开场、转段、结论），B-roll 从镜头库、解说卡片、真实证据和生成画面里按语义选；覆盖横屏 16:9 与竖屏 9:16、HTML 与 Remotion/HyperFrames 两类渲染、逐字稿拆 B-roll 与证据计划、三件套确认闸和成片验收。合并原横屏 HTML、横屏 Remotion、竖屏 A/B 轨、逐字稿拆 B-roll 与原数字人视频专家规程。",
-      "sha256": "0c4c407d650e31191dc851126f0ded1536b42a4b59353368b1693f9a8ce545e5"
+      "sha256": "c2b867050ccbc760c4ead6966e78628a0067dcdcdd51947bd09aefd753632332"
     },
     {
       "id": "douyin-operations/dynamic-video-craft",
@@ -1463,7 +1463,7 @@
       "path": "douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/正文.md",
       "version": "2.7.0",
       "summary": "无数字人出镜的动态视频：产品宣传、功能演示、知识讲解、数据解读、品牌短片和单镜头；从 124 张镜头库镜头按语义选镜，按能量曲线排分镜，Remotion/HyperFrames 渲染，带审美准则、节奏与声音、成片终检与抖音／视频号导出规格；可选 OpenMotion 模板与 Motion.md、Lemo 风格。",
-      "sha256": "2376addbbd2a7b0720d270279c84f7c15f702eaa514044d97d2ded6d2dd1c4a0"
+      "sha256": "6237d0d49ca27e5cd92427348fc801c2603868c49fba8cf60baf42994ebede40"
     },
     {
       "id": "douyin-operations/03-创作/流量工艺",
@@ -1518,7 +1518,7 @@
       "path": "douyin-operations/references/03-创作/画布建项与调度/creative-production-router/正文.md",
       "version": "2.7.0",
       "summary": "按脚本、目标和素材选择设计、商品视频、品牌剧情、数字人、图解或动态视频制作；不替代内容战略。",
-      "sha256": "c052a21b919a31101ee71cded39b4dd110d14a557ddb31ae261d1247a6e29c41"
+      "sha256": "9c90d0c9fc49488a2f33291f6845f64a160bb4e48bdaced154c867311b3a36ac"
     },
     {
       "id": "douyin-operations/03-创作/科普讲解",
@@ -1617,7 +1617,7 @@
       "path": "douyin-operations/references/03-创作/逐镜复刻/video-recreation/正文.md",
       "version": "2.6.0",
       "summary": "智能体自己看原片画面和转写，逐镜拆解；用户确认后做产品植入与改编方案，写出与模型无关的逐镜制作提示词；要成片时按品牌已设置的制作应用生成、逐镜对照并归档。适用于视频复刻、爆款复刻和参考片换品牌重制。",
-      "sha256": "346331e850122473615f2d599370f27d6f2201ede629076f65ac873635872f4f"
+      "sha256": "cb64404fd8cc6735dbd147ada5113b0d8a0bac965ab0ae74175d2b431f31a828"
     },
     {
       "id": "douyin-operations/03-创作/video-creation/视频工艺总览",
@@ -1947,7 +1947,7 @@
       "path": "xiaohongshu-operations/SKILL.md",
       "version": "2.3.1",
       "summary": "小红书的完整运营流程：接单、策略与营销方案、选题与营销日历、笔记创作（原创或二创）、配图与封面、发布承接、每周复盘。用户提到小红书的策略、账号定位、选题、写笔记、二创爆文、配图、封面、看笔记数据时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "3acea45af2b8c062533daaca2c52f6c3ed3dd77636fe6f7b29f3a3cdd1627dc7"
+      "sha256": "b3a9f239e395910e1a4089622466d2d777e96eb14d205cb9ba7fff30c383a01b"
     },
     {
       "id": "xiaohongshu-operations/00-统筹",
