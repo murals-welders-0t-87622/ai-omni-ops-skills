@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2.9.0",
+  "version": "2.10.0",
   "repository": "https://github.com/murals-welders-0t-87622/ai-omni-ops-skills",
   "skills": [
     {
@@ -35,7 +35,7 @@
     {
       "id": "brand-omni-growth-strategy",
       "path": "skills/brand-omni-growth-strategy",
-      "version": "2.8.0",
+      "version": "2.10.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
@@ -57,7 +57,7 @@
     {
       "id": "douyin-operations",
       "path": "skills/douyin-operations",
-      "version": "2.9.0",
+      "version": "2.10.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],

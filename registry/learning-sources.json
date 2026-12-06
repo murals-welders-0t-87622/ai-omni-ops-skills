@@ -5383,6 +5383,38 @@
         "把素材用作本品牌证据画面（证据只用本品牌实拍）"
       ],
       "verification": "文档核读；平台许可要点未逐一重新打开平台许可页核对，正文要求每次使用前核对；未实际搜索下载入库。"
+    },
+    {
+      "id": "plan-evidence-priority-feedback-20261206",
+      "kind": "user-feedback-and-local-reference",
+      "title": "策划方案与日历“脱离实际”的用户反馈：选题先看爆款数据投票，评论只作佐证",
+      "readAt": "2026-12-06",
+      "status": "adapted-methods",
+      "coverage": "核读用户对一份按 2.9.0 技能生成的抖音策划方案与第 1 期日历的反馈，以及维护方据此写的修改建议稿和策划分析底稿（只取结构：按词基准表、爆款表、机制表、陷阱表、第一性原理链、证据分）；对照营销策划方案、七日营销日历、选题环节、专业型、品牌增长第一性原理和板块任务书的现行正文逐段修改。",
+      "distribution": "只收录本库自己写的通用方法和虚构示例；分析底稿里的品牌事实、作品数据、账号和客户信息不进公开仓。",
+      "adopted": [
+        "证据优先级：爆款作品数据 ＞ 第一性原理链 ＞ 获客方法论 ＞ 评论和需求库原话",
+        "评论立题门槛：≥3 条作品、≥2 个账号、≥10 条评论或点赞合计 ≥100；需求库出现不足 3 次只作佐证",
+        "按词中位数、收藏比与转发比基准、低粉爆款、机制归纳和七类陷阱",
+        "证据分 E（0–5），E≤1 不进日历；日历每条写爆款证据与第一性原理连接",
+        "“脱离实际的十个信号”交付前自查",
+        "第一性原理链七格由板块任务书交给各板块继承",
+        "专业型 × 逐镜复刻与“靠人设火的原作不复刻”的判断信号"
+      ],
+      "adoptions": [
+        "skills/douyin-operations/references/01-策略/营销策划方案/爆款证据表与数据投票.md",
+        "skills/douyin-operations/references/01-策略/营销策划方案/douyin-marketing-plan/正文.md",
+        "skills/douyin-operations/references/01-策略/营销日历/douyin-calendar-7day/正文.md",
+        "skills/douyin-operations/references/02-选题/目录.md",
+        "skills/douyin-operations/references/02-选题/专业型/逐镜复刻.md",
+        "skills/brand-omni-growth-strategy/references/品牌增长第一性原理.md",
+        "skills/brand-omni-growth-strategy/references/板块任务书.md"
+      ],
+      "notAdopted": [
+        "分析底稿里的品牌事实、账号、作品号和具体数据（品牌资料只回品牌中台）",
+        "建议稿里依赖中台尚未提供的排序和比值字段的做法（改为 Agent 自己计算，并记为中台待办）"
+      ],
+      "verification": "文档核读与校验脚本；尚未用真实品牌按新流程重做方案和日历并经用户确认。"
     }
   ]
 }
