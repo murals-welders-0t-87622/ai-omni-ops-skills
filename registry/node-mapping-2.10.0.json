@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "from": "2.10.0",
+  "to": "2.11.0",
+  "added": [
+    "xiaohongshu-operations/00-统筹/workflow-routes",
+    "xiaohongshu-operations/00-统筹/中台工具现行清单",
+    "xiaohongshu-operations/01-策略/目标与排兵布阵",
+    "xiaohongshu-operations/01-策略/目标倒推与笔记排兵布阵",
+    "xiaohongshu-operations/01-策略/对标笔记拆解",
+    "xiaohongshu-operations/01-策略/营销策划方案",
+    "xiaohongshu-operations/01-策略/营销策划方案/行业与机会洞察",
+    "xiaohongshu-operations/01-策略/营销策划方案/人群反漏斗与需求洞察",
+    "xiaohongshu-operations/01-策略/营销策划方案/竞品与本品卖点",
+    "xiaohongshu-operations/01-策略/营销策划方案/爆款笔记证据表与数据投票",
+    "xiaohongshu-operations/01-策略/营销策划方案/产品阶段与节奏",
+    "xiaohongshu-operations/01-策略/营销策划方案/关键词矩阵与搜索布局",
+    "xiaohongshu-operations/01-策略/营销策划方案/内容矩阵与五类任务",
+    "xiaohongshu-operations/01-策略/营销策划方案/账号定位与账号矩阵",
+    "xiaohongshu-operations/01-策略/营销策划方案/达人合作与投放建议",
+    "xiaohongshu-operations/01-策略/营销日历",
+    "xiaohongshu-operations/xhs-calendar-7day",
+    "xiaohongshu-operations/01-策略/营销日历/案例复用与变体",
+    "xiaohongshu-operations/01-策略/营销日历/素材调用与图片缺口",
+    "xiaohongshu-operations/02-选题/流量型",
+    "xiaohongshu-operations/02-选题/流量型/合集清单",
+    "xiaohongshu-operations/02-选题/流量型/场景氛围",
+    "xiaohongshu-operations/02-选题/流量型/热点借势",
+    "xiaohongshu-operations/02-选题/流量型/经验故事",
+    "xiaohongshu-operations/02-选题/流量型/爆文二创",
+    "xiaohongshu-operations/02-选题/需求型",
+    "xiaohongshu-operations/02-选题/需求型/问题解答",
+    "xiaohongshu-operations/02-选题/需求型/选购攻略",
+    "xiaohongshu-operations/02-选题/需求型/教程步骤",
+    "xiaohongshu-operations/02-选题/需求型/避坑指南",
+    "xiaohongshu-operations/02-选题/专业型",
+    "xiaohongshu-operations/02-选题/专业型/科普原理",
+    "xiaohongshu-operations/02-选题/专业型/测评对比",
+    "xiaohongshu-operations/02-选题/专业型/信息图干货",
+    "xiaohongshu-operations/02-选题/专业型/行业揭秘",
+    "xiaohongshu-operations/02-选题/案例型",
+    "xiaohongshu-operations/02-选题/案例型/客户案例",
+    "xiaohongshu-operations/02-选题/案例型/探店体验",
+    "xiaohongshu-operations/02-选题/案例型/过程实录",
+    "xiaohongshu-operations/02-选题/案例型/用户共创",
+    "xiaohongshu-operations/02-选题/转化型",
+    "xiaohongshu-operations/02-选题/转化型/产品种草",
+    "xiaohongshu-operations/02-选题/转化型/服务说明",
+    "xiaohongshu-operations/02-选题/转化型/活动上新",
+    "xiaohongshu-operations/03-创作/文案/五类笔记文案",
+    "xiaohongshu-operations/03-创作/文案/笔记类型写法",
+    "xiaohongshu-operations/03-创作/文案/标题与开头两行",
+    "xiaohongshu-operations/03-创作/文案/话题标签与评论区",
+    "xiaohongshu-operations/03-创作/封面/组图与内页规划",
+    "xiaohongshu-operations/03-创作/封面/信息图与知识卡",
+    "xiaohongshu-operations/03-创作/封面/出图规范与生成",
+    "xiaohongshu-operations/03-创作/二创",
+    "xiaohongshu-operations/03-创作/二创/爆文二创流程",
+    "xiaohongshu-operations/03-创作/视频笔记",
+    "xiaohongshu-operations/03-创作/视频笔记/规格与路线",
+    "xiaohongshu-operations/03-创作/视频笔记/规格与路线/视频笔记规格",
+    "xiaohongshu-operations/03-创作/视频笔记/规格与路线/中台视频笔记生成",
+    "xiaohongshu-operations/03-创作/视频笔记/规格与路线/借用抖音视频工艺",
+    "xiaohongshu-operations/笔记内容规格",
+    "xiaohongshu-operations/04-发布承接/草稿与发布",
+    "xiaohongshu-operations/04-发布承接/发布时段与频率",
+    "xiaohongshu-operations/04-发布承接/评论区与私信承接",
+    "xiaohongshu-operations/04-发布承接/蒲公英与聚光建议",
+    "xiaohongshu-operations/05-数据复盘/目标与链路复盘",
+    "xiaohongshu-operations/05-数据复盘/笔记指标与CES",
+    "xiaohongshu-operations/05-数据复盘/搜索与推荐诊断",
+    "xiaohongshu-operations/05-数据复盘/资产沉淀",
+    "xiaohongshu-operations/05-数据复盘/资产沉淀/案例库",
+    "xiaohongshu-operations/05-数据复盘/资产沉淀/品牌素材库",
+    "xiaohongshu-operations/05-数据复盘/资产沉淀/爆文库与关键词库",
+    "geo-growth-operations/00-统筹/接单路线与看板对应",
+    "geo-growth-operations/00-统筹/证据规则与红线",
+    "geo-growth-operations/00-统筹/品牌资料提取",
+    "geo-growth-operations/00-统筹/中台工具现行清单",
+    "geo-growth-operations/00-统筹/来源与采用说明",
+    "geo-growth-operations/01-诊断",
+    "geo-growth-operations/01-诊断/AI可见度诊断",
+    "geo-growth-operations/01-诊断/AI可见度诊断/可见度诊断主工艺",
+    "geo-growth-operations/01-诊断/AI可见度诊断/测试问题集设计",
+    "geo-growth-operations/01-诊断/AI可见度诊断/AI回答采集规程",
+    "geo-growth-operations/01-诊断/AI可见度诊断/AIVO评分与报告模板",
+    "geo-growth-operations/01-诊断/数字资产诊断",
+    "geo-growth-operations/01-诊断/数字资产诊断/数字资产盘点",
+    "geo-growth-operations/01-诊断/数字资产诊断/竞品与口碑对照",
+    "geo-growth-operations/01-诊断/网站诊断",
+    "geo-growth-operations/01-诊断/网站诊断/网站GEO诊断主工艺",
+    "geo-growth-operations/01-诊断/网站诊断/结构化数据与页面清单",
+    "geo-growth-operations/02-关键词与问题词库",
+    "geo-growth-operations/02-关键词与问题词库/问题词库",
+    "geo-growth-operations/02-关键词与问题词库/问题词库/四层问题词库",
+    "geo-growth-operations/02-关键词与问题词库/问题词库/追问库与意图簇",
+    "geo-growth-operations/03-知识库搭建",
+    "geo-growth-operations/03-知识库搭建/知识库",
+    "geo-growth-operations/03-知识库搭建/知识库/十板块知识库与五层架构",
+    "geo-growth-operations/03-知识库搭建/知识库/问答知识底稿",
+    "geo-growth-operations/03-知识库搭建/知识库/部署策略与外部知识库",
+    "geo-growth-operations/04-优化方案",
+    "geo-growth-operations/04-优化方案/优化方案",
+    "geo-growth-operations/04-优化方案/优化方案/GEO优化方案主工艺",
+    "geo-growth-operations/04-优化方案/优化方案/内容集群与排期",
+    "geo-growth-operations/05-内容生产",
+    "geo-growth-operations/05-内容生产/共用写作规范",
+    "geo-growth-operations/05-内容生产/共用写作规范/GEO写作规则",
+    "geo-growth-operations/05-内容生产/共用写作规范/文章格式骨架",
+    "geo-growth-operations/05-内容生产/共用写作规范/违禁词与去AI味",
+    "geo-growth-operations/05-内容生产/自媒体内容",
+    "geo-growth-operations/05-内容生产/自媒体内容/自媒体GEO稿件",
+    "geo-growth-operations/05-内容生产/第三方媒体内容",
+    "geo-growth-operations/05-内容生产/第三方媒体内容/第三方媒体稿件",
+    "geo-growth-operations/05-内容生产/品牌官网内容",
+    "geo-growth-operations/05-内容生产/品牌官网内容/官网GEO页面",
+    "geo-growth-operations/06-投放与发布",
+    "geo-growth-operations/06-投放与发布/第三方媒体投放",
+    "geo-growth-operations/06-投放与发布/第三方媒体投放/媒大大投放",
+    "geo-growth-operations/06-投放与发布/自有渠道发布",
+    "geo-growth-operations/06-投放与发布/自有渠道发布/自有账号与官网发布",
+    "geo-growth-operations/07-复盘与监测",
+    "geo-growth-operations/07-复盘与监测/复测与监测",
+    "geo-growth-operations/07-复盘与监测/复测与监测/复测与引用监测"
+  ],
+  "rule": "小红书（2.11.0，用户 12-06 批准）：xiaohongshu-operations 按抖音／视频号的样子重排，必读内容全部放回小红书自己的目录。删除的 21 个节点各有唯一去处：四份原专家规程、正式库 1.13.9 原文、原执行与中台对照并入「业务路线、交接字段与异常处理（小红书）」或对应方法（主理人与执行对照 → 00-统筹/workflow-routes；策略专家与原运营方法论 → xiaohongshu-brand-marketing-plan；选题专家 → 02-选题；创作专家 → 03-创作/文案/笔记文案总则）；原中台工具路径对照并入「中台工具现行清单」；01-策略/通用方法 并入新五级「小红书营销策划方案」，02-选题/通用方法 并入 02-选题（改为五类内容任务的五级）；中台内置提示词与补写提示词两个分类并入 03-创作/通用方法（改名「方法资料」，六份内置提示词原文作为附件保留在「中台生成接口与提示词对照」下）；四份原创笔记提示词（original_copy/review、science、original_copy、avoid_pitfall）并入「笔记类型写法」；原创、二创出图提示词并入「出图规范与生成」；二创文案与二创配图规划并入「爆文二创流程」；原创配图规划并入「组图与内页规划」。编号不变、只换上级或文件的：xiaohongshu-brand-marketing-plan 改挂「小红书营销策划方案」并重写为十四章（文件移到 01-策略/营销策划方案/xiaohongshu-brand-marketing-plan/正文.md）；03-创作/画布交付与资产结构 正文从抖音目录改为小红书自己的文件。编号不变、只改标题的：00-统筹/通用方法 →「接单、路线与工具」，03-创作 →「创作一：笔记文案与图片」，03-创作/封面 →「封面与图片：封面、组图、信息图」，03-创作/通用方法 →「方法资料」，03-创作/prompt-library-index →「中台生成接口与提示词对照」，04-发布承接/通用方法 →「发布、互动与承接」，05-数据复盘/通用方法 →「周复盘与下周动作」。选题六级 xiaohongshu-operations/02-选题/<流量型|需求型|专业型|案例型|转化型>/<形式> 与 contentTask 流量、需求、专业、案例、转化一一对应。品牌对旧编号的补充、改写、停用跟到新编号；多个旧编号合到同一新编号时逐条保留，冲突的放进待归位，不删除。 GEO 获客（2.11.0，用户 12-06 要求按抖音的样子分环节重建并吸收用户提供的六个 GEO 技能）：环节改为 00-统筹、01-诊断（AI 可见度、数字资产、网站三个五级）、02-关键词与问题词库、03-知识库搭建、04-优化方案、05-内容生产（共用写作规范、自媒体、第三方媒体、品牌官网四个五级）、06-投放与发布（媒大大第三方媒体、自有渠道两个五级）、07-复盘与监测。删除的 32 个 GEO 节点各有唯一去处：原主理人规程、三步版、单体专家文件、正式库 1.13.9 原文并入「接单路线与看板对应」；原品牌资料环节并入 00-统筹「品牌资料提取」；原可见度诊断、网站诊断两个环节并入 01-诊断的对应五级；原问题词库、知识库、优化方案、内容生产、分发发布、复测反馈环节分别并入 02～07；十一份原专家规程各并入对应主工艺。编号不变、只改标题的：geo-growth-operations/00-统筹/通用方法 →「接单、规则与工具」。品牌对旧编号的补充、改写、停用跟到新编号；多个旧编号合到同一新编号时逐条保留，冲突的放进待归位，不删除。",
+  "mapping": [
+    {
+      "old": "xiaohongshu-operations/xiaohongshu-fullflow-ops-team-lead",
+      "new": "xiaohongshu-operations/00-统筹/workflow-routes",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/00-统筹/platform-mcp-map",
+      "new": "xiaohongshu-operations/00-统筹/中台工具现行清单",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/00-统筹/production-and-platform",
+      "new": "xiaohongshu-operations/00-统筹/workflow-routes",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/xiaohongshu-operations",
+      "new": "xiaohongshu-operations/00-统筹/workflow-routes",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/01-策略/通用方法",
+      "new": "xiaohongshu-operations/01-策略/营销策划方案",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/xiaohongshu-strategy-expert",
+      "new": "xiaohongshu-operations/xiaohongshu-brand-marketing-plan",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/01-策略/xhs-operation-method",
+      "new": "xiaohongshu-operations/xiaohongshu-brand-marketing-plan",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/02-选题/通用方法",
+      "new": "xiaohongshu-operations/02-选题",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/xiaohongshu-topic-expert",
+      "new": "xiaohongshu-operations/02-选题",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/03-创作/中台内置提示词",
+      "new": "xiaohongshu-operations/03-创作/通用方法",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/rewrite_image_generation",
+      "new": "xiaohongshu-operations/03-创作/封面/出图规范与生成",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/original_copy/review",
+      "new": "xiaohongshu-operations/03-创作/文案/笔记类型写法",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/original_copy/science",
+      "new": "xiaohongshu-operations/03-创作/文案/笔记类型写法",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/original_copy/original_copy",
+      "new": "xiaohongshu-operations/03-创作/文案/笔记类型写法",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/original_copy/avoid_pitfall",
+      "new": "xiaohongshu-operations/03-创作/文案/笔记类型写法",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/original_image_generation",
+      "new": "xiaohongshu-operations/03-创作/封面/出图规范与生成",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/03-创作/补写提示词",
+      "new": "xiaohongshu-operations/03-创作/通用方法",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/rewrite_copy",
+      "new": "xiaohongshu-operations/03-创作/二创/爆文二创流程",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/rewrite_image",
+      "new": "xiaohongshu-operations/03-创作/二创/爆文二创流程",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/xhs-original-image-prompt",
+      "new": "xiaohongshu-operations/03-创作/封面/组图与内页规划",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/xiaohongshu-creation-expert",
+      "new": "xiaohongshu-operations/03-创作/文案/笔记文案总则",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/geo-local-business-optimizer-team-lead",
+      "new": "geo-growth-operations/00-统筹/接单路线与看板对应",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/geo-full-funnel-optimizer",
+      "new": "geo-growth-operations/00-统筹/接单路线与看板对应",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/geo-local-business-optimizer.source",
+      "new": "geo-growth-operations/00-统筹/接单路线与看板对应",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/geo-growth-operations",
+      "new": "geo-growth-operations/00-统筹/接单路线与看板对应",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/01-品牌资料",
+      "new": "geo-growth-operations/00-统筹/品牌资料提取",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/01-品牌资料/通用方法",
+      "new": "geo-growth-operations/00-统筹/通用方法",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/geo-brand-data-expert",
+      "new": "geo-growth-operations/00-统筹/品牌资料提取",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/02-可见度诊断",
+      "new": "geo-growth-operations/01-诊断",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/02-可见度诊断/通用方法",
+      "new": "geo-growth-operations/01-诊断/AI可见度诊断",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/geo-diagnosis-expert",
+      "new": "geo-growth-operations/01-诊断/AI可见度诊断/可见度诊断主工艺",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/03-问题词库",
+      "new": "geo-growth-operations/02-关键词与问题词库",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/03-问题词库/通用方法",
+      "new": "geo-growth-operations/02-关键词与问题词库/问题词库",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/geo-keyword-expert",
+      "new": "geo-growth-operations/02-关键词与问题词库/问题词库/四层问题词库",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/04-网站诊断",
+      "new": "geo-growth-operations/01-诊断/网站诊断",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/04-网站诊断/通用方法",
+      "new": "geo-growth-operations/01-诊断/网站诊断",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/geo-website-expert",
+      "new": "geo-growth-operations/01-诊断/网站诊断/网站GEO诊断主工艺",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/05-知识库",
+      "new": "geo-growth-operations/03-知识库搭建",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/05-知识库/通用方法",
+      "new": "geo-growth-operations/03-知识库搭建/知识库",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/geo-knowledge-expert",
+      "new": "geo-growth-operations/03-知识库搭建/知识库/十板块知识库与五层架构",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/06-优化方案",
+      "new": "geo-growth-operations/04-优化方案",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/06-优化方案/通用方法",
+      "new": "geo-growth-operations/04-优化方案/优化方案",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/geo-proposal-expert",
+      "new": "geo-growth-operations/04-优化方案/优化方案/GEO优化方案主工艺",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/07-内容生产",
+      "new": "geo-growth-operations/05-内容生产",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/07-内容生产/通用方法",
+      "new": "geo-growth-operations/05-内容生产/共用写作规范",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/geo-thirdparty-content-expert",
+      "new": "geo-growth-operations/05-内容生产/第三方媒体内容/第三方媒体稿件",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/geo-website-content-expert",
+      "new": "geo-growth-operations/05-内容生产/品牌官网内容/官网GEO页面",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/geo-selfmedia-content-expert",
+      "new": "geo-growth-operations/05-内容生产/自媒体内容/自媒体GEO稿件",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/08-分发发布",
+      "new": "geo-growth-operations/06-投放与发布",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/08-分发发布/通用方法",
+      "new": "geo-growth-operations/06-投放与发布/自有渠道发布",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/geo-publish-expert",
+      "new": "geo-growth-operations/06-投放与发布/自有渠道发布/自有账号与官网发布",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/09-复测反馈",
+      "new": "geo-growth-operations/07-复盘与监测",
+      "status": "合并"
+    },
+    {
+      "old": "geo-growth-operations/09-复测反馈/通用方法",
+      "new": "geo-growth-operations/07-复盘与监测/复测与监测",
+      "status": "合并"
+    }
+  ]
+}

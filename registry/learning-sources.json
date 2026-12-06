@@ -868,7 +868,7 @@
       "status": "partially-analyzed-and-adapted",
       "adoptions": [
         "skills/xiaohongshu-operations/SKILL.md",
-        "skills/xiaohongshu-operations/references/00-统筹/production-and-platform.md"
+        "skills/xiaohongshu-operations/references/00-统筹/workflow-routes.md"
       ],
       "notAdopted": [
         "冲突的固定字数和未经核验的平台权重断言",
@@ -5415,6 +5415,105 @@
         "建议稿里依赖中台尚未提供的排序和比值字段的做法（改为 Agent 自己计算，并记为中台待办）"
       ],
       "verification": "文档核读与校验脚本；尚未用真实品牌按新流程重做方案和日历并经用户确认。"
+    },
+    {
+      "id": "xiaohongshu-training-materials-20261206",
+      "kind": "user-material",
+      "title": "用户提供的四份小红书培训资料（种草方法论、新商家入局 4×4 方法论、种草力搜索培训、爆文笔记进阶指南）整合进小红书运营 2.11.0",
+      "readAt": "2026-12-06",
+      "status": "adapted-methods",
+      "coverage": "种草方法论 50 页文字全读；4×4 方法论简化版 12 页与完整版 39 张幻灯片文字全读（幻灯片图片未加载）；种草力基础培训 33 页文字全读、图片页抽看，三页第三方广告排除；爆文笔记进阶指南 44 页逐页看图。另核读本库原有小红书专家规程、中台内置提示词、补写稿和原运营方法论，逐项决定并入或删除。飞书知识库链接需要登录，未读。",
+      "distribution": "四份是小红书官方或代理商的培训材料：公开库只收本库自己的方法提炼，不收原文、数字、案例品牌、讲师信息、平台标识与吉祥物；示例全部本库自拟并标示范或示意。不含品牌资料。",
+      "adopted": [
+        "看行业、看人群、看竞品、看本品再定策略；按推广现状分引入、成长、成熟、焕新四个阶段定节奏",
+        "内容、达人、关键词、账号四个矩阵；常见内容大小类归入本系统五类内容任务与二十种笔记形式",
+        "人群反漏斗：先打透最核心的一小群人，再按相似需求一圈圈扩；需求洞察三问",
+        "品类适不适合种草的三问（口碑放大、深决策、追趋势）",
+        "关键词五类词对五类读者、守与攻、以词推词、先长尾后品类、答案型笔记接搜索与启发型笔记接推荐（由付费买词改作自然内容布局）",
+        "笔记五要素（热点、选题、封面、标题、详情）、标题与封面的写法、拼图封面与预埋关键词、封面对点击的影响大于标题和正文",
+        "选题组合与定向发掘爆款场景（强相关场景与弱相关热门场景）、建立爆文库",
+        "营销类笔记风险语句与九类避坑，以本库的话改写进违禁词检查",
+        "内容、信息流、搜索、品牌广告的组合判断与逐级测试思路，只写成建议和需要用户决定的事项",
+        "搜索占位、内容渗透与回搜等度量概念，改用可采集的搜索结果位置和篇数占比作替代"
+      ],
+      "adoptions": [
+        "skills/xiaohongshu-operations/SKILL.md",
+        "skills/xiaohongshu-operations/references/01-策略/营销策划方案/xiaohongshu-brand-marketing-plan/正文.md",
+        "skills/xiaohongshu-operations/references/01-策略/营销策划方案/行业与机会洞察.md",
+        "skills/xiaohongshu-operations/references/01-策略/营销策划方案/人群反漏斗与需求洞察.md",
+        "skills/xiaohongshu-operations/references/01-策略/营销策划方案/竞品与本品卖点.md",
+        "skills/xiaohongshu-operations/references/01-策略/营销策划方案/爆款笔记证据表与数据投票.md",
+        "skills/xiaohongshu-operations/references/01-策略/营销策划方案/产品阶段与节奏.md",
+        "skills/xiaohongshu-operations/references/01-策略/营销策划方案/关键词矩阵与搜索布局.md",
+        "skills/xiaohongshu-operations/references/01-策略/营销策划方案/内容矩阵与五类任务.md",
+        "skills/xiaohongshu-operations/references/01-策略/营销策划方案/账号定位与账号矩阵.md",
+        "skills/xiaohongshu-operations/references/01-策略/营销策划方案/达人合作与投放建议.md",
+        "skills/xiaohongshu-operations/references/01-策略/目标与排兵布阵/目标倒推与笔记排兵布阵.md",
+        "skills/xiaohongshu-operations/references/01-策略/目标与排兵布阵/对标笔记拆解.md",
+        "skills/xiaohongshu-operations/references/01-策略/营销日历/xhs-calendar-7day/正文.md",
+        "skills/xiaohongshu-operations/references/02-选题/目录.md",
+        "skills/xiaohongshu-operations/references/03-创作/文案/标题与开头两行.md",
+        "skills/xiaohongshu-operations/references/03-创作/文案/五类笔记文案.md",
+        "skills/xiaohongshu-operations/references/03-创作/封面/小红书封面图.md",
+        "skills/xiaohongshu-operations/references/03-创作/封面/组图与内页规划.md",
+        "skills/xiaohongshu-operations/references/03-创作/检查/小红书违禁词检查.md",
+        "skills/xiaohongshu-operations/references/04-发布承接/蒲公英与聚光建议.md",
+        "skills/xiaohongshu-operations/references/04-发布承接/评论区与私信承接.md",
+        "skills/xiaohongshu-operations/references/05-数据复盘/笔记指标与CES.md",
+        "skills/xiaohongshu-operations/references/05-数据复盘/搜索与推荐诊断.md",
+        "skills/xiaohongshu-operations/references/05-数据复盘/资产沉淀/爆文库与关键词库.md"
+      ],
+      "notAdopted": [
+        "培训材料原文、所有统计数字和比例（含博主层级比例、行业优质内容率、搜索占比与提升倍数）",
+        "案例品牌、讲师信息、平台标识、吉祥物和界面截图",
+        "聚光与蒲公英的后台操作、账户结构、预算、出价和投放节奏（只保留为建议框架）",
+        "“正文和评论区引导私信留资”“表单留资”的写法（改为评论区互动、主页系列和已开通的官方组件）",
+        "依赖平台洞察后台和一方数据回传的度量（中台读不到，改用可采集替代并标缺口）",
+        "原运营方法论中未经核验的平台权重断言和固定字数要求",
+        "三页第三方社群与方案号广告"
+      ],
+      "verification": "文档核读与校验脚本；未用真实品牌按新流程做小红书方案、日历、笔记和复盘并经用户确认；采集缺口（低粉爆款、高收藏榜、关键词推荐）、专业号后台数据、日历对小红书选题编号的校验、案例库对小红书笔记的写入，均待中台配合后实测。"
+    },
+    {
+      "id": "workbuddy-geo-skills-20261206",
+      "kind": "user-provided-skills",
+      "title": "用户提供的六个 GEO 技能：诊断报告、内容引擎、内容优化师、结构化知识库、企业营销内容生成器、AI 搜索优化全流程",
+      "readAt": "2026-12-06",
+      "status": "adapted-methods",
+      "coverage": "逐个读完六个技能包的全部文件：geo-diag-report 4.1.0（14 个，渲染模板只读结构与章节）、geo-content-engine 1.0.5（51 个，14 个脚本读用法与核心函数，检查类脚本读全文）、geo-neirong-seo 1.0.0（7 个）、geo-kb-creator 1.0.1（4 个）、geo-optimization-cn 1.0.0（8 个）、geo-optimizer 1.0.0（11 个）。许可：geo-content-engine 与 geo-optimizer 的 README 写明 MIT，其余四个未声明许可，六个都没有非商用条款；用户 12-06 确认其提供的技能可完整使用、保留署名。",
+      "distribution": "公开库只收本库改写后的方法、模板和重写的标准库脚本，保留来源署名；不分发原文件、原示例品牌资料和渲染模板。",
+      "adopted": [
+        "四阶段诊断、每场景 5 问、AIVO 四维锚定评分与报告九章（去掉虚拟收录与默认分）",
+        "数字资产盘点（官网、自媒体、权威媒体）、竞品威胁等级、口碑探测与风险等级",
+        "十四条编排规则、GEO 视角、术语分层、三套场景因子、五种格式骨架与平台模板、违禁词、去 AI 味、EEAT 注入、热点转换与季度刷新、引用评分 1～5",
+        "问答页与产品描述结构；十板块五层知识库；外部知识库写入前核对",
+        "问法前缀后缀与十个行业问答模板；先答后述的问答知识底稿；企业信息七章提取",
+        "十步框架、结构化数据模板、AI 可读性四项检查、主题集群、季度趋势报告"
+      ],
+      "adoptions": [
+        "skills/geo-growth-operations/SKILL.md",
+        "skills/geo-growth-operations/references/00-统筹/来源与采用说明.md",
+        "skills/geo-growth-operations/references/01-诊断/AI可见度诊断/可见度诊断主工艺.md",
+        "skills/geo-growth-operations/references/01-诊断/AI可见度诊断/AIVO评分与报告模板.md",
+        "skills/geo-growth-operations/references/01-诊断/数字资产诊断/数字资产盘点.md",
+        "skills/geo-growth-operations/references/01-诊断/网站诊断/结构化数据与页面清单.md",
+        "skills/geo-growth-operations/references/02-关键词与问题词库/问题词库/四层问题词库.md",
+        "skills/geo-growth-operations/references/03-知识库搭建/知识库/十板块知识库与五层架构.md",
+        "skills/geo-growth-operations/references/03-知识库搭建/知识库/问答知识底稿.md",
+        "skills/geo-growth-operations/references/04-优化方案/优化方案/内容集群与排期.md",
+        "skills/geo-growth-operations/references/05-内容生产/共用写作规范/GEO写作规则.md",
+        "skills/geo-growth-operations/references/05-内容生产/共用写作规范/文章格式骨架.md",
+        "skills/geo-growth-operations/references/05-内容生产/共用写作规范/违禁词与去AI味.md",
+        "skills/geo-growth-operations/references/07-复盘与监测/复测与监测/复测与引用监测.md"
+      ],
+      "notAdopted": [
+        "虚拟收录查询、按知名度套提及率、推理补足报道链接、无数据默认分、行业基准与预测提升分",
+        "虚构客户、学员人设“规避 AI 品牌过滤”，“个人经验不一定真实”，“基于常识推演的数据”",
+        "模拟生成器与“推荐率提升 35%（模拟）”；关键词密度 3%～6%；品牌名加粗",
+        "未经授权在外部知识库自动建库；默认调用付费接口；未核实的行业统计当事实",
+        "本地工程文件体系（brand.yaml、主索引、断点、向量检索）与把联系方式写进文章"
+      ],
+      "verification": "文档核读与 tests/test_geo_scripts.py 自动测试（脚本为本库重写版）；尚未用真实品牌按新流程完整做一轮诊断、方案和内容并经用户确认。"
     }
   ]
 }

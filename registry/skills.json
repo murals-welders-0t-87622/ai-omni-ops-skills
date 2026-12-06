@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2.10.0",
+  "version": "2.11.0",
   "repository": "https://github.com/murals-welders-0t-87622/ai-omni-ops-skills",
   "skills": [
     {
@@ -68,12 +68,12 @@
     {
       "id": "geo-growth-operations",
       "path": "skills/geo-growth-operations",
-      "version": "2.3.1",
+      "version": "2.11.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
       "kind": "domain",
-      "description": "GEO 获客的完整流程：品牌资料提取、AI 搜索可见度诊断、问题词库、网站诊断、知识库搭建、优化方案、三条内容线、分发发布、复测反馈。用户提到 GEO、AI 搜索、让豆包或元宝等 AI 推荐我们、AI 里搜不搜得到、关键词和问题词库、官网对 AI 是否友好、搭知识库让 AI 引用时使用；具体方法在本技能 references 内按环节读取。",
+      "description": "GEO 获客的完整流程：统筹与品牌资料、诊断（AI 可见度、数字资产、网站）、关键词与问题词库、知识库搭建、GEO 优化方案、三条内容线（自媒体、第三方媒体、品牌官网）、投放与发布（媒大大第三方媒体逐单授权）、复盘与监测。用户提到 GEO、AI 搜索、让豆包元宝 DeepSeek 等 AI 推荐我们、AI 里搜不搜得到、关键词和问题词库、官网对 AI 是否友好、搭知识库让 AI 引用、第三方媒体发稿时使用；各环节的方法、模板、清单和脚本在本技能 references 内按环节读取。",
       "status": "packaged-not-business-accepted"
     },
     {
@@ -189,12 +189,12 @@
     {
       "id": "xiaohongshu-operations",
       "path": "skills/xiaohongshu-operations",
-      "version": "2.7.0",
+      "version": "2.11.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
       "kind": "domain",
-      "description": "小红书的完整运营流程：接单、策略与营销方案、选题与营销日历、笔记创作（原创或二创）、配图与封面、发布承接、每周复盘。用户提到小红书的策略、账号定位、选题、写笔记、二创爆文、配图、封面、看笔记数据时使用；具体方法在本技能 references 内按环节读取。",
+      "description": "小红书的完整运营流程：从有效客资目标倒推每周发几篇、五类内容各几篇，接单、策略（营销策划方案十四章、爆款笔记证据表、七日营销日历）、选题（五类内容任务 × 二十种笔记形式）、创作一（标题正文话题评论区、封面组图信息图、违禁词检查）、创作二（视频笔记）、发布承接（草稿、评论区与私信承接）、数据复盘（互动分、搜索与推荐、案例库、品牌素材库）。用户提到小红书的目标、策略、账号定位、选题、写笔记、二创爆文、配图、封面、发笔记、看笔记数据、复盘时使用；具体方法在本技能 references 内按环节读取。",
       "status": "packaged-not-business-accepted"
     },
     {
