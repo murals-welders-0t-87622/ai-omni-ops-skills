@@ -2,7 +2,7 @@
 name: geo-growth-operations
 description: GEO 获客的完整流程：统筹与品牌资料、诊断（AI 可见度、数字资产、网站）、关键词与问题词库、知识库搭建、GEO 优化方案、三条内容线（自媒体、第三方媒体、品牌官网）、投放与发布（媒大大第三方媒体逐单授权）、复盘与监测。用户提到 GEO、AI 搜索、让豆包元宝 DeepSeek 等 AI 推荐我们、AI 里搜不搜得到、关键词和问题词库、官网对 AI 是否友好、搭知识库让 AI 引用、第三方媒体发稿时使用；各环节的方法、模板、清单和脚本在本技能 references 内按环节读取。
 metadata:
-  version: "2.12.0"
+  version: "2.13.0"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---

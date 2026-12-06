@@ -74,7 +74,7 @@
 
 1. 确认待审已通过，并取得用户对**这一次**存草稿或发布的明确同意；同意的原话记下来。
 2. 读回要发的图文作品（`get_ai_control_center_video_works`，`workspaceScope`＝xiaohongshu，`form`＝image，带 `workId`），与审过的版本逐项对上。
-3. `get_publisher_status` 看小红书是否登录过，没有就 `connect_publisher_platform` 请用户扫码登录一次；再用 `prepare_platform_publish`（`workId`＝图文作品编号，`platforms`＝xiaohongshu，`userApproval`＝用户原话）。发布器切到“上传图文”，按顺序上传封面和配图，填标题、正文、话题，**停在“发布”按钮由人核对后点**（想先存草稿的，由人在同一页存草稿）；本系统不替人点发布。手机或电脑草稿接力（`create_xiaohongshu_mobile_draft_session`、`create_xiaohongshu_desktop_draft_session`）是备选，是否收「作品 · 图文」的编号以工具实际返回为准。
+3. `get_publisher_status` 看小红书是否登录过，没有就 `connect_publisher_platform`（作品页“连接账号”）请用户扫码登录一次；再用 `prepare_platform_publish`（`workId`＝图文作品编号，`platforms` 至少 xiaohongshu，品牌要同步发就加 `douyin`、`kuaishou`，`userApproval`＝用户原话）。发布器切到“上传图文”，按顺序上传封面和配图，填标题、正文、话题，**停在“发布”按钮由人核对后点**（想先存草稿的，由人在同一页存草稿）；本系统不替人点发布，图文作品用小红书权限。手机或电脑草稿接力（`create_xiaohongshu_mobile_draft_session`、`create_xiaohongshu_desktop_draft_session`）是备选，是否收「作品 · 图文」的编号以工具实际返回为准。
 4. 存草稿、平台受理、实际公开分开记录；回写日历这一条的状态和作品链接，作品页勾选“已发送”由用户确认后做。
 5. 做法和检查单见[草稿与发布](../04-发布承接/草稿与发布.md)，承接见[评论区与私信承接](../04-发布承接/评论区与私信承接.md)。
 
