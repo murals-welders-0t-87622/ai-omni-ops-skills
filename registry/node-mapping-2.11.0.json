@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "from": "2.11.0",
+  "to": "2.12.0",
+  "added": [],
+  "rule": "小红书（2.12.0，用户 12-06 批准，与系统 1.0.92 同步）：小红书只做图文笔记，删除视频笔记路线；中台“图文卡片”模板下线，图片只来自生图和实拍。删除的 5 个视频笔记节点各有唯一去处：原四级「创作二：视频笔记」并入 03-创作（编号不变，标题由「创作一：笔记文案与图片」改为「创作：笔记文案与图片」）；五级「规格与路线」并入「封面与图片」；视频笔记规格、借用抖音视频工艺并入「组图与内页规划」（原本适合视频的题改做按顺序走的组图，离不开动态画面的交抖音／视频号）；中台视频笔记生成并入「出图规范与生成」（改为在小红书画布里带参考图生图，原视频笔记工具已从品牌连接下线）。没有新增节点；其余改动只改正文和摘要、编号不变：每篇笔记的封面和配图带参考图（日历条目 notePlan.cover.references、notePlan.images[].references），画布笔记保存即进「作品 · 图文」，内置发布器收图文作品，营销日历一期一份，作品分视频、图文、长文章三种形式，每日热点出 AI 热点和全网热点两份榜。品牌对旧编号的补充、改写、停用跟到新编号；多个旧编号合到同一新编号时逐条保留，冲突的放进待归位，不删除；已排日历条目 creativeBrief.skillNodeIds 里的旧编号按本表读新编号。",
+  "mapping": [
+    {
+      "old": "xiaohongshu-operations/03-创作/视频笔记",
+      "new": "xiaohongshu-operations/03-创作",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/03-创作/视频笔记/规格与路线",
+      "new": "xiaohongshu-operations/03-创作/封面",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/03-创作/视频笔记/规格与路线/视频笔记规格",
+      "new": "xiaohongshu-operations/03-创作/封面/组图与内页规划",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/03-创作/视频笔记/规格与路线/中台视频笔记生成",
+      "new": "xiaohongshu-operations/03-创作/封面/出图规范与生成",
+      "status": "合并"
+    },
+    {
+      "old": "xiaohongshu-operations/03-创作/视频笔记/规格与路线/借用抖音视频工艺",
+      "new": "xiaohongshu-operations/03-创作/封面/组图与内页规划",
+      "status": "合并"
+    }
+  ]
+}

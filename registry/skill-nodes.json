@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.11.0",
-  "generatedFrom": "六级导航 v2.11：小红书运营按抖音／视频号结构重排（十四章方案、爆款笔记证据表、七日日历、五类×20 种笔记形式）；GEO 获客重建为八个环节。",
+  "version": "2.12.0",
+  "generatedFrom": "六级导航 v2.12：按系统 1.0.92，小红书只做图文笔记（删除视频笔记五个节点，创作环节改名「创作：笔记文案与图片」），每篇笔记带参考图在画布里出图、保存即进作品·图文；营销日历一期一份；作品分视频、图文、长文章；去掉中台图文卡片模板。",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
     "二级": 5,
     "三级": 16,
-    "四级": 58,
-    "五级": 121,
-    "六级": 363
+    "四级": 57,
+    "五级": 120,
+    "六级": 360
   },
   "nodes": [
     {
@@ -20,9 +20,9 @@
       "title": "品牌增长",
       "type": "技能",
       "path": "brand-omni-growth-strategy/SKILL.md",
-      "version": "2.10.0",
+      "version": "2.12.0",
       "summary": "品牌经营的六层导航：先选板块，再选平台，按环节和分类逐层下钻到具体技能。",
-      "sha256": "03e9ba88f1eeede89a13c48b389e4744806f9add3d302a7e795b11d5f106114c"
+      "sha256": "f0a78189b52d5455ef59e96d765a8b1fd422e1b968da8c55eab710e2f93ec7db"
     },
     {
       "id": "nav-brand-operations",
@@ -42,9 +42,9 @@
       "title": "品牌全域增长统筹",
       "type": "技能",
       "path": "brand-omni-growth-expert/SKILL.md",
-      "version": "2.3.4",
+      "version": "2.12.0",
       "summary": "品牌经营委托的统一入口。用户提出任何与品牌增长、内容、获客、投放、达人、销售、私域、电商有关的事，或说“继续”“按今天的选题做”这类没点名技能的话时，先用它判断该由哪个技能、从哪个环节接手，并负责交接和验收。它自己不做专业工作。",
-      "sha256": "d58e7145ef660d375aab5a0858ad648221cc74803d9976539b7553497bb61fe2"
+      "sha256": "0e48e759c4b96b7ea5cdd9870fb6a616747263d19b2e3df11aaa668431b7ae3f"
     },
     {
       "id": "brand-omni-growth-expert/00-统筹",
@@ -163,9 +163,9 @@
       "title": "经营资产与四个知识库",
       "type": "方法资料",
       "path": "brand-omni-growth-strategy/references/经营资产与四个知识库.md",
-      "version": "2.8.0",
+      "version": "2.12.0",
       "summary": "所有板块共用的经营资产沉淀方法：专业知识库、内容资产库、产品方案库、客户需求库四个知识库，加上 2.8.0 起全品牌共用的品牌素材库（事实与证据卡片，引用媒体素材库）；案例库与它们的分工；客户需求一问一文档的写法和沉淀规矩。",
-      "sha256": "727770c40b9e32fbe631380fdab6e848c6a8998c5b050b372fdc02f244b83c07"
+      "sha256": "e2620376e033b303a304e327cbe6e2a035b9dff359b0274ac3a12d424416acb1"
     },
     {
       "id": "nav-public-acquisition",
@@ -174,9 +174,9 @@
       "title": "公域获客",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/nav-public-acquisition.md",
-      "version": "2.4.0",
+      "version": "2.12.0",
       "summary": "抖音／视频号、小红书、公众号、GEO、全网、投流和达人合作。",
-      "sha256": "ce30733fd00908a99ce326d3c05651a0aeccadedad2370bc187f6b1064a25cc0"
+      "sha256": "8be2120a2581a911ed91dbdbbdefdb507d5645592b4987111fc91267a9a56417"
     },
     {
       "id": "douyin-operations",
@@ -185,9 +185,9 @@
       "title": "抖音／视频号运营",
       "type": "技能",
       "path": "douyin-operations/SKILL.md",
-      "version": "2.10.0",
+      "version": "2.12.0",
       "summary": "抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。",
-      "sha256": "2b590a82717543d74c14fb641effa52b1f31a569d25e764a4c6910483544fde9"
+      "sha256": "e82786dcf89f859ef4e9bf6fd705e343c7e557a2877ba0d2091d27d39341bdce"
     },
     {
       "id": "douyin-operations/00-统筹",
@@ -240,9 +240,9 @@
       "title": "中台工具现行清单",
       "type": "方法资料",
       "path": "douyin-operations/references/00-统筹/中台工具现行清单.md",
-      "version": "2.9.0",
+      "version": "2.12.0",
       "summary": "本板块相关的中台工具：品牌资料、采集、营销策划方案、七日营销日历、案例库、知识库（品牌素材库、客户需求库）、制作、发布、复盘，以及调用要点。",
-      "sha256": "f0f95a3ac4a5b34aed06ce09d4031cbf718fbcf224850c2d6e0ea757437c2d7e"
+      "sha256": "ebab39d9b4f06ec1575d80e319f5410be1848610323508bf88ff8e317dc1c706"
     },
     {
       "id": "douyin-operations/01-策略",
@@ -405,9 +405,9 @@
       "title": "七日营销日历",
       "type": "主工艺",
       "path": "douyin-operations/references/01-策略/营销日历/douyin-calendar-7day/正文.md",
-      "version": "2.10.0",
-      "summary": "七日营销日历。读已确认的营销策划方案和上一期复盘动作，算本期条数和五类配比，依次排案例复用、视频复刻和原创条目，每条写爆款证据、第一性原理连接和证据分（E≤1 不排），逐条填素材引用和缺口，做完整性检查和“脱离实际”自查后交用户确认；节点期按预热、选择、转化、回响四段排。",
-      "sha256": "e58401ff127077cb87c46c9b7bbc50433278c9e8b56a7e84379526f4be30ad93"
+      "version": "2.12.0",
+      "summary": "七日营销日历。读已确认的营销策划方案和上一期复盘动作，算本期条数和五类配比，依次排案例复用、视频复刻和原创条目，每条写爆款证据、第一性原理连接和证据分（E≤1 不排），逐条填素材引用和缺口，做完整性检查和“脱离实际”自查后交用户确认；节点期按预热、选择、转化、回响四段排；一期一份，同期再生成是重排、不另建版本。",
+      "sha256": "f7678e41d0eadacc3d002070b37998b5e3a78cb97eadb04ab31fd489050b6395"
     },
     {
       "id": "douyin-operations/01-策略/营销日历/案例复用与变体",
@@ -438,9 +438,9 @@
       "title": "选题环节",
       "type": "环节",
       "path": "douyin-operations/references/02-选题/目录.md",
-      "version": "2.10.0",
+      "version": "2.12.0",
       "summary": "这一环节把方案和日历变成一张张能直接开工的制作单：先定内容任务（流量、需求、专业、案例、转化），再在这一类下选呈现形式；选题先看爆款证据表，再看案例库和客户需求库，评论只作佐证；先打证据分（E≤1 不进日历）再七维评分，写进营销日历。",
-      "sha256": "da7ca820abbe6ffdc087ccfc8bc5dd4f5c3ffdd50cfc16dbf66cbe45598d10ef"
+      "sha256": "8b500253af5b4ecbc3e6305350f057e3f32b7aec3354ef9486e1115f3eef883b"
     },
     {
       "id": "douyin-operations/02-选题/流量型",
@@ -2165,9 +2165,9 @@
       "title": "小红书运营",
       "type": "技能",
       "path": "xiaohongshu-operations/SKILL.md",
-      "version": "2.11.0",
-      "summary": "小红书的完整运营流程：从有效客资目标倒推篇数与五类配比；策略（十四章方案、爆款笔记证据表、七日日历）、选题（五类任务×二十种笔记形式）、创作一（文案、封面组图、检查）、创作二（视频笔记）、发布承接、复盘与资产沉淀。",
-      "sha256": "c0fe4f0655372a6f5e1d4e3d0c1512cb07cc74a00f4d9c65a8fb5dfe16f609d3"
+      "version": "2.12.0",
+      "summary": "小红书的完整运营流程（只做图文笔记）：从有效客资目标倒推篇数与五类配比；策略（十四章方案、爆款笔记证据表、七日日历，每篇带参考图）、选题（五类任务×二十种笔记形式）、创作（文案、在画布里照参考图出封面组图、检查，保存即进作品·图文）、发布承接（内置发布器停在发布按钮）、复盘与资产沉淀。",
+      "sha256": "8a2b991a04a58ddce0dcb3a4c6622a0369295cdd872725863d505f383107754f"
     },
     {
       "id": "xiaohongshu-operations/00-统筹",
@@ -2187,9 +2187,9 @@
       "title": "接单、路线与工具",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__00-统筹__通用方法.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "接单时用的方法：选业务路线并带齐交接字段、断点续做、异常处理，查本板块的中台工具。",
-      "sha256": "978d3488b19237a2223034a4744bc641fd54b1c73a7ed88c9e5bd531c21384a6"
+      "sha256": "b75774def88d40b95d85929dc968161f8084c11b19ef2fe5321e5464e1ccfa8f"
     },
     {
       "id": "xiaohongshu-operations/00-统筹/workflow-routes",
@@ -2198,9 +2198,9 @@
       "title": "业务路线、交接字段与异常处理（小红书）",
       "type": "方法资料",
       "path": "xiaohongshu-operations/references/00-统筹/workflow-routes.md",
-      "version": "2.11.0",
-      "summary": "七条业务路线（方案与日历、选题、日历条目写成笔记、爆文二创、配图重做、存草稿或发布、每期复盘）的起点终点和停点；交接字段、断点续做、确认闸、异常与恢复。",
-      "sha256": "dce7b8bbcfa57f047a3c4cba049f7aff6f5becf96c605b5909ca31247371da87"
+      "version": "2.12.0",
+      "summary": "七条业务路线（方案与日历、选题、日历条目在画布做成图文笔记、爆文二创、配图重做、发布、每期复盘）的起点终点和停点；画布建项带参考图、保存即进作品·图文、内置发布器；交接字段、断点续做、确认闸、异常与恢复。",
+      "sha256": "bb2130d1a4e130c8a1eb1ef97d360a3785a43db8feb925adc36779f317b7bce0"
     },
     {
       "id": "xiaohongshu-operations/00-统筹/中台工具现行清单",
@@ -2209,9 +2209,9 @@
       "title": "中台工具现行清单",
       "type": "方法资料",
       "path": "xiaohongshu-operations/references/00-统筹/中台工具现行清单.md",
-      "version": "2.11.0",
-      "summary": "按环节列小红书相关的中台工具，标注只读、写入、会生成可能计费、要授权；按 12-06 测试安装复核，含旧名称对照和已知缺口。",
-      "sha256": "da6d237ee4dc00f2803e9f87ba7176060d26b2429a3c2f4516be8f147c405370"
+      "version": "2.12.0",
+      "summary": "按环节列小红书相关的中台工具（品牌资料、采集、方案与日历、案例库与知识库、小红书画布、文案与图片、作品与发布、复盘），标注只读、写入、会生成可能计费、要授权；按系统 1.0.92 工具定义复核，含不再用的工具、旧名称对照和已知缺口。",
+      "sha256": "d5f71f4d43e137fa8445bae31201778cad488ca2d63579e0a0ebcc009238a47d"
     },
     {
       "id": "xiaohongshu-operations/01-策略",
@@ -2220,9 +2220,9 @@
       "title": "策略环节",
       "type": "环节",
       "path": "xiaohongshu-operations/references/01-策略/目录.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "这段时间在小红书为什么发这些笔记、发多少、给谁看；先算篇数和五类配比，再做爆款笔记证据表和十四章营销策划方案，落成一期一期的七日营销日历。",
-      "sha256": "01bd349b20ab78938bdbd2f459c199ee087522ee465e88b44690144dc9cbe8f3"
+      "sha256": "fd67c018c47fba06fe1aa01990bb3b2fbdcfcdf996528cd2e734a6dee3bc4b97"
     },
     {
       "id": "xiaohongshu-operations/01-策略/目标与排兵布阵",
@@ -2231,9 +2231,9 @@
       "title": "目标与排兵布阵",
       "type": "分类",
       "path": "xiaohongshu-operations/references/01-策略/目标与排兵布阵/目录.md",
-      "version": "2.11.0",
-      "summary": "先算每周篇数和五类配比，再动方案：有效客资目标倒推、起步配比与调整、图文与视频、原创与爆文二创与案例复用；对标笔记拆解。",
-      "sha256": "bbf6970118c1b49e5ec962ce56e0cce03d85f65597d9035b44074d0320c99e08"
+      "version": "2.12.0",
+      "summary": "先算每周篇数和五类配比，再动方案：有效客资目标倒推、起步配比与调整、原创与爆文二创与案例复用；对标笔记拆解。",
+      "sha256": "406a1cf07dc7d09638e84bf064d5343619f216532f1762b78018d1c2c4637c98"
     },
     {
       "id": "xiaohongshu-operations/01-策略/目标倒推与笔记排兵布阵",
@@ -2242,9 +2242,9 @@
       "title": "目标倒推与笔记排兵布阵",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/01-策略/目标与排兵布阵/目标倒推与笔记排兵布阵.md",
-      "version": "2.11.0",
-      "summary": "有效客资目标倒推需要的阅读和篇数（读不到阅读用赞藏代理并注明）；五类起步配比与调整；图文与视频；原创、爆文二创、案例复用各 20% 分开算；账号角色与产能。",
-      "sha256": "5a82c3bb09c3c146f3cb8d6bdaff1c7541b93a269aa34de3d680437042198c15"
+      "version": "2.12.0",
+      "summary": "有效客资目标倒推需要的阅读和篇数（读不到阅读用赞藏代理并注明）；五类起步配比与调整；每类的笔记形式和图片侧重（只做图文）；原创、爆文二创、案例复用各 20% 分开算；账号角色与产能。",
+      "sha256": "a8e3338da0779bae82152eb75ace7a0eed6b553d34c1885529782f329a4bd0ea"
     },
     {
       "id": "xiaohongshu-operations/01-策略/对标笔记拆解",
@@ -2253,9 +2253,9 @@
       "title": "对标笔记拆解",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/01-策略/目标与排兵布阵/对标笔记拆解.md",
-      "version": "2.11.0",
-      "summary": "选样，再按封面、标题、组图或视频结构、正文、评论区五步拆；赞多偏娱乐、藏多偏干货、评多有争议；判断能否迁移，写出可迁移的机制，报告模板与存回。",
-      "sha256": "ef6483fceed2b7effbe7731ba3fe2f6a5d359a28c6a9d63d16a2296ce49299dd"
+      "version": "2.12.0",
+      "summary": "选样，再按封面、标题、组图（视频对标只借结构）、正文、评论区五步拆；赞多偏娱乐、藏多偏干货、评多有争议；判断能否迁移，写出可迁移的机制，标出可作参考图的封面与内页；报告模板与存回。",
+      "sha256": "899e783214b778b5aeb1ba705ce9f3675903519cef78742aad79daef0b01373e"
     },
     {
       "id": "xiaohongshu-operations/01-策略/营销策划方案",
@@ -2275,9 +2275,9 @@
       "title": "小红书营销策划方案",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/01-策略/营销策划方案/xiaohongshu-brand-marketing-plan/正文.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "十四章小红书营销策划方案：目标与排兵布阵、看行业与第一性原理链、人群反漏斗、竞品本品与爆款笔记证据表、产品节奏、账号矩阵、关键词矩阵、内容矩阵与栏目、选题与二创和案例复用、表达、承接、达人建议、排期复盘与待确认项。",
-      "sha256": "700a8c22e9e561053399b1f55c9f4d541a5675cd54b0c61e17dab43d4881050a"
+      "sha256": "85e6bd8e8e026bf7e9525fd268535a5e91c0d65bcfc45a0bc7bab69f78a5432e"
     },
     {
       "id": "xiaohongshu-operations/01-策略/营销策划方案/行业与机会洞察",
@@ -2286,9 +2286,9 @@
       "title": "行业与机会洞察（看行业）",
       "type": "方法资料",
       "path": "xiaohongshu-operations/references/01-策略/营销策划方案/行业与机会洞察.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "方案第 2 章：用采集数据看赛道搜索与内容的规模趋势、红海蓝海、细分需求；品类适不适合种草三问；第一性原理链、产品分层、成交路径。",
-      "sha256": "322f6f6eeae266a36e4b9bb9d0aeb2d6459a6358da1e6850574404eebdbb0b27"
+      "sha256": "aac43e12af3d5bc1c0eddfff7c3cb8438af33d64e721f6b027a766abc575c72b"
     },
     {
       "id": "xiaohongshu-operations/01-策略/营销策划方案/人群反漏斗与需求洞察",
@@ -2352,9 +2352,9 @@
       "title": "内容矩阵与五类任务",
       "type": "方法资料",
       "path": "xiaohongshu-operations/references/01-策略/营销策划方案/内容矩阵与五类任务.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "方案第 8 章：常见内容大小类归入五类任务与二十种笔记形式；需求明确靠搜索、需求模糊靠浏览；栏目卡、栏目接力、月度节奏、主页构成。",
-      "sha256": "cd8857792ace8b9c029ee64217dc717382c0d8ccbcf05bd679ede3f87d931510"
+      "sha256": "8ade75de8efdb545260271adf9b4e07a1fdd20cee62b1dfde250b5db6c1898b2"
     },
     {
       "id": "xiaohongshu-operations/01-策略/营销策划方案/账号定位与账号矩阵",
@@ -2385,9 +2385,9 @@
       "title": "营销日历",
       "type": "分类",
       "path": "xiaohongshu-operations/references/01-策略/营销日历/目录.md",
-      "version": "2.11.0",
-      "summary": "七天一期，与抖音／视频号共用同一份品牌营销日历（平台＝小红书）：七日营销日历主工艺、案例复用与变体、素材调用与图片缺口。",
-      "sha256": "55f4dad34947bbaf6ff157211a857ef15ae009cb3c937aed5f2dbf50606c13db"
+      "version": "2.12.0",
+      "summary": "七天一期、一期一份，与抖音／视频号、公众号共用同一份品牌营销日历（平台＝小红书）；小红书只排图文、每篇带参考图：七日营销日历主工艺、案例复用与变体、素材调用与图片缺口。",
+      "sha256": "edfff4eb3c7ca3e845119772502ee547943640e45211ef564ce03cfe1a8fde14"
     },
     {
       "id": "xiaohongshu-operations/xhs-calendar-7day",
@@ -2396,9 +2396,9 @@
       "title": "七日营销日历（小红书）",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/01-策略/营销日历/xhs-calendar-7day/正文.md",
-      "version": "2.11.0",
-      "summary": "八步排一期：定周期、算篇数与五类配比、排案例复用、排爆文二创、排原创、排日期时段、逐条填图片和素材、完整性检查交确认；每条写笔记形式、关键词、封面与图片计划、爆款证据和证据分。",
-      "sha256": "b005d642abb0abd81fa1bfce945d62948eee1c89906d1f59938b396864a316d3"
+      "version": "2.12.0",
+      "summary": "八步排一期（一期一份，同期再生成是重排）：定周期、算篇数与五类配比、排案例复用、排爆文二创、排原创、排日期时段、逐条填素材与参考图、完整性检查交确认；每条写笔记形式、关键词、图文制作单（封面方案、组图清单、每张参考图）、爆款证据和证据分。",
+      "sha256": "0426ac73f79659c296cc35774f714ff675544889a0931da8ed120862520176df"
     },
     {
       "id": "xiaohongshu-operations/01-策略/营销日历/案例复用与变体",
@@ -2407,9 +2407,9 @@
       "title": "案例复用与变体（小红书）",
       "type": "方法资料",
       "path": "xiaohongshu-operations/references/01-策略/营销日历/案例复用与变体.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "跑赢的本品牌笔记只换一个变量再发（人群、场景、关键词、封面版式、标题机制、笔记形式、产品之一）；默认 20%，近两期用过的不再用，从案例库按平台＝小红书取。",
-      "sha256": "5a858d18c133528d42bda7926e896e9eee5f13fc8b024cc29bda5aa3456d03dd"
+      "sha256": "9af9f41779b6ee527ede5d4be35a53930fa8b07d713ac3c8a9128533f5e28582"
     },
     {
       "id": "xiaohongshu-operations/01-策略/营销日历/素材调用与图片缺口",
@@ -2418,9 +2418,9 @@
       "title": "素材调用与图片缺口",
       "type": "方法资料",
       "path": "xiaohongshu-operations/references/01-策略/营销日历/素材调用与图片缺口.md",
-      "version": "2.11.0",
-      "summary": "每篇先写图片张数与每张用途，按张查品牌素材库，标已有、需生成、需拍摄、需确认授权；产品、现场、前后对比必须真实，需拍摄的写清拍什么、谁拍、哪天。",
-      "sha256": "56c890f3b762c159ef33b9ce3e9e21750973a2a3d63d569f0f2e83f42d7b8ddb"
+      "version": "2.12.0",
+      "summary": "每篇先写图片张数与每张用途、来源（生图／实拍，封面一律生图）和参考图，按张查品牌素材库，标已有、需生成、需拍摄、需确认授权；产品、现场、前后对比必须真实，需拍摄的写清拍什么、谁拍、哪天。",
+      "sha256": "f4e409af2490503f82e5c65ff3c250e6904241c2c3495a8d7cdbf81a3e21f0b1"
     },
     {
       "id": "xiaohongshu-operations/02-选题",
@@ -2429,9 +2429,9 @@
       "title": "选题环节",
       "type": "环节",
       "path": "xiaohongshu-operations/references/02-选题/目录.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "把方案和日历变成制作单：先答“市场投过票吗”，再定内容任务和笔记形式（二十种），证据分与七维评分，写进营销日历；四类旧笔记成为写法边界。",
-      "sha256": "4470260edb9ca2970ac8350e76a809dfb394e8bdf9e29421b1d8c74ffa6b79ab"
+      "sha256": "e608b5e9fe1e2821db923c31a67931d03c8a15cbd451514b0ba22a76eee9d33b"
     },
     {
       "id": "xiaohongshu-operations/02-选题/流量型",
@@ -2440,9 +2440,9 @@
       "title": "流量型选题",
       "type": "分类",
       "path": "xiaohongshu-operations/references/02-选题/流量型/目录.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "拿发现页推荐的选题：合集清单、场景氛围、热点借势、经验故事、爆文二创；情绪或实用价值至少一个；主看收藏、分享、涨粉，不进获客分母。",
-      "sha256": "17750a135165c242065af48463763e4676b1ef674becbbc4162c0828af13e876"
+      "sha256": "69d20b7f6bd2643a3eee193fa5cf565a0c77cff6bf1d8a84040bbae408575c26"
     },
     {
       "id": "xiaohongshu-operations/02-选题/流量型/合集清单",
@@ -2462,9 +2462,9 @@
       "title": "流量型 × 场景氛围",
       "type": "方法资料",
       "path": "xiaohongshu-operations/references/02-选题/流量型/场景氛围.md",
-      "version": "2.11.0",
-      "summary": "流量型 × 场景氛围：强相关场景加弱相关热门生活场景，把产品软性放进去；图文或视频笔记。",
-      "sha256": "9cbe783cb067214fa1d1be9c8d2832653cdfce9c583132dd607a4026c05b4f46"
+      "version": "2.12.0",
+      "summary": "流量型 × 场景氛围：强相关场景加弱相关热门生活场景，把产品软性放进去；生活记录式组图。",
+      "sha256": "8132560a5ef6583d752d7f5a1ac6b2df7ef5d4c0555c4939d7d44c1beb275e4a"
     },
     {
       "id": "xiaohongshu-operations/02-选题/流量型/热点借势",
@@ -2473,9 +2473,9 @@
       "title": "流量型 × 热点借势",
       "type": "方法资料",
       "path": "xiaohongshu-operations/references/02-选题/流量型/热点借势.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "流量型 × 热点借势：社区热点、季节、节日与卖点有真实关联才做，不硬蹭，抓住热度窗口。",
-      "sha256": "37bd6a5c4754d8c2ec9f57f44b5bf309817754bc058ebcf4a74f072ad24c41dc"
+      "sha256": "a6d7b95b9950bc54dfb8ab3a3ccaee79abcbe1e6305791da6d4ee906713dd4c6"
     },
     {
       "id": "xiaohongshu-operations/02-选题/流量型/经验故事",
@@ -2539,9 +2539,9 @@
       "title": "需求型 × 教程步骤",
       "type": "方法资料",
       "path": "xiaohongshu-operations/references/02-选题/需求型/教程步骤.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "需求型 × 教程步骤：使用方法和做法步骤，分步图或拼图，每步一图一句，可直接照做。",
-      "sha256": "48c91fa96c030a221400d92403e6a80653367f8722f66456fca2848b7da552ce"
+      "sha256": "6b6291ac4b5aeef1cded0d4c17b247975199f85dcb021d8deaba2b7753a2c3bc"
     },
     {
       "id": "xiaohongshu-operations/02-选题/需求型/避坑指南",
@@ -2638,9 +2638,9 @@
       "title": "案例型 × 探店体验",
       "type": "方法资料",
       "path": "xiaohongshu-operations/references/02-选题/案例型/探店体验.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "案例型 × 探店体验：本地生意的到店真实体验，写环境、流程、细节、到达路径和实用信息，用真实拍摄。",
-      "sha256": "e4eda38e5bf98291223169508bff48f868d5f2e81f7941b38130b4849e5482bb"
+      "sha256": "643014a5de9e35fc57686f5b2088bc5c59a73402873eb66e9317482a402ce2c6"
     },
     {
       "id": "xiaohongshu-operations/02-选题/案例型/过程实录",
@@ -2649,9 +2649,9 @@
       "title": "案例型 × 过程实录",
       "type": "方法资料",
       "path": "xiaohongshu-operations/references/02-选题/案例型/过程实录.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "案例型 × 过程实录：交付、制作、服务的幕后过程，用看得见的标准和细节证明做事方式。",
-      "sha256": "9fe105276b9068912e67d936630486f57821082cc803f9290a5e8b29f7cc02fd"
+      "sha256": "97120c9c79f77174be19be8831387173f0486eb4caccc5a5f8d1ae6b413bae26"
     },
     {
       "id": "xiaohongshu-operations/02-选题/案例型/用户共创",
@@ -2712,12 +2712,12 @@
       "id": "xiaohongshu-operations/03-创作",
       "level": "四级",
       "parent": "xiaohongshu-operations",
-      "title": "创作一：笔记文案与图片",
+      "title": "创作：笔记文案与图片",
       "type": "环节",
       "path": "xiaohongshu-operations/references/03-创作/目录.md",
-      "version": "2.11.0",
-      "summary": "创作一：标题、正文、话题标签、评论区；封面、组图、信息图；爆文二创；违禁词与平台规则检查。先读日历条目和选题六级，写清要求交中台生成，审读改稿，先定文字再出图。",
-      "sha256": "5beaa3dac054a65109020c1272f2ed8e66b9d63e17f3b537955117c175a8609a"
+      "version": "2.12.0",
+      "summary": "创作：标题、正文、话题标签、评论区；封面、组图、信息图；爆文二创；违禁词与平台规则检查。从日历条目建小红书画布（参考图自动带入），写清要求交中台生成，审读改稿，先定文字再照参考图出图，画布保存即进作品·图文。",
+      "sha256": "61c5fc03e76dbf13ba8e410c92cf84a7cae5fe7fcf889b1cd45643e5350e3218"
     },
     {
       "id": "xiaohongshu-operations/03-创作/文案",
@@ -2737,9 +2737,9 @@
       "title": "笔记文案总则",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/03-创作/文案/笔记文案总则.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "四变量、按任务选写法、默认标准、关键词位置、骨架、交中台生成与审读、五维自检、去 AI 腔、交付格式。",
-      "sha256": "590035d0ab410b81e6b7b647f342bc1946f4f066aa5b550cea30f73c0170c969"
+      "sha256": "6e287b8f7abad97ca97ad90334380e86bd92ff20f54fa56db4346ee8bc941463"
     },
     {
       "id": "xiaohongshu-operations/03-创作/文案/流量型笔记文案",
@@ -2814,9 +2814,9 @@
       "title": "封面与图片：封面、组图、信息图",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__03-创作__封面.md",
-      "version": "2.11.0",
-      "summary": "封面与图片的四份方法：小红书封面图、组图与内页规划、信息图与知识卡、出图规范与生成。",
-      "sha256": "6f8eec4bcda91028b9cceeeec77ee9dfec6f538bb44ca8c447209b1eb4d059e2"
+      "version": "2.12.0",
+      "summary": "封面与图片的四份方法：小红书封面图、组图与内页规划、信息图与知识卡、出图规范与生成；图只来自生图和实拍，每张照参考图生成。",
+      "sha256": "1c1507782bd812602f1b0c9563bdb6139d486bac91e1fba74fea86823e67157e"
     },
     {
       "id": "xiaohongshu-operations/03-创作/封面/小红书封面图",
@@ -2825,9 +2825,9 @@
       "title": "小红书封面图",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/03-创作/封面/小红书封面图.md",
-      "version": "2.11.0",
-      "summary": "双列缩略图检验、3:4 安全区、常用版式、封面字规则、人物与色彩、去营销味、图文一致、A/B 与终检。",
-      "sha256": "362ee2ec257b113c4a7f0c9670a4a97d706141d23caff41c68378520e6613fa0"
+      "version": "2.12.0",
+      "summary": "双列缩略图检验、3:4 安全区、常用版式、封面字规则、人物与色彩、去营销味、图文一致、照封面参考图生成、A/B 与终检。",
+      "sha256": "0729b44836db941864c34719008933165d6ec698a248ae9c395b22a04548fddf"
     },
     {
       "id": "xiaohongshu-operations/03-创作/封面/组图与内页规划",
@@ -2836,9 +2836,9 @@
       "title": "组图与内页规划",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/03-创作/封面/组图与内页规划.md",
-      "version": "2.11.0",
-      "summary": "定张数和每张用途，首图点击、内页按阅读顺序一张一件事；每张图的文字、版式、视觉；五类任务的图序模板。",
-      "sha256": "a94b1d9502f16816741b11e0628b94826ef745cb75729ce427da6897433e3ef5"
+      "version": "2.12.0",
+      "summary": "定张数和每张用途，首图点击、内页按阅读顺序一张一件事；每张图的文字、版式、视觉、来源（生图／实拍）和参考图；五类任务的图序模板。",
+      "sha256": "b23bb74981f42bdfed689a8ffeea73d6fdc987e7fcbe851c45d7187e295b3919"
     },
     {
       "id": "xiaohongshu-operations/03-创作/封面/信息图与知识卡",
@@ -2847,9 +2847,9 @@
       "title": "信息图与知识卡",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/03-创作/封面/信息图与知识卡.md",
-      "version": "2.11.0",
-      "summary": "干货、对照表、流程、清单做成可保存的卡片或长图：五种版式、字号层级、信息密度、来源角标、系列统一。",
-      "sha256": "a80abcbb3579cc4f9fae09f2fa6548f42a82ee9c3b7ac579ddeab353bc5e24e7"
+      "version": "2.12.0",
+      "summary": "干货、对照表、流程、清单做成可保存的卡片或长图：五种版式、字号层级、信息密度、来源角标、系列统一（定稿那张作后续参考）、照参考图生成与逐字核对。",
+      "sha256": "7b115e0b327411e67904734f4eeaa49c8ad696cdceb287cb32f84e6e0b7d0048"
     },
     {
       "id": "xiaohongshu-operations/03-创作/封面/出图规范与生成",
@@ -2858,9 +2858,9 @@
       "title": "出图规范与生成",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/03-创作/封面/出图规范与生成.md",
-      "version": "2.11.0",
-      "summary": "1242×1660、8% 边距、产品真实优先；按品牌 AI 图片首选和次选生成，付费按次授权，结果待确认先查原单，逐张回看。",
-      "sha256": "6ccd8270da633ff610c817588bb131b8148c6efa42a0812cf7c9670fbc5a719b"
+      "version": "2.12.0",
+      "summary": "1242×1660、8% 边距、产品真实优先；每张按 usedFor 传 1–3 张参考（真实产品图、版式模板、对标爆款图，最要紧的放第一张；只学版式配色层级构图，对标图只作输入），默认在小红书画布里按品牌 AI 图片首选和次选生成，付费按次授权，结果待确认先查原单，逐张回看与缩略图检验。",
+      "sha256": "1dd1f6f82375d46057b93555aefaaff261c4ba2f7dc649c9876e18a6752914a7"
     },
     {
       "id": "xiaohongshu-operations/03-创作/二创",
@@ -2880,9 +2880,9 @@
       "title": "爆文二创流程（文案与配图）",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/03-创作/二创/爆文二创流程.md",
-      "version": "2.11.0",
-      "summary": "输入、六维内部拆解、重写要求表、配图三步、中台二创生成（可选）、输出格式、原创度自检、禁止事项。",
-      "sha256": "db2e020ee9a6cfedcf59eaa9afb99e6daac07a6a83bc55543b203bc01e0d6c89"
+      "version": "2.12.0",
+      "summary": "输入、六维内部拆解、重写要求表、配图三步与参考图用法、中台二创生成（可选）、输出格式、原创度自检、禁止事项。",
+      "sha256": "642a2c3a3fb6894e005805c1101c47908d610a448c215cdf4eb8d460406710d1"
     },
     {
       "id": "xiaohongshu-operations/03-创作/检查",
@@ -2913,9 +2913,9 @@
       "title": "方法资料",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__03-创作__通用方法.md",
-      "version": "2.11.0",
-      "summary": "方法资料：中台生成接口与提示词对照（六份内置提示词原文作附件）、画布交付与资产结构（小红书）。",
-      "sha256": "0276f3146b910dafc20ed43d64953e1eb35161e20e1fa5592fd72cc0b04cfaad"
+      "version": "2.12.0",
+      "summary": "方法资料：中台生成接口与提示词对照（六份内置提示词原文作附件）、画布交付与资产结构（建项带参考图、保存即进作品·图文）。",
+      "sha256": "5f8c3db018862ed1826328ff1208ce32280346c9a4768d9bc7a45e4653f62e2f"
     },
     {
       "id": "xiaohongshu-operations/03-创作/prompt-library-index",
@@ -2924,9 +2924,9 @@
       "title": "中台生成接口与提示词对照",
       "type": "方法资料",
       "path": "xiaohongshu-operations/references/03-创作/prompt-library-index.md",
-      "version": "2.11.0",
-      "summary": "中台原创、二创笔记生成和文案生成接口：参数、会不会计费、不能为归档重复调；中台生成链路；六份内置提示词原文附件及各自并入的方法。",
-      "sha256": "8679c44b3543c55ffb65a512d4a70e3e0a6dd86e6977e204c6b88be2f4f6a993"
+      "version": "2.12.0",
+      "summary": "中台原创、二创笔记生成、画布生图和文案生成接口：参数、会不会计费、不能为归档重复调；默认分步在画布里做；六份内置提示词原文附件及各自并入的方法。",
+      "sha256": "5c1c804fea002762e3a84247610d3040a7223359e28ab3eaff6fe1a183b478e1"
     },
     {
       "id": "xiaohongshu-operations/03-创作/画布交付与资产结构",
@@ -2935,64 +2935,9 @@
       "title": "画布交付与资产结构（小红书）",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/03-创作/画布交付与资产结构.md",
-      "version": "2.11.0",
-      "summary": "固定交付结构（标题、正文、话题、封面、内页、首评、置顶、合规结论、制作单编号）；画布工具有无时的两种交付；回读与续做。",
-      "sha256": "3d6a4ba5ad8d69daec0d68adf3677d2c396e2e32d61f46d3a9af0ec9c6c96696"
-    },
-    {
-      "id": "xiaohongshu-operations/03-创作/视频笔记",
-      "level": "四级",
-      "parent": "xiaohongshu-operations",
-      "title": "创作二：视频笔记",
-      "type": "环节",
-      "path": "xiaohongshu-operations/references/03-创作/视频笔记/目录.md",
-      "version": "2.11.0",
-      "summary": "创作二：日历标了视频笔记时，按视频笔记规格做；用中台视频笔记生成，或本机装了抖音技能时借用其视频工艺。",
-      "sha256": "9461e26998c27935eabc11dc5e3b3f42c9a5227fd77b09cf13aadc00085e6d46"
-    },
-    {
-      "id": "xiaohongshu-operations/03-创作/视频笔记/规格与路线",
-      "level": "五级",
-      "parent": "xiaohongshu-operations/03-创作/视频笔记",
-      "title": "规格与路线",
-      "type": "分类",
-      "path": "xiaohongshu-operations/references/03-创作/视频笔记/规格与路线/目录.md",
-      "version": "2.11.0",
-      "summary": "视频笔记的规格和两条制作路线：视频笔记规格、中台视频笔记生成、借用抖音视频工艺。",
-      "sha256": "aad7aa591a12da012208e3ddee4cae889fd41a78ebc84219e700da1b9ccb617d"
-    },
-    {
-      "id": "xiaohongshu-operations/03-创作/视频笔记/规格与路线/视频笔记规格",
-      "level": "六级",
-      "parent": "xiaohongshu-operations/03-创作/视频笔记/规格与路线",
-      "title": "视频笔记规格",
-      "type": "方法资料",
-      "path": "xiaohongshu-operations/references/03-创作/视频笔记/规格与路线/视频笔记规格.md",
-      "version": "2.11.0",
-      "summary": "3:4 优先、开头先给适用条件、封面就是标题、正片干货满；五类任务的视频结构；视频与图文的选择依据。",
-      "sha256": "9bf2e0386d1bfefda0adabcb4739ba5cea330a0056c3ca01ae6cc7e1f98473fe"
-    },
-    {
-      "id": "xiaohongshu-operations/03-创作/视频笔记/规格与路线/中台视频笔记生成",
-      "level": "六级",
-      "parent": "xiaohongshu-operations/03-创作/视频笔记/规格与路线",
-      "title": "中台视频笔记生成",
-      "type": "主工艺",
-      "path": "xiaohongshu-operations/references/03-创作/视频笔记/规格与路线/中台视频笔记生成.md",
-      "version": "2.11.0",
-      "summary": "中台视频笔记的列表、模型选项、生成、故事板重生、继续、找回、编辑、删除；生成前费用授权，状态不明先找回原单。",
-      "sha256": "7feac7d7c90dcaae2cd533b9c99338ed0dd8c826fdabf63dfd8bdf7138ba0665"
-    },
-    {
-      "id": "xiaohongshu-operations/03-创作/视频笔记/规格与路线/借用抖音视频工艺",
-      "level": "六级",
-      "parent": "xiaohongshu-operations/03-创作/视频笔记/规格与路线",
-      "title": "借用抖音视频工艺",
-      "type": "方法资料",
-      "path": "xiaohongshu-operations/references/03-创作/视频笔记/规格与路线/借用抖音视频工艺.md",
-      "version": "2.11.0",
-      "summary": "五类任务各借哪一类抖音视频工艺；先确认本机装了抖音技能，没装就用中台视频笔记生成；3:4 与封面调整，内置发布器停在发布按钮。",
-      "sha256": "8ca606b5ede15bff4987c760958a56959249622a752a8b95e7ecfe0a11bbfc73"
+      "version": "2.12.0",
+      "summary": "从日历条目建小红书画布（配图模板和已存进本机的对标笔记图按 usedFor 自动带入）、按张排 1–3 张参考出图、保存笔记即进作品·图文并挂到日历；固定交付结构；画布工具不在时的降级；回读与续做。",
+      "sha256": "3db21e7357e1886347541b012a613233f448bac3ca9cca55fbbe03a2127b908b"
     },
     {
       "id": "xiaohongshu-operations/笔记内容规格",
@@ -3001,9 +2946,9 @@
       "title": "五类笔记成品规格",
       "type": "环节",
       "path": "xiaohongshu-operations/references/03-创作/笔记内容规格.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "动笔前四问、五类笔记一眼可辨、案例典型性、承接与平台合规、图片规格、两道闸门与成品自检；与各方法冲突时以本页为准。",
-      "sha256": "7dd5ac3b9c571d2e5da07f5246917a5ecd4c821db39e79e00fe1aca4acbddf8b"
+      "sha256": "3c8827ee1ca97dea7bf625dcedf3a12627104cf3b8a3ca3f1a0c85339eec6053"
     },
     {
       "id": "xiaohongshu-operations/04-发布承接",
@@ -3012,9 +2957,9 @@
       "title": "发布承接环节",
       "type": "环节",
       "path": "xiaohongshu-operations/references/04-发布承接/目录.md",
-      "version": "2.11.0",
-      "summary": "笔记待审通过后：存草稿与发布、发布时段与频率、评论区与私信承接、蒲公英与聚光建议；存草稿、平台受理、实际公开、客户咨询分别记录。",
-      "sha256": "6aeb40b3a58620b1985b3b94596773964c3f2df6fd000e836dbc0e566a8bbba4"
+      "version": "2.12.0",
+      "summary": "笔记待审通过后：读回作品·图文、内置发布器停在发布按钮、发布时段与频率、评论区与私信承接、蒲公英与聚光建议；存草稿、平台受理、实际公开、客户咨询分别记录。",
+      "sha256": "f3a6b05f451cc1e4771e47e6eb62a3de538c8ce33d792583ab87aaced0496db6"
     },
     {
       "id": "xiaohongshu-operations/04-发布承接/通用方法",
@@ -3023,9 +2968,9 @@
       "title": "发布、互动与承接",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/xiaohongshu-operations__04-发布承接__通用方法.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "发布、互动与承接的四份方法：草稿与发布、发布时段与频率、评论区与私信承接、蒲公英与聚光建议。",
-      "sha256": "2ed2549b7266a2a602629b0b25be84a148c3306035049e77d543b46b70448283"
+      "sha256": "6279684dec85a286974aac8c6006164d616bce0284a8c179b794840a30e4d716"
     },
     {
       "id": "xiaohongshu-operations/04-发布承接/草稿与发布",
@@ -3034,9 +2979,9 @@
       "title": "草稿与发布",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/04-发布承接/草稿与发布.md",
-      "version": "2.11.0",
-      "summary": "图文走手机或电脑草稿接力，视频笔记走内置发布器停在发布按钮；每次单独授权；几种结果分开记录，发布前检查单与回填。",
-      "sha256": "00a20c59259d4dba5869b5e93c2a0bf9eeb2ee03e63fd9e87d059f7384f45bbe"
+      "version": "2.12.0",
+      "summary": "读回作品·图文，内置发布器切到上传图文、按顺序上传封面和配图、填标题正文话题，停在发布按钮由人点；每次单独授权；几种结果分开记录，发布前检查单与回填。",
+      "sha256": "c3050d6d4f02b163b11d8ea95405dfe9149dfbda5a6ad67f940ae6ab0296fe64"
     },
     {
       "id": "xiaohongshu-operations/04-发布承接/发布时段与频率",
@@ -3100,9 +3045,9 @@
       "title": "目标与链路复盘（小红书）",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/05-数据复盘/目标与链路复盘.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "先目标进度，再按阅读、互动收藏、评论提问与组件点击、有效客资、成交找一个主卡点；两个维度；动作单继续、停止、优化；校准分母；存回读回。",
-      "sha256": "f59241da90ab8265b8f1eb62e31df8220329cb82c552c8969de7453a1dcb80fe"
+      "sha256": "c070213df3d7995124f66f95f4744c2a93a64e6a44fcd663419454849fd2423b"
     },
     {
       "id": "xiaohongshu-operations/05-数据复盘/笔记指标与CES",
@@ -3111,9 +3056,9 @@
       "title": "笔记指标与互动分",
       "type": "方法资料",
       "path": "xiaohongshu-operations/references/05-数据复盘/笔记指标与CES.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "赞、藏、评、分享、关注，收藏比与评论比；互动分只讲概念不写死权重；优质内容产出率；回搜；搜索与推荐阅读分开看；缺失写未知。",
-      "sha256": "4b41938ad4d46fc95b547a10de7819bea6b2d97ab7dd8ea2f95651989376d2ce"
+      "sha256": "098837a9168061c03024f6ee369c77a73dd7eb397c1d8641d4af7a76f8698e07"
     },
     {
       "id": "xiaohongshu-operations/05-数据复盘/搜索与推荐诊断",
@@ -3144,9 +3089,9 @@
       "title": "案例库：小红书入选与复用",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/05-数据复盘/资产沉淀/案例库.md",
-      "version": "2.11.0",
-      "summary": "入选：发布满 7 天，主看指标达到同账号同任务近 4 周中位数 1.5 倍或带来有效客资；六步流程与案例字段；小红书笔记写不进案例库时的处理。",
-      "sha256": "9d0e37051c8ca1aa08b97c950709fc192a53de005004fdec11eaa943092d3e7c"
+      "version": "2.12.0",
+      "summary": "入选：发布满 7 天，主看指标达到同账号同任务近 4 周中位数 1.5 倍或带来有效客资；六步流程与案例字段；案例库工具在小红书上的用法（互动量、笔记链接确认、两套入选类型）。",
+      "sha256": "33b91373edcdd1a8ffcccb09eb82cca9fc9e37ceef58b59442d182f921f57f28"
     },
     {
       "id": "xiaohongshu-operations/05-数据复盘/资产沉淀/品牌素材库",
@@ -3177,9 +3122,9 @@
       "title": "公众号运营",
       "type": "技能",
       "path": "wechat-content-operations/SKILL.md",
-      "version": "2.3.1",
+      "version": "2.12.0",
       "summary": "公众号的完整运营流程：接单、账号策略、每日选题策划、文章创作、配图与排版、推送草稿箱与发布、每日和每周复盘。用户提到公众号的选题、写文章、长文、排版、封面、存草稿、发布、看阅读数据时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "ac8c5e8a8b8dae875e2428c81fcb4cad3d5251168e95b9c5f39d5fdfd83b74ac"
+      "sha256": "f4aa8b58de4e8300d0af1a3a2050805044be7b0c7f457beb1903079b5bcb9079"
     },
     {
       "id": "wechat-content-operations/00-统筹",
@@ -3782,9 +3727,9 @@
       "title": "发布承接环节",
       "type": "环节",
       "path": "wechat-content-operations/references/04-发布承接/目录.md",
-      "version": "2.3.1",
-      "summary": "文章确认后推送到草稿箱或发布。",
-      "sha256": "cdf5a39a778c3fc34fdd0c5ed341fca32e7cfe4a2fcda494c7ed99edb71f72c0"
+      "version": "2.12.0",
+      "summary": "文章确认后推送到草稿箱或发布；有正文的排版文章自动进作品·长文章，GEO 自媒体文章可转去公众号排版。",
+      "sha256": "6bed6b975035e85681be7baa950a4a6ca0cebf4605008c08f68bbc143d56015e"
     },
     {
       "id": "wechat-content-operations/04-发布承接/通用方法",
@@ -3914,9 +3859,9 @@
       "title": "GEO 获客",
       "type": "技能",
       "path": "geo-growth-operations/SKILL.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "GEO 获客的完整流程：统筹与品牌资料、诊断（AI 可见度、数字资产、网站）、关键词与问题词库、知识库搭建、GEO 优化方案、三条内容线（自媒体、第三方媒体、品牌官网）、投放与发布（媒大大第三方媒体逐单授权）、复盘与监测。用户提到 GEO、AI 搜索、让豆包元宝 DeepSeek 等 AI 推荐我们、AI 里搜不搜得到、关键词和问题词库、官网对 AI 是否友好、搭知识库让 AI 引用、第三方媒体发稿时使用；各环节的方法、模板、清单和脚本在本技能 references 内按环节读取。",
-      "sha256": "cd673e0709159a060cd159de236c27bb6e72b99e294c3c07d0c1157867d7c4e6"
+      "sha256": "f4ea7445b42bd0c91a94f174b821eb7c49609199edf0a982a04a053c5b86a33a"
     },
     {
       "id": "geo-growth-operations/00-统筹",
@@ -3980,9 +3925,9 @@
       "title": "中台工具现行清单",
       "type": "方法资料",
       "path": "geo-growth-operations/references/00-统筹/中台工具现行清单.md",
-      "version": "2.11.0",
-      "summary": "2026-12-06 测试安装 1.0.90 实读：GEO 看板存取、媒大大媒体库与投放记录（无下单工具）、generate_brand_copy、配图、品牌资料与知识库、自有渠道发布；本板块没有的工具（AI 问答采集、官网发布、外部知识库）。",
-      "sha256": "bf155f4d7ed1d985f56b4fae1e9d4953d5b306facaac9cb015c32347abf9c1ed"
+      "version": "2.12.0",
+      "summary": "2026-12-06 测试安装 1.0.90 实读：GEO 看板存取、媒大大媒体库与投放记录（无下单工具）、generate_brand_copy、配图、品牌资料与知识库、自有渠道发布；本板块没有的工具（AI 问答采集、官网发布、外部知识库）；2.12.0 补作品·长文章与发布器边界。",
+      "sha256": "6140031b5fb208a8d21c1f9540392cb8b995a3c97930ccf9fa0a173698afbce1"
     },
     {
       "id": "geo-growth-operations/00-统筹/来源与采用说明",
@@ -4343,9 +4288,9 @@
       "title": "自媒体 GEO 稿件",
       "type": "主工艺",
       "path": "geo-growth-operations/references/05-内容生产/自媒体内容/自媒体GEO稿件.md",
-      "version": "2.11.0",
-      "summary": "开工前读排期、查重、核账号与授权；图文与长文两种形态；写作要点与联系方式规则；简报、系统生成、检查脚本审读、批量顺序；配图；存“自媒体内容”栏目并交公众号、小红书等板块发布。",
-      "sha256": "cee08419771e0546f6f83e436d479e2c3457bcdce38002ada5f1bd8b5c2e4e1b"
+      "version": "2.12.0",
+      "summary": "开工前读排期、查重、核账号与授权；图文与长文两种形态；写作要点与联系方式规则；简报、系统生成、检查脚本审读、批量顺序；配图；存“自媒体内容”栏目（自动进作品·长文章）并交公众号、小红书等板块发布。",
+      "sha256": "129aeec168bfa15e0a77fb63f2c566bbf504d8515443764ffc0d0c730b5c68eb"
     },
     {
       "id": "geo-growth-operations/05-内容生产/第三方媒体内容",
@@ -4442,9 +4387,9 @@
       "title": "自有账号与官网发布",
       "type": "主工艺",
       "path": "geo-growth-operations/references/06-投放与发布/自有渠道发布/自有账号与官网发布.md",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "summary": "发布铁律（只发审定版、先预演、本次授权、同一份内容、结果未知先查）；公众号、小红书、发布器与其他平台的交接；分发工具通用规则；官网上线与回退；发布回执表与三件事分开记录。",
-      "sha256": "88df0dc92fdbd4d658440efd184cec621d84af5e3ab48415e1c71cb7be2783b3"
+      "sha256": "ebf8db56c12f72179a48fd53f6ee4e62bc83e8296577fa7b85281141effdc23b"
     },
     {
       "id": "geo-growth-operations/07-复盘与监测",
@@ -4673,9 +4618,9 @@
       "title": "平台获客",
       "type": "技能",
       "path": "platform-lead-operations/SKILL.md",
-      "version": "2.3.1",
+      "version": "2.12.0",
       "summary": "平台获客的完整流程：判断是否适用、从企业信息源和本地数据检索、核实联系方式与经营范围、去重分层、交接销售或商务、复盘。用户提到找企业客户、查企查查、找新开的店、找同城商家或异业伙伴、找探店达人时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "b888d7f9a5d1e74e4908c5a4b2475d73b707f74eb48ede5f608ac2d02d640b56"
+      "sha256": "f6a32f914c9881c902b63dea95a10e32639df84fa0be31ab3c994d1cfc88a35a"
     },
     {
       "id": "platform-lead-operations/00-统筹",

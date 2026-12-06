@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2.11.0",
+  "version": "2.12.0",
   "repository": "https://github.com/murals-welders-0t-87622/ai-omni-ops-skills",
   "skills": [
     {
@@ -26,7 +26,7 @@
     {
       "id": "brand-omni-growth-expert",
       "path": "skills/brand-omni-growth-expert",
-      "version": "2.3.2",
+      "version": "2.12.0",
       "dependencies": [],
       "kind": "orchestrator",
       "description": "品牌经营委托的统一入口。用户提出任何与品牌增长、内容、获客、投放、达人、销售、私域、电商有关的事，或说“继续”“按今天的选题做”这类没点名技能的话时，先用它判断该由哪个技能、从哪个环节接手，并负责交接和验收。它自己不做专业工作。",
@@ -35,7 +35,7 @@
     {
       "id": "brand-omni-growth-strategy",
       "path": "skills/brand-omni-growth-strategy",
-      "version": "2.10.0",
+      "version": "2.12.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
@@ -57,7 +57,7 @@
     {
       "id": "douyin-operations",
       "path": "skills/douyin-operations",
-      "version": "2.10.0",
+      "version": "2.12.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
@@ -68,7 +68,7 @@
     {
       "id": "geo-growth-operations",
       "path": "skills/geo-growth-operations",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
@@ -145,7 +145,7 @@
     {
       "id": "platform-lead-operations",
       "path": "skills/platform-lead-operations",
-      "version": "2.3.1",
+      "version": "2.12.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
@@ -178,7 +178,7 @@
     {
       "id": "wechat-content-operations",
       "path": "skills/wechat-content-operations",
-      "version": "2.3.1",
+      "version": "2.12.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
@@ -189,12 +189,12 @@
     {
       "id": "xiaohongshu-operations",
       "path": "skills/xiaohongshu-operations",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
       "kind": "domain",
-      "description": "小红书的完整运营流程：从有效客资目标倒推每周发几篇、五类内容各几篇，接单、策略（营销策划方案十四章、爆款笔记证据表、七日营销日历）、选题（五类内容任务 × 二十种笔记形式）、创作一（标题正文话题评论区、封面组图信息图、违禁词检查）、创作二（视频笔记）、发布承接（草稿、评论区与私信承接）、数据复盘（互动分、搜索与推荐、案例库、品牌素材库）。用户提到小红书的目标、策略、账号定位、选题、写笔记、二创爆文、配图、封面、发笔记、看笔记数据、复盘时使用；具体方法在本技能 references 内按环节读取。",
+      "description": "小红书的完整运营流程（只做图文笔记）：从有效客资目标倒推每周发几篇、五类内容各几篇，接单、策略（营销策划方案十四章、爆款笔记证据表、七日营销日历，每篇带参考图）、选题（五类内容任务 × 二十种笔记形式）、创作（标题正文话题评论区；在小红书画布里照参考图出封面组图信息图，保存即进作品·图文；违禁词检查）、发布承接（内置发布器停在发布按钮、评论区与私信承接）、数据复盘（互动分、搜索与推荐、案例库、品牌素材库）。用户提到小红书的目标、策略、账号定位、选题、写笔记、二创爆文、配图、封面、发笔记、看笔记数据、复盘时使用；具体方法在本技能 references 内按环节读取。",
       "status": "packaged-not-business-accepted"
     },
     {

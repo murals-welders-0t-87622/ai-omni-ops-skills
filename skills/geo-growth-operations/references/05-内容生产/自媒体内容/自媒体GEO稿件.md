@@ -37,5 +37,6 @@
 ## 六、存稿与交接
 
 - 存 `create_ai_control_center_geo_content`：`workspaceScope: "geo"`，`contentType: "self_media_content"`，标题 `{平台}·{文章标题}_V01（待审）`，正文 HTML 后附：问题编号、格式、事实出处清单、检查结果、生成编号、配图来源。
-- 发布交对应板块：公众号交[公众号运营](../../../../wechat-content-operations/SKILL.md)（排版、推草稿、发布各要授权）；小红书交[小红书运营](../../../../xiaohongshu-operations/SKILL.md)；其他平台按[自有账号与官网发布](../../06-投放与发布/自有渠道发布/自有账号与官网发布.md)。
+- 存进来的每篇自动成为「作品」里的一条长文章（`get_ai_control_center_video_works`，`workspaceScope`＝wechat，`form`＝article，来源“GEO 获客”），不另存；用户在作品页删掉的不会再出现，GEO 原文不受影响。
+- 发布交对应板块：公众号用这篇的正文新建公众号排版工作流（作品页“转去公众号排版”，或读全文后 `manage_wechat_workflow` 的 `create_workflow` 再 `set_html`），交[公众号运营](../../../../wechat-content-operations/SKILL.md)排版、推草稿箱、发布（各要授权）；小红书交[小红书运营](../../../../xiaohongshu-operations/SKILL.md)改写成图文笔记，在小红书画布里做；其他平台按[自有账号与官网发布](../../06-投放与发布/自有渠道发布/自有账号与官网发布.md)，用户手动发布后在作品页勾选“已发送”。
 - 发布后记录链接和日期，进复测的内容清单。

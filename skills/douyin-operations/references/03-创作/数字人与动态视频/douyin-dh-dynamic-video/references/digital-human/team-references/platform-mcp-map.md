@@ -36,7 +36,7 @@
 - `manage_growth_reports` — 增长报告、半年规划、营销日历、选题库、素材库
 - `manage_douyin_video_production` — 抖音视频生产（TTS / 数字人 / RunningHub / 广告预审）
 - `manage_wechat_workflow` — 公众号工作流
-- `manage_xiaohongshu_video` — 小红书视频
+- 小红书：只做图文笔记，用小红书画布 `xiaohongshu_workbench_read`／`xiaohongshu_workbench_write`（2.12.0 起没有小红书视频工具）
 
 ---
 

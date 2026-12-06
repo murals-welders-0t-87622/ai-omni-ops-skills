@@ -2,7 +2,7 @@
 name: platform-lead-operations
 description: 平台获客的完整流程：判断是否适用、从企业信息源和本地数据检索、核实联系方式与经营范围、去重分层、交接销售或商务、复盘。用户提到找企业客户、查企查查、找新开的店、找同城商家或异业伙伴、找探店达人时使用；具体方法在本技能 references 内按环节读取。
 metadata:
-  version: "2.3.1"
+  version: "2.12.0"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---
