@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "from": "2.8.0",
+  "to": "2.9.0",
+  "added": [
+    "douyin-operations/02-选题/流量型/实拍+AI剪辑",
+    "douyin-operations/02-选题/需求型/实拍+AI剪辑",
+    "douyin-operations/02-选题/专业型/实拍+AI剪辑",
+    "douyin-operations/02-选题/案例型/实拍+AI剪辑",
+    "douyin-operations/02-选题/转化型/实拍+AI剪辑",
+    "douyin-operations/03-创作/实拍+AI剪辑",
+    "douyin-operations/douyin-realshoot-script-shotlist",
+    "douyin-operations/douyin-realshoot-footage-selection",
+    "douyin-operations/douyin-realshoot-ai-edit",
+    "douyin-operations/03-创作/剪辑工作台精剪",
+    "douyin-operations/douyin-workbench-fine-edit",
+    "douyin-operations/03-创作/素材采集",
+    "douyin-operations/douyin-licensed-material-finder"
+  ],
+  "rule": "2.9.0 只新增节点，不删除、不改名、不改编号（用户 12-06 要求）。选题五类内容任务（02-选题/流量型、需求型、专业型、案例型、转化型）下各加一个六级「实拍+AI剪辑」，与原有呈现形式并列；创作二（03-创作/video-creation）下新增三个五级：实拍+AI剪辑（三项主工艺）、剪辑工作台精剪（一项主工艺）、素材采集（一项主工艺）。品牌对已有编号的补充、改写、停用不受影响。",
+  "mapping": []
+}

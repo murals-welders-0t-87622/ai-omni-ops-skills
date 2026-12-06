@@ -5229,7 +5229,7 @@
       "title": "同城品牌商家抖音短视频策划资料包（付费课程整理稿）：营销策划方案、七日日历、选题、复盘与资产沉淀",
       "readAt": "2026-12-06",
       "status": "adapted-methods",
-      "coverage": "资料包 23 个文件全部通读：技能说明（SKILL.md）、AI Agent 执行 SOP、同城品牌商家抖音短视频获客方法论（32 节）、同城商家短视频选题库模板、周复盘表与数据看板字段表、脚本模板库、某烘焙连锁品牌的抖音营销策划方案（只读取通用做法），以及 reference_document 00–15 共 16 份专题提炼（定位与人设、爆款原创工作流与选题、表达基本功、数据复盘与漏斗、信息效率、钩子、骨架、情绪刺点、情境化与导演表达、叙事时间、本地生活、直播与投流、用户产品与营销、强 IP 训练营、AI 工具与变现）。",
+      "coverage": "资料包 23 个文件全部通读：技能说明（SKILL.md）、AI Agent 执行 SOP、同城品牌商家抖音短视频获客方法论（32 节）、同城商家短视频选题库模板、周复盘表与数据看板字段表、脚本模板库、某烘焙连锁品牌的抖音营销策划方案（只读取通用做法），以及 reference_document 00–15 共 16 份专题提炼（定位与人设、爆款原创工作流与选题、表达基本功、数据复盘与漏斗、信息效率、钩子、骨架、情绪刺点、情境化与导演表达、叙事时间、本地生活、直播与投流、用户产品与营销、强 IP 训练营、AI 工具与变现）。 2.9.0 为实拍+AI剪辑复读：方法论第九、十一、十二、十三节，脚本模板库全文，reference_document 03、05、06、07、08、09、10、11、14。",
       "distribution": "来源是付费课程的整理稿（用户 12-06 决定）：公开库只放本库自己的提炼和重写，不收原文、原句模板和示例题；该品牌方案中的品牌名、门店数、价格、竞品名、报告数据和选题原句一律不收。同时删除库内旧的课程原文抽取（douyin-positioning、douyin-commerce-local、douyin-topic-method 和 douyin-script-structure 的原文部分），其中仍有效的方法以本库的话并入下列文件。",
       "adopted": [
         "判断顺序：订单（有效客资）价值 > 信任价值 > 相关性 > 可看性 > 表达技巧；账号在生意里的五个角色",
@@ -5245,7 +5245,8 @@
         "发布与承接：按消费场景定时段、标题与钩子同口径、承接三层、评论区与门店协同、直播和投流只出建议",
         "复盘：内容、信任、转化三层指标、漏斗六段诊断、每周十二问、看板四层、线索与失单、继续做／停止做／优化做",
         "素材仓的分类与原子化 → 品牌素材库八个文件夹和证据卡片；复盘标签 → 案例入选类型",
-        "任务卡六字段（目标、输入、规则、输出、质检、确认点）作为新节点的写法"
+        "任务卡六字段（目标、输入、规则、输出、质检、确认点）作为新节点的写法",
+        "2.9.0：脚本系统（五段结构、钩子、骨架、情绪刺点、具体表达）、拍摄系统（六类长期画面、景别分工、空间与过程镜头、人物表现、拍摄检查）、剪辑系统（前三秒、去废话、提重点、保真实、做层次、保节奏、字幕与音乐原则）、脚本模板库的脚本卡字段与镜头配套、情境化与导演表达、时间组织（结果前置、顺序、对比穿插、关键片段）、本地生活与强 IP 的信任先行 → 选题五类内容任务的「实拍+AI剪辑」六级与创作二「实拍+AI剪辑」三项工艺（只取结构，自行重写，承接仍不用私信）"
       ],
       "adoptions": [
         "skills/douyin-operations/references/01-策略/营销策划方案/douyin-marketing-plan/正文.md",
@@ -5263,7 +5264,16 @@
         "skills/douyin-operations/references/05-数据复盘/目标与链路复盘.md",
         "skills/douyin-operations/references/05-数据复盘/周复盘表与数据字段.md",
         "skills/douyin-operations/references/05-数据复盘/资产沉淀/douyin-case-library/正文.md",
-        "skills/douyin-operations/references/05-数据复盘/资产沉淀/douyin-brand-material-library/正文.md"
+        "skills/douyin-operations/references/05-数据复盘/资产沉淀/douyin-brand-material-library/正文.md",
+        "skills/douyin-operations/references/02-选题/流量型/实拍+AI剪辑.md",
+        "skills/douyin-operations/references/02-选题/需求型/实拍+AI剪辑.md",
+        "skills/douyin-operations/references/02-选题/专业型/实拍+AI剪辑.md",
+        "skills/douyin-operations/references/02-选题/案例型/实拍+AI剪辑.md",
+        "skills/douyin-operations/references/02-选题/转化型/实拍+AI剪辑.md",
+        "skills/douyin-operations/references/03-创作/实拍+AI剪辑/目录.md",
+        "skills/douyin-operations/references/03-创作/实拍+AI剪辑/douyin-realshoot-script-shotlist/正文.md",
+        "skills/douyin-operations/references/03-创作/实拍+AI剪辑/douyin-realshoot-footage-selection/正文.md",
+        "skills/douyin-operations/references/03-创作/实拍+AI剪辑/douyin-realshoot-ai-edit/正文.md"
       ],
       "notAdopted": [
         "原文、原句模板、示例选题和示例脚本（只学结构，自行重写）",
@@ -5275,6 +5285,104 @@
         "未经验证的经营效果和行业数据"
       ],
       "verification": "文档通读与本库方法对照；新节点按技能库校验脚本和单元测试检查结构与链接；未在真实品牌上走通“营销策划方案 → 七日日历 → 制作 → 发布 → 复盘 → 案例入选”。"
+    },
+    {
+      "id": "workbuddy-video-editor-20261206",
+      "kind": "workbuddy-skill",
+      "title": "视频剪辑小助手（video-editor 1.0.0，作者张天喵）整合：剪辑工作台精剪的剪辑顺序、声音、字幕、画面、转场特效、导出与排障",
+      "readAt": "2026-12-06",
+      "status": "adapted-methods",
+      "license": "原包没有许可文件；来源 WorkBuddy 技能市场（免费）",
+      "coverage": "SKILL.md 与 references 全部 10 篇（editing-workflow、essential-cuts、audio-sound、color-grade、subtitles-text、effects-advanced、export-delivery、tool-selection、troubleshooting、ffmpeg-cli）全文核读。",
+      "distribution": "用户 2026-12-06 提供并要求整合（决策清单第 95 条：用户提供的技能可以完整使用），保留作者与来源；按本系统剪辑工作台的 MCP 工具重写，不收剪映、PR、达芬奇的菜单操作和命令行配方原文。",
+      "adopted": [
+        "七步剪辑顺序与“先结构后细节”，字幕先于转场、叠加顺序",
+        "节奏（快切与慢镜的时长）、转场一种为主、特效与花字的分寸、匹配剪接",
+        "音频三层、人声与背景音乐的音量关系、闪避、降噪适度、音乐与字体版权提醒",
+        "字幕样式（描边、字号、位置、强调色）与识别后逐句核对",
+        "画面“先统一再风格”、肤色保护、不过度饱和",
+        "导出的分辨率、帧率、码率、编码与平台比例；导出前完整预览",
+        "黑边、音画不同步、导出失败、字幕错位的排查和“先降复杂度”的二分法"
+      ],
+      "adoptions": [
+        "skills/douyin-operations/references/03-创作/剪辑工作台精剪/目录.md",
+        "skills/douyin-operations/references/03-创作/剪辑工作台精剪/douyin-workbench-fine-edit/正文.md",
+        "skills/douyin-operations/references/03-创作/剪辑工作台精剪/douyin-workbench-fine-edit/references/精剪工艺要点.md",
+        "skills/douyin-operations/references/03-创作/剪辑工作台精剪/douyin-workbench-fine-edit/references/排障与交付检查.md",
+        "skills/douyin-operations/references/03-创作/剪辑工作台精剪/douyin-workbench-fine-edit/references/来源说明.md",
+        "skills/douyin-operations/references/03-创作/实拍+AI剪辑/douyin-realshoot-ai-edit/正文.md"
+      ],
+      "notAdopted": [
+        "剪辑软件选型建议（本系统固定用画布和剪辑工作台）",
+        "剪映、PR、达芬奇、FCPX 的具体菜单步骤",
+        "ffmpeg 批处理配方（本系统不在用户电脑上自行跑命令行剪辑）",
+        "去水印操作（不处理他人作品的水印）"
+      ],
+      "verification": "文档核读与本库对照；工作台工具名取自 Windows 1.0.45 集成版源码；未在已安装工作台的真实品牌上跑通一次精剪导出。"
+    },
+    {
+      "id": "skillhub-jilaoshi-video-workflow-20261206",
+      "kind": "workbuddy-skill",
+      "title": "自动混剪视频完整制作工作流（jilaoshi-video-workflow 1.0.0，SkillHub 发布者 user_51873b1f）整合：口播时间线、镜头表、素材唯一不循环、字幕逐字核对、交付检查",
+      "readAt": "2026-12-06",
+      "status": "adapted-methods",
+      "license": "原包没有许可文件；SkillHub @user_51873b1f/jilaoshi-video-workflow（ownerId 604637）",
+      "coverage": "SKILL.md，references 的 production-workflow、templates、delivery-checklist、runtime-and-tools、jianying-draft 全文，scripts 的 check_runtime、create_episode、validate_captions、validate_shotlist 通读。",
+      "distribution": "用户 2026-12-06 提供并要求整合（决策清单第 95 条），保留来源；只取与账号无关的生产规矩，按本系统画布、剪辑工作台和素材授权规则重写；脚本未收录。",
+      "adopted": [
+        "口播是时间线唯一骨架；先排完整镜头表再找素材",
+        "一个镜头一个独立素材，不循环、不倒放凑时长、不冻帧；短素材只放慢一次",
+        "字幕识别只取时间、文字取确认稿，连起来逐字核对；统一字号",
+        "人声在前、背景音乐闪避、响度目标约 −16 到 −14 LUFS、峰值不超过 −1 dBFS",
+        "按内容去重、每条记来源页和许可说明",
+        "缺一个可选部件不阻断成片，只报告缺的那一项；交可继续编辑的工程"
+      ],
+      "adoptions": [
+        "skills/douyin-operations/references/03-创作/实拍+AI剪辑/目录.md",
+        "skills/douyin-operations/references/03-创作/实拍+AI剪辑/douyin-realshoot-footage-selection/正文.md",
+        "skills/douyin-operations/references/03-创作/实拍+AI剪辑/douyin-realshoot-ai-edit/正文.md",
+        "skills/douyin-operations/references/03-创作/剪辑工作台精剪/douyin-workbench-fine-edit/正文.md",
+        "skills/douyin-operations/references/03-创作/剪辑工作台精剪/douyin-workbench-fine-edit/references/精剪工艺要点.md",
+        "skills/douyin-operations/references/03-创作/剪辑工作台精剪/douyin-workbench-fine-edit/references/排障与交付检查.md",
+        "skills/douyin-operations/references/03-创作/剪辑工作台精剪/douyin-workbench-fine-edit/references/来源说明.md",
+        "skills/douyin-operations/references/03-创作/素材采集/douyin-licensed-material-finder/正文.md"
+      ],
+      "notAdopted": [
+        "账号专属版式（3:4 黑底、4:3 画窗、黑金封面、指定字体与配乐）",
+        "全网搜索并下载名人采访等平台视频、画面标“来源网络”的做法（不用未授权的平台视频和他人作品）",
+        "剪映草稿生成与同步（改为剪辑工作台工程）",
+        "在用户电脑上用 yt-dlp、ffmpeg 下载、裁切、合成"
+      ],
+      "verification": "文档与脚本核读；规矩写进工艺正文；未运行原脚本，未在真实品牌上跑通。"
+    },
+    {
+      "id": "skillhub-video-material-finder-20261206",
+      "kind": "workbuddy-skill",
+      "title": "剪辑素材下载助手（video-material-finder 1.0.2，SkillHub 发布者 user_e6122faf）整合：网络授权素材采集",
+      "readAt": "2026-12-06",
+      "status": "adapted-methods",
+      "license": "原包没有许可文件；SkillHub @user_e6122faf/video-material-finder（ownerId 548709）",
+      "coverage": "SKILL.md 与 references/sources.md 全文核读。",
+      "distribution": "用户 2026-12-06 提供并要求整合（决策清单第 95 条），保留来源；平台名单与许可要点改写为中文对照表，并注明以平台当前许可页为准。",
+      "adopted": [
+        "免费可商用、无需署名的平台优先，需署名的默认不搜，付费平台只给入口和价格",
+        "先预览再下载；每条标许可类型；可识别人脸、商标的商用风险",
+        "中英关键词转换与逐级放宽（完整词 → 核心词 → 上位词），结果少时逐平台说明并给替代方案",
+        "许可类型速查（CC0、平台许可、CC BY、CC BY-SA、NC、仅编辑用途）"
+      ],
+      "adoptions": [
+        "skills/douyin-operations/references/03-创作/素材采集/目录.md",
+        "skills/douyin-operations/references/03-创作/素材采集/douyin-licensed-material-finder/正文.md",
+        "skills/douyin-operations/references/03-创作/素材采集/douyin-licensed-material-finder/references/素材平台与许可.md",
+        "skills/douyin-operations/references/05-数据复盘/资产沉淀/douyin-brand-material-library/正文.md",
+        "skills/douyin-operations/references/01-策略/营销日历/素材调用与缺口.md"
+      ],
+      "notAdopted": [
+        "固定返回 5–10 条结果和分平台大表的展示格式（改为按剪辑表缺口按需找）",
+        "使用素材分发网络的临时直链（只从详情页下载）",
+        "把素材用作本品牌证据画面（证据只用本品牌实拍）"
+      ],
+      "verification": "文档核读；平台许可要点未逐一重新打开平台许可页核对，正文要求每次使用前核对；未实际搜索下载入库。"
     }
   ]
 }

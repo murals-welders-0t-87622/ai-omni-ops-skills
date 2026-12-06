@@ -20,7 +20,7 @@
 
 ## 数量
 
-2.8.0 共 483 个节点：
+2.9.0 共 496 个节点：
 
 | 层级 | 含义 | 节点数 |
 |---|---|---|
@@ -28,8 +28,17 @@
 | 二级 | 经营统筹、公域获客、私域复购、电商板块、系统与支持 | 5 |
 | 三级 | 各技能（统筹、12 个经营板块、公共支撑） | 16 |
 | 四级 | 板块内的环节（统筹、策略、选题、创作、发布承接、复盘等） | 58 |
-| 五级 | 环节下的分类或子环节 | 107 |
-| 六级 | 工艺、方法资料和原专家规程 | 296 |
+| 五级 | 环节下的分类或子环节 | 110 |
+| 六级 | 工艺、方法资料和原专家规程 | 306 |
+
+2.9.0 抖音／视频号只新增、不删除、不改编号（新增清单见 `node-mapping-2.8.0.json`）：
+
+| 环节 | 五级 | 新的六级节点 |
+|---|---|---|
+| 选题 | `douyin-operations/02-选题/流量型`、`需求型`、`专业型`、`案例型`、`转化型`（不变） | 各加一个 `douyin-operations/02-选题/<内容任务>/实拍+AI剪辑`，组合由 16 个变为 21 个 |
+| 创作二 | `douyin-operations/03-创作/实拍+AI剪辑`（新） | `douyin-operations/douyin-realshoot-script-shotlist`、`douyin-operations/douyin-realshoot-footage-selection`、`douyin-operations/douyin-realshoot-ai-edit`（主工艺） |
+| 创作二 | `douyin-operations/03-创作/剪辑工作台精剪`（新） | `douyin-operations/douyin-workbench-fine-edit`（主工艺） |
+| 创作二 | `douyin-operations/03-创作/素材采集`（新） | `douyin-operations/douyin-licensed-material-finder`（主工艺） |
 
 2.8.0 抖音／视频号的变化（旧编号去处见 `node-mapping-2.7.0.json`）：
 

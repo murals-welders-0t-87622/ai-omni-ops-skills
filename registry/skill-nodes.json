@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.8.0",
-  "generatedFrom": "六级导航 v2.8：抖音／视频号的策略、选题、复盘重构——策略分目标与排兵布阵、营销策划方案（十四章）、七日营销日历；选题按五类内容任务 × 呈现形式两级（16 个组合）；复盘新增资产沉淀（案例入选、品牌素材库更新）；删除原专家规程、注册表、治理文档和课程原文抽取；一级「品牌增长案例库」改名「企业原理案例」",
+  "version": "2.9.0",
+  "generatedFrom": "六级导航 v2.9：抖音／视频号新增「实拍+AI剪辑」——选题五类内容任务下各加一个「实拍+AI剪辑」六级（组合由 16 个变 21 个）；创作二新增三个五级：实拍+AI剪辑（拍摄脚本与分镜、实拍素材整理与选段、AI 剪辑成片）、剪辑工作台精剪、素材采集（网络授权素材采集）；策略按品牌制作配比（AI 与实拍、是否精剪）给每条日历条目分制作路线。只新增，不删除、不改编号。",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
     "二级": 5,
     "三级": 16,
     "四级": 58,
-    "五级": 107,
-    "六级": 296
+    "五级": 110,
+    "六级": 306
   },
   "nodes": [
     {
@@ -185,9 +185,9 @@
       "title": "抖音／视频号运营",
       "type": "技能",
       "path": "douyin-operations/SKILL.md",
-      "version": "2.8.0",
+      "version": "2.9.0",
       "summary": "抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。",
-      "sha256": "c0ee24b6ad7d0e82d428cebfc13529a1ed6da947a36678ca4fbde27a0d56aa09"
+      "sha256": "6d4ee31568cb55e9dc7e81cd56334795edb75e9fa2e19a2e586b0f6e9846bb7d"
     },
     {
       "id": "douyin-operations/00-统筹",
@@ -240,9 +240,9 @@
       "title": "中台工具现行清单",
       "type": "方法资料",
       "path": "douyin-operations/references/00-统筹/中台工具现行清单.md",
-      "version": "2.8.0",
+      "version": "2.9.0",
       "summary": "本板块相关的中台工具：品牌资料、采集、营销策划方案、七日营销日历、案例库、知识库（品牌素材库、客户需求库）、制作、发布、复盘，以及调用要点。",
-      "sha256": "f9a251678f1b59eeebe36451e861927ea0f6ead6469e7ce305939f7f400b5658"
+      "sha256": "f0f95a3ac4a5b34aed06ce09d4031cbf718fbcf224850c2d6e0ea757437c2d7e"
     },
     {
       "id": "douyin-operations/01-策略",
@@ -262,9 +262,9 @@
       "title": "目标倒推与内容排兵布阵",
       "type": "主工艺",
       "path": "douyin-operations/references/01-策略/目标倒推与内容排兵布阵.md",
-      "version": "2.8.0",
-      "summary": "策略第一步：从有效客资目标倒推播放和每周条数，分给需求、流量、专业、案例、转化五类内容，定比例、主看指标、呈现形式和推荐工艺，定视频复刻和案例复用条数（默认各 20%，分开算）。",
-      "sha256": "f50cda62c5722fd626a6b428945fab3e048fef2ed1ea197505a1e355a0d57b9d"
+      "version": "2.9.0",
+      "summary": "策略第一步：从有效客资目标倒推播放和每周条数，分给需求、流量、专业、案例、转化五类内容，定比例、主看指标、呈现形式和推荐工艺，定视频复刻和案例复用条数（默认各 20%，分开算）；按品牌制作配比给每条分制作路线（AI 生成、数字人、AI 混剪、实拍+AI剪辑）和是否精剪。",
+      "sha256": "50b347a977924f6df1b828af330e6689f658efc3359026b715f455d34809343e"
     },
     {
       "id": "douyin-operations/content-decomposition",
@@ -284,9 +284,9 @@
       "title": "目标与排兵布阵",
       "type": "分类",
       "path": "douyin-operations/references/01-策略/目标与排兵布阵/目录.md",
-      "version": "2.8.0",
+      "version": "2.9.0",
       "summary": "策略第一步：从有效客资目标倒推每周条数，分给五类内容任务，配呈现形式和推荐工艺，定视频复刻和案例复用条数；拆解对标作品。",
-      "sha256": "49f9469e3ae62cbe870bc0f5317cae63614c46c8dbead12d51bcc1c86b26b291"
+      "sha256": "9b9efe32cefd832824ab12c79d0c0e9659c1f4f8eabbddc3620735a83ee86d3d"
     },
     {
       "id": "douyin-operations/01-策略/营销策划方案",
@@ -306,9 +306,9 @@
       "title": "营销策划方案",
       "type": "主工艺",
       "path": "douyin-operations/references/01-策略/营销策划方案/douyin-marketing-plan/正文.md",
-      "version": "2.8.0",
+      "version": "2.9.0",
       "summary": "抖音／视频号营销策划方案。从板块任务书、经营台账、知识库、采集数据和案例库出发，按十四章写出可执行的方案：本期目标与排兵布阵、商业诊断、用户洞察、竞品扫描、定位与人设、内容战略与栏目、选题方向与案例复用、表达策略、发布承接、直播与投流建议、七日排期框架、复盘机制、风险与待确认项；分章生成、逐章回读，存回中台后交七日营销日历。",
-      "sha256": "bb0b631869d35cb24644781779a5a28580b34df16333963276cbb8cdc2c9b86a"
+      "sha256": "3ddd4ac3017e4679397aa58f012b454932fd8672dc122b31ee17bd91e86c9931"
     },
     {
       "id": "douyin-operations/01-策略/营销策划方案/商业诊断与用户洞察",
@@ -394,9 +394,9 @@
       "title": "七日营销日历",
       "type": "主工艺",
       "path": "douyin-operations/references/01-策略/营销日历/douyin-calendar-7day/正文.md",
-      "version": "2.8.0",
+      "version": "2.9.0",
       "summary": "七日营销日历。读已确认的营销策划方案和上一期复盘动作，算本期条数和五类配比，依次排案例复用、视频复刻和原创条目，逐条填素材引用和缺口，做完整性检查后交用户确认；节点期按预热、选择、转化、回响四段排。",
-      "sha256": "886ac18bd367555863ce785f2800103ea2864c4f3c9b96b815a994a763a02581"
+      "sha256": "13bbe2536f260b855ec2d0246cb1c7f35cf332ae9677bfe442da87983d3eddae"
     },
     {
       "id": "douyin-operations/01-策略/营销日历/案例复用与变体",
@@ -416,9 +416,9 @@
       "title": "素材调用与缺口",
       "type": "方法资料",
       "path": "douyin-operations/references/01-策略/营销日历/素材调用与缺口.md",
-      "version": "2.8.0",
+      "version": "2.9.0",
       "summary": "每条日历条目的所需素材先在品牌素材库检索，按授权、有效期、隐私三项筛，标已有、需制作或需拍摄；需拍摄的集中安排并写负责人和日期；写进日历的引用格式。",
-      "sha256": "a9ed41b92abc5687ded9744f36dd8ba6a7f5ca1908ab90a5c277b5d1ec0c02cf"
+      "sha256": "4e957e96eae49a1868583aad3eeb38827b8a99b5c30a4c1e0cdbcd57eaedf8fd"
     },
     {
       "id": "douyin-operations/02-选题",
@@ -427,9 +427,9 @@
       "title": "选题环节",
       "type": "环节",
       "path": "douyin-operations/references/02-选题/目录.md",
-      "version": "2.8.0",
+      "version": "2.9.0",
       "summary": "这一环节把方案和日历变成一张张能直接开工的制作单：先定内容任务（流量、需求、专业、案例、转化），再在这一类下选呈现形式；选题来源先查案例库和客户需求库，七维评分，写进营销日历。",
-      "sha256": "c7fd95187094da03ceb18cfc2940219a83cfad8fefd5707f4156acfec0c10b1d"
+      "sha256": "21bfd2d04cc42a498c63747be18239ac9f4d93bd5de58b33eb3d58488a3848a8"
     },
     {
       "id": "douyin-operations/02-选题/流量型",
@@ -438,9 +438,9 @@
       "title": "流量型",
       "type": "分类",
       "path": "douyin-operations/references/02-选题/流量型/目录.md",
-      "version": "2.8.0",
-      "summary": "获得流量势能的选题：奇观或冲突开头、中段反转、品牌在戏里；可选创意剧情视频、剧情短片、超现实视觉广告、逐镜复刻。",
-      "sha256": "ac502ac870483e89dc87d598c8cb4e9400e64a92686343a5dc96c8839829691e"
+      "version": "2.9.0",
+      "summary": "获得流量势能的选题：奇观或冲突开头、中段反转、品牌在戏里；可选创意剧情视频、剧情短片、超现实视觉广告、逐镜复刻、实拍+AI剪辑。",
+      "sha256": "e0f3c6f9792230448753cd0c82727c4ed3bc3442a857a2ec21064b5b1df9b2b7"
     },
     {
       "id": "douyin-operations/02-选题/流量型/创意剧情视频",
@@ -487,15 +487,26 @@
       "sha256": "f53a40212175ff1d7449566e3e66ab5d4f962c696bac1329a130b7f01bbca4b1"
     },
     {
+      "id": "douyin-operations/02-选题/流量型/实拍+AI剪辑",
+      "level": "六级",
+      "parent": "douyin-operations/02-选题/流量型",
+      "title": "实拍+AI剪辑",
+      "type": "方法资料",
+      "path": "douyin-operations/references/02-选题/流量型/实拍+AI剪辑.md",
+      "version": "2.9.0",
+      "summary": "流量型 × 实拍+AI剪辑：门店和人身上真实的奇观与反差（工作里最有画面感的一刻、人物反差、真实实验、情绪场景）；钩子、结构、必拍镜头、指标和交给创作二的字段。",
+      "sha256": "be899c40c4938556062551c3e783a97ad6517b5590a16d9c150d226fa9d1c64b"
+    },
+    {
       "id": "douyin-operations/02-选题/需求型",
       "level": "五级",
       "parent": "douyin-operations/02-选题",
       "title": "需求型",
       "type": "分类",
       "path": "douyin-operations/references/02-选题/需求型/目录.md",
-      "version": "2.8.0",
-      "summary": "找到客户的选题：从客户需求库和搜索词里挑一个真实问题，一条只回答一个，关键词进标题和前两句；可选数字人与动态视频、科普讲解。",
-      "sha256": "34aae61d87756aa3a546339a9adfd49ac47ca07af127c9d4070ecc452d5a941f"
+      "version": "2.9.0",
+      "summary": "找到客户的选题：从客户需求库和搜索词里挑一个真实问题，一条只回答一个，关键词进标题和前两句；可选数字人与动态视频、科普讲解、实拍+AI剪辑。",
+      "sha256": "f2a46ea12b7ffd35730fcbceea16bef9306750ce8243970a209f85670a5ae20e"
     },
     {
       "id": "douyin-operations/02-选题/需求型/数字人与动态视频",
@@ -520,15 +531,26 @@
       "sha256": "6362eb60914ed79bc9f85173d101a3aa624e38b56e4fd4f219ca8843dcc19301"
     },
     {
+      "id": "douyin-operations/02-选题/需求型/实拍+AI剪辑",
+      "level": "六级",
+      "parent": "douyin-operations/02-选题/需求型",
+      "title": "实拍+AI剪辑",
+      "type": "方法资料",
+      "path": "douyin-operations/references/02-选题/需求型/实拍+AI剪辑.md",
+      "version": "2.9.0",
+      "summary": "需求型 × 实拍+AI剪辑：真人站在现场回答一个客户在搜的问题，拿实物指给你看，关键词进标题和前两句；钩子、结构、必拍镜头、指标和交接字段。",
+      "sha256": "81194d214a22b374f8b17c14f14965c3842ceb3e6a6e55a585dd48cfc25cba1b"
+    },
+    {
       "id": "douyin-operations/02-选题/专业型",
       "level": "五级",
       "parent": "douyin-operations/02-选题",
       "title": "专业型",
       "type": "分类",
       "path": "douyin-operations/references/02-选题/专业型/目录.md",
-      "version": "2.8.0",
-      "summary": "证明能力、守住价格的选题：误区、对比、标准、判断逻辑，看完能学会一招；可选科普讲解、数字人与动态视频。",
-      "sha256": "9ddab1a7d3cabe5172d8655a4e66843a46c26c405f50c1f6180975a3260ae601"
+      "version": "2.9.0",
+      "summary": "证明能力、守住价格的选题：误区、对比、标准、判断逻辑，看完能学会一招；可选科普讲解、数字人与动态视频、实拍+AI剪辑。",
+      "sha256": "0d2d6e9165f6e6a2a227bae259b805ecbbdd207545e64d6344ffe077a7ef47bd"
     },
     {
       "id": "douyin-operations/02-选题/专业型/科普讲解",
@@ -553,15 +575,26 @@
       "sha256": "32534c36563827ac56bc8649f3160c7ef11eb362b1263359e1e010435aba6a31"
     },
     {
+      "id": "douyin-operations/02-选题/专业型/实拍+AI剪辑",
+      "level": "六级",
+      "parent": "douyin-operations/02-选题/专业型",
+      "title": "实拍+AI剪辑",
+      "type": "方法资料",
+      "path": "douyin-operations/references/02-选题/专业型/实拍+AI剪辑.md",
+      "version": "2.9.0",
+      "summary": "专业型 × 实拍+AI剪辑：在真实现场把标准做法和常见做法拍在一起比，懂行的人讲判断；钩子、骨架、必拍镜头、指标和交接字段。",
+      "sha256": "ec55f97f1ca3b47d231ca3a7f05c89a67000ba991e07cdea668006e4b75e2462"
+    },
+    {
       "id": "douyin-operations/02-选题/案例型",
       "level": "五级",
       "parent": "douyin-operations/02-选题",
       "title": "案例型",
       "type": "分类",
       "path": "douyin-operations/references/02-选题/案例型/目录.md",
-      "version": "2.8.0",
-      "summary": "建立信任的选题：真实项目、交付过程、顾客反馈和真实经营日常，先给结果；可选品牌产品宣传、剧情短片、数字人与动态视频。",
-      "sha256": "b520c5ec8926aaa74bec804a5404ed25e7e1599e9e11fd47fa83263c019d9596"
+      "version": "2.9.0",
+      "summary": "建立信任的选题：真实项目、交付过程、顾客反馈和真实经营日常，先给结果；可选品牌产品宣传、剧情短片、数字人与动态视频、实拍+AI剪辑。",
+      "sha256": "7bed938c06b86cc8f1d6bdf552feb561db7a1826550a995878a53b103d59d07f"
     },
     {
       "id": "douyin-operations/02-选题/案例型/品牌产品宣传",
@@ -597,15 +630,26 @@
       "sha256": "309112e73d3f08beebb0d86fd7258b69e10552c497dbbba188b4d34e5d9fb888"
     },
     {
+      "id": "douyin-operations/02-选题/案例型/实拍+AI剪辑",
+      "level": "六级",
+      "parent": "douyin-operations/02-选题/案例型",
+      "title": "实拍+AI剪辑",
+      "type": "方法资料",
+      "path": "douyin-operations/references/02-选题/案例型/实拍+AI剪辑.md",
+      "version": "2.9.0",
+      "summary": "案例型 × 实拍+AI剪辑：专门为一个真实项目或一位顾客去拍，起点、过程、结果都拍到，结果前置；钩子、骨架、必拍镜头、指标和交接字段。",
+      "sha256": "91c41b40b62847ce366a3c67357d2446f957e8e1a43034b36cc2f269ad261827"
+    },
+    {
       "id": "douyin-operations/02-选题/转化型",
       "level": "五级",
       "parent": "douyin-operations/02-选题",
       "title": "转化型",
       "type": "分类",
       "path": "douyin-operations/references/02-选题/转化型/目录.md",
-      "version": "2.8.0",
-      "summary": "产生咨询的选题：适合谁、包含什么、怎么交付、常见顾虑、为什么现在；可选数字人与动态视频、品牌产品宣传、带货视频、短剧带货、逐镜复刻。",
-      "sha256": "ab6bc44bcfd7479943756309d71af0ea239a62faecd666b46da6f24ba207f385"
+      "version": "2.9.0",
+      "summary": "产生咨询的选题：适合谁、包含什么、怎么交付、常见顾虑、为什么现在；可选数字人与动态视频、品牌产品宣传、带货视频、短剧带货、逐镜复刻、实拍+AI剪辑。",
+      "sha256": "0c55308ede9b3132801360bc368cde898bd23c75997cbdb76776324b1bc84cd7"
     },
     {
       "id": "douyin-operations/02-选题/转化型/数字人与动态视频",
@@ -661,6 +705,17 @@
       "version": "2.8.0",
       "summary": "转化型 × 逐镜复刻：选合格的带货或活动原作，借结构、植入本品牌产品、规避原作元素；推荐工艺和交接字段。",
       "sha256": "0b3afd36c5602945a7ef0d1490995117b337369cd938aa2f34de9c1241b509d4"
+    },
+    {
+      "id": "douyin-operations/02-选题/转化型/实拍+AI剪辑",
+      "level": "六级",
+      "parent": "douyin-operations/02-选题/转化型",
+      "title": "实拍+AI剪辑",
+      "type": "方法资料",
+      "path": "douyin-operations/references/02-选题/转化型/实拍+AI剪辑.md",
+      "version": "2.9.0",
+      "summary": "转化型 × 实拍+AI剪辑：老板或员工出镜讲清适合谁、包含什么、怎么交付、下一步做什么，画面是真实产品、门店和流程；钩子、结构、必拍镜头、指标和交接字段。",
+      "sha256": "74c4fbd1667b3d40e27f964680ca0ccdd673d4ed42dc2a6f413b787bd4471cfe"
     },
     {
       "id": "douyin-operations/02-选题/cinema-form-catalog",
@@ -1098,9 +1153,9 @@
       "title": "创作二：视频创作",
       "type": "环节",
       "path": "douyin-operations/references/03-创作/视频创作/目录.md",
-      "version": "2.7.0",
+      "version": "2.9.0",
       "summary": "文案与封面确定后，在这里选视频工艺、定方案、做画面、配音剪辑和成片自检；画布社区技能的办法按类别归纳在这里，只学方法，不收原文。",
-      "sha256": "2b6a3e004da29e4d46c7e926eb7cede682797c55648437790e1ae8714a0c03cb"
+      "sha256": "72c3d9fe5a8f0ed9ef6775267399e4b0b1039bc20d45267f6055fe81738918ee"
     },
     {
       "id": "douyin-operations/03-创作/创意剧情视频",
@@ -1653,6 +1708,94 @@
       "sha256": "24461b44955875d88348959cd0a234aafed7bb33d3589f96b71eb215bb082cec"
     },
     {
+      "id": "douyin-operations/03-创作/实拍+AI剪辑",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "实拍+AI剪辑",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/实拍+AI剪辑/目录.md",
+      "version": "2.9.0",
+      "summary": "真人实拍、在画布里 AI 剪成片：拍摄脚本与分镜（含手机拍摄指导）、实拍素材整理与选段、AI 剪辑成片；画布负责素材和简单拼接，每条都能在画布里做完。",
+      "sha256": "45e74c8bdb755c9bada7f51dbc396a97adbfa5c918628bdce1c5e75affa57daa"
+    },
+    {
+      "id": "douyin-operations/03-创作/剪辑工作台精剪",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "剪辑工作台精剪",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/剪辑工作台精剪/目录.md",
+      "version": "2.9.0",
+      "summary": "品牌选了精剪或用户要求时，用剪辑工作台（可选组件）加背景音乐、音效、花字、贴纸、转场、特效，精修字幕、混音和分轨导出；没安装时提示安装或在画布交付。",
+      "sha256": "c4c8dc83541f08cf82ea6c44973587002d3c8433997f38bbf794e70bf41d35ea"
+    },
+    {
+      "id": "douyin-operations/03-创作/素材采集",
+      "level": "五级",
+      "parent": "douyin-operations/03-创作/video-creation",
+      "title": "素材采集",
+      "type": "环节",
+      "path": "douyin-operations/references/03-创作/素材采集/目录.md",
+      "version": "2.9.0",
+      "summary": "品牌素材不够时，找有明确许可、可商用的网络视频和图片，记来源和许可，入媒体素材库并从日历和品牌素材库引用；证据画面只用本品牌实拍。",
+      "sha256": "2563843e70acf9711e360032bd425c9237cb72ba2f8361b8b0b5260d183086d9"
+    },
+    {
+      "id": "douyin-operations/douyin-licensed-material-finder",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/素材采集",
+      "title": "网络授权素材采集",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/素材采集/douyin-licensed-material-finder/正文.md",
+      "version": "2.9.0",
+      "summary": "网络授权素材采集：先查自有素材，再按免费可商用、无需署名优先的顺序在授权素材平台搜索，先预览再下载，逐条核对许可并记录来源页、作者、许可、是否署名、下载日期；绝不用平台上他人的作品；去重后入媒体素材库，登记品牌素材库卡片并回填日历；付费素材只给入口和价格。",
+      "sha256": "67163067f8c362246469aa225a800488d4530f8459fde09c6bbfb0ade5e07c50"
+    },
+    {
+      "id": "douyin-operations/douyin-workbench-fine-edit",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/剪辑工作台精剪",
+      "title": "剪辑工作台精剪",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/剪辑工作台精剪/douyin-workbench-fine-edit/正文.md",
+      "version": "2.9.0",
+      "summary": "剪辑工作台精剪：确认已安装和有剪辑权限后，从画布或品牌素材库导入原生多轨工程，按结构、包装、声音、导出精修（花字、预设与模板、贴纸、特效、转场、官方音效音乐、字幕精修），导出入品牌素材库，附字幕、混音或分轨；工作台缺的能力如实说明，不改用剪映草稿或本机命令行。",
+      "sha256": "ddf8913bae04d7e53b65b32cf8ceaebc79001f0f5cb80e54f98f086928ca8101"
+    },
+    {
+      "id": "douyin-operations/douyin-realshoot-script-shotlist",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/实拍+AI剪辑",
+      "title": "拍摄脚本与分镜",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/实拍+AI剪辑/douyin-realshoot-script-shotlist/正文.md",
+      "version": "2.9.0",
+      "summary": "实拍拍摄脚本与分镜。读制作单和创作一确认的口播稿，按五段结构写拍摄脚本，拆成分镜表和拍摄清单，附手机拍摄指导：设置、机位、景别、光线、收音、口播提词和出镜表现；交用户确认后再拍。",
+      "sha256": "b829f2e93d4d8de2a4c9ceceea444c6e0e91105547e4bc5f88449dbaea99ff8c"
+    },
+    {
+      "id": "douyin-operations/douyin-realshoot-footage-selection",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/实拍+AI剪辑",
+      "title": "实拍素材整理与选段",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/实拍+AI剪辑/douyin-realshoot-footage-selection/正文.md",
+      "version": "2.9.0",
+      "summary": "实拍素材整理与选段。检查画质、收音和方向，按分镜登记，口播选最佳条、过程镜头选完整动作段，以口播为时间线排出剪辑表，处理缺口（补拍、网络授权素材、生成补镜），隐私打码，好素材登记进品牌素材库。",
+      "sha256": "1ca95dc957e263bd342f09c367155e0bea29f8e3fc23efee759964dd69eebe1b"
+    },
+    {
+      "id": "douyin-operations/douyin-realshoot-ai-edit",
+      "level": "六级",
+      "parent": "douyin-operations/03-创作/实拍+AI剪辑",
+      "title": "AI 剪辑成片",
+      "type": "主工艺",
+      "path": "douyin-operations/references/03-创作/实拍+AI剪辑/douyin-realshoot-ai-edit/正文.md",
+      "version": "2.9.0",
+      "summary": "实拍素材的 AI 剪辑成片（在画布里完成）：真人口播做 A-roll，实拍过程和信息卡做 B-roll，开头直接进钩子，字幕一行跟口播、文字取确认稿逐字核对，人声优先，按抖音／视频号规格导出，自检后存回画布并登记作品；标了精剪的再交剪辑工作台。",
+      "sha256": "e49f98bca4f75e256262972d9c58ed926b679e4fc8d89fb56523376517e80925"
+    },
+    {
       "id": "douyin-operations/03-创作/video-creation/planning",
       "level": "六级",
       "parent": "douyin-operations/03-创作/video-creation/视频工艺总览",
@@ -1967,9 +2110,9 @@
       "title": "品牌素材库更新",
       "type": "主工艺",
       "path": "douyin-operations/references/05-数据复盘/资产沉淀/douyin-brand-material-library/正文.md",
-      "version": "2.8.0",
+      "version": "2.9.0",
       "summary": "把用户上传、作品片段和门店回传的素材拆成一条条事实与证据卡片，写进品牌增长知识库下的「品牌素材库」（一条素材一篇文档，引用媒体素材库，全品牌共用），写清分类、媒体引用、授权状态、隐私、有效期和使用记录；顾客问题进客户需求库。",
-      "sha256": "dc027226062e20925f814f4b25c4a145cf97d573f9aae703d70cc4b85ce13de1"
+      "sha256": "d18e41f0d28d6b5af15308e8efd9f6303fd970c864bc0059bdc023efb9bbdf4d"
     },
     {
       "id": "douyin-operations/content-task-film-spec",
