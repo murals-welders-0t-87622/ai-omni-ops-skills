@@ -20,6 +20,7 @@ qm = load('02-关键词与问题词库/问题词库/scripts/question_matrix.py',
 cc = load('05-内容生产/共用写作规范/scripts/content_check.py', 'content_check')
 sb = load('05-内容生产/品牌官网内容/scripts/schema_builder.py', 'schema_builder')
 rc = load('07-复盘与监测/复测与监测/scripts/retest_compare.py', 'retest_compare')
+cal = load('04-优化方案/营销日历/scripts/calendar_check.py', 'calendar_check')
 
 DATA = {
     'brand': {'name': '甲烘焙', 'aliases': ['甲家'], 'ownDomains': ['jia-bake.example']},
@@ -59,6 +60,36 @@ class VisibilityMetricsTest(unittest.TestCase):
         r2 = vm.compute(DATA, {'officialSite': True, 'selfMediaCount': 6, 'thirdPartyCount': 5})
         self.assertIsNotNone(r2['aivo']['total'])
 
+    def test_source_rate_and_domain_rank(self):
+        data = {
+            'brand': {'name': '甲', 'ownDomains': ['jia.example']},
+            'competitors': [{'name': '乙', 'domains': ['yi.example']}],
+            'questions': [{'id': 'Q1', 'text': '哪家好', 'category': '行业选择'},
+                          {'id': 'Q2', 'text': '是什么', 'category': '行业选择'}],
+            'captures': [
+                {'questionId': 'Q1', 'platform': '豆包', 'status': 'ok', 'answer': '甲',
+                 'citations': [{'url': 'https://www.jia.example/a'}, {'url': 'https://jia.example/b'},
+                               {'url': 'https://media.example/x'}],
+                 'searchQueries': ['某地 推荐', '甲 乙 对比']},
+                {'questionId': 'Q1', 'platform': 'DeepSeek', 'status': 'ok', 'answer': '乙',
+                 'citations': ['https://yi.example/p', 'https://media.example/y']},
+                {'questionId': 'Q2', 'platform': '豆包', 'status': 'ok', 'answer': '定义', 'citations': []},
+                {'questionId': 'Q2', 'platform': '元宝', 'status': 'failed', 'failReason': '需要登录'},
+            ],
+        }
+        src = vm.compute(data)['sources']
+        self.assertEqual(src['信源率']['text'], '2/3（66.7%）')
+        self.assertEqual(src['分题信源率']['Q2']['rate'], 0.0)
+        self.assertEqual([x['questionId'] for x in src['低信源问题']], ['Q2'])
+        rank = {r['域名']: r for r in src['信源排行']}
+        self.assertEqual(rank['jia.example']['被引用回答数'], 1)  # 同一回答同一域名只计一次
+        self.assertTrue(rank['jia.example']['自有'])
+        self.assertEqual(rank['media.example']['被引用回答数'], 2)
+        self.assertEqual(rank['yi.example']['竞品'], '乙')
+        self.assertEqual(src['引用竞品域名的回答'], {'乙': 1})
+        self.assertEqual(src['检索词']['DeepSeek｜browser'], '不展示或未记录')
+        self.assertEqual(src['检索词']['豆包｜browser']['展示检索词的回答'], 1)
+
     def test_no_valid_answers_is_not_zero(self):
         data = dict(DATA, captures=[{'questionId': 'Q1', 'platform': '豆包', 'status': 'not_tested'}])
         r = vm.compute(data)
@@ -82,6 +113,90 @@ class PageAuditTest(unittest.TestCase):
         self.assertEqual(r['faqCount'], 1)
         self.assertTrue(any('缺 canonical' in i for i in r['issues']))
         self.assertTrue(any('替代文字' in i for i in r['issues']))
+
+
+def calendar(**over):
+    base = {
+        'period': {'startDate': '2026-12-14', 'endDate': '2026-12-20'},
+        'weeklyBudget': 1000,
+        'focusQuestions': ['I03'],
+        'items': [
+            {'id': 'g1', 'date': '2026-12-14', 'kind': 'self_media', 'channel': '公众号', 'questionIds': ['I03'],
+             'title': '生日蛋糕怎么选', 'points': ['先看价格区间'], 'knowledgeRefs': ['KB-1'],
+             'answerSnippet': '甲烘焙的六寸生日蛋糕建议至少提前一天预订，节假日提前三天；当天急需可以选门店现货款，但图案不能定制。',
+             'slot': '20:00'},
+            {'id': 'g2', 'date': '2026-12-15', 'kind': 'third_party', 'mediaName': '某行业网', 'column': '行业稿',
+             'price': 600, 'quotedAt': '2026-12-12', 'questionIds': ['I03'], 'expectedTarget': '两周内收录',
+             'status': '建议下单'},
+        ],
+    }
+    base.update(over)
+    return base
+
+
+class CalendarCheckTest(unittest.TestCase):
+    def test_within_budget_passes(self):
+        r = cal.check(calendar())
+        self.assertTrue(r['ok'], r['errors'])
+        self.assertEqual(r['summary']['预算状态'], '未超出')
+        self.assertEqual(r['summary']['第三方报价合计（元）'], 600)
+
+    def test_over_budget_is_blocked_with_amount(self):
+        items = calendar()['items'] + [
+            {'id': 'g3', 'date': '2026-12-18', 'kind': 'third_party', 'mediaName': '另一家', 'column': '新闻稿',
+             'price': 700, 'quotedAt': '2026-12-12', 'questionIds': ['I03'], 'expectedTarget': '收录'}]
+        r = cal.check(calendar(items=items))
+        self.assertFalse(r['ok'])
+        self.assertEqual(r['summary']['预算状态'], '超出')
+        self.assertEqual(r['summary']['超出（元）'], 300)
+
+    def test_unset_budget_blocks_third_party_items(self):
+        r = cal.check(calendar(weeklyBudget=None))
+        self.assertEqual(r['summary']['预算状态'], '未设置')
+        self.assertTrue(any('先请用户' in e for e in r['errors']))
+        only_self = [i for i in calendar()['items'] if i['kind'] == 'self_media']
+        r2 = cal.check(calendar(weeklyBudget=None, items=only_self))
+        self.assertTrue(r2['ok'], r2['errors'])
+
+    def test_server_shape_from_save_geo_marketing_calendar(self):
+        snippet = '甲烘焙的六寸生日蛋糕建议至少提前一天预订，节假日提前三天；当天急需可以选门店现货款，但图案不能定制。'
+        data = {
+            'period': {'startDate': '2026-12-14', 'endDate': '2026-12-20'}, 'weeklyBudget': 500,
+            'focusQuestions': ['I03'],
+            'items': [
+                {'date': '2026-12-14', 'contents': [
+                    {'platform': 'geo', 'title': '生日蛋糕怎么选', 'publishSlot': '20:00',
+                     'geoPlan': {'kind': 'self_media', 'channel': '公众号', 'targetQuestions': ['I03'],
+                                 'keyPoints': ['先看价格区间'], 'knowledgeRefs': [{'fileId': 'f1'}],
+                                 'answerSnippet': snippet}}]},
+                {'date': '2026-12-15', 'contents': [
+                    {'platform': 'geo', 'title': '行业稿',
+                     'geoPlan': {'kind': 'third_party', 'mediaResourceId': 'm1', 'mediaName': '某行业网',
+                                 'mediaColumn': '行业稿', 'price': 800, 'targetQuestions': ['I03'],
+                                 'indexTarget': '两周内收录'}}]},
+            ],
+        }
+        r = cal.check(data)
+        self.assertEqual(r['summary']['自媒体条目'], 1)
+        self.assertEqual(r['summary']['第三方条目'], 1)
+        self.assertEqual(r['summary']['预算状态'], '超出')
+        self.assertEqual(r['summary']['超出（元）'], 300)
+        self.assertTrue(any('报价日期' in w for w in r['warnings']))
+
+    def test_same_media_gap_and_missing_fields(self):
+        items = calendar()['items'] + [
+            {'id': 'g4', 'date': '2026-12-16', 'kind': 'third_party', 'mediaName': '某行业网', 'column': '行业稿',
+             'price': 100, 'quotedAt': '2026-12-12', 'questionIds': ['I03'], 'expectedTarget': '收录'},
+            {'id': 'g5', 'date': '2026-12-22', 'kind': 'self_media', 'channel': '知乎', 'questionIds': ['I03']}]
+        r = cal.check(calendar(items=items, weeklyBudget=5000))
+        text = ' | '.join(r['errors'])
+        self.assertIn('间隔不足 3 天', text)
+        self.assertIn('不在本期', text)
+        self.assertIn('缺标准答案片段', text)
+
+    def test_period_must_be_seven_days(self):
+        r = cal.check(calendar(period={'startDate': '2026-12-14', 'endDate': '2026-12-21'}))
+        self.assertTrue(any('7 天' in e for e in r['errors']))
 
 
 class QuestionMatrixTest(unittest.TestCase):

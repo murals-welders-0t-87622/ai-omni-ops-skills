@@ -3,7 +3,10 @@
 
 读 AI 回答采集记录 JSON（格式见 AI回答采集规程.md），输出：
   四项指标（提及率、推荐率、声量占比、意图回答率）＋被引用率、负面率、描述错误数，
-  分平台、分采集方式、分类别明细，AIVO 可算维度，失败与未测清单，自动判定待复核清单。
+  分平台、分采集方式、分类别明细，AIVO 可算维度，失败与未测清单，自动判定待复核清单；
+  以及信源一节（2.14.0）：信源率（有引用来源的有效回答 ÷ 有效回答，分平台、分题）、
+  信源排行（按域名统计，同一回答同一域名只计一次）、品牌自有域名与竞品域名被引用次数、
+  平台展示的 AI 检索词清单（没展示的平台写“不展示”，不算 0 个）。
 
 原则：只有 status=ok 的记录进分母；失败、未测单列；分母为 0 写 N/A，不写 0%；
 没有数据的 AIVO 维度写“未测”，四维齐全才出总分。
@@ -15,11 +18,13 @@ assets.json（可选，数字资产盘点结果，只填真实查到的数）:
   {"officialSite": true, "officialSiteThin": false, "selfMediaCount": 6, "thirdPartyCount": 3}
 
 参照 GEO 诊断报告技能（geo-diag-report 4.1.0）的 AIVO 四维锚定区间改写；不采用其虚拟收录与默认分。
+信源排行的计数口径参照新榜智汇公开的 AI 信源研究说明（真实提问、按被引用次数、同一回答同源只计一次）。
 """
 import argparse
 import json
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
+from urllib.parse import urlparse
 
 RECOMMEND_CATEGORIES = {'行业选择', '具体场景', '对比与选型', '推荐', '场景', '对比'}
 SENTIMENT_CATEGORIES = {'口碑探测', '口碑'}
@@ -61,6 +66,94 @@ def cited_own(cap, domains):
         if any(d and d.lower() in url.lower() for d in domains):
             return True
     return False
+
+
+def domain_of(url):
+    """取域名（小写，去掉 www.）；不是网址的返回空串。"""
+    url = (url or '').strip()
+    if not url:
+        return ''
+    if '://' not in url:
+        url = 'https://' + url
+    host = (urlparse(url).hostname or '').lower()
+    return host[4:] if host.startswith('www.') else host
+
+
+def cite_urls(cap):
+    out = []
+    for c in cap.get('citations') or []:
+        out.append((c.get('url') if isinstance(c, dict) else str(c)) or '')
+    return out
+
+
+def matches(host, domains):
+    """host 等于某个域名，或是它的子域名（m.、www. 等）。"""
+    for d in domains:
+        d = domain_of(d)
+        if d and (host == d or host.endswith('.' + d)):
+            return True
+    return False
+
+
+def source_profile(valid, questions, brand, competitors, top=20):
+    """信源率、信源排行、自有与竞品域名、检索词。只看有效回答。"""
+    own = brand.get('ownDomains', [])
+    per_platform = defaultdict(lambda: [0, 0])
+    per_question = defaultdict(lambda: [0, 0])
+    rank_all = Counter()
+    rank_platform = defaultdict(Counter)
+    own_hits, comp_hits = 0, Counter()
+    queries = defaultdict(Counter)
+    shown = defaultdict(lambda: [0, 0])  # 平台: [展示了检索词的回答数, 检索词总数]
+    for c in valid:
+        plat = f"{c.get('platform')}｜{c.get('method', 'browser')}"
+        hosts = {h for h in (domain_of(u) for u in cite_urls(c)) if h}
+        has = bool(cite_urls(c))
+        per_platform[plat][1] += 1
+        per_platform[plat][0] += int(has)
+        qid = c.get('questionId')
+        per_question[qid][1] += 1
+        per_question[qid][0] += int(has)
+        for h in hosts:
+            rank_all[h] += 1
+            rank_platform[plat][h] += 1
+        if any(matches(h, own) for h in hosts):
+            own_hits += 1
+        for comp in competitors:
+            if any(matches(h, comp.get('domains', [])) for h in hosts):
+                comp_hits[comp['name']] += 1
+        if 'searchQueries' in c:
+            sq = [q for q in (c.get('searchQueries') or []) if q]
+            shown[plat][0] += 1
+            shown[plat][1] += len(sq)
+            for q in sq:
+                queries[plat][q] += 1
+    low = []
+    for qid, (n, d) in per_question.items():
+        if d and n / d < 0.5:
+            low.append({'questionId': qid, 'text': questions.get(qid, {}).get('text', ''), '信源率': ratio(n, d)['text']})
+    search = {}
+    for plat in per_platform:
+        if shown[plat][0]:
+            search[plat] = {'展示检索词的回答': shown[plat][0],
+                            '平均检索词数': round(shown[plat][1] / shown[plat][0], 1),
+                            '检索词': [{'词': q, '次数': k} for q, k in queries[plat].most_common()]}
+        else:
+            search[plat] = '不展示或未记录'
+    return {
+        '信源率': ratio(sum(v[0] for v in per_platform.values()), sum(v[1] for v in per_platform.values())),
+        '分平台信源率': {p: ratio(*v) for p, v in sorted(per_platform.items())},
+        '分题信源率': {str(q): ratio(*v) for q, v in sorted(per_question.items(), key=lambda x: str(x[0]))},
+        '低信源问题': low,
+        '信源排行': [{'域名': h, '被引用回答数': k, '自有': matches(h, own),
+                  '竞品': next((cp['name'] for cp in competitors if matches(h, cp.get('domains', []))), None)}
+                 for h, k in rank_all.most_common(top)],
+        '分平台信源排行': {p: [{'域名': h, '被引用回答数': k} for h, k in cnt.most_common(10)]
+                     for p, cnt in sorted(rank_platform.items())},
+        '引用自有域名的回答': own_hits,
+        '引用竞品域名的回答': dict(comp_hits),
+        '检索词': search,
+    }
 
 
 def score_band(value, bands):
@@ -217,6 +310,7 @@ def compute(data, assets=None):
         'aivo': {'dimensions': dims, 'total': total, 'level': level,
                  'note': None if total is not None else '部分维度未测，暂不出总分'},
         'failed': failed, 'untested': untested, 'needsReview': review, 'notes': notes,
+        'sources': source_profile(valid, questions, brand, competitors),
     }
 
 
@@ -234,6 +328,19 @@ def to_md(r):
     for k, d in r['aivo']['dimensions'].items():
         lines.append(f"| {k} | {d['score'] if d['score'] is not None else '未测'} | {d['text']} |")
     lines.append(f"| 总分 | {r['aivo']['total'] if r['aivo']['total'] is not None else '暂不出'} | {r['aivo']['level'] or r['aivo']['note']} |")
+    src = r.get('sources') or {}
+    if src:
+        lines += ['', f"信源率 {src['信源率']['text']}；引用自有域名的回答 {src['引用自有域名的回答']} 条", '',
+                  '| 平台｜方式 | 信源率 |', '|---|---|']
+        for p, m in src['分平台信源率'].items():
+            lines.append(f"| {p} | {m['text']} |")
+        if src['信源排行']:
+            lines += ['', '| 信源域名 | 被引用回答数 | 归属 |', '|---|---|---|']
+            for row in src['信源排行']:
+                tag = '自有' if row['自有'] else (row['竞品'] or '')
+                lines.append(f"| {row['域名']} | {row['被引用回答数']} | {tag} |")
+        if src['低信源问题']:
+            lines += ['', '低信源问题（建议降级或改问法）：' + '；'.join(f"{x['questionId']} {x['信源率']}" for x in src['低信源问题'])]
     if r['failed']:
         lines += ['', '失败：' + '；'.join(f"{f['platform']} {f['questionId']}（{f['reason']}）" for f in r['failed'])]
     if r['needsReview']:

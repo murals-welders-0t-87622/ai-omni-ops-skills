@@ -31,10 +31,10 @@
 
 1. 经品牌 MCP 读这条日历条目的制作单和所属方案；条目未确认的，先按选题环节出主选题和备选题，**停下等选题确认**。复用案例库作品的，用 `list_cases` 找、`read_case` 读，制作单写上 caseId。
 2. 创作一：文案与封面（四变量锁定、按内容任务起稿、自检、封面、违禁词检查）。
-3. 创作二：选一个主工艺，打开它的正文全文，出制作方案三件套；从日历建画布项目，把制作单写进项目说明书。
+3. 创作二：选一个主工艺，打开它的正文全文，出制作方案三件套；用 `video_project_create_from_calendar` 从这条日历内容建画布项目（制作单自动写进项目说明书；不要用空白的 `create_workbench_project`）。
 4. **制作方案确认**（用户已给终点并授权连续推进的，照做并存档，不停）。
-5. 制作：每次配音、生成、剪辑、导出前重读制作单和工艺正文；付费生成前取得本次授权。
-6. 成片自检，存回原项目，登记作品，准备发布信息。**停在成片待审。**
+5. 制作：每次配音、生成、剪辑、导出前重读制作单和工艺正文；付费生成前取得本次授权。在画布里出片：分镜 `video_project_storyboard` → `video_project_managed_video` prepare → `create_managed_generation`（同一 requestId）→ begin → sync（已归档的数字人、IP 视频用 `video_project_canvas_import_asset`）→ `video_project_timeline` prepare → `video_project_render` start → attach。画布外生成的视频先放回画布，不直接存作品。
+6. 成片自检，用 `create_ai_control_center_video_work`（`canvasProjectId`＋`videoNodeId`＋`calendarContentId`）登记作品，读 `publishReadiness`，生图封面（`create_design_work`，1080×1920，本次授权）、`generate_brand_copy` 写标题正文、`update_video_work_publish_info` 存发布信息；缺封面、标题或正文算没交付。**停在成片待审。**
 7. 用户另行授权发布时才进入发布承接。
 
 ### 路线 3　从现成脚本到视频

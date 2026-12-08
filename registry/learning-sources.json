@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "policy": "来源是证据和方法，不是授权；文档核查、代码验证、真实渲染和业务验收分开。",
   "sources": [
     {
@@ -5514,6 +5514,55 @@
         "本地工程文件体系（brand.yaml、主索引、断点、向量检索）与把联系方式写进文章"
       ],
       "verification": "文档核读与 tests/test_geo_scripts.py 自动测试（脚本为本库重写版）；尚未用真实品牌按新流程完整做一轮诊断、方案和内容并经用户确认。"
+    },
+    {
+      "id": "newrank-geo-articles-20261208",
+      "kind": "user-provided-public-articles",
+      "title": "店主提供的 11 篇 GEO 公开文章（公众号“新榜智汇”，其中一篇发在“新榜服务”；2026-06 至 2026-12）",
+      "readAt": "2026-12-08",
+      "status": "adapted-methods",
+      "coverage": "11 篇全部取得完整网页并全读正文文字：GEO 的 ROI 怎么算；投了半年 GEO 知道多少人下单；11 月 GEO 行业信源榜（统计 2026-10）；3 步扒透对手信源；先搞懂 AI 怎么搜文章；新榜内部 GEO 优化 SOP；GEO 行业信源数据（统计 2026-08）；科学的问题挖掘方法；AI 判定文章过期的标准；让 AI 报出电话和网址；90% 的问题出在选词。文中图片（榜单、计算表、流程图、截图）未读。链接与逐篇采用见 skills/geo-growth-operations/references/00-统筹/来源与采用说明.md 第五节。",
+      "distribution": "公开文章，作者为 GEO 监测工具厂商，含其产品推广。公开库只收本库自己的方法提炼，不收原文；个别数字注明“该研究称”和统计时间，并要求按本品牌复测校准；不收站点榜单名单、行业 ROI 样本和工具价格。不含品牌资料。",
+      "adopted": [
+        "AI 先判断要不要查；信源率；两道门槛；常识定义、操作步骤、原因分析、观点判断四类默认降级",
+        "提问词与 AI 检索词之分；检索词三层；平台拆法差异；品牌驱动、均衡、地域驱动三类行业",
+        "真实问法优先、多来源交叉、“真有人问 × 离订单多近”、两类缺口、AI 模拟组反着读、多次交叉验证",
+        "信源排行口径（真实提问、按引用计数、同回答同源只计一次）；生态型与全网型平台；官网是底座；行业四步布局与四条通用策略",
+        "竞品信源拆解：被引用页面、渠道类型（壁垒或可复刻）、节奏、按报价反推预算、分平台反超点",
+        "每周复盘逐平台、每周 2～3 个攻坚问题、值守问题一周一篇、每天先看数据、拆高引结构、按引用数据选外采、发后登记、防同质化、不因几天没起色换目标",
+        "新鲜度是机会信号、平台新旧偏好、渠道按内容类型、真实更新与常青内容季度刷新",
+        "AI 采信联系方式的条件、官网固定联系模块、商户资料逐字一致",
+        "投入五块、四种线索溯源（排除法标推定）、ROI 与回本单数、效果三层",
+        "电商出卡问题与商品卡信息完整度"
+      ],
+      "adoptions": [
+        "skills/geo-growth-operations/SKILL.md",
+        "skills/geo-growth-operations/references/00-统筹/GEO第一性原理.md",
+        "skills/geo-growth-operations/references/00-统筹/来源与采用说明.md",
+        "skills/geo-growth-operations/references/01-诊断/AI可见度诊断/AI回答采集规程.md",
+        "skills/geo-growth-operations/references/01-诊断/AI可见度诊断/scripts/visibility_metrics.py",
+        "skills/geo-growth-operations/references/01-诊断/数字资产诊断/竞品信源拆解.md",
+        "skills/geo-growth-operations/references/02-关键词与问题词库/问题词库/问题筛选与AI检索词.md",
+        "skills/geo-growth-operations/references/03-知识库搭建/知识库/GEO知识库写入与维护.md",
+        "skills/geo-growth-operations/references/04-优化方案/优化方案/GEO优化方案主工艺.md",
+        "skills/geo-growth-operations/references/04-优化方案/优化方案/内容集群与排期.md",
+        "skills/geo-growth-operations/references/04-优化方案/营销日历/GEO七日营销日历.md",
+        "skills/geo-growth-operations/references/04-优化方案/营销日历/第三方媒体预算与下单.md",
+        "skills/geo-growth-operations/references/05-内容生产/共用写作规范/高引结构拆解与平台适配.md",
+        "skills/geo-growth-operations/references/05-内容生产/品牌官网内容/官网GEO页面.md",
+        "skills/geo-growth-operations/references/07-复盘与监测/复测与监测/GEO每周循环.md",
+        "skills/geo-growth-operations/references/07-复盘与监测/复测与监测/效果分层与ROI核算.md"
+      ],
+      "notAdopted": [
+        "在自媒体和第三方稿件正文里预埋电话、网址、公众号（与“对外文案不放联系方式，只有官网例外”的红线冲突，交店主决定）",
+        "行业榜单站点名单、行业 ROI 样本、工具价格作为固定事实",
+        "30%／50% 能见度阈值、单篇引用次数目标作为定律（改为起点，按本品牌复测校准）",
+        "与另一篇口径冲突的“65% 引用发布于半年内、豆包约 4.5 个月、元宝约 8 个月”",
+        "“绝对禁区”等绝对化说法",
+        "只改日期不改内容的伪更新",
+        "对厂商工具功能的推荐与客户证言"
+      ],
+      "verification": "文档核读与 tests/test_geo_scripts.py 自动测试（visibility_metrics 信源率与信源排行、calendar_check 日历检查为本库自写）；GEO 日历、GEO 知识库、每周预算、每周循环工具按系统 1.0.94 开发树源码核对，尚未在安装上实际调用；尚未用真实品牌按新流程做一轮诊断、方案、日历和周复测并经店主确认。"
     }
   ]
 }

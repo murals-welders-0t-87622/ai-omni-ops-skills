@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2.13.0",
+  "version": "2.14.0",
   "repository": "https://github.com/murals-welders-0t-87622/ai-omni-ops-skills",
   "skills": [
     {
@@ -26,7 +26,7 @@
     {
       "id": "brand-omni-growth-expert",
       "path": "skills/brand-omni-growth-expert",
-      "version": "2.13.0",
+      "version": "2.14.0",
       "dependencies": [],
       "kind": "orchestrator",
       "description": "品牌经营委托的统一入口。用户提出任何与品牌增长、内容、获客、投放、达人、销售、私域、电商有关的事，或说“继续”“按今天的选题做”这类没点名技能的话时，先用它判断该由哪个技能、从哪个环节接手，并负责交接和验收。它自己不做专业工作。",
@@ -35,7 +35,7 @@
     {
       "id": "brand-omni-growth-strategy",
       "path": "skills/brand-omni-growth-strategy",
-      "version": "2.12.0",
+      "version": "2.14.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
@@ -57,7 +57,7 @@
     {
       "id": "douyin-operations",
       "path": "skills/douyin-operations",
-      "version": "2.13.0",
+      "version": "2.14.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
@@ -68,12 +68,12 @@
     {
       "id": "geo-growth-operations",
       "path": "skills/geo-growth-operations",
-      "version": "2.13.0",
+      "version": "2.14.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
       "kind": "domain",
-      "description": "GEO 获客的完整流程：统筹与品牌资料、诊断（AI 可见度、数字资产、网站）、关键词与问题词库、知识库搭建、GEO 优化方案、三条内容线（自媒体、第三方媒体、品牌官网）、投放与发布（媒大大第三方媒体逐单授权）、复盘与监测。用户提到 GEO、AI 搜索、让豆包元宝 DeepSeek 等 AI 推荐我们、AI 里搜不搜得到、关键词和问题词库、官网对 AI 是否友好、搭知识库让 AI 引用、第三方媒体发稿时使用；各环节的方法、模板、清单和脚本在本技能 references 内按环节读取。",
+      "description": "GEO 获客的完整流程：GEO 第一性原理（AI 怎样决定要不要查、去哪查、信谁、怎么转述）、统筹与复用品牌增长报告和抖音／视频号方案、诊断（AI 可见度、信源与检索词、数字资产与竞品信源、网站）、关键词与问题词库（问题筛选、AI 检索词）、知识库搭建（写进知识库 → 公域获客 → GEO 获客 → GEO 知识库）、GEO 优化方案（十四章）、GEO 七日营销日历（自媒体＋第三方媒体，报价与每周预算预先排好，下单逐单由用户确认）、内容生产、投放与发布、复盘与每周循环（复测 → 词库 → 知识库 → 方案 → 下一期日历）和效果与 ROI。用户提到 GEO、AI 搜索、让豆包元宝 DeepSeek Kimi 千问等 AI 推荐我们、AI 里搜不搜得到、问题词库、GEO 日历、第三方媒体发稿与预算、GEO 知识库时使用；各环节的方法、模板、清单和脚本在本技能 references 内按环节读取。",
       "status": "packaged-not-business-accepted"
     },
     {
