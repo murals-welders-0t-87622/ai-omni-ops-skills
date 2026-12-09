@@ -2,7 +2,7 @@
 name: geo-growth-operations
 description: GEO 获客的完整流程：GEO 第一性原理（AI 怎样决定要不要查、去哪查、信谁、怎么转述）、统筹与复用品牌增长报告和抖音／视频号方案、诊断（AI 可见度、信源与检索词、数字资产与竞品信源、网站）、关键词与问题词库（问题筛选、AI 检索词）、知识库搭建（写进知识库 → 公域获客 → GEO 获客 → GEO 知识库）、GEO 优化方案（十四章）、GEO 七日营销日历（自媒体＋第三方媒体，报价与每周预算预先排好，下单逐单由用户确认）、内容生产、投放与发布、复盘与每周循环（复测 → 词库 → 知识库 → 方案 → 下一期日历）和效果与 ROI。用户提到 GEO、AI 搜索、让豆包元宝 DeepSeek Kimi 千问等 AI 推荐我们、AI 里搜不搜得到、问题词库、GEO 日历、第三方媒体发稿与预算、GEO 知识库时使用；各环节的方法、模板、清单和脚本在本技能 references 内按环节读取。
 metadata:
-  version: "2.16.0"
+  version: "2.16.1"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---

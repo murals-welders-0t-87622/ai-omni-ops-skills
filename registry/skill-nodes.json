@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.16.0",
-  "generatedFrom": "六级导航 v2.16：品牌增长《供需三问与目标倒推》新增第四节“全局概览增长公式由 Agent 给建议值”；公众号、GEO、小红书按一轮真实推广的反馈补规则；不新增、不删除、不改编号。",
+  "version": "2.16.1",
+  "generatedFrom": "六级导航 v2.16.1：配合系统 1.0.98，各板块工具清单写明图片五类来源与 upload_image_material、文案查原单 get_brand_copy_task、公众号条目发文账号、本期目标分平台、GEO 日历默认排下一期；不新增、不删除、不改编号。",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
@@ -196,9 +196,9 @@
       "title": "抖音／视频号运营",
       "type": "技能",
       "path": "douyin-operations/SKILL.md",
-      "version": "2.15.0",
+      "version": "2.16.1",
       "summary": "抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。",
-      "sha256": "0ea29f6c181faea434035d59c1c7f840741ccc10993ade60929bd34d3c3a216c"
+      "sha256": "5ac0d1605bffcddcba274d3dbb53747f7df3d3cdde67895092e070be6404b8e0"
     },
     {
       "id": "douyin-operations/00-统筹",
@@ -251,9 +251,9 @@
       "title": "中台工具现行清单",
       "type": "方法资料",
       "path": "douyin-operations/references/00-统筹/中台工具现行清单.md",
-      "version": "2.14.0",
+      "version": "2.16.1",
       "summary": "抖音／视频号相关的中台工具：1.0.94 画布优先一节（从日历建项、分镜、导入已归档素材、时间线、本机渲染五个独立工具，受管生成只在画布里用）、品牌资料、采集、营销策划与日历、创作、制作、生成与任务、作品与发布（按画布节点登记作品、publishReadiness、内置发布器取代旧接力）、复盘，以及调用要点。",
-      "sha256": "da00130a0ef35f6959df100c1adc670ba02cc4afd02edee8411cfa9b310882c3"
+      "sha256": "580d59df554796e8d60e8cad726322706dc088f789aaa1e5ae34430ac8c9e2ce"
     },
     {
       "id": "douyin-operations/01-策略",
@@ -416,9 +416,9 @@
       "title": "七日营销日历",
       "type": "主工艺",
       "path": "douyin-operations/references/01-策略/营销日历/douyin-calendar-7day/正文.md",
-      "version": "2.12.0",
+      "version": "2.16.1",
       "summary": "七日营销日历。读已确认的营销策划方案和上一期复盘动作，算本期条数和五类配比，依次排案例复用、视频复刻和原创条目，每条写爆款证据、第一性原理连接和证据分（E≤1 不排），逐条填素材引用和缺口，做完整性检查和“脱离实际”自查后交用户确认；节点期按预热、选择、转化、回响四段排；一期一份，同期再生成是重排、不另建版本。",
-      "sha256": "f7678e41d0eadacc3d002070b37998b5e3a78cb97eadb04ab31fd489050b6395"
+      "sha256": "0aad33d207b4ed56a76e61db7ea4109497c076d31efeffc3e37f4e036fc57ed4"
     },
     {
       "id": "douyin-operations/01-策略/营销日历/案例复用与变体",
@@ -2176,9 +2176,9 @@
       "title": "小红书运营",
       "type": "技能",
       "path": "xiaohongshu-operations/SKILL.md",
-      "version": "2.16.0",
+      "version": "2.16.1",
       "summary": "小红书运营的完整流程：只做图文笔记，从有效客资目标倒推到篇数、内容配比、对标笔记与爆款证据，七日营销日历，每篇带参考图（模板或对标爆款图）的选题（五类内容任务 × 二十种笔记形式）、笔记创作与违禁词检查，在画布照参考图出封面与配图、保存即进「作品 · 图文」，发布承接（作品页“发布到平台”可发小红书、抖音图文、快手图文，停在发布前，图文用小红书权限），以及每期复盘。",
-      "sha256": "6739f835cd469e6934bb651f099903a10953fde113c6be85cc398ca683d478e6"
+      "sha256": "e2d87796fa41c36eb49600ab221f0b91116925e583acab7560adc67329ad8866"
     },
     {
       "id": "xiaohongshu-operations/00-统筹",
@@ -2220,9 +2220,9 @@
       "title": "中台工具现行清单",
       "type": "方法资料",
       "path": "xiaohongshu-operations/references/00-统筹/中台工具现行清单.md",
-      "version": "2.13.0",
+      "version": "2.16.1",
       "summary": "按环节列小红书相关的中台工具（品牌资料、采集、方案与日历、案例库与知识库、小红书画布、文案与图片、作品与发布、复盘），标注只读、写入、会生成可能计费、要授权；按系统 1.0.92 工具定义复核，含不再用的工具、旧名称对照和已知缺口。",
-      "sha256": "e7fbd0fef68531718c6b2609d2fe0abde1afdb0874c99ac228df6409e1f4a744"
+      "sha256": "5391bec71b72ca7e29196712dfe08e6554e71b313ccbc1ce9887fbaf5efd040e"
     },
     {
       "id": "xiaohongshu-operations/01-策略",
@@ -2407,9 +2407,9 @@
       "title": "七日营销日历（小红书）",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/01-策略/营销日历/xhs-calendar-7day/正文.md",
-      "version": "2.16.0",
+      "version": "2.16.1",
       "summary": "八步排一期（一期一份，同期再生成是重排）：定周期、算篇数与五类配比、排案例复用、排爆文二创、排原创、排日期时段、逐条填素材与参考图、完整性检查交确认；每条写笔记形式、关键词、图文制作单（封面方案、组图清单、每张参考图）、爆款证据和证据分。",
-      "sha256": "13a513190b6d13fbe9d20ff4ae14eccafa6bb881098fdffce733fe65ac2035bd"
+      "sha256": "7f62cdb6a4ee91d40621f30dad759b711d707d6194898cdf3d6b1af442cd6794"
     },
     {
       "id": "xiaohongshu-operations/01-策略/营销日历/案例复用与变体",
@@ -2869,9 +2869,9 @@
       "title": "出图规范与生成",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/03-创作/封面/出图规范与生成.md",
-      "version": "2.12.0",
+      "version": "2.16.1",
       "summary": "1242×1660、8% 边距、产品真实优先；每张按 usedFor 传 1–3 张参考（真实产品图、版式模板、对标爆款图，最要紧的放第一张；只学版式配色层级构图，对标图只作输入），默认在小红书画布里按品牌 AI 图片首选和次选生成，付费按次授权，结果待确认先查原单，逐张回看与缩略图检验。",
-      "sha256": "1dd1f6f82375d46057b93555aefaaff261c4ba2f7dc649c9876e18a6752914a7"
+      "sha256": "436728748505481fb5aac2bf223a511e54329cceb6c838c8c8f6181bef659d01"
     },
     {
       "id": "xiaohongshu-operations/03-创作/二创",
@@ -2946,9 +2946,9 @@
       "title": "画布交付与资产结构（小红书）",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/03-创作/画布交付与资产结构.md",
-      "version": "2.12.0",
+      "version": "2.16.1",
       "summary": "从日历条目建小红书画布（配图模板和已存进本机的对标笔记图按 usedFor 自动带入）、按张排 1–3 张参考出图、保存笔记即进作品·图文并挂到日历；固定交付结构；画布工具不在时的降级；回读与续做。",
-      "sha256": "3db21e7357e1886347541b012a613233f448bac3ca9cca55fbbe03a2127b908b"
+      "sha256": "9a2ed1554c7a27c18189529cf517e93b0f99eb49cfcac464996d6e0502a70740"
     },
     {
       "id": "xiaohongshu-operations/笔记内容规格",
@@ -3133,9 +3133,9 @@
       "title": "公众号运营",
       "type": "技能",
       "path": "wechat-content-operations/SKILL.md",
-      "version": "2.16.0",
+      "version": "2.16.1",
       "summary": "公众号的完整运营流程：接单、账号策略、每日选题策划、文章创作、配图与排版、推送草稿箱与发布、每日和每周复盘。用户提到公众号的选题、写文章、长文、排版、封面、存草稿、发布、看阅读数据时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "bf48cef2369fd0a15675715976de8b6b039603910fd6be886bef48aa9292188d"
+      "sha256": "c424093be41e06ebe99ccc68133c3b968cb51afffb523cd58dc74e869bd40296"
     },
     {
       "id": "wechat-content-operations/00-统筹",
@@ -3870,9 +3870,9 @@
       "title": "GEO 获客",
       "type": "技能",
       "path": "geo-growth-operations/SKILL.md",
-      "version": "2.16.0",
+      "version": "2.16.1",
       "summary": "GEO 获客的完整流程：GEO 第一性原理（AI 怎样决定要不要查、去哪查、信谁、怎么转述）、统筹与复用品牌增长报告和抖音／视频号方案、诊断（AI 可见度、信源与检索词、数字资产与竞品信源、网站）、关键词与问题词库（问题筛选、AI 检索词）、知识库搭建（写进知识库 → 公域获客 → GEO 获客 → GEO 知识库）、GEO 优化方案（十四章）、GEO 七日营销日历（自媒体＋第三方媒体，报价与每周预算预先排好，下单逐单由用户确认）、内容生产、投放与发布、复盘与每周循环（复测 → 词库 → 知识库 → 方案 → 下一期日历）和效果与 ROI。用户提到 GEO、AI 搜索、让豆包元宝 DeepSeek Kimi 千问等 AI 推荐我们、AI 里搜不搜得到、问题词库、GEO 日历、第三方媒体发稿与预算、GEO 知识库时使用；各环节的方法、模板、清单和脚本在本技能 references 内按环节读取。",
-      "sha256": "8a71030ef79999bc9c381c53aa7877bc8769281cd909775a7b7e03aaf52578cc"
+      "sha256": "cdd5f05f20796bcd8af0c416a7e5c0593436c5495423e9c015adcb3bffb218eb"
     },
     {
       "id": "geo-growth-operations/00-统筹",
@@ -3958,9 +3958,9 @@
       "title": "中台工具现行清单",
       "type": "方法资料",
       "path": "geo-growth-operations/references/00-统筹/中台工具现行清单.md",
-      "version": "2.14.0",
+      "version": "2.16.1",
       "summary": "GEO 看板存取；1.0.94 的 GEO 工具（get_geo_growth_loop、get_geo_calendar_inputs、get_geo_marketing_calendar、save_geo_marketing_calendar、update_geo_marketing_calendar_item、get_geo_knowledge_base、save_geo_knowledge_document、get_geo_weekly_budget）与日历条目字段、硬规则、旧版本安装时的处理；上游复用工具；媒大大媒体库与投放记录（无下单工具）；generate_brand_copy 与配图；品牌资料与知识库；自有渠道发布；本板块没有的工具。",
-      "sha256": "c6731288fb9d3bc53eec2ac0886b52e961acf437d4e9a10187fc29cb1e669292"
+      "sha256": "4f817cd9a6ec9eb39bb222e83e082d211b1f549c5c5616e653034e0159da03c8"
     },
     {
       "id": "geo-growth-operations/00-统筹/来源与采用说明",
