@@ -2871,7 +2871,7 @@
       "path": "xiaohongshu-operations/references/03-创作/封面/出图规范与生成.md",
       "version": "2.16.1",
       "summary": "1242×1660、8% 边距、产品真实优先；每张按 usedFor 传 1–3 张参考（真实产品图、版式模板、对标爆款图，最要紧的放第一张；只学版式配色层级构图，对标图只作输入），默认在小红书画布里按品牌 AI 图片首选和次选生成，付费按次授权，结果待确认先查原单，逐张回看与缩略图检验。",
-      "sha256": "436728748505481fb5aac2bf223a511e54329cceb6c838c8c8f6181bef659d01"
+      "sha256": "361b713a30d49dc597e30a6730e47c1fa07898414d243050c29ebfafff9416a5"
     },
     {
       "id": "xiaohongshu-operations/03-创作/二创",
@@ -2948,7 +2948,7 @@
       "path": "xiaohongshu-operations/references/03-创作/画布交付与资产结构.md",
       "version": "2.16.1",
       "summary": "从日历条目建小红书画布（配图模板和已存进本机的对标笔记图按 usedFor 自动带入）、按张排 1–3 张参考出图、保存笔记即进作品·图文并挂到日历；固定交付结构；画布工具不在时的降级；回读与续做。",
-      "sha256": "9a2ed1554c7a27c18189529cf517e93b0f99eb49cfcac464996d6e0502a70740"
+      "sha256": "f067dba680d84543d648f4781d4ee768afaa30a75678a2960d0003a6b140f058"
     },
     {
       "id": "xiaohongshu-operations/笔记内容规格",
