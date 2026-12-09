@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2.15.0",
+  "version": "2.16.0",
   "repository": "https://github.com/murals-welders-0t-87622/ai-omni-ops-skills",
   "skills": [
     {
@@ -35,7 +35,7 @@
     {
       "id": "brand-omni-growth-strategy",
       "path": "skills/brand-omni-growth-strategy",
-      "version": "2.15.0",
+      "version": "2.16.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
@@ -68,7 +68,7 @@
     {
       "id": "geo-growth-operations",
       "path": "skills/geo-growth-operations",
-      "version": "2.14.0",
+      "version": "2.16.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
@@ -178,7 +178,7 @@
     {
       "id": "wechat-content-operations",
       "path": "skills/wechat-content-operations",
-      "version": "2.13.0",
+      "version": "2.16.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
@@ -189,7 +189,7 @@
     {
       "id": "xiaohongshu-operations",
       "path": "skills/xiaohongshu-operations",
-      "version": "2.13.0",
+      "version": "2.16.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],

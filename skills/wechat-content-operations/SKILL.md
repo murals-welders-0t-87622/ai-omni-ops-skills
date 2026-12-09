@@ -2,7 +2,7 @@
 name: wechat-content-operations
 description: 公众号的完整运营流程：接单、账号策略、每日选题策划、文章创作、配图与排版、推送草稿箱与发布、每日和每周复盘。用户提到公众号的选题、写文章、长文、排版、封面、存草稿、发布、看阅读数据时使用；具体方法在本技能 references 内按环节读取。
 metadata:
-  version: "2.13.0"
+  version: "2.16.0"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---

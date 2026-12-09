@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.15.0",
-  "generatedFrom": "六级导航 v2.15：品牌增长一级新增「赛道调研与痛点地图」（六级，挂经营方法）；抖音《爆款证据表与数据投票》补采集参数与已知缺口和两类陷阱；《经营资产与四个知识库》补客户需求写入的 MCP 参数；不删除、不改编号。",
+  "version": "2.16.0",
+  "generatedFrom": "六级导航 v2.16：品牌增长《供需三问与目标倒推》新增第四节“全局概览增长公式由 Agent 给建议值”；公众号、GEO、小红书按一轮真实推广的反馈补规则；不新增、不删除、不改编号。",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
@@ -20,9 +20,9 @@
       "title": "品牌增长",
       "type": "技能",
       "path": "brand-omni-growth-strategy/SKILL.md",
-      "version": "2.15.0",
+      "version": "2.16.0",
       "summary": "品牌经营的六层导航：先选板块，再选平台，按环节和分类逐层下钻到具体技能。",
-      "sha256": "31f7e747e68f0de4f54fd76bad74fb3f8c786d5ce99f8f048fa6f272b3fb7f1b"
+      "sha256": "317d306d30836b503270441298fb13218a44b4129511be5fdb2a7624fc82e3bf"
     },
     {
       "id": "nav-brand-operations",
@@ -86,9 +86,9 @@
       "title": "供需三问与目标倒推",
       "type": "方法资料",
       "path": "brand-omni-growth-strategy/references/供需三问与目标倒推.md",
-      "version": "2.3.1",
+      "version": "2.16.0",
       "summary": "2.2 新增。方法参考自商业 IP 获客培训（“账号定位三问”“有效询单定义”“从营收目标倒推播放量”），按品牌增长第一性原理重写。所有板块共用这里的定义。",
-      "sha256": "8606e410d70e6ee1609a2daeacd0b5be9bddf4fe29a31969437081bdaf2e623a"
+      "sha256": "3ab78e8870e2a4c03e0187bfc451b3b92d5f01ed800e784c15463f19bdd77adb"
     },
     {
       "id": "brand-omni-growth-strategy/全域运营增长策略底稿",
@@ -2176,9 +2176,9 @@
       "title": "小红书运营",
       "type": "技能",
       "path": "xiaohongshu-operations/SKILL.md",
-      "version": "2.13.0",
+      "version": "2.16.0",
       "summary": "小红书运营的完整流程：只做图文笔记，从有效客资目标倒推到篇数、内容配比、对标笔记与爆款证据，七日营销日历，每篇带参考图（模板或对标爆款图）的选题（五类内容任务 × 二十种笔记形式）、笔记创作与违禁词检查，在画布照参考图出封面与配图、保存即进「作品 · 图文」，发布承接（作品页“发布到平台”可发小红书、抖音图文、快手图文，停在发布前，图文用小红书权限），以及每期复盘。",
-      "sha256": "72880ea32a574d3b8e140a0443e0653f71a2464032f8ae5a5278eafa39267c4e"
+      "sha256": "6739f835cd469e6934bb651f099903a10953fde113c6be85cc398ca683d478e6"
     },
     {
       "id": "xiaohongshu-operations/00-统筹",
@@ -2253,9 +2253,9 @@
       "title": "目标倒推与笔记排兵布阵",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/01-策略/目标与排兵布阵/目标倒推与笔记排兵布阵.md",
-      "version": "2.12.0",
+      "version": "2.16.0",
       "summary": "有效客资目标倒推需要的阅读和篇数（读不到阅读用赞藏代理并注明）；五类起步配比与调整；每类的笔记形式和图片侧重（只做图文）；原创、爆文二创、案例复用各 20% 分开算；账号角色与产能。",
-      "sha256": "a8e3338da0779bae82152eb75ace7a0eed6b553d34c1885529782f329a4bd0ea"
+      "sha256": "82b57d5945409544ea4aeaab0570a64b3910b0571aa4b0884afe70081e40bfbe"
     },
     {
       "id": "xiaohongshu-operations/01-策略/对标笔记拆解",
@@ -2330,9 +2330,9 @@
       "title": "爆款笔记证据表与数据投票",
       "type": "方法资料",
       "path": "xiaohongshu-operations/references/01-策略/营销策划方案/爆款笔记证据表与数据投票.md",
-      "version": "2.11.0",
+      "version": "2.16.0",
       "summary": "证据优先级与评论立题门槛；六步：取全量、统一字段、按词算中位数与收藏比、选爆款（低粉爆款最可信）、抽机制判陷阱、机制与第一性原理链匹配；补采清单。",
-      "sha256": "62d821c26461a4c67a0b0bd0eeaddc29f88637dd20d511f8e6efd0c7387539b0"
+      "sha256": "632e79353c5e255d06a26be00c74fd53197a7a77d8e95792f02340b43161180f"
     },
     {
       "id": "xiaohongshu-operations/01-策略/营销策划方案/产品阶段与节奏",
@@ -2407,9 +2407,9 @@
       "title": "七日营销日历（小红书）",
       "type": "主工艺",
       "path": "xiaohongshu-operations/references/01-策略/营销日历/xhs-calendar-7day/正文.md",
-      "version": "2.12.0",
+      "version": "2.16.0",
       "summary": "八步排一期（一期一份，同期再生成是重排）：定周期、算篇数与五类配比、排案例复用、排爆文二创、排原创、排日期时段、逐条填素材与参考图、完整性检查交确认；每条写笔记形式、关键词、图文制作单（封面方案、组图清单、每张参考图）、爆款证据和证据分。",
-      "sha256": "0426ac73f79659c296cc35774f714ff675544889a0931da8ed120862520176df"
+      "sha256": "13a513190b6d13fbe9d20ff4ae14eccafa6bb881098fdffce733fe65ac2035bd"
     },
     {
       "id": "xiaohongshu-operations/01-策略/营销日历/案例复用与变体",
@@ -2429,9 +2429,9 @@
       "title": "素材调用与图片缺口",
       "type": "方法资料",
       "path": "xiaohongshu-operations/references/01-策略/营销日历/素材调用与图片缺口.md",
-      "version": "2.12.0",
+      "version": "2.16.0",
       "summary": "每篇先写图片张数与每张用途、来源（生图／实拍，封面一律生图）和参考图，按张查品牌素材库，标已有、需生成、需拍摄、需确认授权；产品、现场、前后对比必须真实，需拍摄的写清拍什么、谁拍、哪天。",
-      "sha256": "f4e409af2490503f82e5c65ff3c250e6904241c2c3495a8d7cdbf81a3e21f0b1"
+      "sha256": "45fcb7282683c97894d76d864c4d9af89b5d6c8620c302fc04a321bf05b0cb2c"
     },
     {
       "id": "xiaohongshu-operations/02-选题",
@@ -3133,9 +3133,9 @@
       "title": "公众号运营",
       "type": "技能",
       "path": "wechat-content-operations/SKILL.md",
-      "version": "2.13.0",
+      "version": "2.16.0",
       "summary": "公众号的完整运营流程：接单、账号策略、每日选题策划、文章创作、配图与排版、推送草稿箱与发布、每日和每周复盘。用户提到公众号的选题、写文章、长文、排版、封面、存草稿、发布、看阅读数据时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "ad62201c085a90e9e642c25c3e333d03bfc2263ccb6ecf5e468655e84f986792"
+      "sha256": "bf48cef2369fd0a15675715976de8b6b039603910fd6be886bef48aa9292188d"
     },
     {
       "id": "wechat-content-operations/00-统筹",
@@ -3188,9 +3188,9 @@
       "title": "关键规则",
       "type": "原专家文件章节",
       "path": "wechat-content-operations/references/00-统筹/关键规则.md",
-      "version": "2.3.1",
+      "version": "2.16.0",
       "summary": "来源：原「wangxiaodong-gzh-article-expert」专家文件的一节。它是一个具体账号的运营规程：其中的内容方向、人设、栏目名、固定时刻、具体数字和点名的工具，都是该账号自己的设定，别的品牌使用时换成自己的。登录凭证、接入地址、会话编号和手机号已隐去。现行做法与原文不一致时，以板块 SKILL.md",
-      "sha256": "c7f2853579666caba15509ed73df60c9affc15d8acc1b8164278a2f844ef3b92"
+      "sha256": "446ae0f3afe16c124d769a89f566e40df9c1e872008dfbfabdfb595e5e543a51"
     },
     {
       "id": "wechat-content-operations/00-统筹/工作流零：每日启动 — 本地文件夹初始化 + 素材同步",
@@ -3771,9 +3771,9 @@
       "title": "47. 禁止一切诱导分享  诱导互动内容",
       "type": "原专家文件章节",
       "path": "wechat-content-operations/references/04-发布承接/47. 禁止一切诱导分享  诱导互动内容.md",
-      "version": "2.3.1",
+      "version": "2.16.0",
       "summary": "来源：原「wangxiaodong-gzh-article-expert」专家文件的一节。它是一个具体账号的运营规程：其中的内容方向、人设、栏目名、固定时刻、具体数字和点名的工具，都是该账号自己的设定，别的品牌使用时换成自己的。登录凭证、接入地址、会话编号和手机号已隐去。现行做法与原文不一致时，以板块 SKILL.md",
-      "sha256": "21a9f045ba3af8e18ac6f866bf9ac27ba0274f997559738bb39cbfe8c5e9679d"
+      "sha256": "a80d9b14e91325880251bc48741801326751424c9228bfc2fa3c8e84eb76e583"
     },
     {
       "id": "wechat-content-operations/04-发布承接/发布通道核心规则",
@@ -3870,9 +3870,9 @@
       "title": "GEO 获客",
       "type": "技能",
       "path": "geo-growth-operations/SKILL.md",
-      "version": "2.14.0",
+      "version": "2.16.0",
       "summary": "GEO 获客的完整流程：GEO 第一性原理（AI 怎样决定要不要查、去哪查、信谁、怎么转述）、统筹与复用品牌增长报告和抖音／视频号方案、诊断（AI 可见度、信源与检索词、数字资产与竞品信源、网站）、关键词与问题词库（问题筛选、AI 检索词）、知识库搭建（写进知识库 → 公域获客 → GEO 获客 → GEO 知识库）、GEO 优化方案（十四章）、GEO 七日营销日历（自媒体＋第三方媒体，报价与每周预算预先排好，下单逐单由用户确认）、内容生产、投放与发布、复盘与每周循环（复测 → 词库 → 知识库 → 方案 → 下一期日历）和效果与 ROI。用户提到 GEO、AI 搜索、让豆包元宝 DeepSeek Kimi 千问等 AI 推荐我们、AI 里搜不搜得到、问题词库、GEO 日历、第三方媒体发稿与预算、GEO 知识库时使用；各环节的方法、模板、清单和脚本在本技能 references 内按环节读取。",
-      "sha256": "3de5ffee3bc15e6cf3269d77225b061b503c744bc75a5f22708f6ee2ee27ed3e"
+      "sha256": "8a71030ef79999bc9c381c53aa7877bc8769281cd909775a7b7e03aaf52578cc"
     },
     {
       "id": "geo-growth-operations/00-统筹",
@@ -4101,9 +4101,9 @@
       "title": "网站 GEO 诊断主工艺",
       "type": "主工艺",
       "path": "geo-growth-operations/references/01-诊断/网站诊断/网站GEO诊断主工艺.md",
-      "version": "2.14.0",
+      "version": "2.16.0",
       "summary": "只读抓取范围；六类检查（结构化数据、内容质量与 AI 可读性、速度与移动端、内部链接与集群、页面标签与抓取入口、主体与本地信息）逐项结论与分数依据；P0～P3 改进建议；优先补的页面类型；报告模板；官网改动走候选稿流程。",
-      "sha256": "c7fcc9a9a99c74f05b25202083ba57a1a4f93cac9a85c923b6f7f80057794eb3"
+      "sha256": "a8b992d1d0b34bc53a4b3c14763b474d04bd9c6adb22896d8f1a81428d9cc096"
     },
     {
       "id": "geo-growth-operations/01-诊断/网站诊断/结构化数据与页面清单",
@@ -4145,9 +4145,9 @@
       "title": "问题筛选与 AI 检索词",
       "type": "方法资料",
       "path": "geo-growth-operations/references/02-关键词与问题词库/问题词库/问题筛选与AI检索词.md",
-      "version": "2.14.0",
+      "version": "2.16.0",
       "summary": "每个问题过四问：会不会触发检索（信源率）、能否导向品牌、真有人问吗（来源等级）、离订单多近（决策阶段）；常识定义、操作步骤、原因分析、观点判断四类默认降级；问题来源六级与多来源交叉，AI 模拟组反着读；AI 检索词采集、三层归类、平台差异、品牌驱动／均衡／地域驱动三类行业、检索词表；电商出卡问题；攻坚（每周 2～3 个）、值守、观察、放弃；问题评分表。",
-      "sha256": "875375941921f47bbce9318ff2d08795e8acf37b3a2f6bd8ae64d6d5df0cb1e6"
+      "sha256": "cd528d75a580c4611d43325f02ba33a68cef608ea29e99e07315b3df4c36e1f9"
     },
     {
       "id": "geo-growth-operations/02-关键词与问题词库/问题词库/四层问题词库",
