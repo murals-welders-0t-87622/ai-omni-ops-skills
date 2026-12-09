@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "from": "2.14.1",
+  "to": "2.15.0",
+  "added": [
+    "brand-omni-growth-strategy/赛道调研与痛点地图"
+  ],
+  "renamed": [],
+  "rule": "2.15.0：品牌增长一级新增赛道调研与痛点地图（六级）；只新增，不删除、不改编号。",
+  "mapping": []
+}
