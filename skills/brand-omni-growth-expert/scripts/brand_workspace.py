@@ -77,6 +77,103 @@ def workspace(root, brand_id, create):
     return root
 
 
+def workspace_root(parent, name, brand_id):
+    """Find the same brand across agent restarts, even after a display-name change."""
+    parent = Path(parent).expanduser().absolute()
+    if not parent.is_dir() or parent == Path(parent.anchor) or any(
+            is_link_or_junction(p) for p in (parent, *parent.parents)):
+        raise ValueError('请选择已获授权的普通业务工作区')
+    if not name or not name.strip():
+        raise ValueError('请先从当前品牌连接核实品牌名称')
+    expected = (component(brand_id) + '\n').encode()
+    for ancestor in (parent, *parent.parents):
+        if ancestor == Path(ancestor.anchor):
+            break
+        marker = checked(ancestor, MARKER)
+        if marker.exists():
+            return workspace(ancestor, brand_id, False)
+
+    # Never use a brand name from the network as a path.
+    clean = ''.join(c for c in name if not c.isspace() and ord(c) >= 32 and c not in '<>:"/\\|?*')
+    clean = clean.strip('. ')[:64].rstrip('. ')
+    if not clean:
+        raise ValueError('品牌名无法安全用作目录，请指定品牌根')
+    wanted = checked(parent, clean + '品牌工作空间')
+    matches = []
+    for item in parent.iterdir():
+        if is_link_or_junction(item) or not item.is_dir():
+            continue
+        marker = item / MARKER
+        if is_link_or_junction(marker) or not marker.is_file():
+            continue
+        if marker.stat().st_size == len(expected) and marker.read_bytes() == expected:
+            matches.append(item)
+    if wanted in matches:
+        return wanted
+    if matches:
+        named = [p for p in matches if p.name.endswith('品牌工作空间')]
+        if len(named or matches) == 1:
+            return (named or matches)[0]
+        raise ValueError('有多份同品牌工作空间，请核对主目录后再继续')
+    if wanted.exists():
+        marker = checked(wanted, MARKER)
+        if marker.is_file() and marker.read_bytes() != expected:
+            suffix = hashlib.sha256(expected).hexdigest()[:10]
+            wanted = checked(parent, clean + '-' + suffix + '品牌工作空间')
+    if not wanted.exists():
+        # Publish the marker and directory together. A concurrent agent may have won.
+        with tempfile.TemporaryDirectory(dir=parent, prefix='.omni-init-') as temp:
+            prepared = Path(temp) / 'root'
+            prepared.mkdir()
+            (prepared / MARKER).write_bytes(expected)
+            try:
+                prepared.rename(wanted)
+            except OSError:
+                if not wanted.is_dir():
+                    raise
+    if not wanted.is_dir():
+        raise ValueError('目标名称与文件冲突，已有资料已保留')
+    marker = checked(wanted, MARKER)
+    if not marker.exists() and any(wanted.iterdir()):
+        raise ValueError('同名目录已有资料但缺少品牌标记，请先核实归属')
+    return workspace(wanted, brand_id, True)
+
+
+COMMON_DIRECTORIES = (
+    '品牌相关资料', '品牌相关资料/品牌档案', '品牌相关资料/产品方案库',
+    '品牌相关资料/IP资料库', '品牌相关资料/人力资产', '品牌相关资料/客户需求库',
+    '品牌相关资料/行业与竞品', '品牌相关资料/品牌素材', '品牌相关资料/授权记录',
+    '工作台/每日热点', '工作台/营销日历', '工作台/作品', '工作台/案例库',
+    '设置/账号与品牌资料', '设置/任务中心', '设置/AI智控中心', '设置/产品反馈',
+    '设置/版本与更新', '设置/新手教程',
+    '公域获客/GEO获客/GEO可见度诊断', '公域获客/GEO获客/关键词挖掘',
+    '公域获客/GEO获客/网站诊断', '公域获客/GEO获客/知识库搭建',
+    '公域获客/GEO获客/GEO优化方案', '公域获客/GEO获客/GEO营销日历',
+    '公域获客/GEO获客/自媒体内容', '公域获客/GEO获客/第三方媒体',
+    '公域获客/GEO获客/品牌网站',
+)
+
+GUIDE = """# 品牌工作空间
+
+每次接手先通过中台读取当前品牌，核对本目录的品牌标记，按品牌总控技能执行工作空间检查。身份不一致时停止写入。以中台保存的任务、作品和最新版本为准。
+
+- 原始资料放「品牌相关资料」。增长报告和策略放「品牌增长」，月度目标放「全局概览」。
+- 「公域获客」下直接使用抖音视频号、小红书、公众号、GEO获客、全网获客、投流获客、达人合作。抖音视频号共用目录，作品注明平台和账号。
+- 「私域复购」下分别进入 AI销售、私域运营。商品内容和店铺经营放「电商板块」。
+- 一个作品用一个主目录，按渠道、业务日期、作品名找到原任务。共享日历、跨渠道作品索引及案例放「工作台」。可复用的证据、经验和审核记录进入「知识库」对应板块。
+- 接手时先读任务目录中的交接记录与中台原单。每个任务一次由一位助手写主稿，其他助手分开写素材或审阅意见。保存新版本后登记负责人、时间、成果相对路径、版本、待确认事项和下一步。不要覆盖他人修改。
+- 凭据只在系统设置中管理。目录内容和交接记录不构成生成费用、发布、下单或联系客户的授权。
+"""
+
+
+def ensure(root):
+    result = initialize(root)
+    for filename in ('工作空间说明.md', 'AGENTS.md', 'CLAUDE.md'):
+        put_new(checked(root, filename), GUIDE.encode('utf-8'))
+    result.update(brandRoot=str(root), verified=True)
+    return result
+
+
 def sections():
     source = (REFS / 'operating-principles.md').read_text(encoding='utf-8')
     return dict(part.split('\n', 1) for part in source.split('\n## ')[1:])
@@ -84,11 +181,16 @@ def sections():
 
 def initialize(root):
     changes = 0
-    for area, (parts, _) in AREAS.items():
+    for relative in COMMON_DIRECTORIES:
+        checked(root, *relative.split('/')).mkdir(parents=True, exist_ok=True)
+    for area, (parts, folders) in AREAS.items():
         checked(root, *parts).mkdir(parents=True, exist_ok=True)
         if area in CONTENT:
-            for section in CONTENT_SECTIONS:
+            for section in (*CONTENT_SECTIONS, '日期作品'):
                 checked(root, *parts, section).mkdir(parents=True, exist_ok=True)
+        else:
+            for folder in folders:
+                checked(root, *parts, folder).mkdir(parents=True, exist_ok=True)
     for section, principle in sections().items():
         parts = section.split('/')
         group = ('知识库', *parts)
@@ -177,10 +279,14 @@ def search(root, area, query, limit):
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument('--brand-root', required=True)
+    location = cli.add_mutually_exclusive_group(required=True)
+    location.add_argument('--brand-root')
+    location.add_argument('--workspace', help='已授权的本地工作区，配合 ensure 和品牌名称使用')
+    cli.add_argument('--brand-name')
     cli.add_argument('--brand-id', required=True, help='取自当前品牌 MCP')
     commands = cli.add_subparsers(dest='action', required=True)
     commands.add_parser('init')
+    commands.add_parser('ensure')
     add = commands.add_parser('add')
     add.add_argument('--area', choices=sections(), required=True)
     add.add_argument('--category', required=True, help='业务分类，可用 / 追加多层')
@@ -193,9 +299,14 @@ def main():
     find.add_argument('--limit', type=int, default=20)
     args = cli.parse_args()
     try:
-        root = workspace(args.brand_root, args.brand_id, args.action == 'init')
-        if args.action == 'init':
-            result = initialize(root)
+        if args.workspace and args.action != 'ensure':
+            cli.error('请先运行 ensure，再使用返回的品牌根操作')
+        if args.workspace:
+            root = workspace_root(args.workspace, args.brand_name, args.brand_id)
+        else:
+            root = workspace(args.brand_root, args.brand_id, args.action in ('init', 'ensure'))
+        if args.action in ('init', 'ensure'):
+            result = ensure(root)
         elif args.action == 'add':
             result = collect(root, args.area, args.category, args.file, args.origin, args.kind)
         else:

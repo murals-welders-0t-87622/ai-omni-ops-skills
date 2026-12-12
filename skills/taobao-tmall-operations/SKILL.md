@@ -2,12 +2,14 @@
 name: taobao-tmall-operations
 description: 淘宝／天猫运营的完整流程：确认店铺与周期、店铺体检与目标、十个环节的全流程运营（市场、货盘、商品详情、搜索推荐、推广、活动、会员、客服履约）、商品主图详情页与创意视频、执行与复盘。用户提到诊断天猫店、淘宝运营、店铺本周数据、主图标题怎么改、做一套详情页、商品视频、电商复盘时使用；具体方法在本技能 references 内按环节读取。
 metadata:
-  version: "2.6.0"
+  version: "2.17.0"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---
 
 # 淘宝／天猫运营
+
+开工或接续先按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)核对当前品牌与共享工作空间，首次建齐各板块，后续补缺，再读本板块原任务和版本。
 
 ## 一、这个板块对什么结果负责
 
@@ -136,7 +138,7 @@ metadata:
 
 ## 附：本地建档与持续学习
 
-- 任务产生文件时，开始前按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)确定本品牌目录并接续已有任务；日期作品与各板块资料分开归档，不移动或覆盖旧资料。
+- 本地成果按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)确定本品牌目录并接续已有任务；日期作品与各板块资料分开归档，不移动或覆盖旧资料。
 - 真实反馈里出现有来源的异常、用户反馈或执行失败，交 `omni-growth-learning` 研究多种原因、形成待用户选择的优化，选定后再由本板块执行；技能本身的错误或缺口交 `omni-skill-maintenance` 修正。不伪造监控，不自行开展未选定的实验。
 
 ## 下级参考文档

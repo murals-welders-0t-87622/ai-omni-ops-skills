@@ -25,7 +25,7 @@ class LocalArchiveTests(unittest.TestCase):
         dry=self.run_init(*args,'--dry-run');self.assertEqual(dry.returncode,0,dry.stderr)
         self.assertFalse((self.root/'公域获客').exists())
         result=self.run_init(*args);self.assertEqual(result.returncode,0,result.stderr)
-        task=self.root/'公域获客'/'内容获客'/'抖音视频号'/'20261027'/'扫把罢工'
+        task=self.root/'公域获客'/'抖音视频号'/'20261027'/'扫把罢工'
         self.assertEqual(set(x.name for x in task.iterdir()), {'素材','选题','文案','制作','成片','发布与复盘'})
         file=task/'文案'/'脚本_V01.txt';file.write_text('保留内容',encoding='utf-8')
         again=self.run_init(*args);self.assertEqual(again.returncode,0,again.stderr)
@@ -46,7 +46,7 @@ class LocalArchiveTests(unittest.TestCase):
     def test_other_channels_period_and_product(self):
         xhs=self.run_init('--area','xiaohongshu','--mode','work','--date','20261027','--name','作品甲')
         self.assertEqual(xhs.returncode,0,xhs.stderr)
-        self.assertTrue((self.root/'公域获客'/'内容获客'/'小红书'/'20261027'/'作品甲'/'文案').is_dir())
+        self.assertTrue((self.root/'公域获客'/'小红书'/'20261027'/'作品甲'/'文案').is_dir())
         report=self.run_init('--area','taobao','--mode','period','--date','20261001','--end','20261031','--name','月度复盘')
         self.assertEqual(report.returncode,0,report.stderr)
         self.assertTrue((self.root/'电商板块'/'淘宝天猫运营'/'周期'/'20261001-20261031'/'月度复盘'/'店铺数据').is_dir())
@@ -56,7 +56,7 @@ class LocalArchiveTests(unittest.TestCase):
     def test_existing_content_project_tool_uses_task_subdirectory(self):
         result=self.run_init('--area','content','--name','本期内容')
         self.assertEqual(result.returncode,0,result.stderr)
-        task=self.root/'公域获客'/'内容获客'/'内容规划'/'项目'/'本期内容'
+        task=self.root/'公域获客'/'内容规划'/'项目'/'本期内容'
         existing=SCRIPT.parents[1]/'references'/'暂存'/'brand-content-growth'/'scripts'/'project.py'
         init=subprocess.run([sys.executable,'-X','utf8',str(existing),'init','--root',str(task/'内容项目数据'),'--brand','品牌A'],capture_output=True,text=True,encoding='utf-8')
         self.assertEqual(init.returncode,0,init.stderr)
@@ -65,7 +65,7 @@ class LocalArchiveTests(unittest.TestCase):
         for section in archive.CONTENT_SECTIONS:
             with self.subTest(section=section):
                 task,_=archive.build(self.root,'douyin','project','本次任务','20261027',section=section)
-                self.assertEqual(task.relative_to(self.root).parts,('公域获客','内容获客','抖音视频号',section,'项目','本次任务'))
+                self.assertEqual(task.relative_to(self.root).parts,('公域获客','抖音视频号',section,'项目','本次任务'))
         with self.assertRaises(ValueError):archive.build(self.root,'douyin','work','作品','20261027',section='采集数据')
     def test_reject_unsafe_and_bad_dates(self):
         for name in ('../别的品牌','..','a/b','CON','a.','a\\b'):

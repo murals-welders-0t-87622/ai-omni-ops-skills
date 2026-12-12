@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "from": "2.16.1",
+  "to": "2.17.0",
+  "added": [],
+  "renamed": [],
+  "rule": "品牌工作空间初始化前置，沿用全部原节点。",
+  "mapping": []
+}

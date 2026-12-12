@@ -2,10 +2,12 @@
 name: omni-growth-learning
 description: 基于品牌经营数据、实际任务和用户反馈主动发现增长问题，研究影响因素、提出可验证优化，汇报待用户选择的实验并跟踪结果、归档经验及改进对应技能；适用于内容、公域、电商、私域、销售及系统执行链。
 metadata:
-  version: "1.1.1"
+  version: "2.17.0"
 ---
 
 # 品牌增长持续学习与验证
+
+开工或接续先按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)核对当前品牌与共享工作空间，首次建齐各板块，后续补缺，再读本板块原任务和版本。
 
 目标是帮助当前品牌持续增长：在已有工作中发现有证据的问题，解释可能原因，利用可用资源查证，提出可验证改善，用户选择后执行并回看结果。一次偶然变化、一个爆款或模型的偏好都不是可以直接变成规则的证据。经营结果、品牌价值与客户体验一起看。
 
@@ -28,4 +30,4 @@ metadata:
 
 ## 本地文件建档
 
-任务产生文件时，开始前按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)确定本品牌目录并接续已有任务；日期作品与各板块资料分开归档，不移动或覆盖旧资料。
+本地成果按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)确定本品牌目录并接续已有任务；日期作品与各板块资料分开归档，不移动或覆盖旧资料。

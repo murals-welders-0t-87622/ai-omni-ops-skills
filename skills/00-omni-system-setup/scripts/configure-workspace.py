@@ -12,7 +12,7 @@ LEGACY = '''<!-- omni-growth-routing:start -->
 处理本工作区的品牌增长业务时，依据用户目标及当前品牌上下文，先使用品牌全域增长总统筹，再按实际环节选择对应领域技能；不要要求用户手动指定每项技能。用户只要求选题时交付选题；要求视频成片时，从平台运营衔接创意制作调度和匹配的视频技能，检查真实产物并按品牌归档。按用户已授权的范围执行；缺少必要能力或证据时如实报告，不将文档或计划当作成片。
 <!-- omni-growth-routing:end -->'''
 
-BLOCK = START + '''
+BLOCK_2_16_1 = START + '''
 ## AI 品牌业务的默认工作方式
 
 处理品牌经营委托，先读取并使用已安装的 `brand-omni-growth-expert`，按用户要的结果选择领域技能。用户说“继续”就读取原任务、已确认的选题和已交付版本。普通编程、文件整理及一般问答按原工作区规则执行。
@@ -24,10 +24,12 @@ BLOCK = START + '''
 ''' + END
 
 # 2.3.4 之前的受管段落（没有“以品牌 MCP 为准、按制作单、文案生成”三条），升级时整体替换
-BLOCK_2_3_3 = START + BLOCK[len(START):].split('技能以品牌 MCP 读到的为准')[0] + END
+BLOCK_2_3_3 = START + BLOCK_2_16_1[len(START):].split('技能以品牌 MCP 读到的为准')[0] + END
 # 1.13.9 发出的受管段落（引用已并入的旧制作入口），升级时识别为旧模板而不是用户自定义
 BLOCK_1_13_9 = BLOCK_2_3_3.replace('接续 `douyin-operations` 的制作方案环节和相应制作工艺。', '接续 `creative-production-router` 与相应制作技能。')
-KNOWN_OLD = (LEGACY, BLOCK_1_13_9, BLOCK_2_3_3)
+KNOWN_OLD = (LEGACY, BLOCK_1_13_9, BLOCK_2_3_3, BLOCK_2_16_1)
+WORKSPACE_RULE = "品牌经营任务的首项操作是用品牌 MCP 核实品牌身份，并按总统筹技能的 brand_workspace.py ensure 建齐或复用「品牌名品牌工作空间」。工作区由用户授权，先读 .omni-brand-id，同一品牌的不同助手共用同一个根，按对应板块归档并交接。无本地权限时说明未建档。"
+BLOCK = BLOCK_2_16_1.replace("用户说“按今天选题", WORKSPACE_RULE + "\n用户说“按今天选题", 1)
 
 def configure(workspace, check=False):
     workspace = Path(workspace).expanduser().resolve(strict=True)

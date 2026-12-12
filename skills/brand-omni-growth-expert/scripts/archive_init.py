@@ -9,10 +9,10 @@ from pathlib import Path
 AREAS = {
     'overview': (('全局概览',), ('经营数据', '目标与计划', '经营复盘')),
     'brand': (('品牌增长',), ('品牌资料', '产品与服务', '市场与竞品', '增长报告', '战略与计划', '复盘')),
-    'content': (('公域获客', '内容获客', '内容规划'), ('内容战略', '策略', '选题计划', '数据复盘')),
-    'douyin': (('公域获客', '内容获客', '抖音视频号'), ('素材', '选题', '文案', '制作', '成片', '发布与复盘')),
-    'xiaohongshu': (('公域获客', '内容获客', '小红书'), ('素材', '选题', '文案', '制作', '成片', '发布与复盘')),
-    'wechat': (('公域获客', '内容获客', '公众号'), ('素材', '选题', '文案', '制作', '成片', '发布与复盘')),
+    'content': (('公域获客', '内容规划'), ('内容战略', '策略', '选题计划', '数据复盘')),
+    'douyin': (('公域获客', '抖音视频号'), ('素材', '选题', '文案', '制作', '成片', '发布与复盘')),
+    'xiaohongshu': (('公域获客', '小红书'), ('素材', '选题', '文案', '制作', '成片', '发布与复盘')),
+    'wechat': (('公域获客', '公众号'), ('素材', '选题', '文案', '制作', '成片', '发布与复盘')),
     'geo': (('公域获客', 'GEO获客'), ('问题词', '平台观察', '知识与证据', '内容优化', '复测')),
     'leads': (('公域获客', '全网获客'), ('公开需求', '线索核验', '承接方案', '复盘')),
     'tencent-ads': (('公域获客', '投流获客', '腾讯广告'), ('账户与报表', '诊断', '计划与素材', '执行回执', '复盘')),
@@ -69,6 +69,11 @@ def build(root, area, mode, name, date, end=None, section=None):
     else:
         parts = (*base, '项目', name)
     task = root.joinpath(*parts)
+    # Reopen a saved legacy task in place instead of creating a duplicate.
+    if area in CONTENT | {'content'} and not task.exists():
+        legacy = root.joinpath('公域获客', '内容获客', *parts[1:])
+        if legacy.exists():
+            task = legacy
     dirs = [task / folder for folder in folders]
     for target in [task, *dirs]:
         current = root

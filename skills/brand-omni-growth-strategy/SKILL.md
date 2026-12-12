@@ -2,11 +2,13 @@
 name: brand-omni-growth-strategy
 description: 找出一个品牌的增长究竟来自哪里（差异化解决方案和可交付的付费产品），从营收目标倒推出各板块要带来的有效客资，再由此推出公域、私域、电商各板块怎么做，形成诊断、五章增长报告（含各板块任务书）或持续增长计划。用户问品牌诊断、定位与差异化、为什么卖不动、先做哪条增长路径、全域增长策略、营收与 ROI、年度增长方向时使用。
 metadata:
-  version: "2.16.0"
+  version: "2.17.0"
   level: 一级
 ---
 
 # 品牌全域增长
+
+开工或接续先按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)核对当前品牌与共享工作空间，首次建齐各板块，后续补缺，再读本板块原任务和版本。
 
 ## 一、这个技能做什么
 
@@ -303,7 +305,7 @@ metadata:
 
 ## 附：本地建档与持续学习
 
-- 任务产生文件时，开始前按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)确定本品牌目录并接续已有任务；日期作品与各板块资料分开归档，不移动或覆盖旧资料。
+- 本地成果按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)确定本品牌目录并接续已有任务；日期作品与各板块资料分开归档，不移动或覆盖旧资料。
 - 真实反馈里出现有来源的异常、用户反馈或执行失败，交 `omni-growth-learning` 研究多种原因、形成待用户选择的优化，选定后再由本板块执行；技能本身的错误或缺口交 `omni-skill-maintenance` 修正。不伪造监控，不自行开展未选定的实验。
 
 ## 下级参考文档

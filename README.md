@@ -50,7 +50,7 @@ Codex 在品牌业务目录使用配套技能时，安装和 doctor 均传入同
 
 ## 怎么使用
 
-产生本地文件的品牌任务，在开始前按[品牌业务本地建档标准](skills/brand-omni-growth-expert/references/local-archive-standard.md)确定品牌和板块目录；内容作品按日期与作品分别归档。首次进入已确认的品牌工作空间，总统筹按全业务树建立本地目录与知识库。可以逐级上传、从任务留存经验、按原文查证，并由[品牌资料技能](skills/omni-business-context/references/brand-knowledge.md)管理。已有文件保留，具体作品仍按任务建档。
+每次品牌业务任务先按[品牌业务本地建档标准](skills/brand-omni-growth-expert/references/local-archive-standard.md)确定品牌和板块目录；内容作品按日期与作品分别归档。首次进入已确认的业务工作区时，总统筹先执行 brand_workspace.py ensure，建立「品牌名品牌工作空间」，之后每次复用并补齐。三个内容平台直接放在「公域获客」下。可以逐级上传、从任务留存经验、按原文查证，并由[品牌资料技能](skills/omni-business-context/references/brand-knowledge.md)管理。已有文件保留，具体作品仍按任务建档。
 
 直接说业务需求：“给这个品牌安排本周增长重点”“按今天选题做条视频先给我看”“本周私域先做什么”“复盘为什么转化下降”“继续昨天那项工作”。
 

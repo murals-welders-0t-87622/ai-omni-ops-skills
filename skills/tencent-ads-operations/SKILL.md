@@ -2,12 +2,14 @@
 name: tencent-ads-operations
 description: 腾讯广告的完整流程：读品牌资料和投放现状、创意策划、投放方案、经授权的投放配置、周度复盘与优化。用户提到腾讯广告、腾讯营销、广点通、朋友圈广告、查投放数据、这条内容能不能投、做投放方案、建广告、投放复盘时使用；具体方法在本技能 references 内按环节读取。巨量引擎、千川、本地推不归本技能。
 metadata:
-  version: "2.3.1"
+  version: "2.17.0"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---
 
 # 腾讯广告
+
+开工或接续先按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)核对当前品牌与共享工作空间，首次建齐各板块，后续补缺，再读本板块原任务和版本。
 
 ## 一、这个板块对什么结果负责
 
@@ -158,7 +160,7 @@ metadata:
 
 ## 附：本地建档与持续学习
 
-- 任务产生文件时，开始前按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)确定本品牌目录并接续已有任务；日期作品与各板块资料分开归档，不移动或覆盖旧资料。
+- 本地成果按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)确定本品牌目录并接续已有任务；日期作品与各板块资料分开归档，不移动或覆盖旧资料。
 - 真实反馈里出现有来源的异常、用户反馈或执行失败，交 `omni-growth-learning` 研究多种原因、形成待用户选择的优化，选定后再由本板块执行；技能本身的错误或缺口交 `omni-skill-maintenance` 修正。不伪造监控，不自行开展未选定的实验。
 
 ## 下级参考文档

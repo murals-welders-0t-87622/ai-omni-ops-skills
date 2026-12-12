@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-12",
   "policy": "来源是证据和方法，不是授权；文档核查、代码验证、真实渲染和业务验收分开。",
   "sources": [
+    {
+      "id": "brand-workspace-first-operation-20261212",
+      "kind": "runtime-observation",
+      "title": "多助手共用同一品牌目录",
+      "readAt": "2026-12-12",
+      "coverage": "核对品牌总控、渠道接单、业务归档脚本、工作区路由和系统菜单。使用有本机文件权限的助手执行，无法访问本机的客户端报告缺口。",
+      "distribution": "仅含通用规则及合成测试，排除经营数据与客户路径。",
+      "status": "adopted",
+      "adoptions": [
+        "skills\\brand-omni-growth-expert\\SKILL.md",
+        "skills\\brand-omni-growth-expert\\scripts\\brand_workspace.py",
+        "skills\\brand-omni-growth-expert\\references\\local-archive-standard.md"
+      ]
+    },
     {
       "id": "brand-workspace-canvas-routing-20261127",
       "kind": "runtime-observation",

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.16.1",
-  "generatedFrom": "六级导航 v2.16.1：配合系统 1.0.98，各板块工具清单写明图片五类来源与 upload_image_material、文案查原单 get_brand_copy_task、公众号条目发文账号、本期目标分平台、GEO 日历默认排下一期；不新增、不删除、不改编号。",
+  "version": "2.17.0",
+  "generatedFrom": "六级导航 v2.17.0。品牌接单先核对工作空间，沿用原有技能分工和节点。",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
@@ -20,9 +20,9 @@
       "title": "品牌增长",
       "type": "技能",
       "path": "brand-omni-growth-strategy/SKILL.md",
-      "version": "2.16.0",
+      "version": "2.17.0",
       "summary": "品牌经营的六层导航：先选板块，再选平台，按环节和分类逐层下钻到具体技能。",
-      "sha256": "317d306d30836b503270441298fb13218a44b4129511be5fdb2a7624fc82e3bf"
+      "sha256": "37f3698e880dbe1b05e4f0029c34a9746cba83512e8ae9722648cf78c9e761d4"
     },
     {
       "id": "nav-brand-operations",
@@ -42,9 +42,9 @@
       "title": "品牌全域增长统筹",
       "type": "技能",
       "path": "brand-omni-growth-expert/SKILL.md",
-      "version": "2.14.0",
+      "version": "2.17.0",
       "summary": "品牌经营委托的统一入口。用户提出任何与品牌增长、内容、获客、投放、达人、销售、私域、电商有关的事，或说“继续”“按今天的选题做”这类没点名技能的话时，先用它判断该由哪个技能、从哪个环节接手，并负责交接和验收。它自己不做专业工作。",
-      "sha256": "880c9481d49d923cd0914217645ea7d1e3ce11e67b91b470b7e825f28ea102be"
+      "sha256": "cd1588f0125b9265d76721f330aa4c033f509d8bdf9827643b9d10610969ed78"
     },
     {
       "id": "brand-omni-growth-expert/00-统筹",
@@ -196,9 +196,9 @@
       "title": "抖音／视频号运营",
       "type": "技能",
       "path": "douyin-operations/SKILL.md",
-      "version": "2.16.1",
+      "version": "2.17.0",
       "summary": "抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。",
-      "sha256": "5ac0d1605bffcddcba274d3dbb53747f7df3d3cdde67895092e070be6404b8e0"
+      "sha256": "e4382beb63da6c80905c5777e0e6922e38daf77db64bdcc129cbf74daf1253b1"
     },
     {
       "id": "douyin-operations/00-统筹",
@@ -229,9 +229,9 @@
       "title": "任务接续与断点恢复",
       "type": "主工艺",
       "path": "douyin-operations/references/00-统筹/douyin-task-records/正文.md",
-      "version": "2.8.0",
+      "version": "2.17.0",
       "summary": "用户说“继续”“昨天那条”“这版再改改”时，按营销日历条目、画布项目、作品记录和案例库记录找回原来的工作，先查在途的外部作业再从断点接着做；记录开始、交接、暂停、恢复和交付，不新建一份来替代。",
-      "sha256": "fc39ca7d444514a6ac38581d79a15a32ec9fa78267acb1813caf94637a034c7c"
+      "sha256": "beffbb4bf1a02886d44697317ac18b92a792624b7df748b5d16e911d8087f8fd"
     },
     {
       "id": "douyin-operations/00-统筹/workflow-routes",
@@ -2176,9 +2176,9 @@
       "title": "小红书运营",
       "type": "技能",
       "path": "xiaohongshu-operations/SKILL.md",
-      "version": "2.16.1",
+      "version": "2.17.0",
       "summary": "小红书运营的完整流程：只做图文笔记，从有效客资目标倒推到篇数、内容配比、对标笔记与爆款证据，七日营销日历，每篇带参考图（模板或对标爆款图）的选题（五类内容任务 × 二十种笔记形式）、笔记创作与违禁词检查，在画布照参考图出封面与配图、保存即进「作品 · 图文」，发布承接（作品页“发布到平台”可发小红书、抖音图文、快手图文，停在发布前，图文用小红书权限），以及每期复盘。",
-      "sha256": "e2d87796fa41c36eb49600ab221f0b91116925e583acab7560adc67329ad8866"
+      "sha256": "a1909501539c825ef87875cf9d0c42d7533ca4ceb5ac83acccad151a20f3ecb2"
     },
     {
       "id": "xiaohongshu-operations/00-统筹",
@@ -3133,9 +3133,9 @@
       "title": "公众号运营",
       "type": "技能",
       "path": "wechat-content-operations/SKILL.md",
-      "version": "2.16.1",
+      "version": "2.17.0",
       "summary": "公众号的完整运营流程：接单、账号策略、每日选题策划、文章创作、配图与排版、推送草稿箱与发布、每日和每周复盘。用户提到公众号的选题、写文章、长文、排版、封面、存草稿、发布、看阅读数据时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "c424093be41e06ebe99ccc68133c3b968cb51afffb523cd58dc74e869bd40296"
+      "sha256": "4ea48d9e3e902d0f9d43740cf37cf490dd06c9b082bca872ad148fb619666c60"
     },
     {
       "id": "wechat-content-operations/00-统筹",
@@ -3870,9 +3870,9 @@
       "title": "GEO 获客",
       "type": "技能",
       "path": "geo-growth-operations/SKILL.md",
-      "version": "2.16.1",
+      "version": "2.17.0",
       "summary": "GEO 获客的完整流程：GEO 第一性原理（AI 怎样决定要不要查、去哪查、信谁、怎么转述）、统筹与复用品牌增长报告和抖音／视频号方案、诊断（AI 可见度、信源与检索词、数字资产与竞品信源、网站）、关键词与问题词库（问题筛选、AI 检索词）、知识库搭建（写进知识库 → 公域获客 → GEO 获客 → GEO 知识库）、GEO 优化方案（十四章）、GEO 七日营销日历（自媒体＋第三方媒体，报价与每周预算预先排好，下单逐单由用户确认）、内容生产、投放与发布、复盘与每周循环（复测 → 词库 → 知识库 → 方案 → 下一期日历）和效果与 ROI。用户提到 GEO、AI 搜索、让豆包元宝 DeepSeek Kimi 千问等 AI 推荐我们、AI 里搜不搜得到、问题词库、GEO 日历、第三方媒体发稿与预算、GEO 知识库时使用；各环节的方法、模板、清单和脚本在本技能 references 内按环节读取。",
-      "sha256": "cdd5f05f20796bcd8af0c416a7e5c0593436c5495423e9c015adcb3bffb218eb"
+      "sha256": "bbcf3175fe56a055bac2bbb3f1fe8b6547eb0ed96e23c1131ec90779350bc368"
     },
     {
       "id": "geo-growth-operations/00-统筹",
@@ -4574,9 +4574,9 @@
       "title": "评论获客",
       "type": "技能",
       "path": "comment-lead-operations/SKILL.md",
-      "version": "2.3.1",
+      "version": "2.17.0",
       "summary": "评论获客的完整流程：界定目标、从公开评论/目标用户池/竞品作品采集、识别真实需求、去重入库、交接销售、复盘。用户提到评论区找客户、看谁有意向、从竞品视频评论里找人、按客群画像找用户时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "bffe5b0b3aad131648e4d21967e85f570835a2f8455f40c9a8c9f208145d91d0"
+      "sha256": "b60d0b115f064accfcc7138878c9260d8ec73f4a7be33e5c87bc2f7094a1d6fb"
     },
     {
       "id": "comment-lead-operations/00-统筹",
@@ -4750,9 +4750,9 @@
       "title": "平台获客",
       "type": "技能",
       "path": "platform-lead-operations/SKILL.md",
-      "version": "2.12.0",
+      "version": "2.17.0",
       "summary": "平台获客的完整流程：判断是否适用、从企业信息源和本地数据检索、核实联系方式与经营范围、去重分层、交接销售或商务、复盘。用户提到找企业客户、查企查查、找新开的店、找同城商家或异业伙伴、找探店达人时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "f6a32f914c9881c902b63dea95a10e32639df84fa0be31ab3c994d1cfc88a35a"
+      "sha256": "4c96404caa921ac1af03a6ed5be82edf1898a873ef055bbe177eacbc15ab4db7"
     },
     {
       "id": "platform-lead-operations/00-统筹",
@@ -4871,9 +4871,9 @@
       "title": "巨量广告",
       "type": "技能",
       "path": "ocean-ads-operations/SKILL.md",
-      "version": "2.3.1",
+      "version": "2.17.0",
       "summary": "巨量广告的完整流程：确认品牌与账户、取数并归档报表快照、按问题诊断（经营概览、商品、人群、搜索词、素材、预算）、制定优化计划、复盘。用户提到巨量引擎、千川、本地推、巨量账户日报、投放诊断、素材疲劳、搜索词、人群拓展、投放复盘时使用；具体方法在本技能 references 内按环节读取。腾讯广告不归本技能。",
-      "sha256": "b43d9f871a6f70ddb0ede4e14c0a9a945d3b178544c27c6110f83d4bfa4a95b3"
+      "sha256": "1aa9e481d27179f9253e1d74e0c413c589e41add00323f78897341a41adc42fb"
     },
     {
       "id": "ocean-ads-operations/00-统筹",
@@ -5025,9 +5025,9 @@
       "title": "腾讯广告",
       "type": "技能",
       "path": "tencent-ads-operations/SKILL.md",
-      "version": "2.3.1",
+      "version": "2.17.0",
       "summary": "腾讯广告的完整流程：读品牌资料和投放现状、创意策划、投放方案、经授权的投放配置、周度复盘与优化。用户提到腾讯广告、腾讯营销、广点通、朋友圈广告、查投放数据、这条内容能不能投、做投放方案、建广告、投放复盘时使用；具体方法在本技能 references 内按环节读取。巨量引擎、千川、本地推不归本技能。",
-      "sha256": "426e36a260d0d4f98397b8811fb65ba53996a58736a3dfa01ebec9cb1bfc0975"
+      "sha256": "10e2a9fb20a16a7823e995e04dc8a940886bf512af76caf068be666fb5be838d"
     },
     {
       "id": "tencent-ads-operations/00-统筹",
@@ -5157,9 +5157,9 @@
       "title": "达人合作",
       "type": "技能",
       "path": "influencer-cooperation/SKILL.md",
-      "version": "2.3.1",
+      "version": "2.17.0",
       "summary": "达人合作的完整流程：理解品牌与目标受众、搜索达人、筛选匹配并写推荐理由、合作执行（共创简报、权益与交付）、建档跟踪作品数据、评估并给出复投/调整/暂停建议。用户提到找达人、KOL、KOC、达人匹配、推荐理由、达人合作方案、跟踪达人作品、该不该复投时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "d0d51d311af5e2c1538c71b2bd610d4040984aa7aa13fa58d42bec3e536d3f3c"
+      "sha256": "a9a6c13aed70723d9cdb459873edc52ecde11ff237aaead203a2a4add903bfaf"
     },
     {
       "id": "influencer-cooperation/00-统筹",
@@ -5333,9 +5333,9 @@
       "title": "AI 销售",
       "type": "技能",
       "path": "ai-sales-operations/SKILL.md",
-      "version": "2.3.1",
+      "version": "2.17.0",
       "summary": "AI 销售的完整流程：接住线索与客户、弄清需求并匹配产品、推进商机、经确认后沟通触达、成交交付、售后与复购、3Chat 接待配置、销售复盘。用户提到今天该跟进谁、客户不回复、给客户推荐产品、推进大客户商机、报价谈判、回访、售后、老客复购、搭接待 Agent、销售复盘时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "44d95f704e5fc4a342e0ac3bca4665810b7113e7e09141f68e2a8a3ab68d7086"
+      "sha256": "7b4ce295cd5fb356125efd4b52411e973cc69ca3d3fb0f60a30c59f5356944dd"
     },
     {
       "id": "ai-sales-operations/00-统筹",
@@ -5619,9 +5619,9 @@
       "title": "私域运营",
       "type": "技能",
       "path": "youzan-private-operations/SKILL.md",
-      "version": "2.3.1",
+      "version": "2.17.0",
       "summary": "私域运营的完整流程：从品牌生意模式出发明确私域承担的任务、制定阶段战略、做成可照办的经营单（商品、价格、名额、人群、文案、有赞设置）、客户标签与会员、老板每日执行、复盘。用户提到私域、有赞、会员、老客复购、会员日、沉睡唤醒、客户分层、一人千面、这周私域做什么时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "84d64d3e1e1389a0c3e257e588d4e5425168371f592d54e06cb46a2fe25761f4"
+      "sha256": "ae5383f30cd6d15828f52c16e425851cb19b9345818c63af89d8d27b73d84469"
     },
     {
       "id": "youzan-private-operations/00-统筹",
@@ -5960,9 +5960,9 @@
       "title": "淘宝／天猫运营",
       "type": "技能",
       "path": "taobao-tmall-operations/SKILL.md",
-      "version": "2.6.0",
+      "version": "2.17.0",
       "summary": "淘宝／天猫运营的完整流程：确认店铺与周期、店铺体检与目标、十个环节的全流程运营（市场、货盘、商品详情、搜索推荐、推广、活动、会员、客服履约）、商品主图详情页与创意视频、执行与复盘。用户提到诊断天猫店、淘宝运营、店铺本周数据、主图标题怎么改、做一套详情页、商品视频、电商复盘时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "f88bf1d60d402649db084acccfe39e859d2d3e2f93c062639162e6a24a74adc1"
+      "sha256": "cbac089859f1841b8225048c15bc046d4ee04286140083c4ce022a6080ca0782"
     },
     {
       "id": "taobao-tmall-operations/00-统筹",
@@ -6235,9 +6235,9 @@
       "title": "安装与更新 AI 全域运营系统",
       "type": "技能",
       "path": "00-omni-system-setup/SKILL.md",
-      "version": "1.1.10",
+      "version": "2.17.0",
       "summary": "从官网下载 Windows 原生安装包安装或安全更新 AI 全域运营中台，或仅安装配套技能、接入已有实例；验证 Codex、WorkBuddy 和品牌 MCP，不用于日常业务执行。",
-      "sha256": "180907ba0b104369d4812c63113a853d6bc2f396f3e9026ca1933f6a5cec46b0"
+      "sha256": "a7fc5012e6aa8129c408c43d086a21a862390090dbb106e1e06b22dccef86c75"
     },
     {
       "id": "omni-business-context",
@@ -6246,9 +6246,9 @@
       "title": "品牌资料与业务上下文",
       "type": "技能",
       "path": "omni-business-context/SKILL.md",
-      "version": "1.1.1",
+      "version": "2.17.0",
       "summary": "整理品牌、产品、IP、知识与素材，核来源和冲突并经本品牌MCP归档；不自行改业务事实。",
-      "sha256": "88e8ea4e91eb416ad2672d3c3455c366ccb39d91be1740886160d7f144ed74ee"
+      "sha256": "90158d8e13c457e42159323236a48c8e09a9ec6a6dd603c9b15e1d5f0ac558bd"
     },
     {
       "id": "omni-growth-learning",
@@ -6257,9 +6257,9 @@
       "title": "品牌增长持续学习与验证",
       "type": "技能",
       "path": "omni-growth-learning/SKILL.md",
-      "version": "1.1.1",
+      "version": "2.17.0",
       "summary": "基于品牌经营数据、实际任务和用户反馈主动发现增长问题，研究影响因素、提出可验证优化，汇报待用户选择的实验并跟踪结果、归档经验及改进对应技能；适用于内容、公域、电商、私域、销售及系统执行链。",
-      "sha256": "3ae20c5ccac59d2fddc3d68d0873d589e6540e338336b697d51fcf0f839fb840"
+      "sha256": "27809ba7e91e62070df802139f5535ad5f5deed6a6d925108d9b0cc4e344634e"
     },
     {
       "id": "omni-growth-review",
@@ -6268,9 +6268,9 @@
       "title": "品牌增长复盘与经营分析",
       "type": "技能",
       "path": "omni-growth-review/SKILL.md",
-      "version": "1.0.2",
+      "version": "2.17.0",
       "summary": "跨内容、获客、电商、私域与销售比较目标、执行和结果，生成老板能采取动作的日周复盘。",
-      "sha256": "0ac66173896bb3e92e86e9ebe812dc196f921d6a437b7672eb24ff7d5983f9b7"
+      "sha256": "5c478b1f7e2fa40c27bf56e8b10f38f772dbb351905a717c55ff27a8fc62da74"
     },
     {
       "id": "omni-skill-maintenance",

@@ -2,12 +2,14 @@
 name: geo-growth-operations
 description: GEO 获客的完整流程：GEO 第一性原理（AI 怎样决定要不要查、去哪查、信谁、怎么转述）、统筹与复用品牌增长报告和抖音／视频号方案、诊断（AI 可见度、信源与检索词、数字资产与竞品信源、网站）、关键词与问题词库（问题筛选、AI 检索词）、知识库搭建（写进知识库 → 公域获客 → GEO 获客 → GEO 知识库）、GEO 优化方案（十四章）、GEO 七日营销日历（自媒体＋第三方媒体，报价与每周预算预先排好，下单逐单由用户确认）、内容生产、投放与发布、复盘与每周循环（复测 → 词库 → 知识库 → 方案 → 下一期日历）和效果与 ROI。用户提到 GEO、AI 搜索、让豆包元宝 DeepSeek Kimi 千问等 AI 推荐我们、AI 里搜不搜得到、问题词库、GEO 日历、第三方媒体发稿与预算、GEO 知识库时使用；各环节的方法、模板、清单和脚本在本技能 references 内按环节读取。
 metadata:
-  version: "2.16.1"
+  version: "2.17.0"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---
 
 # GEO 获客
+
+开工或接续先按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)核对当前品牌与共享工作空间，首次建齐各板块，后续补缺，再读本板块原任务和版本。
 
 ## 一、这个板块对什么结果负责
 
@@ -169,7 +171,7 @@ GEO 决定“该回答哪些问题、放在 AI 会去查的哪些地方、用什
 
 ## 附：本地建档与持续学习
 
-- 任务产生文件时，按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)确定本品牌目录并接续已有任务；不移动或覆盖旧资料。
+- 本地成果按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)确定本品牌目录并接续已有任务；不移动或覆盖旧资料。
 - 真实反馈里有来源的异常、用户反馈或执行失败，交 `omni-growth-learning` 研究原因；技能本身的错误或缺口交 `omni-skill-maintenance`。不伪造监控，不自行开展未选定的实验。
 
 ## 下级参考文档
