@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "from": "2.18.3",
+  "to": "2.19.0",
+  "added": [],
+  "renamed": [],
+  "rule": "交接语义调整，保留原节点编号和品牌改动。",
+  "mapping": []
+}

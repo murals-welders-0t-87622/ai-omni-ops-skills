@@ -2,7 +2,7 @@
 name: wechat-content-operations
 description: 公众号的完整运营流程：接单、账号策略、每日选题策划、文章创作、配图与排版、推送草稿箱与发布、每日和每周复盘。用户提到公众号的选题、写文章、长文、排版、封面、存草稿、发布、看阅读数据时使用；具体方法在本技能 references 内按环节读取。
 metadata:
-  version: "2.18.0"
+  version: "2.19.0"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---
@@ -10,6 +10,18 @@ metadata:
 # 公众号运营
 
 开工或接续先按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)核对当前品牌与共享工作空间，首次建齐各板块，后续补缺，再读本板块原任务和版本。
+
+
+## 从计划到制作
+
+排期只确定每天要解决的业务问题、目标受众、推荐技能、预计效果与依据、可用素材、承接和经营边界。工作题用来识别选题。成品标题、结构、论证、口播、镜头、呈现形式、封面、配图和正文由制作助手在读完依据后设计。旧版创意及工艺是参考，不能当作强制指令。
+
+1. 开工和续做均先按品牌、平台、日期与条目读完整日历。用 get_brand_growth_marketing_calendar_workspace 带 date 或 contentId。用 active.reportId、active.revision，不能拿其他期的最新版本。再看原工程、handoff.history、目标、技能和素材完整性。GEO 同时读 get_geo_marketing_calendar。
+2. 按 handoff.strategy 的编号、适用日期与平台查阅营销策划方案全文，GEO 读优化方案。区分原绑定、候选、缺失。摘要不全时读原文，候选需核对，禁止用下一期覆盖本期。说明人群、痛点、证据、目标和承接如何相关。缺依据标明缺口并尽量查齐，不虚构。通过 read_skill_node 读本品牌实际工艺。
+3. 先判断建议是否合适。助手可自行优化工艺、结构与表达，不必等待额外人工确认。保留用户指定的停点，不能擅改事实、排期、账号、预算、授权或发布决定。若原要求与经营目标冲突，记录冲突和处理依据。
+4. 用 update_brand_growth_marketing_calendar 记录本次复核。顶层 reportId 取 active.reportId。payload 填 action=record_production_review、platform、date、contentId、expectedRevision、稳定的 idempotencyKey 和 productionReview。后者填 contextHash、expectedCount（分别取 handoff.contextHash 与 handoff.nextReview）、decision（accept 沿用或 adjust 调整）及 reason。调整再填 before、after、impact。不得用 save_content 覆盖原排期。回读 history，检查 stale。版本冲突重读再判断，结果不明先查记录，同一次重试沿用请求号。续做时已记录且未变的决定直接引用。
+5. 向用户明确交代原要求、具体调整、理由和对预期的影响，不能只说优化过。制作中又改变做法就追加。工具缺失时保留复核稿，说明尚未写回，不能声称已记录。
+
 
 ## 一、这个板块对什么结果负责
 

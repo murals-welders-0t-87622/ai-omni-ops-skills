@@ -2,7 +2,7 @@
 name: 00-omni-system-setup
 description: 从官网下载 Windows 原生安装包安装或安全更新 AI 全域运营中台，或仅安装配套技能、接入已有实例；验证 Codex、WorkBuddy 和品牌 MCP，不用于日常业务执行。
 metadata:
-  version: "2.18.0"
+  version: "2.19.0"
 ---
 
 # 安装与更新 AI 全域运营系统
@@ -16,3 +16,8 @@ metadata:
 5. 技能发现之外再核对技能来源：业务执行以品牌 MCP 的 `read_skill_node` 读到的当前生效正文为准，本机技能只作离线参考。用 `get_business_flow` 返回的 `skillLibrary.systemVersion` 对照本机 `brand-omni-growth-expert` 的 `metadata.version`，两者分别报告；不一致时说明业务按 MCP 执行，并指引用户到上述页面更新本机技能。
 
 只使用用户指定的实例，不修改原中台、其他项目、他人凭据或未授权的外部经营；不提交秘密、发消息、执行广告或支付。更新源与需恢复的数据或密钥不明确时，先诊断可做部分并如实说明。
+
+
+## 工作区接单规则
+
+日历只做计划。开工和续做先读原工程、当前条目的 handoff、适用营销策划方案、完整原作与技能正文。制作助手自主复核和优化，使用 record_production_review 在原日历追加依据和调整记录，回读并向用户说明改动、原因与影响。复刻须逐段对照原意、证据与改编。付费和发布仍需另行授权。

@@ -2,7 +2,7 @@
 name: geo-growth-operations
 description: GEO 获客的完整流程：GEO 第一性原理（AI 怎样决定要不要查、去哪查、信谁、怎么转述）、统筹与复用品牌增长报告和抖音／视频号方案、诊断（AI 可见度、信源与检索词、数字资产与竞品信源、网站）、关键词与问题词库（问题筛选、AI 检索词）、知识库搭建（写进知识库 → 公域获客 → GEO 获客 → GEO 知识库）、GEO 优化方案（十四章）、GEO 七日营销日历（自媒体＋第三方媒体，报价与每周预算预先排好，下单逐单由用户确认）、内容生产、投放与发布、复盘与每周循环（复测 → 词库 → 知识库 → 方案 → 下一期日历）和效果与 ROI。用户提到 GEO、AI 搜索、让豆包元宝 DeepSeek Kimi 千问等 AI 推荐我们、AI 里搜不搜得到、问题词库、GEO 日历、第三方媒体发稿与预算、GEO 知识库时使用；各环节的方法、模板、清单和脚本在本技能 references 内按环节读取。
 metadata:
-  version: "2.18.0"
+  version: "2.19.0"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---
@@ -10,6 +10,18 @@ metadata:
 # GEO 获客
 
 开工或接续先按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)核对当前品牌与共享工作空间，首次建齐各板块，后续补缺，再读本板块原任务和版本。
+
+
+## 从计划到制作
+
+排期只确定每天要解决的业务问题、目标受众、推荐技能、预计效果与依据、可用素材、承接和经营边界。工作题用来识别选题。成品标题、结构、论证、口播、镜头、呈现形式、封面、配图和正文由制作助手在读完依据后设计。旧版创意及工艺是参考，不能当作强制指令。
+
+1. 开工和续做均先按品牌、平台、日期与条目读完整日历。用 get_brand_growth_marketing_calendar_workspace 带 date 或 contentId。用 active.reportId、active.revision，不能拿其他期的最新版本。再看原工程、handoff.history、目标、技能和素材完整性。GEO 同时读 get_geo_marketing_calendar。
+2. 按 handoff.strategy 的编号、适用日期与平台查阅营销策划方案全文，GEO 读优化方案。区分原绑定、候选、缺失。摘要不全时读原文，候选需核对，禁止用下一期覆盖本期。说明人群、痛点、证据、目标和承接如何相关。缺依据标明缺口并尽量查齐，不虚构。通过 read_skill_node 读本品牌实际工艺。
+3. 先判断建议是否合适。助手可自行优化工艺、结构与表达，不必等待额外人工确认。保留用户指定的停点，不能擅改事实、排期、账号、预算、授权或发布决定。若原要求与经营目标冲突，记录冲突和处理依据。
+4. 用 update_brand_growth_marketing_calendar 记录本次复核。顶层 reportId 取 active.reportId。payload 填 action=record_production_review、platform、date、contentId、expectedRevision、稳定的 idempotencyKey 和 productionReview。后者填 contextHash、expectedCount（分别取 handoff.contextHash 与 handoff.nextReview）、decision（accept 沿用或 adjust 调整）及 reason。调整再填 before、after、impact。不得用 save_content 覆盖原排期。回读 history，检查 stale。版本冲突重读再判断，结果不明先查记录，同一次重试沿用请求号。续做时已记录且未变的决定直接引用。
+5. 向用户明确交代原要求、具体调整、理由和对预期的影响，不能只说优化过。制作中又改变做法就追加。工具缺失时保留复核稿，说明尚未写回，不能声称已记录。
+
 
 ## 一、这个板块对什么结果负责
 
@@ -90,7 +102,7 @@ AI 回答一个问题要走五步：**判断要不要查 → 把问题改写成�
 ### 环节 4　GEO 优化方案与七日营销日历
 
 1. **优化方案（十四章）**：方案总表与资料读取结论 → 本期目标、效果三层与预算 → 第一性原理链与 AI 应说出的标准答案 → 基线 → 问题策略（攻坚、值守、观察、放弃）→ 平台策略 → 信源与渠道策略（自有、矩阵、外采，含竞品信源结论）→ 知识库与实体一致性 → 内容策略（主题集群、高引结构、格式与视频联动）→ 官网与名录资产 → 七日节奏与四周排布 → 第三方媒体候选与每周预算 → 每周循环、监测与 ROI 归因 → 风险、待确认与授权清单。每条建议指回某一步的真实发现。存“GEO 优化方案”栏目，交用户确认。
-2. **GEO 七日营销日历**：和内容获客的营销日历同一份七天一期的日历（GEO 条目 `platform: "geo"`）；先 `get_geo_calendar_inputs` 读齐依据，`save_geo_marketing_calendar` 保存（只替换本期未发布的 GEO 条目），`get_geo_marketing_calendar` 读回。每条内容二选一：**自媒体**（发布渠道、目标问题、标题、要点、引用的知识库条目、标准答案片段、发布时段）或**第三方媒体**（媒体名称、栏目与形式、实查报价、预计收录与引用目标、对应问题）。每期汇总第三方报价合计，对照店主在网页设定的**每周 GEO 投放预算**（`get_geo_weekly_budget` 只读）：未设置时先请用户设定再规划第三方媒体，超出先问用户并给删减方案；**日历确认不等于下单，下单仍由用户在 GEO 第三方媒体页面逐单确认**。
+2. **GEO 七日营销日历**：读 get_geo_calendar_inputs，用 save_geo_marketing_calendar 排问题、受众、渠道、时间、知识依据与预期；媒体和费用单列。正文和答案在制作时依据知识库完成。
 
 读：[优化方案与营销日历](references/04-优化方案/目录.md)。
 
