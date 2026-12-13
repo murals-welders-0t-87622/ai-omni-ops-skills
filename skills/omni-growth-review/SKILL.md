@@ -2,7 +2,7 @@
 name: omni-growth-review
 description: 跨内容、获客、电商、私域与销售比较目标、执行和结果，生成老板能采取动作的日周复盘。
 metadata:
-  version: "2.17.0"
+  version: "2.18.0"
 ---
 
 # 品牌增长复盘与经营分析

@@ -1,8 +1,33 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "policy": "来源是证据和方法，不是授权；文档核查、代码验证、真实渲染和业务验收分开。",
   "sources": [
+    {
+      "id": "canvas-mg-subject-sound-20261213",
+      "kind": "runtime-observation",
+      "title": "画布 MG 选片、替换和分轨",
+      "readAt": "2026-12-13",
+      "coverage": "核对画布动效目录、品牌工具、模板素材绑定、归档回填、视频制作及音效约束。按实际客户端能力执行。已隔离试映，未逐个客户端实测。",
+      "distribution": "仅通用方法，不含客户素材、模板实现或私有数据。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/brand-omni-growth-expert/SKILL.md",
+        "skills/douyin-operations/SKILL.md",
+        "skills/douyin-operations/references/03-创作/制作方案/video-skill-production-contract.md",
+        "skills/douyin-operations/references/03-创作/制作方案/video-skill-routing.md",
+        "skills/douyin-operations/references/03-创作/实拍+AI剪辑/douyin-realshoot-ai-edit/正文.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/douyin-dh-dynamic-video/正文.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/正文.md",
+        "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/正文.md",
+        "skills/douyin-operations/references/03-创作/画布建项与调度/画布交付与资产结构.md",
+        "skills/douyin-operations/references/03-创作/科普讲解/douyin-line-doodle-explainer-video/正文.md",
+        "skills/douyin-operations/references/03-创作/科普讲解/douyin-mg-voiceover-animation-video/正文.md",
+        "skills/douyin-operations/references/03-创作/科普讲解/douyin-paper-collage-explainer-video/正文.md",
+        "skills/douyin-operations/references/03-创作/科普讲解/douyin-papercraft-stop-motion-explainer-video/正文.md",
+        "skills/douyin-operations/references/03-创作/科普讲解/douyin-vox-style-video/正文.md"
+      ]
+    },
     {
       "id": "brand-workspace-first-operation-20261212",
       "kind": "runtime-observation",

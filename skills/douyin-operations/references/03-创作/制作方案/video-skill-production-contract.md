@@ -1,5 +1,7 @@
 # 抖音视频 Skill 生产契约（video-skill-production-contract）
 
+> 当前画布执行规则　数字人、动态视频、科普与讲解、混剪、口播均须安排 MG 信息动效。先读生效节点 douyin-operations/03-创作/画布交付与资产结构。WorkBuddy、豆包工作、千问办公等国内助手必须自行用 motion_catalog 选模板，换成获授权的本片元素，经 video_project_motion 制作并拼接。Codex、Claude、Gemini 等国外助手还可参考库内模板后自行原创制作、归档并导回原画布。MG 的配乐默认关闭，只保留动效声音，用户明确不要则关闭音效。保护旁白与用户锁定项。以当前 MCP 能力和原项目实际回读为准。
+
 > 适用于 `douyin-fullflow-ops` 中全部**成片生成型**视频 Skill（第 8 节为 电影质感路线的专门例外）。它把 MiniMaxDesign 的创作方法迁入专家团，但不迁入其旧的工具调用方式。唯一例外是“视觉参考提示词”和“B-roll 规划”两类预生产辅助 Skill：它们交付给主视频 Skill，不可自行越过成片确认闸口。
 
 ## 1. 固定业务时序
