@@ -2,7 +2,7 @@
 name: douyin-operations
 description: 抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。
 metadata:
-  version: "2.18.0"
+  version: "2.18.1"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---
@@ -13,7 +13,7 @@ metadata:
 
 ## 视频制作时的 MG 镜头
 
-数字人、动态视频、科普与讲解、混剪、口播均须安排 MG 信息动效。先读生效节点 douyin-operations/03-创作/画布交付与资产结构。WorkBuddy、豆包工作、千问办公等国内助手必须自行用 motion_catalog 选模板，换成获授权的本片元素，经 video_project_motion 制作并拼接。Codex、Claude、Gemini 等国外助手还可参考库内模板后自行原创制作、归档并导回原画布。MG 的配乐默认关闭，只保留动效声音，用户明确不要则关闭音效。保护旁白与用户锁定项。以当前 MCP 能力和原项目实际回读为准。
+数字人、动态视频、科普与讲解、混剪、口播均须安排 MG 信息动效。先读生效节点 douyin-operations/03-创作/画布交付与资产结构。WorkBuddy、豆包工作、千问办公等国内助手必须自行用 motion_catalog 选模板，换成获授权的本片元素，经 video_project_motion 制作并拼接。Codex、Claude、Gemini 等国外助手还可参考库内模板后自行原创制作、归档并导回原画布。MG 的配乐默认关闭，只保留动效声音，用户明确不要则关闭音效。保护旁白与用户锁定项。按 preflight 先查素材与时长，read 返回 canRender 时可串行自动制作和回填免费片段，无需逐镜人工批准。遇肖像、原声或付费须本人确认，成片统一审核。以当前 MCP 能力和原项目实际回读为准。
 
 ## 一、这个板块对什么结果负责
 

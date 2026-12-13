@@ -12,5 +12,5 @@ class MotionContract(unittest.TestCase):
             for term in ['MG','Codex','Claude','Gemini','WorkBuddy','豆包工作','千问办公','motion_catalog','video_project_motion','配乐','音效']:
                 self.assertIn(term,body,key)
             if '画布交付' in key:
-                for term in ['import_local_material_files','video_project_canvas_import_asset','video_project_timeline','initialSpec','previewHash','用户在画布确认','recover']:
+                for term in ['import_local_material_files','video_project_canvas_import_asset','video_project_timeline','initialSpec','previewHash','用户在画布确认','recover','preflight','canRender','approved=false','replan','原声']:
                     self.assertIn(term,body,key)
