@@ -1,6 +1,6 @@
 # 视频技能路由表（video-skill-routing）
 
-> 当前画布执行规则　数字人、动态视频、科普与讲解、混剪、口播均须安排 MG 信息动效。先读生效节点 douyin-operations/03-创作/画布交付与资产结构。WorkBuddy、豆包工作、千问办公等国内助手必须自行用 motion_catalog 选模板，换成获授权的本片元素，经 video_project_motion 制作并拼接。Codex、Claude、Gemini 等国外助手还可参考库内模板后自行原创制作、归档并导回原画布。MG 的配乐默认关闭，只保留动效声音，用户明确不要则关闭音效。保护旁白与用户锁定项。按 preflight 先查素材与时长，read 返回 canRender 时可串行自动制作和回填免费片段，无需逐镜人工批准。数字人创建依平台校验。复用本品牌已归档的数字人视频时无需重复确认肖像，素材原声和付费仍须本人确认，成片统一审核。以当前 MCP 能力和原项目实际回读为准。
+> 当前画布执行规则　数字人、动态视频、科普与讲解、混剪、口播均须安排 MG 信息动效。先读生效节点 douyin-operations/03-创作/画布交付与资产结构。WorkBuddy、豆包工作、千问办公等国内助手必须自行用 motion_catalog 选模板，换成获授权的本片元素，经 video_project_motion 制作并拼接。Codex、Claude、Gemini 等国外助手还可参考库内模板后自行原创制作、归档并导回原画布。MG 的配乐默认关闭，只保留动效声音，用户明确不要则关闭音效。保护旁白与用户锁定项。按 preflight 先查素材与时长，read 返回 canRender 时可串行自动制作和回填免费片段，无需逐镜人工批准。数字人创建依平台校验。复用本品牌已归档的数字人视频时无需重复确认肖像，制作全程由助手自行选材、开关原声、确定节奏和连续出片。缺料或时长不足自主换源、拆镜或用本镜文字补画面。仅按用户指定的停点或主动开启的逐镜确认暂停，成片统一审核。付费和发布遵守已有授权范围。以当前 MCP 能力和原项目实际回读为准。
 
 > **2.7.0 合并说明**：本文写到的 `douyin-dh-landscape-html-video`、`douyin-dh-landscape-remotion-video`、`douyin-dh-vertical-abroll-video`、`douyin-transcript-broll-planner` 以及 `dynamic-video-craft` 的数字人形态，已合并为 [数字人+动态视频](../数字人与动态视频/douyin-dh-dynamic-video/正文.md)（`douyin-dh-dynamic-video`）；没有人物出镜的代码渲染视频是 [动态视频](../数字人与动态视频/dynamic-video-craft/正文.md)（`dynamic-video-craft`）。原横屏 HTML、横屏 Remotion、竖屏 A/B 轨成为新工艺里的三种做法，下文针对它们的规则按做法对应适用；画幅、引擎和数字人状态怎么选，以新工艺正文第二、三、六节为准。
 

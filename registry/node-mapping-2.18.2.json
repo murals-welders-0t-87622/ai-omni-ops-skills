@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "from": "2.18.2",
+  "to": "2.18.3",
+  "added": [],
+  "renamed": [],
+  "rule": "自主制作与自选确认，沿用原节点。",
+  "mapping": []
+}
