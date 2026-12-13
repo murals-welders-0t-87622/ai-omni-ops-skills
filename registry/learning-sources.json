@@ -4,6 +4,31 @@
   "policy": "来源是证据和方法，不是授权；文档核查、代码验证、真实渲染和业务验收分开。",
   "sources": [
     {
+      "id": "mg-archived-presenter-20261213",
+      "kind": "runtime-observation",
+      "title": "数字人平台创建与已有画面复用",
+      "readAt": "2026-12-13",
+      "coverage": "核对画布预检、呈现模板、旧实例读回、平台创建入口。对已归档素材按服务端可制作状态执行。未调用付费生成。",
+      "distribution": "仅通用方法，不含客户素材与身份信息。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/brand-omni-growth-expert/SKILL.md",
+        "skills/douyin-operations/SKILL.md",
+        "skills/douyin-operations/references/03-创作/制作方案/video-skill-production-contract.md",
+        "skills/douyin-operations/references/03-创作/制作方案/video-skill-routing.md",
+        "skills/douyin-operations/references/03-创作/实拍+AI剪辑/douyin-realshoot-ai-edit/正文.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/douyin-dh-dynamic-video/正文.md",
+        "skills/douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/正文.md",
+        "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/正文.md",
+        "skills/douyin-operations/references/03-创作/画布建项与调度/画布交付与资产结构.md",
+        "skills/douyin-operations/references/03-创作/科普讲解/douyin-line-doodle-explainer-video/正文.md",
+        "skills/douyin-operations/references/03-创作/科普讲解/douyin-mg-voiceover-animation-video/正文.md",
+        "skills/douyin-operations/references/03-创作/科普讲解/douyin-paper-collage-explainer-video/正文.md",
+        "skills/douyin-operations/references/03-创作/科普讲解/douyin-papercraft-stop-motion-explainer-video/正文.md",
+        "skills/douyin-operations/references/03-创作/科普讲解/douyin-vox-style-video/正文.md"
+      ]
+    },
+    {
       "id": "mg-readiness-20261213",
       "kind": "runtime-observation",
       "title": "动效自动制作和素材就绪核对",

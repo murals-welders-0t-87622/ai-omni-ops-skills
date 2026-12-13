@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "from": "2.18.1",
+  "to": "2.18.2",
+  "added": [],
+  "renamed": [],
+  "rule": "已归档数字人复用与创建分开，沿用原节点。",
+  "mapping": []
+}
