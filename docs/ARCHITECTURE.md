@@ -4,6 +4,9 @@
 flowchart TD
   U[老板用业务语言委托] --> C[总统筹 brand-omni-growth-expert：四步选路、交接、验收]
   C --> G[一级：品牌全域增长 brand-omni-growth-strategy]
+  G --> N[客户需求报告：痛点＋解决方案，每周一期]
+  N --> T[选题库 brand-topic-library：对得上痛点的爆款→选题卡→经营者定题]
+  T -->|营销日历直接取用选题卡| P
   G -->|增长来源判断、供需三问、有效客资目标、板块任务书| P
   C --> P[12 个经营板块]
   P --> P1[公域：抖音／视频号、小红书、公众号、GEO]

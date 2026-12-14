@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2.19.0",
+  "version": "2.20.0",
   "repository": "https://github.com/murals-welders-0t-87622/ai-omni-ops-skills",
   "skills": [
     {
@@ -26,7 +26,7 @@
     {
       "id": "brand-omni-growth-expert",
       "path": "skills/brand-omni-growth-expert",
-      "version": "2.19.0",
+      "version": "2.20.0",
       "dependencies": [],
       "kind": "orchestrator",
       "description": "品牌经营委托的统一入口。用户提出任何与品牌增长、内容、获客、投放、达人、销售、私域、电商有关的事，或说“继续”“按今天的选题做”这类没点名技能的话时，先用它判断该由哪个技能、从哪个环节接手，并负责交接和验收。它自己不做专业工作。",
@@ -35,12 +35,23 @@
     {
       "id": "brand-omni-growth-strategy",
       "path": "skills/brand-omni-growth-strategy",
-      "version": "2.18.0",
+      "version": "2.20.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
       "kind": "domain",
       "description": "找出一个品牌的增长究竟来自哪里（差异化解决方案和可交付的付费产品），从营收目标倒推出各板块要带来的有效客资，再由此推出公域、私域、电商各板块怎么做，形成诊断、五章增长报告（含各板块任务书）或持续增长计划。用户问品牌诊断、定位与差异化、为什么卖不动、先做哪条增长路径、全域增长策略、营收与 ROI、年度增长方向时使用。",
+      "status": "packaged-not-business-accepted"
+    },
+    {
+      "id": "brand-topic-library",
+      "path": "skills/brand-topic-library",
+      "version": "2.20.0",
+      "dependencies": [
+        "brand-omni-growth-expert"
+      ],
+      "kind": "domain",
+      "description": "选题库：从中台采集数据里找出已经跑出结果、并且对得上本品牌客户痛点的真爆款，按关键词布局、痛点、情绪三层拆它的标题和封面，按逐镜或逐段拆它的内容结构，再结合本品牌的解决方案做成一张张选题卡（成品标题、封面标题、结构、关键文案、素材、承接），交经营者定题；营销日历直接取用已定的选题卡。用户说找选题、定选题、选题库、标题怎么写、爆款拆解、对标作品分析、下周做什么内容时使用。",
       "status": "packaged-not-business-accepted"
     },
     {
@@ -57,7 +68,7 @@
     {
       "id": "douyin-operations",
       "path": "skills/douyin-operations",
-      "version": "2.19.0",
+      "version": "2.20.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
@@ -68,7 +79,7 @@
     {
       "id": "geo-growth-operations",
       "path": "skills/geo-growth-operations",
-      "version": "2.19.0",
+      "version": "2.20.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
@@ -178,7 +189,7 @@
     {
       "id": "wechat-content-operations",
       "path": "skills/wechat-content-operations",
-      "version": "2.19.0",
+      "version": "2.20.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
@@ -189,7 +200,7 @@
     {
       "id": "xiaohongshu-operations",
       "path": "skills/xiaohongshu-operations",
-      "version": "2.19.0",
+      "version": "2.20.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
@@ -215,6 +226,7 @@
       "ai-sales-operations",
       "brand-omni-growth-expert",
       "brand-omni-growth-strategy",
+      "brand-topic-library",
       "comment-lead-operations",
       "douyin-operations",
       "geo-growth-operations",

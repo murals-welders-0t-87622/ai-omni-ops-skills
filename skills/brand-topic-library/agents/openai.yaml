@@ -1,0 +1,6 @@
+interface:
+  display_name: "选题库"
+  short_description: "从对得上客户痛点的真爆款里拆选题、标题、封面和结构，做成选题卡，营销日历直接取用。"
+  default_prompt: "使用 $brand-topic-library 为当前品牌找真爆款、拆解并整理选题卡，交经营者定题。"
+policy:
+  allow_implicit_invocation: true

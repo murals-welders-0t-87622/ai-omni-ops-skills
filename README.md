@@ -15,13 +15,13 @@
 |层次|内容|负责什么|
 |---|---|---|
 |总统筹|brand-omni-growth-expert|把一句业务话交到正确的技能和环节，安排接力，按交付物回读验收；共用运行规则（品牌 MCP、本地建档、保存回读）|
-|一级|brand-omni-growth-strategy|增长来自哪里、供需三问、从营收倒推有效客资目标、五章增长报告和各板块任务书|
+|一级|brand-omni-growth-strategy、brand-topic-library|增长来自哪里、供需三问、从营收倒推有效客资目标、每周客户需求报告、五章增长报告和各板块任务书；选题库从对得上痛点的爆款里定选题卡，营销日历直接取用|
 |12 个经营板块|抖音／视频号、小红书、公众号、GEO、评论获客、平台获客、腾讯广告、巨量广告、达人合作、AI 销售、私域运营、淘宝／天猫|每个板块的主文件是一条完整业务流程，具体工艺在板块 references 里按环节读取|
 |公共支撑|00-omni-system-setup、omni-business-context、omni-growth-review、omni-growth-learning、omni-skill-maintenance|安装更新、品牌资料、全局复盘、持续学习、技能维护|
 
 所有获客板块的终点是**有效客资**：带着真实需求来、有可能成交的人。目标从营收倒推，复盘先看目标进度再按链路找卡点。业务主线保持 **生意模式→战略→策略→执行→数据反馈**。
 
-详见 [架构](docs/ARCHITECTURE.md)、[业务路由](skills/brand-omni-growth-expert/references/business-routing.md)、[全部 19 项](registry/skills.json)、[技能节点编号](docs/SKILL-NODES.md)、[来源导航](skills/brand-omni-growth-expert/references/package-index.md)。
+详见 [架构](docs/ARCHITECTURE.md)、[业务路由](skills/brand-omni-growth-expert/references/business-routing.md)、[全部 20 项](registry/skills.json)、[技能节点编号](docs/SKILL-NODES.md)、[来源导航](skills/brand-omni-growth-expert/references/package-index.md)。
 
 ## 新电脑安装
 

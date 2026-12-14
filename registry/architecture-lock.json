@@ -43,6 +43,14 @@
       ]
     },
     {
+      "id": "brand-topic-library",
+      "path": "skills/brand-topic-library",
+      "kind": "domain",
+      "dependencies": [
+        "brand-omni-growth-expert"
+      ]
+    },
+    {
       "id": "comment-lead-operations",
       "path": "skills/comment-lead-operations",
       "kind": "domain",

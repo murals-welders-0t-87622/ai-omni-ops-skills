@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "from": "2.19.0",
+  "to": "2.20.0",
+  "added": [
+    "brand-omni-growth-strategy/客户需求报告",
+    "brand-topic-library",
+    "brand-topic-library/00-选题库",
+    "nav-topic-methods",
+    "brand-topic-library/爆款筛选与痛点匹配",
+    "brand-topic-library/标题与封面三层分析",
+    "brand-topic-library/爆款拆解",
+    "brand-topic-library/选题卡",
+    "brand-topic-library/定题与日历取用",
+    "brand-topic-library/每周复盘与选题迭代",
+    "brand-topic-library/来源与采用说明"
+  ],
+  "renamed": [],
+  "rule": "新增客户需求报告与选题库节点；日历交接补充选题卡例外，保留原节点编号和品牌改动。",
+  "mapping": []
+}
