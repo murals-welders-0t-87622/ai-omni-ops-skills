@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.20.0",
-  "generatedFrom": "六级导航 v2.20.0。新增客户需求报告与选题库，营销日历可直接取用经营者已定的选题卡。",
+  "version": "2.21.0",
+  "generatedFrom": "六级导航 v2.21.0。选题库新增内容框架与痛点映射、发布数据预测；完整拆解须看帧。",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
@@ -10,7 +10,7 @@
     "三级": 17,
     "四级": 58,
     "五级": 122,
-    "六级": 379
+    "六级": 381
   },
   "nodes": [
     {
@@ -6312,9 +6312,9 @@
       "title": "选题库",
       "type": "技能",
       "path": "brand-topic-library/SKILL.md",
-      "version": "2.20.0",
+      "version": "2.21.0",
       "summary": "客户需求报告之后的一环：从已跑出结果且对得上本品牌客户痛点的爆款里定选题卡（标题、封面、结构、关键文案、素材、平台版本），经营者定题后营销日历直接取用，每周复盘迭代。",
-      "sha256": "632cefdb4d021d77439fb11ff146cdab8a6f6ae35574a7034fb279e43abe18ab"
+      "sha256": "15c92d859c764c1093435123876976670786e9d2065ed4ec34deaf38640c7067"
     },
     {
       "id": "brand-topic-library/00-选题库",
@@ -6334,9 +6334,9 @@
       "title": "选题库方法",
       "type": "分类",
       "path": "brand-topic-library/references/导航/nav-topic-methods.md",
-      "version": "2.20.0",
+      "version": "2.21.0",
       "summary": "爆款筛选、标题封面三层分析、爆款拆解、选题卡、定题与日历取用、每周复盘、来源说明。",
-      "sha256": "3228f34a6348f64747155c0cd43e1a642af14a9ce93b81b4489a84e78c4508b4"
+      "sha256": "f3483cb89777d751bc10911f2267b262e4d98d12b7aa34af9a7bff5d470ca306"
     },
     {
       "id": "brand-topic-library/爆款筛选与痛点匹配",
@@ -6367,9 +6367,9 @@
       "title": "爆款拆解",
       "type": "方法资料",
       "path": "brand-topic-library/references/爆款拆解.md",
-      "version": "2.20.0",
-      "summary": "2.20.0 新增。初筛与完整拆解两种深度；先看整体意图、推进、节奏和各表达元素的作用，再按口播和论证单元分段写时间线；按角色把主讲人、产品、证据、冲突换成本品牌；写清借什么不借什么，填进选题卡。",
-      "sha256": "90e353ee1130742b463b73b3ec6d17b30c8fe091865d8814f8994ee0293a4450"
+      "version": "2.21.0",
+      "summary": "2.20.0 新增，2.21.0 起完整拆解须先存原作、抽帧、读声音时间线、看过画面，并存入带采集编号的爆款拆解与 32 维作品拆解。初筛与完整拆解两种深度；先看整体意图、推进、节奏和各表达元素的作用，再按口播和论证单元分段写时间线；按角色把主讲人、产品、证据、冲突换成本品牌；写清借什么不借什么，填进选题卡。",
+      "sha256": "a241f9b4e0e74662a3e5ee1fe075e155e908912f8cd4e7ee8aa8e0e9411cfae1"
     },
     {
       "id": "brand-topic-library/选题卡",
@@ -6378,9 +6378,9 @@
       "title": "选题卡",
       "type": "方法资料",
       "path": "brand-topic-library/references/选题卡.md",
-      "version": "2.20.0",
+      "version": "2.21.0",
       "summary": "2.20.0 新增。选题库的基本单位：身份与状态、为谁解决什么、对标证据、内容任务、主标题与备选及三层得分、封面标题、分段结构、关键文案、呈现与工艺、素材、承接、平台版本、合规、预期与复盘；证据分 E1–E3。",
-      "sha256": "4220a746a906e40bc7ea2cf5b94156ced421c7f59a548a2c1287e17df85a1b0e"
+      "sha256": "c9b896d31c8fd576868203b0909049700992d349b6124f058b07eaec4962244b"
     },
     {
       "id": "brand-topic-library/定题与日历取用",
@@ -6389,9 +6389,9 @@
       "title": "定题与日历取用",
       "type": "方法资料",
       "path": "brand-topic-library/references/定题与日历取用.md",
-      "version": "2.20.0",
+      "version": "2.21.0",
       "summary": "2.20.0 新增。选题卡成批交经营者定题；营销日历只选卡、定时间平台、搬内容并记卡号；有卡号的条目制作以卡为准，确需调整写复核记录；发布后回到选题库。",
-      "sha256": "786d76ca0ed1e3d9e70fcc9e248ab4ca2600b79cf68fd73d1239dc6d05eca7dd"
+      "sha256": "88b31b8c75eb92ca92afe6666c3697d26ebd849dcf463637bfac112a6deddd1a"
     },
     {
       "id": "brand-topic-library/每周复盘与选题迭代",
@@ -6400,9 +6400,9 @@
       "title": "每周复盘与选题迭代",
       "type": "方法资料",
       "path": "brand-topic-library/references/每周复盘与选题迭代.md",
-      "version": "2.20.0",
+      "version": "2.21.0",
       "summary": "2.20.0 新增。每周把本品牌作品的真实数据写回选题卡，对照近 4 周中位改证据分，找新题，并把坐实或落空的痛点回写客户需求报告下一期。",
-      "sha256": "b73458f2f255c525296b6cd1c9ac320bfb537c6033d6c315e3550678e832d2cf"
+      "sha256": "1b7c9175b8b15bbd2cb1258de0ec632c925dcb8046c8e132514a5557e319db33"
     },
     {
       "id": "brand-topic-library/来源与采用说明",
@@ -6411,9 +6411,31 @@
       "title": "来源与采用说明",
       "type": "方法资料",
       "path": "brand-topic-library/references/来源与采用说明.md",
-      "version": "2.20.0",
+      "version": "2.21.0",
       "summary": "2.20.0 新增。经营者的选题与标题方法；开源视频项目的拆解思路（只借方法、用本库语言重写，附许可说明）；本库已有的复刻、爆款证据、对标拆解方法；未验证项。",
-      "sha256": "a645ebe3be6262d9aed0dea58a14547316a70836c88f208c785adb8e9db16a13"
+      "sha256": "2a3b0696eeee386c5cc43f189b5944777e828c52a37e5c28495ec514ec649528"
+    },
+    {
+      "id": "brand-topic-library/内容框架与痛点映射",
+      "level": "六级",
+      "parent": "nav-topic-methods",
+      "title": "内容框架与痛点映射",
+      "type": "方法资料",
+      "path": "brand-topic-library/references/内容框架与痛点映射.md",
+      "version": "2.21.0",
+      "summary": "2.21.0 新增。选题库的最终目的：每段标角色（钩子、痛点共鸣、需求、原因、解决方案、演示/证据、承接），逐段对上客户痛点、需求、本品牌差异化解决方案和产品、证据素材、借自的爆款段落；中台无结构化字段时的固定写法。",
+      "sha256": "a13a9298fa0cafb557c7ebd7cba72115178cd1d2b7a11c1932543b27c0c25caf"
+    },
+    {
+      "id": "brand-topic-library/发布数据预测",
+      "level": "六级",
+      "parent": "nav-topic-methods",
+      "title": "发布数据预测",
+      "type": "方法资料",
+      "path": "brand-topic-library/references/发布数据预测.md",
+      "version": "2.21.0",
+      "summary": "2.21.0 新增。按对标爆款、赛道中位、本账号近 4 周中位给 24 小时和 7 天的低/基准/高三档预测、把握度和假设；冷启动账号只预测比例和评论信号；发布后对照、算偏差、按内容任务校准。",
+      "sha256": "93cecd76218d71d07d28bef58af8867a431823ed19410466f335b8a585af3fc3"
     }
   ]
 }

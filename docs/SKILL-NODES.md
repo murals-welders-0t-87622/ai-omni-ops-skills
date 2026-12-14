@@ -20,6 +20,8 @@
 
 ## 数量
 
+2.21.0 共 584 个节点（2.20.0 为 582 个），六级 381 个。新增 `brand-topic-library/内容框架与痛点映射`、`brand-topic-library/发布数据预测`（上级 `nav-topic-methods`），对照见 `node-mapping-2.20.0.json`。
+
 2.20.0 共 582 个节点（2.19.0 为 571 个）：三级 17、四级 58、五级 122、六级 379。新增 `brand-omni-growth-strategy/客户需求报告`（上级 `nav-brand-methods`）和选题库技能 `brand-topic-library`（三级，上级 `nav-brand-operations`）及其环节 `brand-topic-library/00-选题库`、分类 `nav-topic-methods`、七个六级方法节点；不删除、不改编号，对照见 `node-mapping-2.19.0.json`。
 
 2.15.0 共 571 个节点（2.14.0 为 570 个），六级 371 个，其余层级不变。2.15.0 只新增 `brand-omni-growth-strategy/赛道调研与痛点地图`（上级 `nav-brand-methods`），不删除、不改编号，对照见 `node-mapping-2.14.1.json`。

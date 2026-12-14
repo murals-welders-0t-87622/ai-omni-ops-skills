@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "from": "2.20.0",
+  "to": "2.21.0",
+  "added": [
+    "brand-topic-library/内容框架与痛点映射",
+    "brand-topic-library/发布数据预测"
+  ],
+  "renamed": [],
+  "rule": "选题库新增两个方法节点，保留原节点编号和品牌改动。",
+  "mapping": []
+}
