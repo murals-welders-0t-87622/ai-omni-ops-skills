@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "from": "2.21.0",
+  "to": "2.21.1",
+  "added": [],
+  "renamed": [],
+  "rule": "规则修订，保留原节点编号和品牌改动。",
+  "mapping": []
+}

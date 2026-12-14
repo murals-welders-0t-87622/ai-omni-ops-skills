@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.21.0",
-  "generatedFrom": "六级导航 v2.21.0。选题库新增内容框架与痛点映射、发布数据预测；完整拆解须看帧。",
+  "version": "2.21.1",
+  "generatedFrom": "六级导航 v2.21.1。定题与排日历分开：选题池可复用，同一平台默认 14 天内不重复，授权后助手可自动排下周日历。",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
@@ -6312,9 +6312,9 @@
       "title": "选题库",
       "type": "技能",
       "path": "brand-topic-library/SKILL.md",
-      "version": "2.21.0",
+      "version": "2.21.1",
       "summary": "客户需求报告之后的一环：从已跑出结果且对得上本品牌客户痛点的爆款里定选题卡（标题、封面、结构、关键文案、素材、平台版本），经营者定题后营销日历直接取用，每周复盘迭代。",
-      "sha256": "15c92d859c764c1093435123876976670786e9d2065ed4ec34deaf38640c7067"
+      "sha256": "fefc6072fd24a062b637fe8c49a2acc6ab02e74aa5722c84e4637fd1dda83940"
     },
     {
       "id": "brand-topic-library/00-选题库",
@@ -6378,9 +6378,9 @@
       "title": "选题卡",
       "type": "方法资料",
       "path": "brand-topic-library/references/选题卡.md",
-      "version": "2.21.0",
+      "version": "2.21.1",
       "summary": "2.20.0 新增。选题库的基本单位：身份与状态、为谁解决什么、对标证据、内容任务、主标题与备选及三层得分、封面标题、分段结构、关键文案、呈现与工艺、素材、承接、平台版本、合规、预期与复盘；证据分 E1–E3。",
-      "sha256": "aed31f875bae09abd045480c9891871fe1eccc167721313a892fd259dfc52ada"
+      "sha256": "0249f56cef3c6326587b3a723736791d0ae46507f9c34525b7afcc3557e42d04"
     },
     {
       "id": "brand-topic-library/定题与日历取用",
@@ -6389,9 +6389,9 @@
       "title": "定题与日历取用",
       "type": "方法资料",
       "path": "brand-topic-library/references/定题与日历取用.md",
-      "version": "2.21.0",
+      "version": "2.21.1",
       "summary": "2.20.0 新增。选题卡成批交经营者定题；营销日历只选卡、定时间平台、搬内容并记卡号；有卡号的条目制作以卡为准，确需调整写复核记录；发布后回到选题库。",
-      "sha256": "88b31b8c75eb92ca92afe6666c3697d26ebd849dcf463637bfac112a6deddd1a"
+      "sha256": "51d136bfcdf44dcd419fa4e1ab3aa09344cce873467eb0877afd95d8862f5844"
     },
     {
       "id": "brand-topic-library/每周复盘与选题迭代",
