@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.21.1",
-  "generatedFrom": "六级导航 v2.21.1。定题与排日历分开：选题池可复用，同一平台默认 14 天内不重复，授权后助手可自动排下周日历。",
+  "version": "2.21.2",
+  "generatedFrom": "六级导航 v2.21.2。AI 销售按品牌授权直连，仅查询和本地保存。",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
@@ -5333,9 +5333,9 @@
       "title": "AI 销售",
       "type": "技能",
       "path": "ai-sales-operations/SKILL.md",
-      "version": "2.18.0",
+      "version": "2.21.2",
       "summary": "AI 销售的完整流程：接住线索与客户、弄清需求并匹配产品、推进商机、经确认后沟通触达、成交交付、售后与复购、3Chat 接待配置、销售复盘。用户提到今天该跟进谁、客户不回复、给客户推荐产品、推进大客户商机、报价谈判、回访、售后、老客复购、搭接待 Agent、销售复盘时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "f1e08f48d00ae882dbd69c130253d6373c7b728d67bed0b60e873150dd77e98f"
+      "sha256": "b3efaed864b764b4f0158fc61f43114d366ba01462aa175ad2c44294d7efb0dc"
     },
     {
       "id": "ai-sales-operations/00-统筹",
@@ -5344,7 +5344,7 @@
       "title": "统筹环节",
       "type": "环节",
       "path": "ai-sales-operations/references/00-统筹/目录.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "「连接、数据与回写」是本板块最重要的契约：3Chat 能做什么、不能做什么，中台里十类业务对象各自的字段、版本和幂等规则，以及发送不确定时怎样恢复。「自然语言验收」列了 12 个用户原话场景和应该得到的结果。",
       "sha256": "0594e7bb9974c1237e51e4f5abbf9deea40219434d6775b6e1e2fcd1e7e61e59"
     },
@@ -5355,7 +5355,7 @@
       "title": "通用方法",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__00-统筹__通用方法.md",
-      "version": "2.4.0",
+      "version": "2.21.2",
       "summary": "本环节的方法、清单和参考资料。",
       "sha256": "32c2d96d4fc4e1468f578fd0bd2ab4436dcb18b944a5bb519392c3a2948b3530"
     },
@@ -5366,9 +5366,9 @@
       "title": "来源与能力边界",
       "type": "方法资料",
       "path": "ai-sales-operations/references/00-统筹/来源与能力边界.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "来源：正式技能库 1.13.9 的 `ai-sales-operations/references/sources.md`。以下是原文；文中的相对路径按旧路径对照查找。",
-      "sha256": "5f1ae1ec5b18d7a79f75c4f424565de5f8011aa69596307d607e31c900c87351"
+      "sha256": "4de6af315de124a2507bff3c861b0d6b862d509d41bcca8aec9ba9a379ea17d2"
     },
     {
       "id": "ai-sales-operations/00-统筹/自然语言验收",
@@ -5377,9 +5377,9 @@
       "title": "自然语言验收",
       "type": "方法资料",
       "path": "ai-sales-operations/references/00-统筹/自然语言验收.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "来源：正式技能库 1.13.9 的 `ai-sales-operations/references/acceptance.md`。以下是原文；文中的相对路径按旧路径对照查找。",
-      "sha256": "f9ea3ae2c2b505d28224a4d3f5069597b0d2260983b993f588f29d8d1bcc1fc9"
+      "sha256": "7faf904cc1d91359b5dcbcbca00400706c58dffddcd65780f44ae13135dbb478"
     },
     {
       "id": "ai-sales-operations/00-统筹/连接、数据与回写",
@@ -5388,9 +5388,9 @@
       "title": "连接、数据与回写",
       "type": "方法资料",
       "path": "ai-sales-operations/references/00-统筹/连接、数据与回写.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "来源：正式技能库 1.13.9 的 `ai-sales-operations/references/integration.md`。以下是原文；文中的相对路径按旧路径对照查找。",
-      "sha256": "f2c3e7662542d55468f80b0d2dc44961b9ef20a745eaaca9ab8d4ffce371a867"
+      "sha256": "1de66ad76985188e771be2a9d8169d8218e013df36e420df3ab967155fcf3569"
     },
     {
       "id": "ai-sales-operations/00-统筹/正式库1.13.9-AI销售原文",
@@ -5399,7 +5399,7 @@
       "title": "正式库1.13.9-AI销售原文",
       "type": "正式库原文",
       "path": "ai-sales-operations/references/00-统筹/正式库1.13.9-AI销售原文.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "来源：正式技能库 1.13.9 的 `ai-sales-operations/SKILL.md`。以下是原文；文中指向 `references/…` 的路径按本技能的旧路径对照查找，指向 `../brand-omni-growth-expert/…` 的属于正式库的总统筹技能。现行流程以板块 SKILL.md 为准。",
       "sha256": "465e71cbe5310d1643cf40cd07643a4ef29a1b9d22a5a2d392ef3e0e5fc0f4a1"
     },
@@ -5410,7 +5410,7 @@
       "title": "客户与需求",
       "type": "环节",
       "path": "ai-sales-operations/references/01-客户与需求/目录.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "先弄清客户是谁、要解决什么、有什么限制，再推荐。客户档案区分自然人、所属企业、渠道身份和商机；每条事实写清来源、时间，以及是确认、推断还是未知。",
       "sha256": "c3a35ad1d0c9d6589e4da06096e58ee8b978dc35171866a87711d89c6f6413f2"
     },
@@ -5421,7 +5421,7 @@
       "title": "通用方法",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__01-客户与需求__通用方法.md",
-      "version": "2.4.0",
+      "version": "2.21.2",
       "summary": "本环节的方法、清单和参考资料。",
       "sha256": "6c0b586d9f58ca66540b9ec1a92bb8007c829f4c1aae10e94501cb92a307234e"
     },
@@ -5432,7 +5432,7 @@
       "title": "客户360、需求与价值匹配",
       "type": "方法资料",
       "path": "ai-sales-operations/references/01-客户与需求/客户360、需求与价值匹配.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "来源：正式技能库 1.13.9 的 `ai-sales-operations/references/customer-value.md`。以下是原文；文中的相对路径按旧路径对照查找。",
       "sha256": "c66420e866758eeb1587035ea978b0ea09e52a1d6414fd04060a1d2074ad0092"
     },
@@ -5443,7 +5443,7 @@
       "title": "商机推进",
       "type": "环节",
       "path": "ai-sales-operations/references/02-商机推进/目录.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "个人客户走轻量路线：咨询、确认用途、推荐或试用、核实订单、交付、反馈、复购。企业项目按阶段推进：线索、需求已确认、方案验证、商务沟通、已签约、交付中、持续经营，或丢单与培育，每一步要有事实依据，不靠打分跳过。",
       "sha256": "db9ba9c981f0fede16955bfaf2ca9f045a7003b944a4f78754b1c425a68de68e"
     },
@@ -5454,7 +5454,7 @@
       "title": "通用方法",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__02-商机推进__通用方法.md",
-      "version": "2.4.0",
+      "version": "2.21.2",
       "summary": "本环节的方法、清单和参考资料。",
       "sha256": "f30ee6f0e8e7bfc23a477a9eb5c20e35a154d4408f2f24c3ccdfdfe783c52ac1"
     },
@@ -5465,7 +5465,7 @@
       "title": "从获客到回款的销售流程",
       "type": "方法资料",
       "path": "ai-sales-operations/references/02-商机推进/从获客到回款的销售流程.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "来源：正式技能库 1.13.9 的 `ai-sales-operations/references/sales-process.md`。以下是原文；文中的相对路径按旧路径对照查找。",
       "sha256": "3393aa28a497d32721db5e9e765f1fa0d0d7f30bb419b0dfb512e7b3b4177ad3"
     },
@@ -5476,7 +5476,7 @@
       "title": "沟通触达",
       "type": "环节",
       "path": "ai-sales-operations/references/03-沟通触达/目录.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "先写清这次为什么联系、给客户什么价值、希望什么下一步。先出单个客户的草稿，不用同一段营销文案群发。",
       "sha256": "d3a879453d82ed2ee179d6ef27881281de58fd6c0a05ccd1522ab3d709eb05e8"
     },
@@ -5487,7 +5487,7 @@
       "title": "通用方法",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__03-沟通触达__通用方法.md",
-      "version": "2.4.0",
+      "version": "2.21.2",
       "summary": "本环节的方法、清单和参考资料。",
       "sha256": "6fe1adfea94d9feded4ad6e6fff4cb02ac634a801fa3fdaff1d951181c7be4ee"
     },
@@ -5498,9 +5498,9 @@
       "title": "个性化沟通与实际发送",
       "type": "方法资料",
       "path": "ai-sales-operations/references/03-沟通触达/个性化沟通与实际发送.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "来源：正式技能库 1.13.9 的 `ai-sales-operations/references/outreach.md`。以下是原文；文中的相对路径按旧路径对照查找。",
-      "sha256": "4c61a8791d122e03949f8f8f72f44f2d26be0b75a0e62e74838fd765dc22f533"
+      "sha256": "5574d1267e72f67d315885d4419b303b01a182ad1c480aa15ad80af066ed6a4d"
     },
     {
       "id": "ai-sales-operations/04-服务复购",
@@ -5509,7 +5509,7 @@
       "title": "服务复购",
       "type": "环节",
       "path": "ai-sales-operations/references/04-服务复购/目录.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "先确认承诺兑现了，再谈下一次购买。工单写清问题原话、严重度、责任人、期限、结果和证据；投诉、安全、超出授权的承诺转人工。",
       "sha256": "e40956b450a5dbf6944866c5b3a62add7df0714c21737809ef7b3ab15a8d09b4"
     },
@@ -5520,7 +5520,7 @@
       "title": "通用方法",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__04-服务复购__通用方法.md",
-      "version": "2.4.0",
+      "version": "2.21.2",
       "summary": "本环节的方法、清单和参考资料。",
       "sha256": "50353e5b8f186eb8d14b412aa360824ee99178b558913d760148d98ec838004e"
     },
@@ -5531,7 +5531,7 @@
       "title": "服务、客户成功与复购",
       "type": "方法资料",
       "path": "ai-sales-operations/references/04-服务复购/服务、客户成功与复购.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "来源：正式技能库 1.13.9 的 `ai-sales-operations/references/service-retention.md`。以下是原文；文中的相对路径按旧路径对照查找。",
       "sha256": "d3b64ea575673c7015f6e7880c419e7d30f3e0a61fa2e827743b267fd3f61bdd"
     },
@@ -5542,7 +5542,7 @@
       "title": "原客服服务专家规程",
       "type": "原专家规程",
       "path": "ai-sales-operations/references/04-服务复购/原客服服务专家规程.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "编号：`cs-service-expert` 来源：原 WorkBuddy 专家文件 以下是原文。其中的品牌背景、表格编号、企微和飞书通道属于原专家服务的那个品牌，别的品牌换成自己的；必须调度专家成员等做法属于原专家团环境，现行做法以板块 SKILL.md 为准；凭证、号码和原品牌表格地址已隐去。",
       "sha256": "7bb63abbbf27781b212aa23137b5743807d2d5f608e7fc3774115884e2cbc1e2"
     },
@@ -5553,7 +5553,7 @@
       "title": "接待配置",
       "type": "环节",
       "path": "ai-sales-operations/references/05-接待配置/目录.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "为 3Chat 的 AI 接待准备配置候选：指导、知识、固定话术、AI 任务、画像收集、分层接待、渠道、群发与素材、多语言、对话质检。复杂步骤放 AI 任务，静态事实放知识，必须固定的文本放固定话术。",
       "sha256": "7ec1964313ebee69a94231796a894b28d81296d6ad24608a303db7613545d944"
     },
@@ -5564,7 +5564,7 @@
       "title": "通用方法",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__05-接待配置__通用方法.md",
-      "version": "2.4.0",
+      "version": "2.21.2",
       "summary": "本环节的方法、清单和参考资料。",
       "sha256": "e43e5d458a630db077efdd53cdc997872a9f519f561f046bf5a5ae4c650b69e8"
     },
@@ -5575,7 +5575,7 @@
       "title": "3Chat接待与运营配置候选",
       "type": "方法资料",
       "path": "ai-sales-operations/references/05-接待配置/3Chat接待与运营配置候选.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "来源：正式技能库 1.13.9 的 `ai-sales-operations/references/threechat-playbook.md`。以下是原文；文中的相对路径按旧路径对照查找。",
       "sha256": "f735c9a8a7479af61fd3cedcc8575f6311c00bedb10f0dcc09f64beadeaa51e6"
     },
@@ -5586,7 +5586,7 @@
       "title": "复盘教练",
       "type": "环节",
       "path": "ai-sales-operations/references/06-复盘教练/目录.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "先固定时间窗口、客户群、销售方式和数据覆盖。按五环诊断：触达、有效沟通、需求确认、方案验证、成交与回款，每环写进入、通过、失败的数量和分母，一次只修一个主卡点。",
       "sha256": "8c1943434636849b775daca91ab9edab44183a18420ab8ad6b4eb1fa5db7ae14"
     },
@@ -5597,7 +5597,7 @@
       "title": "通用方法",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/ai-sales-operations__06-复盘教练__通用方法.md",
-      "version": "2.4.0",
+      "version": "2.21.2",
       "summary": "本环节的方法、清单和参考资料。",
       "sha256": "c8b2cd18abfacced6b19c8e3454adafec9d0f69f38c53cc7c523ba0f0157ebd3"
     },
@@ -5608,7 +5608,7 @@
       "title": "销售经营与教练复盘",
       "type": "方法资料",
       "path": "ai-sales-operations/references/06-复盘教练/销售经营与教练复盘.md",
-      "version": "2.3.1",
+      "version": "2.21.2",
       "summary": "来源：正式技能库 1.13.9 的 `ai-sales-operations/references/review-coaching.md`。以下是原文；文中的相对路径按旧路径对照查找。",
       "sha256": "2eef56243951617f503ae31797dcdda7d222b9066e992c91f2663fa875bbef34"
     },
