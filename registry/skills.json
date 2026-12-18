@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2.21.2",
+  "version": "2.21.3",
   "repository": "https://github.com/murals-welders-0t-87622/ai-omni-ops-skills",
   "skills": [
     {
@@ -15,7 +15,7 @@
     {
       "id": "ai-sales-operations",
       "path": "skills/ai-sales-operations",
-      "version": "2.21.2",
+      "version": "2.21.3",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
