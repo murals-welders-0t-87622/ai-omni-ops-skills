@@ -5781,6 +5781,64 @@
       "adoptions": [
         "skills/brand-omni-growth-expert/references/visual-art-direction.md"
       ]
+    },
+    {
+      "id": "visual-system-reference-20261219",
+      "kind": "method",
+      "title": "UI UX Pro Max · 设计系统与项目覆盖",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh.md",
+      "links": [
+        "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh.md",
+        "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md",
+        "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/src/ui-ux-pro-max/scripts/design_system.py"
+      ],
+      "readAt": "2026-12-19",
+      "coverage": "核心说明、设计技能与关键参考资料。UI UX Pro Max · 设计系统与项目覆盖",
+      "distribution": "中文方法自写，原文链接供复核。不分发外部实现或素材。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/brand-omni-growth-expert/references/visual-system-reference.md",
+        "skills/brand-omni-growth-expert/references/visual-art-direction.md"
+      ]
+    },
+    {
+      "id": "visual-finesse-reference-20261219",
+      "kind": "method",
+      "title": "Finesse · 表现力与反例检查",
+      "url": "https://github.com/mouse-lin/finesse-skill/blob/main/skills/finesse-ui/SKILL.md",
+      "links": [
+        "https://github.com/mouse-lin/finesse-skill/blob/main/skills/finesse-ui/SKILL.md",
+        "https://github.com/mouse-lin/finesse-skill/blob/main/USAGE.md",
+        "https://github.com/mouse-lin/finesse-skill/blob/main/skills/finesse-ui/references/anti-cheap.md",
+        "https://github.com/mouse-lin/finesse-skill/blob/main/skills/finesse-ui/references/preflight.md"
+      ],
+      "readAt": "2026-12-19",
+      "coverage": "核心说明、设计技能与关键参考资料。Finesse · 表现力与反例检查",
+      "distribution": "中文方法自写，原文链接供复核。不分发外部实现或素材。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/brand-omni-growth-expert/references/visual-finesse-reference.md",
+        "skills/brand-omni-growth-expert/references/visual-art-direction.md"
+      ]
+    },
+    {
+      "id": "visual-taste-reference-20261219",
+      "kind": "method",
+      "title": "Taste Skill · 素材试排与预览",
+      "url": "https://github.com/Leonxlnx/taste-skill/blob/main/README.zh-CN.md",
+      "links": [
+        "https://github.com/Leonxlnx/taste-skill/blob/main/README.zh-CN.md",
+        "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md",
+        "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/kit.md"
+      ],
+      "readAt": "2026-12-19",
+      "coverage": "核心说明、设计技能与关键参考资料。Taste Skill · 素材试排与预览",
+      "distribution": "中文方法自写，原文链接供复核。不分发外部实现或素材。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/brand-omni-growth-expert/references/visual-taste-reference.md",
+        "skills/brand-omni-growth-expert/references/visual-art-direction.md"
+      ]
     }
   ]
 }

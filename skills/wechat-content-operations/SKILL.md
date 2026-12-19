@@ -2,14 +2,14 @@
 name: wechat-content-operations
 description: 公众号的完整运营流程：接单、账号策略、每日选题策划、文章创作、配图与排版、推送草稿箱与发布、每日和每周复盘。用户提到公众号的选题、写文章、长文、排版、封面、存草稿、发布、看阅读数据时使用；具体方法在本技能 references 内按环节读取。
 metadata:
-  version: "2.22.0"
+  version: "2.23.0"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---
 
 # 公众号运营
 
-图片、封面、组图、海报、配图、实拍剪辑、动效及数字人合成开工和续做，未点名技能也先读 `brand-omni-growth-expert/visual-art-direction`（视觉总监）与对应平台工艺。按任务选人或证据做主角，先试排再看实际小图或关键帧，自己修正；不要求用户选风格。纯 AI 视频生成沿用原技能，混合项目仅指导合成、包装和封面。
+图片、封面、组图、海报、配图、实拍剪辑、动效及数字人合成开工和续做，未点名技能也先读 `brand-omni-growth-expert/visual-art-direction`（视觉总监）与对应平台工艺。按任务选人或证据做主角，先试排再看实际小图或关键帧，自己修正；不要求用户选风格。纯 AI 视频生成沿用原技能，混合项目仅指导合成、包装和封面。先用 get_visual_direction 读取品牌视觉知识库，再按用途用 manage_visual_library 搜索并实际查看正反例。复核实稿，低分先局部修改再查。作品复盘时主动筛选已登记实绩，只有视觉和表现均达标才存入原作引用、经验与复盘参考提示词。
 
 开工或接续先按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)核对当前品牌与共享工作空间，首次建齐各板块，后续补缺，再读本板块原任务和版本。
 

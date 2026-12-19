@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.22.0",
-  "generatedFrom": "六级导航 v2.22.0。共享视觉总监、动态审美与版式细则。",
+  "version": "2.23.0",
+  "generatedFrom": "六级导航 v2.23.0。品牌视觉知识库、设计参考、真实预览与表现复盘。",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
@@ -10,7 +10,7 @@
     "三级": 17,
     "四级": 58,
     "五级": 123,
-    "六级": 383
+    "六级": 386
   },
   "nodes": [
     {
@@ -42,9 +42,9 @@
       "title": "品牌全域增长统筹",
       "type": "技能",
       "path": "brand-omni-growth-expert/SKILL.md",
-      "version": "2.22.0",
+      "version": "2.23.0",
       "summary": "品牌经营委托的统一入口。用户提出任何与品牌增长、内容、获客、投放、达人、销售、私域、电商有关的事，或说“继续”“按今天的选题做”这类没点名技能的话时，先用它判断该由哪个技能、从哪个环节接手，并负责交接和验收。它自己不做专业工作。",
-      "sha256": "abd38eb1604b4defc23c07652a4f7122223dbb54ebae7288484c5740c7b2dc99"
+      "sha256": "94ae39b1dca3989e860627e14527d2a54c6675dc99b62b0e88bca6aacfb506ec"
     },
     {
       "id": "brand-omni-growth-expert/00-统筹",
@@ -196,9 +196,9 @@
       "title": "抖音／视频号运营",
       "type": "技能",
       "path": "douyin-operations/SKILL.md",
-      "version": "2.22.0",
+      "version": "2.23.0",
       "summary": "抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。",
-      "sha256": "55c77ed8dbf59e2294740d6b42351460c5b9751f4d919599e2f419ee4b451418"
+      "sha256": "785cce7fb4dcb8d7bd792a7c9ff84ab016f928df007679a030bd31a8bfe78f13"
     },
     {
       "id": "douyin-operations/00-统筹",
@@ -2176,9 +2176,9 @@
       "title": "小红书运营",
       "type": "技能",
       "path": "xiaohongshu-operations/SKILL.md",
-      "version": "2.22.0",
+      "version": "2.23.0",
       "summary": "小红书运营的完整流程：只做图文笔记，从有效客资目标倒推到篇数、内容配比、对标笔记与爆款证据，七日营销日历，每篇带参考图（模板或对标爆款图）的选题（五类内容任务 × 二十种笔记形式）、笔记创作与违禁词检查，在画布照参考图出封面与配图、保存即进「作品 · 图文」，发布承接（作品页“发布到平台”可发小红书、抖音图文、快手图文，停在发布前，图文用小红书权限），以及每期复盘。",
-      "sha256": "a76599350c3f35b65f14a31cafb4e66f023933904932489bf07c61be28efda4e"
+      "sha256": "97f80e6e3802ebf038727c463dc2d7f0441e6dddef73b5ce070b12cba9a9050d"
     },
     {
       "id": "xiaohongshu-operations/00-统筹",
@@ -3133,9 +3133,9 @@
       "title": "公众号运营",
       "type": "技能",
       "path": "wechat-content-operations/SKILL.md",
-      "version": "2.22.0",
+      "version": "2.23.0",
       "summary": "公众号的完整运营流程：接单、账号策略、每日选题策划、文章创作、配图与排版、推送草稿箱与发布、每日和每周复盘。用户提到公众号的选题、写文章、长文、排版、封面、存草稿、发布、看阅读数据时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "c2a022224301267667bed55d0df03725226cef73fae3cd39c61dbc0ceff26f14"
+      "sha256": "65305c927f1b6b9aad3bd5c85762edd3dd369e4ac7ef9c82402bf015477f627f"
     },
     {
       "id": "wechat-content-operations/00-统筹",
@@ -3870,9 +3870,9 @@
       "title": "GEO 获客",
       "type": "技能",
       "path": "geo-growth-operations/SKILL.md",
-      "version": "2.22.0",
+      "version": "2.23.0",
       "summary": "GEO 获客的完整流程：GEO 第一性原理（AI 怎样决定要不要查、去哪查、信谁、怎么转述）、统筹与复用品牌增长报告和抖音／视频号方案、诊断（AI 可见度、信源与检索词、数字资产与竞品信源、网站）、关键词与问题词库（问题筛选、AI 检索词）、知识库搭建（写进知识库 → 公域获客 → GEO 获客 → GEO 知识库）、GEO 优化方案（十四章）、GEO 七日营销日历（自媒体＋第三方媒体，报价与每周预算预先排好，下单逐单由用户确认）、内容生产、投放与发布、复盘与每周循环（复测 → 词库 → 知识库 → 方案 → 下一期日历）和效果与 ROI。用户提到 GEO、AI 搜索、让豆包元宝 DeepSeek Kimi 千问等 AI 推荐我们、AI 里搜不搜得到、问题词库、GEO 日历、第三方媒体发稿与预算、GEO 知识库时使用；各环节的方法、模板、清单和脚本在本技能 references 内按环节读取。",
-      "sha256": "cf91e2af16c23a5224447cb21766c944a8727eabb73418a0ddbbe4f10d435647"
+      "sha256": "c0356f10c7c8253711bc6b0da733416e5f81cc29ca637776c1c778fa4dd9529e"
     },
     {
       "id": "geo-growth-operations/00-统筹",
@@ -6235,9 +6235,9 @@
       "title": "安装与更新 AI 全域运营系统",
       "type": "技能",
       "path": "00-omni-system-setup/SKILL.md",
-      "version": "2.22.0",
+      "version": "2.23.0",
       "summary": "从官网下载 Windows 原生安装包安装或安全更新 AI 全域运营中台，或仅安装配套技能、接入已有实例；验证 Codex、WorkBuddy 和品牌 MCP，不用于日常业务执行。",
-      "sha256": "e08621dbc4382456ce0999194182ab7e25860d7fc8f1d171466f874e602d38c7"
+      "sha256": "f2e9e5a3e4553688e3ce3002d32e0f4df450be0ef9ecde618f7474b5210603a0"
     },
     {
       "id": "omni-business-context",
@@ -6444,9 +6444,9 @@
       "title": "视觉总监",
       "type": "环节",
       "path": "brand-omni-growth-expert/references/visual-art-direction.md",
-      "version": "2.22.0",
-      "summary": "视觉制作默认入口。按内容选择画面主体、风格、信息层级、动作、平台裁切和可视复核。纯 AI 视频生成除外。",
-      "sha256": "ee96fcbd62fbda0c6354d19780567eb2bb842bb286422961fc8f1dfc8fd93ccf"
+      "version": "2.23.0",
+      "summary": "视觉总监：先查品牌视觉知识库和同用途参考，实稿复核并局部修正，凭作品实绩和画面双重证据收录。",
+      "sha256": "a4783a3e3b5ee0e519097e38ea46f12d3f09a4560f3467f7c1a3303bb018ce5c"
     },
     {
       "id": "brand-omni-growth-expert/visual-motion-review",
@@ -6469,6 +6469,39 @@
       "version": "2.22.0",
       "summary": "视觉风格与版式知识库，按场景选择色彩、构图、密度与视觉层次。visual-style-layout-library",
       "sha256": "35dc1ea56b17b81adb251d5a559edcec8e307815055d887cc16491249db3d259"
+    },
+    {
+      "id": "brand-omni-growth-expert/visual-system-reference",
+      "level": "六级",
+      "parent": "brand-omni-growth-expert/visual-art-direction",
+      "title": "UI UX Pro Max · 设计系统与项目覆盖",
+      "type": "方法资料",
+      "path": "brand-omni-growth-expert/references/visual-system-reference.md",
+      "version": "2.23.0",
+      "summary": "UI UX Pro Max · 设计系统与项目覆盖，中文方法适配、重要原文和应用边界。",
+      "sha256": "60c34e290c76967785eabfdacea3f4ad7f04ca6aef9b4992529c4071142e6ff4"
+    },
+    {
+      "id": "brand-omni-growth-expert/visual-finesse-reference",
+      "level": "六级",
+      "parent": "brand-omni-growth-expert/visual-art-direction",
+      "title": "Finesse · 表现力与反例检查",
+      "type": "方法资料",
+      "path": "brand-omni-growth-expert/references/visual-finesse-reference.md",
+      "version": "2.23.0",
+      "summary": "Finesse · 表现力与反例检查，中文方法适配、重要原文和应用边界。",
+      "sha256": "45eb6a86593b133b3ccbf0022982c432d111e9d73cc31ff30ac07286eb689171"
+    },
+    {
+      "id": "brand-omni-growth-expert/visual-taste-reference",
+      "level": "六级",
+      "parent": "brand-omni-growth-expert/visual-art-direction",
+      "title": "Taste Skill · 素材试排与预览",
+      "type": "方法资料",
+      "path": "brand-omni-growth-expert/references/visual-taste-reference.md",
+      "version": "2.23.0",
+      "summary": "Taste Skill · 素材试排与预览，中文方法适配、重要原文和应用边界。",
+      "sha256": "d957f7c6b1d6700723c5efbd2489f1eba8661ae5c241af0a63e405907c68b7f3"
     }
   ]
 }

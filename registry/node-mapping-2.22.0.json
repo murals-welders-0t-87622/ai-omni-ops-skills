@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "from": "2.22.0",
+  "to": "2.23.0",
+  "added": [
+    "brand-omni-growth-expert/visual-system-reference",
+    "brand-omni-growth-expert/visual-finesse-reference",
+    "brand-omni-growth-expert/visual-taste-reference"
+  ],
+  "renamed": [],
+  "rule": "新增视觉方法参考页，保留原节点编号及品牌调整。",
+  "mapping": []
+}
