@@ -2,12 +2,14 @@
 name: douyin-operations
 description: 抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。
 metadata:
-  version: "2.20.0"
+  version: "2.22.0"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---
 
 # 抖音／视频号运营
+
+图片、封面、组图、海报、配图、实拍剪辑、动效及数字人合成开工和续做，未点名技能也先读 `brand-omni-growth-expert/visual-art-direction`（视觉总监）与对应平台工艺。按任务选人或证据做主角，先试排再看实际小图或关键帧，自己修正；不要求用户选风格。纯 AI 视频生成沿用原技能，混合项目仅指导合成、包装和封面。
 
 开工或接续先按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)核对当前品牌与共享工作空间，首次建齐各板块，后续补缺，再读本板块原任务和版本。
 

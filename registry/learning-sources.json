@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-19",
   "policy": "来源是证据和方法，不是授权；文档核查、代码验证、真实渲染和业务验收分开。",
   "sources": [
     {
@@ -5742,6 +5742,45 @@
         "模型选择、费用说明和制作手册的具体工艺（本库制作仍按各平台技能与中台画布）"
       ],
       "verification": "文档核读；尚未用真实品牌按新拆解法完成一轮选题卡并经经营者确认。"
+    },
+    {
+      "id": "ui-ux-pro-max-20261219",
+      "kind": "method",
+      "title": "ui-ux-pro-max",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh.md",
+      "readAt": "2026-12-19",
+      "coverage": "中文说明和设计系统生成逻辑。品牌与项目分层、行业适配。",
+      "distribution": "仅借鉴方法，自写中文规则。未复制代码、样例、资产或安装依赖。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/brand-omni-growth-expert/references/visual-art-direction.md"
+      ]
+    },
+    {
+      "id": "finesse-20261219",
+      "kind": "method",
+      "title": "finesse",
+      "url": "https://github.com/mouse-lin/finesse-skill/blob/main/README.md",
+      "readAt": "2026-12-19",
+      "coverage": "说明与核心工艺。按观看目的选择表现和密度，反例检查。",
+      "distribution": "仅借鉴方法，自写中文规则。未复制代码、样例、资产或安装依赖。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/brand-omni-growth-expert/references/visual-art-direction.md"
+      ]
+    },
+    {
+      "id": "taste-20261219",
+      "kind": "method",
+      "title": "taste",
+      "url": "https://github.com/Leonxlnx/taste-skill/blob/main/README.zh-CN.md",
+      "readAt": "2026-12-19",
+      "coverage": "中文说明与设计指引。真实素材、构图比较、成品预览、不同尺寸核验。",
+      "distribution": "仅借鉴方法，自写中文规则。未复制代码、样例、资产或安装依赖。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/brand-omni-growth-expert/references/visual-art-direction.md"
+      ]
     }
   ]
 }

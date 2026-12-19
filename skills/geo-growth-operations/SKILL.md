@@ -2,12 +2,14 @@
 name: geo-growth-operations
 description: GEO 获客的完整流程：GEO 第一性原理（AI 怎样决定要不要查、去哪查、信谁、怎么转述）、统筹与复用品牌增长报告和抖音／视频号方案、诊断（AI 可见度、信源与检索词、数字资产与竞品信源、网站）、关键词与问题词库（问题筛选、AI 检索词）、知识库搭建（写进知识库 → 公域获客 → GEO 获客 → GEO 知识库）、GEO 优化方案（十四章）、GEO 七日营销日历（自媒体＋第三方媒体，报价与每周预算预先排好，下单逐单由用户确认）、内容生产、投放与发布、复盘与每周循环（复测 → 词库 → 知识库 → 方案 → 下一期日历）和效果与 ROI。用户提到 GEO、AI 搜索、让豆包元宝 DeepSeek Kimi 千问等 AI 推荐我们、AI 里搜不搜得到、问题词库、GEO 日历、第三方媒体发稿与预算、GEO 知识库时使用；各环节的方法、模板、清单和脚本在本技能 references 内按环节读取。
 metadata:
-  version: "2.20.0"
+  version: "2.22.0"
   level: 二级板块
   parent: brand-omni-growth-strategy
 ---
 
 # GEO 获客
+
+图片、封面、组图、海报、配图、实拍剪辑、动效及数字人合成开工和续做，未点名技能也先读 `brand-omni-growth-expert/visual-art-direction`（视觉总监）与对应平台工艺。按任务选人或证据做主角，先试排再看实际小图或关键帧，自己修正；不要求用户选风格。纯 AI 视频生成沿用原技能，混合项目仅指导合成、包装和封面。
 
 开工或接续先按[本地建档标准](../brand-omni-growth-expert/references/local-archive-standard.md)核对当前品牌与共享工作空间，首次建齐各板块，后续补缺，再读本板块原任务和版本。
 

@@ -29,7 +29,10 @@ BLOCK_2_3_3 = START + BLOCK_2_16_1[len(START):].split('技能以品牌 MCP 读�
 BLOCK_1_13_9 = BLOCK_2_3_3.replace('接续 `douyin-operations` 的制作方案环节和相应制作工艺。', '接续 `creative-production-router` 与相应制作技能。')
 KNOWN_OLD = (LEGACY, BLOCK_1_13_9, BLOCK_2_3_3, BLOCK_2_16_1)
 WORKSPACE_RULE = "品牌经营任务的首项操作是用品牌 MCP 核实品牌身份，并按总统筹技能的 brand_workspace.py ensure 建齐或复用「品牌名品牌工作空间」。工作区由用户授权，先读 .omni-brand-id，同一品牌的不同助手共用同一个根，按对应板块归档并交接。无本地权限时说明未建档。"
-BLOCK = BLOCK_2_16_1.replace("用户说“按今天选题", WORKSPACE_RULE + "\n用户说“按今天选题", 1)
+BLOCK_2_21_4 = BLOCK_2_16_1.replace("用户说“按今天选题", WORKSPACE_RULE + "\n用户说“按今天选题", 1)
+KNOWN_OLD += (BLOCK_2_21_4,)
+VISUAL_RULE = "图片、封面、组图、海报、配图、实拍剪辑、动效及数字人合成开工和续做，未点名技能也先读 `brand-omni-growth-expert/visual-art-direction`（视觉总监）与对应平台工艺。按任务选人或证据做主角，先试排再看实际小图或关键帧，自己修正；不要求用户选风格。纯 AI 视频生成沿用原技能，混合项目仅指导合成、包装和封面。"
+BLOCK = BLOCK_2_21_4.replace("用户说“按今天选题", VISUAL_RULE + "\n用户说“按今天选题", 1)
 
 def configure(workspace, check=False):
     workspace = Path(workspace).expanduser().resolve(strict=True)

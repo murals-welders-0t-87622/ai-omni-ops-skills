@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "from": "2.21.4",
+  "to": "2.22.0",
+  "added": [
+    "brand-omni-growth-expert/visual-art-direction",
+    "brand-omni-growth-expert/visual-motion-review",
+    "brand-omni-growth-expert/visual-layout-library"
+  ],
+  "renamed": [],
+  "rule": "新增视觉指导和两项独立可读参考，保留原编号与品牌修改。",
+  "mapping": []
+}

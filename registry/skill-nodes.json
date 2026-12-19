@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.21.4",
-  "generatedFrom": "六级导航 v2.21.4。AI 销售增加接待待办、配置核验、经营复盘与私域需求。",
+  "version": "2.22.0",
+  "generatedFrom": "六级导航 v2.22.0。共享视觉总监、动态审美与版式细则。",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
     "二级": 5,
     "三级": 17,
     "四级": 58,
-    "五级": 122,
-    "六级": 381
+    "五级": 123,
+    "六级": 383
   },
   "nodes": [
     {
@@ -42,9 +42,9 @@
       "title": "品牌全域增长统筹",
       "type": "技能",
       "path": "brand-omni-growth-expert/SKILL.md",
-      "version": "2.20.0",
+      "version": "2.22.0",
       "summary": "品牌经营委托的统一入口。用户提出任何与品牌增长、内容、获客、投放、达人、销售、私域、电商有关的事，或说“继续”“按今天的选题做”这类没点名技能的话时，先用它判断该由哪个技能、从哪个环节接手，并负责交接和验收。它自己不做专业工作。",
-      "sha256": "77f1d8919b5651f97c0dda7f3f1df900d299e35aef145aa7b690adb78f8da8ac"
+      "sha256": "abd38eb1604b4defc23c07652a4f7122223dbb54ebae7288484c5740c7b2dc99"
     },
     {
       "id": "brand-omni-growth-expert/00-统筹",
@@ -196,9 +196,9 @@
       "title": "抖音／视频号运营",
       "type": "技能",
       "path": "douyin-operations/SKILL.md",
-      "version": "2.20.0",
+      "version": "2.22.0",
       "summary": "抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。",
-      "sha256": "9d11f893184bb2e0072a2c99b2ce70eb3188260ff3cfa3d9aa3dfd82d612979b"
+      "sha256": "55c77ed8dbf59e2294740d6b42351460c5b9751f4d919599e2f419ee4b451418"
     },
     {
       "id": "douyin-operations/00-统筹",
@@ -537,9 +537,9 @@
       "title": "数字人与动态视频",
       "type": "方法资料",
       "path": "douyin-operations/references/02-选题/需求型/数字人与动态视频.md",
-      "version": "2.8.0",
+      "version": "2.22.0",
       "summary": "需求型 × 数字人与动态视频：一条口播回答一个真实问题，关键词进标题和前两句；适合的选题、推荐工艺、信号、钩子、指标和交接字段。",
-      "sha256": "c02e2e2d49956f54d5e4a71f9606f2236263bcad8e949b9bc33edef7e5ca89cd"
+      "sha256": "f84688add19394fc055961e5a4a0010febb2013d0feee58f6f80d3e49d018237"
     },
     {
       "id": "douyin-operations/02-选题/需求型/科普讲解",
@@ -1032,9 +1032,9 @@
       "title": "封面图",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创作包/封面/封面图.md",
-      "version": "2.7.0",
+      "version": "2.22.0",
       "summary": "封面是缩略图工程：200px 与信息流测试、十二版式、文字、人物、配色、A/B、平台安全区和十二项终检，按品牌 AI 图片生成。",
-      "sha256": "c447bb72f187bff32e151045654e952be21f9222483919c2f6d2c027607189d0"
+      "sha256": "45688da2ac3adebf2b1a7efbe6e4957b7839f95a2ea2fe0b573b569223a3d1c6"
     },
     {
       "id": "douyin-operations/03-创作/创作包/检查",
@@ -1560,9 +1560,9 @@
       "title": "数字人+动态视频",
       "type": "环节",
       "path": "douyin-operations/references/03-创作/数字人与动态视频/目录.md",
-      "version": "2.7.0",
+      "version": "2.22.0",
       "summary": "画面由代码基于真实素材绘制、动起来讲清一件事的视频：有数字人出镜讲的选“数字人+动态视频”，没有人出镜的选“动态视频”；两者共用镜头库、审美准则、节奏与声音方法和导出规格。2.7.0 由原“数字人视频”与“动态视频通用工艺”合并。",
-      "sha256": "2bde5fa52dab9edf4a3be6c08910378b32d3d557925e83785f6e02e97c9e16be"
+      "sha256": "ab3e649f44a5d06ecced920dcfe0c282bb6cd4f5467f6ebe947de5c65794459e"
     },
     {
       "id": "douyin-operations/douyin-dh-dynamic-video",
@@ -1571,9 +1571,9 @@
       "title": "数字人+动态视频",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/数字人与动态视频/douyin-dh-dynamic-video/正文.md",
-      "version": "2.18.3",
+      "version": "2.22.0",
       "summary": "数字人口播 + 动态 B-roll 视频。数字人做 A-roll（开场、转段、结论），B-roll 从镜头库、解说卡片、真实证据和生成画面里按语义选；覆盖横屏 16:9 与竖屏 9:16、HTML 与 Remotion/HyperFrames 两类渲染、逐字稿拆 B-roll 与证据计划、三件套确认闸和成片验收。合并原横屏 HTML、横屏 Remotion、竖屏 A/B 轨、逐字稿拆 B-roll 与原数字人视频专家规程。",
-      "sha256": "0f51b3e98498d3b75ebe99a600ef690067c0c828b1f15d80a32534b3db4ba1ed"
+      "sha256": "2fe71b0c2aed304383f5caa49d5618b6a01bd587c2de9f14851c9ee2f29b7aca"
     },
     {
       "id": "douyin-operations/dynamic-video-craft",
@@ -1582,9 +1582,9 @@
       "title": "动态视频",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/正文.md",
-      "version": "2.18.3",
+      "version": "2.22.0",
       "summary": "无数字人出镜的动态视频：产品宣传、功能演示、知识讲解、数据解读、品牌短片和单镜头；从 124 张镜头库镜头按语义选镜，按能量曲线排分镜，Remotion/HyperFrames 渲染，带审美准则、节奏与声音、成片终检与抖音／视频号导出规格；可选 OpenMotion 模板与 Motion.md、Lemo 风格。",
-      "sha256": "7b177691e7a50b1443feab7b6e9ab1741a913def4c77e17441ca201441424436"
+      "sha256": "0e955b591f936d3d2902cbfd28ac7d9d6cb02625888d88115a5a6810c8826e06"
     },
     {
       "id": "douyin-operations/03-创作/流量工艺",
@@ -1681,9 +1681,9 @@
       "title": "口播驱动 MG 动画",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/科普讲解/douyin-mg-voiceover-animation-video/正文.md",
-      "version": "2.18.3",
+      "version": "2.22.0",
       "summary": "将已确认的产品、App/SaaS、功能说明、发布展示、数据或抽象主题创作包制作成口播驱动 MG 动画。按输入组合产品 Hero、UI 演示、信息可视化、生活方式或抽象动效，不套固定模板；不用于真人口播、纯线条科普、静态幻灯片或未确认真实产品资料的仿官方广告。",
-      "sha256": "667c5a99fb74553c242075fd2cd71019379c742324711e226ff1f227ab580e34"
+      "sha256": "324e8335530ba869fe2765b2205d4ca3e63b5f02255d7f40328c9a09828a3883"
     },
     {
       "id": "douyin-operations/douyin-papercraft-stop-motion-explainer-video",
@@ -1824,9 +1824,9 @@
       "title": "AI 剪辑成片",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/实拍+AI剪辑/douyin-realshoot-ai-edit/正文.md",
-      "version": "2.18.3",
+      "version": "2.22.0",
       "summary": "实拍素材的 AI 剪辑成片（在画布里完成）：真人口播做 A-roll，实拍过程和信息卡做 B-roll，开头直接进钩子，字幕一行跟口播、文字取确认稿逐字核对，人声优先，按抖音／视频号规格导出，自检后存回画布并登记作品；标了精剪的再交剪辑工作台。",
-      "sha256": "11888f088c77fbd3d06ec73120afe45c2e16095e760d1535b4b071b129e1c272"
+      "sha256": "a7b6a7cfdc7eedd8f0cdf3b9e6154078461cf7369dbce00bdffb7a0569fbbe07"
     },
     {
       "id": "douyin-operations/03-创作/video-creation/planning",
@@ -2154,9 +2154,9 @@
       "title": "内容任务成片规格",
       "type": "环节",
       "path": "douyin-operations/references/03-创作/内容任务成片规格.md",
-      "version": "2.14.0",
+      "version": "2.22.0",
       "summary": "五类内容（需求、流量、专业、案例、转化）各自的开头、结构、案例、画面和承接，让成片一眼看出是哪一类；案例典型性、承接合规、短视频画面规格和两道闸门（成片自检含：成片在画布、作品挂日历、封面与发布标题正文齐全）。和各工艺正文冲突时以它为准。",
-      "sha256": "a7fcfd2d140fb55d2eb30c9d62baa8da45da0cbecc4ac0dfa7c1b6a2072ad617"
+      "sha256": "f8d17d3be94e89b1d567eb6e186cdeb9b6423959e2f549bc6cebc49fa273f970"
     },
     {
       "id": "douyin-operations/content-task-film-spec/通用方法",
@@ -2176,9 +2176,9 @@
       "title": "小红书运营",
       "type": "技能",
       "path": "xiaohongshu-operations/SKILL.md",
-      "version": "2.20.0",
+      "version": "2.22.0",
       "summary": "小红书运营的完整流程：只做图文笔记，从有效客资目标倒推到篇数、内容配比、对标笔记与爆款证据，七日营销日历，每篇带参考图（模板或对标爆款图）的选题（五类内容任务 × 二十种笔记形式）、笔记创作与违禁词检查，在画布照参考图出封面与配图、保存即进「作品 · 图文」，发布承接（作品页“发布到平台”可发小红书、抖音图文、快手图文，停在发布前，图文用小红书权限），以及每期复盘。",
-      "sha256": "4fd7a9327f6640a531c7108c64d838aa86fea0fc40464d055cc6be4f6808ee34"
+      "sha256": "a76599350c3f35b65f14a31cafb4e66f023933904932489bf07c61be28efda4e"
     },
     {
       "id": "xiaohongshu-operations/00-统筹",
@@ -3133,9 +3133,9 @@
       "title": "公众号运营",
       "type": "技能",
       "path": "wechat-content-operations/SKILL.md",
-      "version": "2.20.0",
+      "version": "2.22.0",
       "summary": "公众号的完整运营流程：接单、账号策略、每日选题策划、文章创作、配图与排版、推送草稿箱与发布、每日和每周复盘。用户提到公众号的选题、写文章、长文、排版、封面、存草稿、发布、看阅读数据时使用；具体方法在本技能 references 内按环节读取。",
-      "sha256": "8cd41e8602282ba6e5386f781303a558d9d609a12918a3fe6a692150e023deca"
+      "sha256": "c2a022224301267667bed55d0df03725226cef73fae3cd39c61dbc0ceff26f14"
     },
     {
       "id": "wechat-content-operations/00-统筹",
@@ -3870,9 +3870,9 @@
       "title": "GEO 获客",
       "type": "技能",
       "path": "geo-growth-operations/SKILL.md",
-      "version": "2.20.0",
+      "version": "2.22.0",
       "summary": "GEO 获客的完整流程：GEO 第一性原理（AI 怎样决定要不要查、去哪查、信谁、怎么转述）、统筹与复用品牌增长报告和抖音／视频号方案、诊断（AI 可见度、信源与检索词、数字资产与竞品信源、网站）、关键词与问题词库（问题筛选、AI 检索词）、知识库搭建（写进知识库 → 公域获客 → GEO 获客 → GEO 知识库）、GEO 优化方案（十四章）、GEO 七日营销日历（自媒体＋第三方媒体，报价与每周预算预先排好，下单逐单由用户确认）、内容生产、投放与发布、复盘与每周循环（复测 → 词库 → 知识库 → 方案 → 下一期日历）和效果与 ROI。用户提到 GEO、AI 搜索、让豆包元宝 DeepSeek Kimi 千问等 AI 推荐我们、AI 里搜不搜得到、问题词库、GEO 日历、第三方媒体发稿与预算、GEO 知识库时使用；各环节的方法、模板、清单和脚本在本技能 references 内按环节读取。",
-      "sha256": "dd7cf77636b40321d0eb65ad45750a740dd016c30ae0cbc3cb7dd82c7cbed8f5"
+      "sha256": "cf91e2af16c23a5224447cb21766c944a8727eabb73418a0ddbbe4f10d435647"
     },
     {
       "id": "geo-growth-operations/00-统筹",
@@ -6235,9 +6235,9 @@
       "title": "安装与更新 AI 全域运营系统",
       "type": "技能",
       "path": "00-omni-system-setup/SKILL.md",
-      "version": "2.19.0",
+      "version": "2.22.0",
       "summary": "从官网下载 Windows 原生安装包安装或安全更新 AI 全域运营中台，或仅安装配套技能、接入已有实例；验证 Codex、WorkBuddy 和品牌 MCP，不用于日常业务执行。",
-      "sha256": "72cb3891e899293001fe6177ccd6acefe0678735646f37ebfe6fcab16d524694"
+      "sha256": "e08621dbc4382456ce0999194182ab7e25860d7fc8f1d171466f874e602d38c7"
     },
     {
       "id": "omni-business-context",
@@ -6436,6 +6436,39 @@
       "version": "2.21.0",
       "summary": "2.21.0 新增。按对标爆款、赛道中位、本账号近 4 周中位给 24 小时和 7 天的低/基准/高三档预测、把握度和假设；冷启动账号只预测比例和评论信号；发布后对照、算偏差、按内容任务校准。",
       "sha256": "93cecd76218d71d07d28bef58af8867a431823ed19410466f335b8a585af3fc3"
+    },
+    {
+      "id": "brand-omni-growth-expert/visual-art-direction",
+      "level": "五级",
+      "parent": "brand-omni-growth-expert/00-统筹",
+      "title": "视觉总监",
+      "type": "环节",
+      "path": "brand-omni-growth-expert/references/visual-art-direction.md",
+      "version": "2.22.0",
+      "summary": "视觉制作默认入口。按内容选择画面主体、风格、信息层级、动作、平台裁切和可视复核。纯 AI 视频生成除外。",
+      "sha256": "ee96fcbd62fbda0c6354d19780567eb2bb842bb286422961fc8f1dfc8fd93ccf"
+    },
+    {
+      "id": "brand-omni-growth-expert/visual-motion-review",
+      "level": "六级",
+      "parent": "brand-omni-growth-expert/visual-art-direction",
+      "title": "审美与节奏准则",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/数字人与动态视频/dynamic-video-craft/references/aesthetic-rules.md",
+      "version": "2.22.0",
+      "summary": "动态视频参考，按镜头检查运动、时机、主次与质感。aesthetic-rules",
+      "sha256": "7d9ff0ec15cfe9c1c8f40d9355b22adccb5f6611845e5d6565b858f8d6a57dbb"
+    },
+    {
+      "id": "brand-omni-growth-expert/visual-layout-library",
+      "level": "六级",
+      "parent": "brand-omni-growth-expert/visual-art-direction",
+      "title": "视觉风格与排版知识库",
+      "type": "方法资料",
+      "path": "douyin-operations/references/03-创作/科普讲解/douyin-mg-voiceover-animation-video/references/visual-style-layout-library.md",
+      "version": "2.22.0",
+      "summary": "视觉风格与版式知识库，按场景选择色彩、构图、密度与视觉层次。visual-style-layout-library",
+      "sha256": "35dc1ea56b17b81adb251d5a559edcec8e307815055d887cc16491249db3d259"
     }
   ]
 }
