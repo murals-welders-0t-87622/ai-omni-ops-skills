@@ -13,7 +13,9 @@
   python content_check.py 稿件.md --line selfmedia|thirdparty|website
       [--brand-terms 品牌名,简称] [--keywords 核心问法1,核心问法2] [--official-domain example.com]
       [--allow-domain 来源域名,...] [--forbidden-standalone 缩写] [--brand-page]
+      [--facts 本次核准事实句.json] [--compare-with 另一载体稿.md]
 
+--facts：逐句核对常见数字和单位。未提供时仅提醒。具体口径与局限见 GEO写作规则.md。
 --brand-page：官网的品牌页（关于我们、产品页、品牌辨识问答），不做“标题与前 300 字不放品牌词”检查。
 
 规则参照 GEO 内容引擎（geo-content-engine，MIT）的 check-rules 与 geo-check、
@@ -47,7 +49,58 @@ def host(u):
     return h[4:] if h.startswith('www.') else h
 
 
-def check(text, line, brand_terms, keywords, official, allow, standalone, brand_page):
+# 只核对输入材料与稿件的一致性，不能替人确认真实性、授权或因果。
+MEASURE = re.compile(r'\d+(?:[.,]\d+)*\s*(?:[%％‰]|个?百分点|[万亿]?元|[万亿]?(?:人|家|单|次|份|件|款|名|条|台|间|例|倍)|小时|分钟|天|年|秒|个月|公里|斤|千克|kg\b|km\b)', re.I)
+
+
+def sentences(text):
+    for line, raw in enumerate(strip_schema(text).splitlines(), 1):
+        for clause in re.split(r'[。！？!?；;]|\.(?=\s|$)', raw):
+            unit = re.sub(r'^\s*(?:#{1,6}\s+|[-*>]\s+|\d+[、.]\s*)', '', clause)
+            unit = re.sub(r'[\s*\x60]+', '', unit)
+            if unit:
+                yield line, unit
+
+
+def review_text(body, facts, previous, blocking, warnings):
+    approved = set()
+    if facts is not None:
+        if not isinstance(facts, list):
+            raise ValueError('核对表需为 JSON 数组')
+        for i, row in enumerate(facts, 1):
+            if not isinstance(row, dict):
+                raise ValueError(f'核对表第 {i} 项格式错误')
+            if row.get('status') != 'approved':
+                continue
+            fields = ('text', 'source', 'asOf', 'scope')
+            if not all(isinstance(row.get(k), str) and row[k].strip() for k in fields):
+                blocking.append(f'核对表第 {i} 项缺事实句、出处、时间或统计范围')
+                continue
+            units = list(sentences(row['text']))
+            if len(units) != 1:
+                blocking.append(f'核对表第 {i} 项请拆成单条事实句')
+                continue
+            approved.add(units[0][1])
+    checked, missing, repeated = [], set(), set()
+    other = {s for _, s in sentences(previous)} if previous is not None else set()
+    for line, s in sentences(body):
+        if MEASURE.search(s):
+            if s in approved:
+                checked.append(line)
+            else:
+                missing.add(line)
+        if len(s) >= 24 and s in other and s not in approved:
+            repeated.add(line)
+    if missing:
+        msg = '以下行含数字和单位，未匹配核准事实句，需核对或删除：' + '、'.join(map(str, sorted(missing)))
+        (blocking if facts is not None else warnings).append(msg)
+    if repeated:
+        warnings.append('与另一载体有整句重复，请按读者重写。涉及行：' + '、'.join(map(str, sorted(repeated))))
+    return {'ledgerProvided': facts is not None, 'matched': len(checked),
+            'unmatchedLines': sorted(missing), 'repeatedLines': sorted(repeated)}
+
+
+def check(text, line, brand_terms, keywords, official, allow, standalone, brand_page, *, facts=None, previous=None):
     blocking, warnings = [], []
     lines = text.splitlines()
     title = next((l.lstrip('# ').strip() for l in lines if l.strip()), '')
@@ -164,7 +217,8 @@ def check(text, line, brand_terms, keywords, official, allow, standalone, brand_
                 warnings.append(f'单独使用了品牌缩写“{standalone}”：…{ctx}…')
                 break
 
-    return {'passed': not blocking, 'line': line, 'title': title, 'blocking': blocking, 'warnings': warnings,
+    evidence = review_text(text, facts, previous, blocking, warnings)
+    return {'passed': not blocking, 'evidence': evidence, 'line': line, 'title': title, 'blocking': blocking, 'warnings': warnings,
             'stats': {'chars': total, 'sentences': len(sents), 'shortRatio': round(ratio, 2), 'keywords': density}}
 
 
@@ -178,11 +232,17 @@ def main():
     ap.add_argument('--allow-domain', default='')
     ap.add_argument('--forbidden-standalone', default='')
     ap.add_argument('--brand-page', action='store_true')
+    ap.add_argument('--facts', type=Path, help='本次可公开的核准事实句 JSON 数组')
+    ap.add_argument('--compare-with', type=Path, help='另一个载体的稿件，用于发现重复段落')
     a = ap.parse_args()
+    facts = json.loads(a.facts.read_text(encoding='utf-8-sig')) if a.facts else None
+    if a.facts and not isinstance(facts, list):
+        ap.error('核对表需为 JSON 数组')
+    previous = a.compare_with.read_text(encoding='utf-8-sig') if a.compare_with else None
     text = Path(a.file).read_text(encoding='utf-8')
     split = lambda s: [x.strip() for x in s.split(',') if x.strip()]
     r = check(text, a.line, split(a.brand_terms), split(a.keywords), a.official_domain.strip(),
-              split(a.allow_domain), a.forbidden_standalone.strip(), a.brand_page)
+              split(a.allow_domain), a.forbidden_standalone.strip(), a.brand_page, facts=facts, previous=previous)
     sys.stdout.reconfigure(encoding='utf-8')
     print(json.dumps(r, ensure_ascii=False, indent=2))
     return 0 if r['passed'] else 1

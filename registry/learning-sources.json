@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "policy": "来源是证据和方法，不是授权；文档核查、代码验证、真实渲染和业务验收分开。",
   "sources": [
     {
@@ -5859,6 +5859,76 @@
         "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/references/short-video-cover-design.md",
         "skills/douyin-operations/references/04-发布承接/目录.md",
         "skills/douyin-operations/references/04-发布承接/content-distribution/正文.md"
+      ]
+    },
+    {
+      "id": "geo-article-generator-review-20261221",
+      "kind": "user-provided-skill",
+      "title": "geo-article-generator 1.1.1",
+      "readAt": "2026-12-21",
+      "coverage": "核读文章流程及资料接收、检查表、载体区分、模板和规格中的相关规则，查看抽取、审稿脚本结构。从授权原件提取候选事实，按对象、范围、时点和来源核定，分载体改写并核对数字。不照搬固定问卷、平台排他性结论、字数配额或“评分达标自动发稿”。",
+      "entrySha256": "f73b9ae6dea44d21dd8c894f2f22c3ebc5b76dac5a42d16d125288a13b21d8f5",
+      "distribution": "仅独立编写的通用方法，不分发原包或接入第三方服务。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/geo-growth-operations/SKILL.md",
+        "skills/geo-growth-operations/references/00-统筹/来源与采用说明.md",
+        "skills/geo-growth-operations/references/05-内容生产/共用写作规范/GEO写作规则.md",
+        "skills/geo-growth-operations/references/05-内容生产/共用写作规范/目录.md",
+        "skills/geo-growth-operations/references/05-内容生产/共用写作规范/scripts/content_check.py"
+      ]
+    },
+    {
+      "id": "geo-diag-report-review-20261221",
+      "kind": "user-provided-skill",
+      "title": "geo-diag-report 4.1.0",
+      "readAt": "2026-12-21",
+      "coverage": "复核诊断流程、阶段划分、评分、检索策略、平台数据和汇总脚本，核对既有采用记录。用问题、引用原页、风险和复测标准串起阶段结果，原有四维评分保留。不采用虚拟平台提及率、缺数补分、预估涨幅或模拟行业分位。",
+      "entrySha256": "2c60e6e1d9f7bd53135f4aea5734f19d5514e6e066bef0f4600a8300bf4a1267",
+      "distribution": "仅独立编写的通用方法，不分发原包或接入第三方服务。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/geo-growth-operations/SKILL.md",
+        "skills/geo-growth-operations/references/00-统筹/来源与采用说明.md",
+        "skills/geo-growth-operations/references/01-诊断/AI可见度诊断/可见度诊断主工艺.md",
+        "skills/geo-growth-operations/references/01-诊断/AI可见度诊断/AIVO评分与报告模板.md",
+        "skills/geo-growth-operations/references/01-诊断/AI可见度诊断/scripts/visibility_metrics.py"
+      ]
+    },
+    {
+      "id": "geo-monitor-review-20261221",
+      "kind": "user-provided-skill",
+      "title": "geo-monitor 2.0.0",
+      "readAt": "2026-12-21",
+      "coverage": "核读监测模式、指标与归因、预警规则、监测方法和报告模板中的相关章节。拆分同条件的前后样本，区分引用、提及、推荐和实际咨询，异常逐题查证。不采用通用达标线、无样本时的归因、自动触达与自动创建监控任务。",
+      "entrySha256": "ed419fa537fdc8cf8583194194bc8be1640066515c4876f2097e5e4338488dc8",
+      "distribution": "仅独立编写的通用方法，不分发原包或接入第三方服务。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/geo-growth-operations/SKILL.md",
+        "skills/geo-growth-operations/references/00-统筹/来源与采用说明.md",
+        "skills/geo-growth-operations/references/07-复盘与监测/复测与监测/复测与引用监测.md",
+        "skills/geo-growth-operations/references/07-复盘与监测/复测与监测/GEO每周循环.md",
+        "skills/geo-growth-operations/references/07-复盘与监测/复测与监测/scripts/retest_compare.py",
+        "skills/geo-growth-operations/references/00-统筹/scripts/geo_evidence.py"
+      ]
+    },
+    {
+      "id": "geo-operation-assistant-review-20261221",
+      "kind": "user-provided-skill",
+      "title": "geo-operation-assistant 1.2.9",
+      "readAt": "2026-12-21",
+      "coverage": "核读查询助手入口、题单、报告证据和服务恢复规则，查看主体与质量检查脚本结构。先明确对象、复用题单，区分自然与点名，按明示推荐顺序和同一回执复核。不接外部服务、活动记录、报价、收费或登录流程，不加载资源包。",
+      "entrySha256": "bb781254cc36754e44a8d13cae1ecf98587ec5f6bf26632dafd846aafa63ae7c",
+      "distribution": "仅独立编写的通用方法，不分发原包或接入第三方服务。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/geo-growth-operations/SKILL.md",
+        "skills/geo-growth-operations/references/00-统筹/来源与采用说明.md",
+        "skills/geo-growth-operations/references/01-诊断/AI可见度诊断/AI回答采集规程.md",
+        "skills/geo-growth-operations/references/01-诊断/AI可见度诊断/可见度诊断主工艺.md",
+        "skills/geo-growth-operations/references/00-统筹/scripts/geo_evidence.py",
+        "skills/geo-growth-operations/references/01-诊断/AI可见度诊断/scripts/visibility_metrics.py"
       ]
     }
   ]

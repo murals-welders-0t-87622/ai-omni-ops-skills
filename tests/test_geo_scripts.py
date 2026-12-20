@@ -300,5 +300,123 @@ class RetestCompareTest(unittest.TestCase):
         self.assertEqual(r['contentScores'][0]['score'], 3)
 
 
+class EvidenceBoundaryTest(unittest.TestCase):
+    def one(self, **fields):
+        return dict(DATA, captures=[dict(DATA['captures'][0], **fields)])
+
+    def test_domain_and_article_identity(self):
+        false_links = ['https://other.example/?next=jia-bake.example',
+                       'https://notjia-bake.example/faq', 'https://jia-bake.example.other.example/faq']
+        r = vm.compute(self.one(citations=false_links))
+        self.assertEqual(r['overall']['被引用率']['num'], 0)
+        self.assertEqual(r['sources']['引用自有域名的回答'], 0)
+        self.assertEqual(vm.compute(self.one(citations=['https://m.jia-bake.example/post']))
+                         ['overall']['被引用率']['num'], 1)
+        data = self.one(citations=['https://media.example/read?id=12&utm_medium=x#abc'])
+        urls = ['read?id=123', 'read?id=12', 'Read?id=12', 'read', 'read?id=1']
+        scores = rc.compare(data, data, [dict(url='https://media.example/' + u) for u in urls])
+        self.assertEqual([x['citedBy'] for x in scores['contentScores']], [[], ['豆包'], [], [], []])
+
+    def test_sources_missing_vs_observed_empty(self):
+        for value in (None, [{}], ['https://['], ['no link']):
+            r = vm.compute(self.one(citations=value))
+            self.assertIsNone(r['sources']['信源率']['rate'])
+            self.assertIsNone(r['overall']['被引用率']['rate'])
+        self.assertEqual(vm.compute(self.one(citations=[]))['overall']['被引用率']['rate'], 0)
+        self.assertIsNone(vm.compute(self.one(citationsKnown=False))['overall']['被引用率']['rate'])
+        self.assertIsNone(vm.compute(dict(DATA, brand={'name': '甲烘焙'}))['overall']['被引用率']['rate'])
+
+    def test_rank_only_when_declared(self):
+        r = vm.compute(self.one(online=True, answer='先选乙蛋糕，再选甲家。', recommendationOrder=['乙蛋糕', '甲家']))
+        natural = r['byScope']['自然题']
+        self.assertEqual(natural['首位推荐率']['rate'], 0)
+        self.assertEqual(natural['前三推荐率']['rate'], 1)
+        self.assertEqual(r['byCondition'][0]['metrics']['有效'], 1)
+        only_other = vm.compute(self.one(online=True, answer='首推乙蛋糕', recommended=False,
+                                         recommendationOrder=['乙蛋糕']))
+        self.assertEqual(only_other['byScope']['自然题']['首位推荐率']['text'], '0/1（0.0%）')
+        for values in ({}, {'online': True, 'recommendationOrder':['未出现']}, {'online': False, 'recommendationOrder': ['甲家']},
+                       {'online': True, 'recommendationOrder': ['甲家', '甲烘焙']}):
+            self.assertIsNone(vm.compute(self.one(**values))['byScope']['自然题']['首位推荐率']['rate'])
+
+    def test_brand_prompt_not_natural(self):
+        data = self.one(online=True, recommendationOrder=['甲家'])
+        data['questions'] = [dict(DATA['questions'][0], text='甲家怎样？')]
+        report = vm.compute(data)
+        self.assertEqual(report['byScope']['点名题']['有效'], 1)
+        self.assertEqual(report['byScope']['自然题']['有效'], 0)
+        self.assertIsNone(report['overall']['推荐率']['rate'])
+        self.assertIsNone(report['shareOfVoice']['品牌']['rate'])
+        self.assertIsNone(report['byScope']['点名题']['前三推荐率']['rate'])
+
+    def test_no_fake_baseline(self):
+        for changes in ({'simulated': True}, {'historical': True}, {'method': 'mock'}, {'status': None},
+                        {'answer': ' '}, {'status': 'not_tested'}, {'status': 'failed'}):
+            data = self.one(**changes)
+            self.assertEqual(vm.compute(data)['counts']['有效'], 0)
+            self.assertEqual(rc.compare(data, DATA)['pairs'], 0)
+        self.assertIsNone(vm.compute(DATA, {})['aivo']['total'])
+        self.assertIsNone(vm.compute(DATA, {'officialSite': True})['aivo']['total'])
+
+    def test_setting_and_question_changes(self):
+        a = self.one()
+        for change in ({'region': '其他'}, {'model': '另一版'}, {'surface': 'app'},
+                       {'newSession': True}, {'online': False}, {'loginState': '已登录'}):
+            self.assertEqual(rc.compare(a, self.one(**change))['pairs'], 0)
+        for change in ({'questions': []}, {'brand': {'name':'乙'}},
+                       {'questions': [dict(DATA['questions'][0], withBrand=True)]},
+                       {'questions': [dict(DATA['questions'][0], text='换题')]}):
+            self.assertEqual(rc.compare(a, dict(a, **change))['pairs'], 0)
+
+    def test_same_denominator_and_lost_citation(self):
+        retest = self.one(recommended=None, citations=[])
+        r = rc.compare(self.one(), retest)
+        self.assertEqual(r['metrics']['推荐率']['可比较对数'], 0)
+        self.assertIn('N/A', r['metrics']['推荐率']['基线'])
+        self.assertIn('丢失引用', r['changes'][0]['changes'])
+        self.assertNotIn('丢失引用', rc.to_md(rc.compare(self.one(), self.one(citations=None))))
+        self.assertEqual(rc.compare(self.one(), self.one(citations=None))['metrics']['被引用率']['可比较对数'], 0)
+
+    def test_never_pool_modes_or_duplicate_question_ids(self):
+        new = self.one()
+        new['captures'].append(dict(new['captures'][0], online=True, surface='app'))
+        self.assertEqual(len(rc.compare(new, new)['byCondition']), 2)
+        self.assertEqual(len(vm.compute(new)['byCondition']), 2)
+        dup = dict(new, questions=new['questions'] * 2)
+        self.assertEqual(vm.compute(dup)['counts']['有效'], 0)
+        self.assertEqual(rc.compare(dup, new)['pairs'], 0)
+
+    def test_repeat_visits_need_ids(self):
+        base = self.one()
+        dup = dict(base, captures=base['captures'] * 2)
+        self.assertEqual(vm.compute(dup)['counts']['有效'], 0)
+        self.assertEqual(rc.compare(dup, base)['pairs'], 0)
+        rows = [dict(r, sampleId=str(i)) for i, r in enumerate(dup['captures'])]
+        self.assertEqual(rc.compare(dict(base, captures=rows), dict(base, captures=rows[::-1]))['pairs'], 2)
+
+    def test_no_article_score_on_unobserved_question(self):
+        result = rc.compare(self.one(), self.one(), [dict(url='https://jia-bake.example/faq', questions=['Q2'])])
+        self.assertEqual(result['contentScores'][0]['citedBy'], [])
+        self.assertIn('待查', result['contentScores'][0]['score'])
+
+    def test_article_claims_and_overlap(self):
+        claim = '本期试验有12家门店提交记录。'
+        ledger = [dict(text=claim, source='示例表第2行', asOf='本期', scope='去重门店', status='approved')]
+        def review(text, facts=None, prev=None):
+            issues, notes = [], []
+            stats = cc.review_text(text, facts, prev, issues, notes)
+            return issues, notes, stats
+        self.assertEqual(review(claim, ledger)[2]['matched'], 1)
+        self.assertEqual(review(claim.replace('12', '120'), ledger)[2]['unmatchedLines'], [1])
+        self.assertTrue(review(claim, [dict(ledger[0], status='pending')])[0])
+        self.assertTrue(review(claim, [dict(ledger[0], source='')])[0])
+        self.assertFalse(review(claim)[0])
+        self.assertTrue(review(claim)[1])
+        phrase = '填报的时候先把重复登记的门店去掉，保留原始编号，最后再核对总数。'
+        self.assertEqual(review(phrase, [], phrase)[2]['repeatedLines'], [1])
+        self.assertTrue(cc.check(GOOD + '\n' + claim, 'thirdparty', [], [], '', [], '', False,
+                                 facts=[])['evidence']['unmatchedLines'])
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -8,7 +8,8 @@
   信源排行（按域名统计，同一回答同一域名只计一次）、品牌自有域名与竞品域名被引用次数、
   平台展示的 AI 检索词清单（没展示的平台写“不展示”，不算 0 个）。
 
-原则：只有 status=ok 的记录进分母；失败、未测单列；分母为 0 写 N/A，不写 0%；
+区分自然题与点名题，联网明确排序单列。信源与引用只按可判断的记录计算。
+原则：只有 status=ok 的实测记录进分母；失败、未测单列；分母为 0 写 N/A，不写 0%；
 没有数据的 AIVO 维度写“未测”，四维齐全才出总分。
 
 用法:
@@ -24,9 +25,15 @@ import argparse
 import json
 import sys
 from collections import Counter, defaultdict
-from urllib.parse import urlparse
+from pathlib import Path
+from runpy import run_path
+from types import SimpleNamespace
 
-RECOMMEND_CATEGORIES = {'行业选择', '具体场景', '对比与选型', '推荐', '场景', '对比'}
+evidence = SimpleNamespace(**run_path(str(
+    Path(__file__).resolve().parents[3] / '00-统筹/scripts/geo_evidence.py'
+)))
+
+RECOMMEND_CATEGORIES = evidence.RECOMMEND_CATEGORIES
 SENTIMENT_CATEGORIES = {'口碑探测', '口碑'}
 
 
@@ -50,8 +57,8 @@ def contains_any(text, names):
 def judge(cap, field, brand_names, review):
     """人工判定优先；只对“提及”做自动判定并列入待复核。"""
     val = cap.get(field)
-    if val is not None:
-        return bool(val)
+    if isinstance(val, bool):
+        return val
     if field == 'mentioned':
         auto = contains_any(cap.get('answer', ''), brand_names)
         review.append({'questionId': cap.get('questionId'), 'platform': cap.get('platform'),
@@ -60,39 +67,10 @@ def judge(cap, field, brand_names, review):
     return None
 
 
-def cited_own(cap, domains):
-    for c in cap.get('citations') or []:
-        url = (c.get('url') if isinstance(c, dict) else str(c)) or ''
-        if any(d and d.lower() in url.lower() for d in domains):
-            return True
-    return False
-
-
-def domain_of(url):
-    """取域名（小写，去掉 www.）；不是网址的返回空串。"""
-    url = (url or '').strip()
-    if not url:
-        return ''
-    if '://' not in url:
-        url = 'https://' + url
-    host = (urlparse(url).hostname or '').lower()
-    return host[4:] if host.startswith('www.') else host
-
-
-def cite_urls(cap):
-    out = []
-    for c in cap.get('citations') or []:
-        out.append((c.get('url') if isinstance(c, dict) else str(c)) or '')
-    return out
-
-
-def matches(host, domains):
-    """host 等于某个域名，或是它的子域名（m.、www. 等）。"""
-    for d in domains:
-        d = domain_of(d)
-        if d and (host == d or host.endswith('.' + d)):
-            return True
-    return False
+cited_own = evidence.cited
+domain_of = evidence.host
+matches = evidence.belongs
+cite_urls = evidence.urls
 
 
 def source_profile(valid, questions, brand, competitors, top=20):
@@ -108,12 +86,12 @@ def source_profile(valid, questions, brand, competitors, top=20):
     for c in valid:
         plat = f"{c.get('platform')}｜{c.get('method', 'browser')}"
         hosts = {h for h in (domain_of(u) for u in cite_urls(c)) if h}
-        has = bool(cite_urls(c))
-        per_platform[plat][1] += 1
-        per_platform[plat][0] += int(has)
-        qid = c.get('questionId')
-        per_question[qid][1] += 1
-        per_question[qid][0] += int(has)
+        has = bool(hosts)
+        group_totals = (per_platform[plat], per_question[c['questionId']])
+        if has or evidence.sources_known(c):
+            for totals in group_totals:
+                totals[1] += 1
+                totals[0] += int(has)
         for h in hosts:
             rank_all[h] += 1
             rank_platform[plat][h] += 1
@@ -169,19 +147,28 @@ def compute(data, assets=None):
     brand_names = names_of(brand)
     domains = brand.get('ownDomains', [])
     competitors = data.get('competitors', [])
-    questions = {q['id']: q for q in data.get('questions', [])}
+    questions = evidence.question_map(data)
     caps = data.get('captures', [])
 
     valid, failed, untested, review = [], [], [], []
+    seen = Counter(evidence.capture_key(c) for c in caps if evidence.status(c) == 'ok')
     for c in caps:
-        st = c.get('status', 'ok')
-        if st == 'ok' and (c.get('answer') or '').strip():
+        st = evidence.status(c)
+        error = ''
+        if st == 'ok' and c.get('questionId') not in questions:
+            error = '找不到原题'
+        elif st == 'ok' and seen[evidence.capture_key(c)] > 1:
+            error = '同一采样记录重复，核对原回执或补充独立样本号'
+        if error:
+            failed.append({'questionId': c.get('questionId'), 'platform': c.get('platform'), 'reason': error})
+            continue
+        if st == 'ok':
             valid.append(c)
         elif st == 'not_tested':
             untested.append({'questionId': c.get('questionId'), 'platform': c.get('platform')})
         else:
             failed.append({'questionId': c.get('questionId'), 'platform': c.get('platform'),
-                           'reason': c.get('failReason') or ('回答为空' if st == 'ok' else '未写原因')})
+                           'reason': c.get('failReason') or '核对采集状态、平台和回答原文'})
 
     def bucket(rows):
         m = {'mention': [0, 0], 'recommend': [0, 0], 'intent': [0, 0], 'cited': [0, 0],
@@ -192,17 +179,19 @@ def compute(data, assets=None):
             mentioned = judge(c, 'mentioned', brand_names, review if rows is valid else [])
             m['mention'][1] += 1
             m['mention'][0] += int(bool(mentioned))
-            m['cited'][1] += 1
-            m['cited'][0] += int(cited_own(c, domains))
-            if cat in RECOMMEND_CATEGORIES and not q.get('withBrand'):
+            hit = cited_own(c, domains)
+            if hit is not None:
+                m['cited'][1] += 1
+                m['cited'][0] += int(hit)
+            if cat in RECOMMEND_CATEGORIES and evidence.scope(q, brand_names) == '自然题':
                 rec = c.get('recommended')
-                if rec is not None:
+                if isinstance(rec, bool):
                     m['recommend'][1] += 1
                     m['recommend'][0] += int(bool(rec))
-            if q.get('intentPoints') and c.get('intentAnswered') is not None:
+            if q.get('intentPoints') and isinstance(c.get('intentAnswered'), bool):
                 m['intent'][1] += 1
                 m['intent'][0] += int(bool(c['intentAnswered']))
-            if cat in SENTIMENT_CATEGORIES and c.get('negative') is not None:
+            if cat in SENTIMENT_CATEGORIES and isinstance(c.get('negative'), bool):
                 m['negative'][1] += 1
                 m['negative'][0] += int(bool(c['negative']))
             if c.get('accuracy') == '错误':
@@ -212,6 +201,24 @@ def compute(data, assets=None):
                 '负面率': ratio(*m['negative']), '描述错误数': m['errors']}
 
     overall = bucket(valid)
+    scope_groups = {'自然题': [], '点名题': [], '待分类': []}
+    by_condition = defaultdict(list)
+    for c in valid:
+        group = evidence.scope(questions[c['questionId']], brand_names)
+        scope_groups[group].append(c)
+        by_condition[(c['platform'], c.get('method', 'browser'), *evidence.setting(c), group)].append(c)
+
+    def segment(rows, group):
+        out = bucket(rows)
+        ranks = [evidence.ranked(c, brand_names) for c in rows] if group == '自然题' else []
+        known = [r for r in ranks if r is not None]
+        out.update({'有效': len(rows), '首位推荐率': ratio(known.count(1), len(known)),
+                    '前三推荐率': ratio(sum(1 <= r <= 3 for r in known), len(known))})
+        return out
+
+    by_scope = {group: segment(rows, group) for group, rows in scope_groups.items()}
+    keys = evidence.CONDITIONS + ('scope',)
+    conditions = [dict(zip(keys, k), metrics=segment(rows, k[-1])) for k, rows in by_condition.items()]
     by_platform = {}
     groups = defaultdict(list)
     for c in valid:
@@ -226,14 +233,14 @@ def compute(data, assets=None):
         by_category[cat] = bucket(rows)
 
     # 声量占比：竞品对照题，品牌与竞品被提及次数
-    bench = [c for c in valid if questions.get(c.get('questionId'), {}).get('benchmark')]
+    bench = [c for c in scope_groups['自然题'] if questions[c['questionId']].get('benchmark') is True]
     counts = {brand.get('name', '品牌'): 0}
     for comp in competitors:
         counts[comp['name']] = 0
     for c in bench:
         ans = c.get('answer', '')
         b = c.get('mentioned')
-        counts[brand.get('name', '品牌')] += int(bool(b) if b is not None else contains_any(ans, brand_names))
+        counts[brand.get('name', '品牌')] += int(b if isinstance(b, bool) else contains_any(ans, brand_names))
         for comp in competitors:
             counts[comp['name']] += int(contains_any(ans, names_of(comp)))
     total_mentions = sum(counts.values())
@@ -250,7 +257,9 @@ def compute(data, assets=None):
     else:
         s, band = score_band(mr, [(0.7, 80, 95), (0.5, 65, 79), (0.3, 45, 64), (0.0, 20, 44)])
         dims['AI搜索可见度'] = {'score': s, 'band': band, 'text': f"提及率 {overall['提及率']['text']}"}
-    if assets is None:
+    if not (isinstance(assets, dict) and isinstance(assets.get('officialSite'), bool)
+            and all(type(assets.get(k)) is int and assets[k] >= 0
+                    for k in ('selfMediaCount', 'thirdPartyCount'))):
         dims['数字资产完善度'] = {'score': None, 'text': '未测'}
     else:
         sm, tp = assets.get('selfMediaCount', 0), assets.get('thirdPartyCount', 0)
@@ -294,6 +303,10 @@ def compute(data, assets=None):
     if total is not None:
         level = '优秀' if total >= 90 else '良好' if total >= 75 else '一般' if total >= 60 else '较差'
     notes = []
+    if any(not evidence.sources_known(c) for c in valid):
+        notes.append('部分回答的来源信息缺失或不完整，仅计算可判定的信源与自有域名引用')
+    if scope_groups['点名题'] or scope_groups['待分类']:
+        notes.append('总体含点名或未分类问题，判断主动发现请单看自然题')
     if len(valid) < 10:
         notes.append('有效回答少于 10 条，分数仅供参考')
     if not valid:
@@ -307,6 +320,7 @@ def compute(data, assets=None):
         'counts': {'计划': len(caps), '有效': len(valid), '失败': len(failed), '未测': len(untested)},
         'overall': overall, 'shareOfVoice': {'品牌': sov, '竞品提及率': comp_rates, '竞品对照有效回答': len(bench)},
         'byPlatform': by_platform, 'byCategory': by_category,
+        'byScope': by_scope, 'byCondition': conditions,
         'aivo': {'dimensions': dims, 'total': total, 'level': level,
                  'note': None if total is not None else '部分维度未测，暂不出总分'},
         'failed': failed, 'untested': untested, 'needsReview': review, 'notes': notes,
@@ -321,6 +335,11 @@ def to_md(r):
         lines.append(f"| {k} | {r['overall'][k]['text']} |")
     lines.append(f"| 声量占比 | {r['shareOfVoice']['品牌']['text']} |")
     lines.append(f"| 描述错误数 | {r['overall']['描述错误数']} |")
+    lines += ['', '| 题组 | 有效 | 提及率 | 推荐率 | 首位推荐率 | 前三推荐率 |', '|---|---|---|---|---|---|']
+    for group, m in r['byScope'].items():
+        lines.append(f"| {group} | {m['有效']} | {m['提及率']['text']} | {m['推荐率']['text']} | "
+                     f"{m['首位推荐率']['text']} | {m['前三推荐率']['text']} |")
+    lines += ['', '首位、前三只统计联网自然题中明确排序的回答。分条件明细见 JSON 的 byCondition。']
     lines += ['', '| 平台｜方式 | 提及率 | 推荐率 | 意图回答率 | 被引用率 |', '|---|---|---|---|---|']
     for p, m in r['byPlatform'].items():
         lines.append(f"| {p} | {m['提及率']['text']} | {m['推荐率']['text']} | {m['意图回答率']['text']} | {m['被引用率']['text']} |")
@@ -356,11 +375,11 @@ def main():
     ap.add_argument('--assets')
     ap.add_argument('--format', choices=['json', 'md'], default='json')
     a = ap.parse_args()
-    with open(a.captures, encoding='utf-8') as f:
+    with open(a.captures, encoding='utf-8-sig') as f:
         data = json.load(f)
     assets = None
     if a.assets:
-        with open(a.assets, encoding='utf-8') as f:
+        with open(a.assets, encoding='utf-8-sig') as f:
             assets = json.load(f)
     r = compute(data, assets)
     sys.stdout.reconfigure(encoding='utf-8')

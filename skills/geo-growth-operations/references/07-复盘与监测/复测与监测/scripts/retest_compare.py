@@ -19,19 +19,18 @@ import argparse
 import json
 import sys
 from collections import defaultdict
+from pathlib import Path
+from runpy import run_path
+from types import SimpleNamespace
+
+evidence = SimpleNamespace(**run_path(str(
+    Path(__file__).resolve().parents[3] / '00-统筹/scripts/geo_evidence.py'
+)))
 
 
 def load(p):
-    with open(p, encoding='utf-8') as f:
+    with open(p, encoding='utf-8-sig') as f:
         return json.load(f)
-
-
-def norm(u):
-    u = (u or '').lower().split('#')[0].split('?')[0].rstrip('/')
-    for pre in ('https://', 'http://'):
-        if u.startswith(pre):
-            u = u[len(pre):]
-    return u[4:] if u.startswith('www.') else u
 
 
 def names(data):
@@ -39,99 +38,126 @@ def names(data):
     return [n for n in [b.get('name')] + list(b.get('aliases', [])) if n], b.get('ownDomains', [])
 
 
-def flags(cap, brand_names, domains):
-    ans = cap.get('answer', '')
-    mentioned = cap.get('mentioned')
-    if mentioned is None:
-        mentioned = any(n.lower() in ans.lower() for n in brand_names)
-    cites = [norm(c.get('url') if isinstance(c, dict) else c) for c in cap.get('citations') or []]
-    cited = any(d and norm(d) in c for c in cites for d in domains)
-    return {'mentioned': bool(mentioned), 'recommended': cap.get('recommended'),
-            'intent': cap.get('intentAnswered'), 'cited': cited, 'accuracy': cap.get('accuracy', '未知'), 'cites': cites}
+def flags(c, q, brand_names, domains):
+    mention = c.get('mentioned')
+    if not isinstance(mention, bool):
+        mention = any(n.casefold() in c['answer'].casefold() for n in brand_names)
+    rec, intent = c.get('recommended'), c.get('intentAnswered')
+    group = evidence.scope(q, brand_names)
+    eligible = group == '自然题' and q.get('category') in evidence.RECOMMEND_CATEGORIES
+    return {'mentioned': mention, 'recommended': rec if eligible and isinstance(rec, bool) else None,
+            'intent': intent if q.get('intentPoints') and isinstance(intent, bool) else None,
+            'cited': evidence.cited(c, domains), 'accuracy': c.get('accuracy') or '未知', 'scope': group}
 
 
-def key(c):
-    return (c.get('questionId'), c.get('platform'), c.get('method', 'browser'))
+def valid(data, warnings, label):
+    rows = defaultdict(list)
+    for c in data.get('captures', []):
+        if evidence.status(c) == 'ok':
+            rows[evidence.capture_key(c)].append(c)
+    duplicates = sum(len(group) > 1 for group in rows.values())
+    if duplicates:
+        warnings.append(f'{label}有 {duplicates} 组重复记录，已排除。不同轮次请标明对应的 sampleId')
+    return {k: group[0] for k, group in rows.items() if len(group) == 1}
 
 
-def valid(caps):
-    return {key(c): c for c in caps if c.get('status', 'ok') == 'ok' and (c.get('answer') or '').strip()}
+def same_question(left, right):
+    return left and right and all(left.get(k) == right.get(k)
+                                  for k in ('text', 'category', 'withBrand', 'intentPoints'))
 
 
-def rate(rows, field):
-    vals = [r[field] for r in rows if r[field] is not None]
-    if not vals:
+def rate(values):
+    if not values:
         return 'N/A（有效样本 0）'
-    n = sum(1 for v in vals if v)
-    return f'{n}/{len(vals)}（{n / len(vals) * 100:.1f}%）'
+    n = sum(values)
+    return f'{n}/{len(values)}（{n / len(values) * 100:.1f}%）'
+
+
+def paired_metrics(rows):
+    out = {}
+    for label, field in (('提及率', 'mentioned'), ('推荐率', 'recommended'),
+                         ('意图回答率', 'intent'), ('被引用率', 'cited')):
+        joint = [(b[field], r[field]) for b, r in rows if b[field] is not None and r[field] is not None]
+        out[label] = {'基线': rate([b for b, _ in joint]), '复测': rate([r for _, r in joint]),
+                      '可比较对数': len(joint)}
+    return out
+
+
+def score_content(item, records):
+    page = evidence.page(item.get('url'))
+    wanted = set(item.get('questions') or [])
+    rows = [r for r in records if not wanted or r['questionId'] in wanted]
+    hits = sorted({r['platform'] for r in rows if page and
+                   any(page == evidence.page(u) for u in evidence.urls(r))})
+    if hits:
+        score = min(len(hits) + 2, 5)
+    elif not page or not rows or not all(evidence.sources_known(r) for r in rows):
+        score = '待查（缺可核对的链接或引用记录）'
+    elif item.get('indexed') is True:
+        score = 2
+    elif item.get('indexed') is False:
+        score = 1
+    else:
+        score = '未被引用，待查收录（2 或 1）'
+    return {'title': item.get('title'), 'url': item.get('url'), 'citedBy': hits, 'score': score}
 
 
 def compare(base, re_, content=None):
     bn, bd = names(base)
+    rn, rd = names(re_)
     warnings = []
-    if names(re_)[0] != bn:
-        warnings.append('两次的品牌名称或别名不同，判定口径可能不一致')
-    bq = {q['id']: q.get('text') for q in base.get('questions', [])}
-    rq = {q['id']: q.get('text') for q in re_.get('questions', [])}
-    changed_q = [i for i in bq if i in rq and bq[i] != rq[i]]
-    if changed_q:
-        warnings.append(f'问题原文被改动，已排除：{changed_q}')
-    bv, rv = valid(base.get('captures', [])), valid(re_.get('captures', []))
-    modes = {}
-    for k, c in bv.items():
-        modes[k] = c.get('mode')
-    pairs = [k for k in bv if k in rv and k[0] not in changed_q]
-    mode_diff = [k for k in pairs if (bv[k].get('mode') or '') != (rv[k].get('mode') or '')]
-    if mode_diff:
-        warnings.append(f'{len(mode_diff)} 对记录的模式或设置不同，已排除')
-        pairs = [k for k in pairs if k not in mode_diff]
+    bq, rq = evidence.question_map(base), evidence.question_map(re_)
+    bv, rv = valid(base, warnings, '基线'), valid(re_, warnings, '复测')
+    same_brand = (base.get('brand', {}).get('name') and re_.get('brand', {}).get('name')
+                  and bn[0] == rn[0] and set(bn) == set(rn)
+                  and {evidence.host(d) for d in bd} == {evidence.host(d) for d in rd})
+    if not same_brand:
+        warnings.append('缺品牌或两次品牌、别名、域名口径不同，请核对后重算')
+    common = [k for k in bv if k in rv]
+    mismatched = [k for k in common if not same_question(bq.get(k[0]), rq.get(k[0]))]
+    if mismatched:
+        warnings.append(f'{len(mismatched)} 对问题缺失、重复、原文或分类有变，已排除')
+    unmatched = [list(k) for k in bv if k not in rv]
+    added = [list(k) for k in rv if k not in bv]
+    if unmatched or added:
+        warnings.append(f'基线未配对 {len(unmatched)}，复测未配对 {len(added)}。核对平台、模式、地区、采集方式和样本号')
+    pairs = [k for k in common if k not in mismatched] if same_brand else []
+    topics = len({k[0] for k in pairs})
+    if pairs and topics < len(pairs):
+        warnings.append(f'{len(pairs)} 对来自 {topics} 道不同问题，重复采样不增加问题覆盖')
     if len(pairs) < 10:
         warnings.append(f'可比较的记录对只有 {len(pairs)} 对，只看逐题变化，不下趋势结论')
-    B = [flags(bv[k], bn, bd) for k in pairs]
-    R = [flags(rv[k], bn, bd) for k in pairs]
-    metrics = {f: {'基线': rate(B, f2), '复测': rate(R, f2)}
-               for f, f2 in (('提及率', 'mentioned'), ('推荐率', 'recommended'), ('意图回答率', 'intent'), ('被引用率', 'cited'))}
+    rows = [(flags(bv[k], bq[k[0]], bn, bd), flags(rv[k], rq[k[0]], bn, bd)) for k in pairs]
+    metrics = paired_metrics(rows)
+    strata = defaultdict(list)
+    for k, row in zip(pairs, rows):
+        strata[k[1:-1] + (row[0]['scope'],)].append(row)
+    groups = {name: paired_metrics([(b, r) for b, r in rows if b['scope'] == name])
+              for name in ('自然题', '点名题', '待分类')}
     changes = []
-    for k, b, r in zip(pairs, B, R):
-        ev = []
-        if not b['mentioned'] and r['mentioned']:
-            ev.append('新提及')
-        if b['mentioned'] and not r['mentioned']:
-            ev.append('丢失提及')
-        if b['recommended'] is False and r['recommended'] is True:
-            ev.append('新推荐')
-        if b['recommended'] is True and r['recommended'] is False:
-            ev.append('丢失推荐')
-        if not b['cited'] and r['cited']:
-            ev.append('新被引用')
+    for k, (b, r) in zip(pairs, rows):
+        events = []
+        for field, gain, loss in (('mentioned', '新提及', '丢失提及'),
+                                  ('recommended', '新推荐', '丢失推荐'),
+                                  ('cited', '新被引用', '丢失引用')):
+            if b[field] is False and r[field] is True:
+                events.append(gain)
+            if b[field] is True and r[field] is False:
+                events.append(loss)
         if b['accuracy'] != r['accuracy'] and '未知' not in (b['accuracy'], r['accuracy']):
-            ev.append(f"描述 {b['accuracy']}→{r['accuracy']}")
-        if ev:
-            changes.append({'questionId': k[0], 'platform': k[1], 'method': k[2], 'changes': ev})
-    unmatched_base = [list(k) for k in bv if k not in rv]
-    result = {'pairs': len(pairs), 'metrics': metrics, 'changes': changes,
-              'notRetested': unmatched_base, 'warnings': warnings,
-              'note': '只比较同题同平台同方式都有效的记录；AI 回答有波动，单题单次变化不算结论'}
+            events.append(f"描述 {b['accuracy']}→{r['accuracy']}")
+        if events:
+            changes.append({'questionId': k[0], 'platform': k[1], 'method': k[2], 'mode': k[3],
+                            'region': k[4], 'sampleId': k[-1], 'scope': b['scope'], 'changes': events})
+    conditions = [dict(zip(evidence.CONDITIONS + ('scope',), k), pairs=len(group), metrics=paired_metrics(group))
+                  for k, group in strata.items()]
+    result = {'pairs': len(pairs), 'metrics': metrics, 'byScope': groups, 'changes': changes,
+              'byCondition': conditions,
+              'notRetested': unmatched, 'newSamples': added, 'warnings': warnings,
+              'note': '每项指标只比双方可判定的同口径记录。AI 回答有波动，单题单次变化不算结论'}
     if content is not None:
-        per = []
-        all_r = [flags(c, bn, bd) | {'platform': c.get('platform')} for c in rv.values()]
-        for item in content:
-            u = norm(item.get('url'))
-            plats = sorted({x['platform'] for x in all_r if u and any(u in c or c in u for c in x['cites'] if c)})
-            if len(plats) >= 3:
-                s = 5
-            elif len(plats) == 2:
-                s = 4
-            elif len(plats) == 1:
-                s = 3
-            elif item.get('indexed') is True:
-                s = 2
-            elif item.get('indexed') is False:
-                s = 1
-            else:
-                s = '未被引用，待查收录（2 或 1）'
-            per.append({'title': item.get('title'), 'url': item.get('url'), 'citedBy': plats, 'score': s})
-        result['contentScores'] = per
+        current = [r for k, r in rv.items() if k[0] in rq] if same_brand else []
+        result['contentScores'] = [score_content(item, current) for item in content]
     return result
 
 
@@ -139,10 +165,14 @@ def to_md(r):
     out = [f"可比较记录对：{r['pairs']}", '', '| 指标 | 基线 | 复测 |', '|---|---|---|']
     for k, v in r['metrics'].items():
         out.append(f"| {k} | {v['基线']} | {v['复测']} |")
+    for group, items in r['byScope'].items():
+        for label, values in items.items():
+            if values['可比较对数']:
+                out.append(f"| {group} · {label} | {values['基线']} | {values['复测']} |")
     if r['changes']:
         out += ['', '| 题 | 平台｜方式 | 变化 |', '|---|---|---|']
         for c in r['changes']:
-            out.append(f"| {c['questionId']} | {c['platform']}｜{c['method']} | {'、'.join(c['changes'])} |")
+            out.append(f"| {c['questionId']} | {c['platform']}｜{c['method']} {c['mode']} {c['region']} {c['sampleId'] or ''} | {'、'.join(c['changes'])} |")
     if r.get('contentScores'):
         out += ['', '| 内容 | 引用平台 | 评分 |', '|---|---|---|']
         for c in r['contentScores']:
