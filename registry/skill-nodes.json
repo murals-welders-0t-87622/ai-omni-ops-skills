@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.23.0",
-  "generatedFrom": "六级导航 v2.23.0。品牌视觉知识库、设计参考、真实预览与表现复盘。",
+  "version": "2.24.0",
+  "generatedFrom": "六级导航 v2.24.0。短视频双封面制作、复核与发布承接。",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
@@ -42,9 +42,9 @@
       "title": "品牌全域增长统筹",
       "type": "技能",
       "path": "brand-omni-growth-expert/SKILL.md",
-      "version": "2.23.0",
+      "version": "2.24.0",
       "summary": "品牌经营委托的统一入口。用户提出任何与品牌增长、内容、获客、投放、达人、销售、私域、电商有关的事，或说“继续”“按今天的选题做”这类没点名技能的话时，先用它判断该由哪个技能、从哪个环节接手，并负责交接和验收。它自己不做专业工作。",
-      "sha256": "94ae39b1dca3989e860627e14527d2a54c6675dc99b62b0e88bca6aacfb506ec"
+      "sha256": "8ee43a3e54ef2177c89052577d8306b53b2cd57863515217bd25ed4f3324033d"
     },
     {
       "id": "brand-omni-growth-expert/00-统筹",
@@ -196,9 +196,9 @@
       "title": "抖音／视频号运营",
       "type": "技能",
       "path": "douyin-operations/SKILL.md",
-      "version": "2.23.0",
+      "version": "2.24.0",
       "summary": "抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。",
-      "sha256": "785cce7fb4dcb8d7bd792a7c9ff84ab016f928df007679a030bd31a8bfe78f13"
+      "sha256": "5faa8c7235071740dd71dc83731ad853c099d8c79be1976677d6d40f71497489"
     },
     {
       "id": "douyin-operations/00-统筹",
@@ -1032,9 +1032,9 @@
       "title": "封面图",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创作包/封面/封面图.md",
-      "version": "2.22.0",
+      "version": "2.24.0",
       "summary": "封面是缩略图工程：200px 与信息流测试、十二版式、文字、人物、配色、A/B、平台安全区和十二项终检，按品牌 AI 图片生成。",
-      "sha256": "45688da2ac3adebf2b1a7efbe6e4957b7839f95a2ea2fe0b573b569223a3d1c6"
+      "sha256": "c2253051626feb4a8f40d7e5c5c150f7961a0c38cd0538bee5f4017c30128e2d"
     },
     {
       "id": "douyin-operations/03-创作/创作包/检查",
@@ -1637,9 +1637,9 @@
       "title": "画布建项与创作调度",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/画布建项与调度/creative-production-router/正文.md",
-      "version": "2.18.3",
+      "version": "2.24.0",
       "summary": "按脚本、目标和素材选择设计、商品视频、品牌剧情、数字人、图解或动态视频制作；不替代内容战略。",
-      "sha256": "042df444ee2fe81660f45708bed804f4704f97c17f33d30a4eb06c7878e547aa"
+      "sha256": "b846c53d76eb429554fe28262e14ef6140123fcdbc0a1c6d0316c48d3ef5b2ad"
     },
     {
       "id": "douyin-operations/03-创作/科普讲解",
@@ -1978,9 +1978,9 @@
       "title": "发布承接环节",
       "type": "环节",
       "path": "douyin-operations/references/04-发布承接/目录.md",
-      "version": "2.13.0",
+      "version": "2.24.0",
       "summary": "成片确认后进入这一环节：草稿、公开发布、客户咨询、成交是四个不同结果。视频可自动上传抖音、视频号、小红书、快手、B站、百家号、微博、知乎视频、大鱼号、支付宝生活号、虎扑，停在各自最后一步由人点，视频用抖音权限。",
-      "sha256": "8e260929eacc1241c8e2a7af8499cc29eddecfecd5394f35197d65e0f767d730"
+      "sha256": "0129793a85920f28eecbdd7d863a8e1fbb7284803170712d132a6f1d7f05b06c"
     },
     {
       "id": "douyin-operations/04-发布承接/通用方法",
@@ -2000,9 +2000,9 @@
       "title": "草稿、授权发布与归档",
       "type": "主工艺",
       "path": "douyin-operations/references/04-发布承接/content-distribution/正文.md",
-      "version": "2.3.1",
+      "version": "2.24.0",
       "summary": "多平台草稿、封面标题适配、授权发布、回执和数据归档；制作完成不自动公开。",
-      "sha256": "98687dfe72ca22c7d865fc0f2cf9354667fb911ca9baacef715e3dc37e068cd0"
+      "sha256": "91a20ea209e683f07a301cdbe92f51eb28c2d293fd7c82999a70af797ec1ca19"
     },
     {
       "id": "douyin-operations/05-数据复盘",
@@ -2154,9 +2154,9 @@
       "title": "内容任务成片规格",
       "type": "环节",
       "path": "douyin-operations/references/03-创作/内容任务成片规格.md",
-      "version": "2.22.0",
+      "version": "2.24.0",
       "summary": "五类内容（需求、流量、专业、案例、转化）各自的开头、结构、案例、画面和承接，让成片一眼看出是哪一类；案例典型性、承接合规、短视频画面规格和两道闸门（成片自检含：成片在画布、作品挂日历、封面与发布标题正文齐全）。和各工艺正文冲突时以它为准。",
-      "sha256": "f8d17d3be94e89b1d567eb6e186cdeb9b6423959e2f549bc6cebc49fa273f970"
+      "sha256": "3ace465f27c42af4a7b49ad9f20d5c760f2c18a8bda281d34d95cc844ad2b3b1"
     },
     {
       "id": "douyin-operations/content-task-film-spec/通用方法",
@@ -6444,9 +6444,9 @@
       "title": "视觉总监",
       "type": "环节",
       "path": "brand-omni-growth-expert/references/visual-art-direction.md",
-      "version": "2.23.0",
+      "version": "2.24.0",
       "summary": "视觉总监：先查品牌视觉知识库和同用途参考，实稿复核并局部修正，凭作品实绩和画面双重证据收录。",
-      "sha256": "a4783a3e3b5ee0e519097e38ea46f12d3f09a4560f3467f7c1a3303bb018ce5c"
+      "sha256": "8e736ff786036f56f6c9144e10aff5074cbae82f6e67364f71c9b8c3d6bb46fa"
     },
     {
       "id": "brand-omni-growth-expert/visual-motion-review",

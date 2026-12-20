@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "policy": "来源是证据和方法，不是授权；文档核查、代码验证、真实渲染和业务验收分开。",
   "sources": [
     {
@@ -5838,6 +5838,27 @@
       "adoptions": [
         "skills/brand-omni-growth-expert/references/visual-taste-reference.md",
         "skills/brand-omni-growth-expert/references/visual-art-direction.md"
+      ]
+    },
+    {
+      "id": "video-cover-pair-20261220",
+      "kind": "runtime-observation",
+      "title": "短视频封面画幅与发布准备",
+      "readAt": "2026-12-20",
+      "coverage": "保持主竖图，另做独立 4:3 横图，分位置复核。仅说明中台交付流程，第三方账号入口以实际界面为准。",
+      "distribution": "仅自写通用方法，不含品牌资料、作品或账号信息。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/brand-omni-growth-expert/SKILL.md",
+        "skills/douyin-operations/SKILL.md",
+        "skills/brand-omni-growth-expert/references/visual-art-direction.md",
+        "skills/douyin-operations/references/03-创作/创作包/封面/封面图.md",
+        "skills/douyin-operations/references/03-创作/创作包/封面/参考/07-平台规格与安全区.md",
+        "skills/douyin-operations/references/03-创作/内容任务成片规格.md",
+        "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/正文.md",
+        "skills/douyin-operations/references/03-创作/画布建项与调度/creative-production-router/references/short-video-cover-design.md",
+        "skills/douyin-operations/references/04-发布承接/目录.md",
+        "skills/douyin-operations/references/04-发布承接/content-distribution/正文.md"
       ]
     }
   ]
