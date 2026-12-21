@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.26.0",
-  "generatedFrom": "六级导航 v2.26.0。选题库开头、策划取舍、分段实证与复盘。",
+  "version": "2.27.0",
+  "generatedFrom": "六级导航 v2.27.0。GEO 成文比读、实操核对与逐篇全平台推送准备。",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
@@ -3870,9 +3870,9 @@
       "title": "GEO 获客",
       "type": "技能",
       "path": "geo-growth-operations/SKILL.md",
-      "version": "2.25.0",
-      "summary": "GEO 获客与 AI 搜索优化。处理品牌诊断、自然发现与点名认知、竞品对标、引用与口碑监测、问题词库、知识库、十四章方案、七日营销日历、同题多渠道写稿、投放准备和复测。用户问“AI 为什么不推荐我们”“谁在引用这篇文章”“本周掉了多少”“把这篇改成 GEO 稿”时使用。",
-      "sha256": "6cbf37c6892a0e5e477b81f43632322d4a12b9e97897572ccbaf030fb06be494"
+      "version": "2.27.0",
+      "summary": "GEO 诊断、问题、知识、方案日历、公众号水准成文和自动推送全平台核对、复盘监测。",
+      "sha256": "73a06ac99def8501e7bab854f13fdc117bbdba30613778e40f0fde53dc04d972"
     },
     {
       "id": "geo-growth-operations/00-统筹",
@@ -3958,9 +3958,9 @@
       "title": "中台工具现行清单",
       "type": "方法资料",
       "path": "geo-growth-operations/references/00-统筹/中台工具现行清单.md",
-      "version": "2.16.1",
-      "summary": "GEO 看板存取；1.0.94 的 GEO 工具（get_geo_growth_loop、get_geo_calendar_inputs、get_geo_marketing_calendar、save_geo_marketing_calendar、update_geo_marketing_calendar_item、get_geo_knowledge_base、save_geo_knowledge_document、get_geo_weekly_budget）与日历条目字段、硬规则、旧版本安装时的处理；上游复用工具；媒大大媒体库与投放记录（无下单工具）；generate_brand_copy 与配图；品牌资料与知识库；自有渠道发布；本板块没有的工具。",
-      "sha256": "4f817cd9a6ec9eb39bb222e83e082d211b1f549c5c5616e653034e0159da03c8"
+      "version": "2.27.0",
+      "summary": "GEO 业务工具与使用边界，按作品实时取得平台、账号和逐站回执。",
+      "sha256": "2b33806b497dcd51a8adee3b9c2b903d804aefe6fad6ec67c345df6475fe941c"
     },
     {
       "id": "geo-growth-operations/00-统筹/来源与采用说明",
@@ -3969,9 +3969,9 @@
       "title": "来源与采用说明",
       "type": "方法资料",
       "path": "geo-growth-operations/references/00-统筹/来源与采用说明.md",
-      "version": "2.25.0",
-      "summary": "既有来源与四套参考技能的实际核读范围、版本、采纳、限制和独立实现。",
-      "sha256": "bba2d19344e997b41fab04f76a563a9b56e5c5f3e0fb9cc2f5067da886fa5780"
+      "version": "2.27.0",
+      "summary": "GEO 与公众号写法的取舍、来源边界及未验证事项。",
+      "sha256": "e68c3ea4e338b3c7481213215b496d4d2bd52a535678ac2c79eddee2ac2e710c"
     },
     {
       "id": "geo-growth-operations/01-诊断",
@@ -4266,9 +4266,9 @@
       "title": "GEO 优化方案主工艺",
       "type": "主工艺",
       "path": "geo-growth-operations/references/04-优化方案/优化方案/GEO优化方案主工艺.md",
-      "version": "2.14.0",
-      "summary": "十四章：方案总表与资料读取、目标与效果三层与预算、第一性原理链与标准答案、基线（分平台、信源）、问题策略（攻坚值守观察放弃）、平台策略、信源与渠道策略、知识库与实体一致性、内容策略、官网与名录、七日节奏与四周排布、第三方候选与每周预算、每周循环与 ROI 归因、风险待确认与授权；开工先读表；发现到行动表；路线图；五轮生成；十二个脱离实际的信号。",
-      "sha256": "c4594c6650ebd9f38c481503e6c703e4b2f9684651a31dd423ab32182bd6d128"
+      "version": "2.27.0",
+      "summary": "十四章优化方案，区分内容主攻方向与实际分发范围。",
+      "sha256": "22fff3f21f13adb80ee5400a9d3955fc9cfb56c2231eeb75e8714fbeb4d228ae"
     },
     {
       "id": "geo-growth-operations/04-优化方案/优化方案/内容集群与排期",
@@ -4343,9 +4343,9 @@
       "title": "GEO 写作规则",
       "type": "主工艺",
       "path": "geo-growth-operations/references/05-内容生产/共用写作规范/GEO写作规则.md",
-      "version": "2.25.0",
-      "summary": "读取日历和知识库，核查事实与适用范围。同题分渠道生成，用核准句校验数字，检查重复表达，修正后存待审。",
-      "sha256": "cde554b5e544631f5af383e39c28f0dee3032d98b2356df8eff9e04869351d31"
+      "version": "2.27.0",
+      "summary": "按公众号工艺找读者决定、查证、演示和反例。五处原句比读，核对可摘录答案与公开版本。",
+      "sha256": "a3245ac3364fe48ceda68d0e6effad8efd9184e131ecd82acecdd59f7b8c9bc9"
     },
     {
       "id": "geo-growth-operations/05-内容生产/共用写作规范/高引结构拆解与平台适配",
@@ -4365,9 +4365,9 @@
       "title": "文章格式骨架",
       "type": "方法资料",
       "path": "geo-growth-operations/references/05-内容生产/共用写作规范/文章格式骨架.md",
-      "version": "2.11.0",
-      "summary": "问答型、避坑指南、操作指南、方案对比、数据型、观点型、案例集、经验分享八种骨架；对比规则；知乎与公众号平台模板；格式与结构化数据对应。",
-      "sha256": "366028e712456522a5ab2a1687bfeaa961cd9a40b5e04edfc17783a39a08f551"
+      "version": "2.27.0",
+      "summary": "八种可选结构与渠道示例。按证据和读者问题选择，条件写入正文。",
+      "sha256": "7097b3159ae837cbe30c4313ec6ba81f01e473d6d9089b2ef8324a10862211b0"
     },
     {
       "id": "geo-growth-operations/05-内容生产/共用写作规范/违禁词与去AI味",
@@ -4376,9 +4376,9 @@
       "title": "违禁词与去 AI 味",
       "type": "方法资料",
       "path": "geo-growth-operations/references/05-内容生产/共用写作规范/违禁词与去AI味.md",
-      "version": "2.11.0",
-      "summary": "广告法与平台违禁词及替换、推广敏感表述、软文暴露句式、元提示泄漏、营销空话；去 AI 味五类特征、技巧与自检；可信度段落模板；数据来源标注写法。",
-      "sha256": "c52fbcdd888c416ec9db42fd7b8998b6f91a6e0743baab9341d6c378c81eb551"
+      "version": "2.27.0",
+      "summary": "检查违禁、空话、经验真实性和内外标记。朗读核验节奏，在材料旁写清局限。",
+      "sha256": "5a1481db8e25071bee80da4f690d1132e5209302aaaca503f31fba62930ff84f"
     },
     {
       "id": "geo-growth-operations/05-内容生产/自媒体内容",
@@ -4398,9 +4398,9 @@
       "title": "自媒体 GEO 稿件",
       "type": "主工艺",
       "path": "geo-growth-operations/references/05-内容生产/自媒体内容/自媒体GEO稿件.md",
-      "version": "2.19.0",
-      "summary": "读 GEO 日历条目、查重、核账号与授权；按主攻平台选渠道；图文与长文两种形态，视频交抖音板块；写作要点（原样放标准答案片段）与联系方式规则；简报、系统生成、检查脚本审读、批量顺序；配图；存“自媒体内容”栏目（自动进作品·长文章）并交公众号、小红书等板块发布，回填链接。",
-      "sha256": "3c349dfc28eca44c031d678c7fe27d31a20daf489fe588d17d32a7ff87925d9a"
+      "version": "2.27.0",
+      "summary": "从日历到成文、图证与比读。公开正文分离内部审稿记录，逐篇交全部可用平台。",
+      "sha256": "ad2da09280456f6935f722ca44ee050cd735a6a42362173d139c0f2bc6e5ce0a"
     },
     {
       "id": "geo-growth-operations/05-内容生产/第三方媒体内容",
@@ -4453,9 +4453,9 @@
       "title": "投放与发布环节",
       "type": "环节",
       "path": "geo-growth-operations/references/06-投放与发布/目录.md",
-      "version": "2.14.0",
-      "summary": "第三方媒体经媒大大投放：媒体与报价在 GEO 日历预先排好、对照每周预算，下单由用户在页面逐单确认，智能体不下单；自有账号与官网发布逐次授权；发布后回填日历；发布、收录、被 AI 引用分开记录。",
-      "sha256": "d674ebf2ed2877891f25ef0dc3f72792e402f99a92779bed2c75ecff660bddc0"
+      "version": "2.27.0",
+      "summary": "自有渠道每篇扫描所有可用平台、授权后按账号准备。第三方媒体逐单确认，官网单独审核。",
+      "sha256": "24944952d13e2d3ecda98666a41e8bcb579f622843eb7ed2b091dd367dae76dd"
     },
     {
       "id": "geo-growth-operations/06-投放与发布/第三方媒体投放",
@@ -4497,9 +4497,9 @@
       "title": "自有账号与官网发布",
       "type": "主工艺",
       "path": "geo-growth-operations/references/06-投放与发布/自有渠道发布/自有账号与官网发布.md",
-      "version": "2.14.0",
-      "summary": "发布铁律：只发审定版、先预演、逐次授权、同一内容同一通道、结果未知先查；公众号、知乎文章、大鱼号文章、雪球、小红书与图文平台、各视频平台、官方的交接方式（1.0.93 起按形式自动上传、停在发布前）；分发工具通用规则；官网上线；发布回执。",
-      "sha256": "0a8bc1a00d4ba2c114e117734f6cd72d4c16a69864a25cecd7f38a826b392fcb"
+      "version": "2.27.0",
+      "summary": "自动推送 GEO 文章时逐篇全平台预检、明确身份、确认范围、读回原单。只准备到编辑器，另核公开状态。",
+      "sha256": "e7646daccc69fa6aabd4958364209c722838ca9dcc944bdbe1a0b53aec687176"
     },
     {
       "id": "geo-growth-operations/07-复盘与监测",

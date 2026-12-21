@@ -4,16 +4,16 @@
 检查一篇 Markdown 或纯文本稿件，输出阻断项和提醒项（JSON），有阻断项时退出码为 1。
 
 阻断项：元提示泄漏；违禁词与软文暴露句式；攻击竞品用词；联系方式与外链（自媒体、第三方一律不放；
-官网只允许官网域名和 --allow-domain 里经确认的引用来源）；自媒体与第三方的问题类稿件标题或开头（第 2 个小标题之前）出现品牌词；
-缺“哪些情况适合／不适合”小节；自媒体与第三方稿件里带结构化数据脚本。
-提醒项：营销空话、短句占比、超长句、关键词密度与位置、可信度信号、常见问题答案长度、官网缺结构化数据、
+官网只允许官网域名和 --allow-domain 里经确认的引用来源）；自媒体与第三方的问题类稿件标题出现品牌词；
+空稿、内部审稿标记或所提供的审读依据缺失；自媒体与第三方稿件里带结构化数据脚本。
+提醒项：营销空话、超长句、明显重复用词、可信度信号、常见问题答案长度、官网缺结构化数据、
 单独使用的品牌缩写。
 
 用法:
   python content_check.py 稿件.md --line selfmedia|thirdparty|website
       [--brand-terms 品牌名,简称] [--keywords 核心问法1,核心问法2] [--official-domain example.com]
       [--allow-domain 来源域名,...] [--forbidden-standalone 缩写] [--brand-page]
-      [--facts 本次核准事实句.json] [--compare-with 另一载体稿.md]
+      [--review 五处审读原句.json] [--facts 本次核准事实句.json] [--compare-with 另一载体稿.md]
 
 --facts：逐句核对常见数字和单位。未提供时仅提醒。具体口径与局限见 GEO写作规则.md。
 --brand-page：官网的品牌页（关于我们、产品页、品牌辨识问答），不做“标题与前 300 字不放品牌词”检查。
@@ -100,7 +100,40 @@ def review_text(body, facts, previous, blocking, warnings):
             'unmatchedLines': sorted(missing), 'repeatedLines': sorted(repeated)}
 
 
-def check(text, line, brand_terms, keywords, official, allow, standalone, brand_page, *, facts=None, previous=None):
+def editorial_review(body, review, blocking, warnings):
+    """核对审读所指的原句，不以匹配代替质量判断。"""
+    parts = body.strip().split('\n', 1)
+    content = parts[1].strip() if len(parts) == 2 else ''
+    if not content or not re.sub(r'(?m)^#{1,6}\s.*$|[\s\W_]', '', content):
+        blocking.append('缺可读的文章正文')
+    if re.search(r'图文待审|[（(【]待审[】)）]|[·｜|]\s*待审|_V\d+\b|^\s*(?:问题编号|检查结果|生成编号|配图来源清单)\s*[:：]', body, re.M | re.I):
+        blocking.append('内部审稿或制作标记进入公开稿，请分离标题、正文与内部备注')
+    if re.search(r'待补充|待填|待核实|此处插入|这里插图', content):
+        warnings.append('检查未填占位和空表，读者练习要有填好的示范')
+    if review is None:
+        warnings.append('未做五处原句比读，只能作为文字初筛')
+        return {'provided': False, 'matched': []}
+    matched, used = [], set()
+    for key, label in [('opening','读者处境'), ('answer','可摘录答案'), ('evidence','判断依据'),
+                       ('action','可用动作或判断'), ('boundary','例外或未知')]:
+        item = review.get(key) if isinstance(review, dict) else None
+        quote = item.get('quote') if isinstance(item, dict) else None
+        why = item.get('why') if isinstance(item, dict) else None
+        if not isinstance(quote, str) or not quote.strip() or not isinstance(why, str) or not why.strip():
+            blocking.append(f'{label}缺原句或审读理由')
+            continue
+        quote = quote.strip()
+        if quote not in content or (key == 'opening' and content.find(quote) > 250):
+            blocking.append(f'{label}未在当前正文对应位置找到，请重新比读')
+        elif quote in used or why.strip() in ('通过', '待补', '合格', '无', '同上', quote):
+            blocking.append(f'{label}重复摘录或没有具体审读理由')
+        else:
+            matched.append(key)
+            used.add(quote)
+    return {'provided': True, 'matched': matched}
+
+
+def check(text, line, brand_terms, keywords, official, allow, standalone, brand_page, *, facts=None, previous=None, review=None):
     blocking, warnings = [], []
     lines = text.splitlines()
     title = next((l.lstrip('# ').strip() for l in lines if l.strip()), '')
@@ -147,15 +180,10 @@ def check(text, line, brand_terms, keywords, official, allow, standalone, brand_
         hit = [t for t in terms if t in title]
         if hit:
             blocking.append(f'标题含品牌词 {hit}：问题类稿件标题用客户问法')
-        h2 = [m.start() for m in re.finditer(r'^##\s', body, re.M)]
-        head = body[:h2[1]] if len(h2) >= 2 else re.sub(r'^#.*$', '', body, count=1, flags=re.M)[:300]
-        hit = [t for t in terms if t in re.sub(r'^#\s.*$', '', head, count=1, flags=re.M)]
-        if hit:
-            blocking.append(f'开头（第 2 个小标题之前）出现品牌词 {hit}：前 300 字只谈问题，品牌放到第 2～3 个小标题之后')
-    if not re.search(r'#{2,4}\s*.*(适合|适用)', body):
-        blocking.append('缺“哪些情况适合”小节')
-    if not re.search(r'#{2,4}\s*.*(不适合|不适用|需要谨慎|可能不)', body):
-        blocking.append('缺“哪些情况不适合”小节')
+        intro = next((p.strip() for p in body.strip().splitlines()[1:] if p.strip() and not p.startswith('#')), '')
+        if any(t in intro for t in terms):
+            warnings.append('开头即出现品牌，核对是否已先回答读者的问题')
+    editorial = editorial_review(body, review, blocking, warnings)
     if line != 'website' and re.search(r'<script|application/ld\+json', text):
         blocking.append('自媒体与第三方稿件带了结构化数据脚本：平台会删除，去掉')
     if line == 'website' and not re.search(r'application/ld\+json|SCHEMA_START', text):
@@ -166,8 +194,6 @@ def check(text, line, brand_terms, keywords, official, allow, standalone, brand_
     short = sum(1 for s in sents if len(s) <= 15)
     long_ = [s for s in sents if len(s) > 40]
     ratio = short / len(sents) if sents else 0
-    if sents and ratio < 0.25:
-        warnings.append(f'短句（≤15 字）占比 {ratio:.0%}，建议约三成')
     if long_:
         warnings.append(f'{len(long_)} 句超过 40 字，例：“{long_[0][:30]}……”')
     buzz = [w for w in BUZZ if w in body]
@@ -181,21 +207,14 @@ def check(text, line, brand_terms, keywords, official, allow, standalone, brand_
         n = body.count(k)
         d = n * len(k) / total * 100 if total else 0
         density[k] = {'count': n, 'density': round(d, 2)}
-        if n == 0:
-            warnings.append(f'核心问法“{k}”没有出现')
-        elif d > 3.5:
+        if d > 3.5 and n > 2:
             warnings.append(f'“{k}”密度 {d:.1f}%，偏高，读起来别扭就减')
-    if keywords and keywords[0] and keywords[0] not in title:
-        warnings.append(f'标题不含核心问法“{keywords[0]}”')
-    if keywords and keywords[0] and keywords[0] not in re.sub(r'^#.*$', '', body, count=1, flags=re.M)[:150]:
-        warnings.append('首段约 100 字内没有核心问法')
-
     # 可信度信号
     if not re.search(r'作者|署名|文\s*[|｜/]|撰文', body):
         warnings.append('看不到署名')
     if not re.search(r'来源|出处|数据来自|据.{0,10}(统计|记录)', body):
         warnings.append('看不到数据或事实出处')
-    if not re.search(r'需要说明|局限|不适用|边界', body):
+    if not re.search(r'需要说明|局限|不适用|边界|如果|除非|不能|前提|仍需|只有|尚未|无法|否则|不一定', body):
         warnings.append('看不到局限说明')
 
     # 常见问题答案长度
@@ -207,8 +226,6 @@ def check(text, line, brand_terms, keywords, official, allow, standalone, brand_
         bad = [n for n in bad if n and not 50 <= n <= 200]
         if bad:
             warnings.append(f'常见问题有 {len(bad)} 条答案不在 50～200 字（放进结构化数据时压到 50～160 字）')
-    else:
-        warnings.append('没有常见问题小节')
 
     if standalone:
         for m in re.finditer(re.escape(standalone), body):
@@ -218,7 +235,7 @@ def check(text, line, brand_terms, keywords, official, allow, standalone, brand_
                 break
 
     evidence = review_text(text, facts, previous, blocking, warnings)
-    return {'passed': not blocking, 'evidence': evidence, 'line': line, 'title': title, 'blocking': blocking, 'warnings': warnings,
+    return {'passed': not blocking, 'editorial': editorial, 'evidence': evidence, 'line': line, 'title': title, 'blocking': blocking, 'warnings': warnings,
             'stats': {'chars': total, 'sentences': len(sents), 'shortRatio': round(ratio, 2), 'keywords': density}}
 
 
@@ -232,9 +249,13 @@ def main():
     ap.add_argument('--allow-domain', default='')
     ap.add_argument('--forbidden-standalone', default='')
     ap.add_argument('--brand-page', action='store_true')
+    ap.add_argument('--review', type=Path, help='五处审读原句及判断 JSON')
     ap.add_argument('--facts', type=Path, help='本次可公开的核准事实句 JSON 数组')
     ap.add_argument('--compare-with', type=Path, help='另一个载体的稿件，用于发现重复段落')
     a = ap.parse_args()
+    review = json.loads(a.review.read_text(encoding='utf-8-sig')) if a.review else None
+    if a.review and not isinstance(review, dict):
+        ap.error('五处原句需为 JSON 对象')
     facts = json.loads(a.facts.read_text(encoding='utf-8-sig')) if a.facts else None
     if a.facts and not isinstance(facts, list):
         ap.error('核对表需为 JSON 数组')
@@ -242,7 +263,7 @@ def main():
     text = Path(a.file).read_text(encoding='utf-8')
     split = lambda s: [x.strip() for x in s.split(',') if x.strip()]
     r = check(text, a.line, split(a.brand_terms), split(a.keywords), a.official_domain.strip(),
-              split(a.allow_domain), a.forbidden_standalone.strip(), a.brand_page, facts=facts, previous=previous)
+              split(a.allow_domain), a.forbidden_standalone.strip(), a.brand_page, facts=facts, previous=previous, review=review)
     sys.stdout.reconfigure(encoding='utf-8')
     print(json.dumps(r, ensure_ascii=False, indent=2))
     return 0 if r['passed'] else 1

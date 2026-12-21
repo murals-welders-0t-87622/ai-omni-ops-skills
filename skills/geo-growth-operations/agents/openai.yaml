@@ -1,6 +1,6 @@
 interface:
   display_name: "GEO获客"
-  short_description: "诊断 AI 是否主动推荐品牌，核对引用与竞品，按事实分渠道写稿，复测变化并安排下一周。"
+  short_description: "诊断 AI 是否主动推荐品牌，核对引用与竞品，按公众号标准成文，逐篇预检全部可用平台并复测。"
   default_prompt: "使用 $geo-growth-operations 完成本品牌当前委托，读取已有上下文并保存可继续的结果。"
 policy:
   allow_implicit_invocation: true

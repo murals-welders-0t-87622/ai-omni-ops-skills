@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "policy": "来源是证据和方法，不是授权；文档核查、代码验证、真实渲染和业务验收分开。",
   "sources": [
     {
@@ -5951,6 +5951,23 @@
         "skills/brand-topic-library/references/爆款筛选与痛点匹配.md",
         "skills/brand-topic-library/references/选题卡.md",
         "skills/brand-topic-library/scripts/check_topic_plan.py"
+      ]
+    },
+    {
+      "id": "geo-editorial-distribution-20261222",
+      "kind": "runtime-observation",
+      "title": "公众号成文工艺与逐篇渠道核对",
+      "readAt": "2026-12-22",
+      "coverage": "核读公众号与 GEO 写作工艺、两类成稿、分账号发布工具和只读预检。采用证据、反例、可照做的成品和动态渠道核查，拒绝账号人设移植、机械版式与默认公开发布。未做付费生成、真实投稿与收录验证。",
+      "distribution": "只提供通用工艺和虚构练习，不含原稿、品牌和账号。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/geo-growth-operations/SKILL.md",
+        "skills/geo-growth-operations/references/05-内容生产/共用写作规范/GEO写作规则.md",
+        "skills/geo-growth-operations/references/05-内容生产/共用写作规范/scripts/content_check.py",
+        "skills/geo-growth-operations/references/05-内容生产/自媒体内容/自媒体GEO稿件.md",
+        "skills/geo-growth-operations/references/06-投放与发布/自有渠道发布/自有账号与官网发布.md",
+        "skills/geo-growth-operations/references/06-投放与发布/自有渠道发布/scripts/article_plan.py"
       ]
     }
   ]

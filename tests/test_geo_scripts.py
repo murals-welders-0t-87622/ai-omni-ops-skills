@@ -240,7 +240,95 @@ GOOD = """# 生日蛋糕怎么订：3 个容易忽略的细节
 """
 
 
+planner = load('06-投放与发布/自有渠道发布/scripts/article_plan.py', 'article_plan')
+
+
+def sample(work='w', count=3):
+    return {'workId':work, 'view':{
+        'source':{'kind':'article', 'revision':'r', 'title':'顾客该找谁', 'body':'<p>查签收单。</p>'},
+        'catalog':[{'platform':str(k), 'trial':k > 0} for k in range(count+1)],
+        'accounts':[{'id':'a'+str(k), 'platform':str(k), 'loginCheck':'on_submit'} for k in range(count)],
+        'history':[]}}
+
+
+class PlatformPlanTest(unittest.TestCase):
+    def test_per_article_not_first_channel(self):
+        rows = [sample('first'), sample('second')]
+        rows[0]['view']['history'] = [{'platform':'0', 'status':'confirm'}]
+        out = planner.plan(rows)
+        self.assertEqual([len(x['previews'][0]['targets']) for x in out], [2,3])
+        self.assertEqual(out[0]['coverage'][0]['state'], 'check_history')
+        self.assertEqual(out[1]['coverage'][-1]['state'], 'unbound')
+        self.assertNotIn('body', str(out))
+
+    def test_selection_is_per_platform(self):
+        row = sample()
+        row['view']['accounts'].append({'platform':'0', 'id':'other'})
+        self.assertEqual(planner.plan_article(row)['coverage'][0]['state'],'choose_account')
+        row['selected'] = {'0':['other']}
+        self.assertEqual(planner.plan_article(row)['previews'][0]['targets'][0],{'id':'other'})
+        row['selected'] = {'0':['other','a0']}
+        self.assertEqual(len(planner.plan_article(row)['previews'][0]['targets']),4)
+        row['selected'] = {'1':['other']}
+        with self.assertRaises(ValueError):
+            planner.plan_article(row)
+
+    def test_brand_choice_is_not_an_order_or_a_fallback(self):
+        row = dict(sample(), brandId='b')
+        row['view']['accounts'].append({'platform':'0', 'id':'other', 'created':'now'})
+        policy = {'brandId':'b', 'accounts':{'0':{'id':'other','created':'now'}}}
+        self.assertEqual(planner.plan([row],policy)[0]['previews'][0]['targets'][0],{'id':'other'})
+        row['view']['accounts'][-1]['created']='later'
+        self.assertEqual(planner.plan([row],policy)[0]['coverage'][0]['state'],'check_binding')
+        row['view']['accounts'].pop()
+        self.assertEqual(len(planner.plan([row],policy)[0]['previews'][0]['targets']),2)
+        row['brandId']='foreign'
+        with self.assertRaises(ValueError):
+            planner.plan([row],policy)
+
+    def test_batch_and_protected_receipts(self):
+        row = sample(count=82)
+        self.assertEqual([len(x['targets']) for x in planner.plan_article(row)['previews']], [40,40,2])
+        for status in ('manual','pending','draft','review','unknown','failed','not_sent','preflight_failed'):
+            row = sample()
+            row['view']['history'] = [{'platform':'0', 'status':status}]
+            row['sentPlatforms']=['1']
+            row['view']['accounts'][2]['loginCheck']='required'
+            self.assertEqual(len(planner.plan_article(row)['previews']), int(status in ('not_sent','preflight_failed')))
+
+    def test_malformed_and_unreviewed(self):
+        row = sample()
+        row['view']['source']['body']='<header>图文待审</header><p>公开部分</p>'
+        self.assertFalse(planner.plan_article(row)['previews'])
+        with self.assertRaises(ValueError):
+            planner.plan([row,row])
+        row['view']['history']=[{'platform':'0','workId':'foreign'}]
+        with self.assertRaises(ValueError):
+            planner.plan_article(row)
+
+
 class ContentCheckTest(unittest.TestCase):
+    def test_plain_narrative_without_required_headings(self):
+        phrases = ['收件人说没拿到包裹。','先核对楼栋。','配送记录和地址不一致。','请配送员确认交接点。','如果只写前台，就不能认定送错。']
+        review = {k:{'quote':q, 'why':'对应读者的判断依据'+k} for k,q in zip(
+            ['opening','answer','evidence','action','boundary'],phrases)}
+        def check():
+            return cc.check('# 包裹到哪了\n'+''.join(phrases),'selfmedia',[],[],'',[],'',False,review=review)
+        result = check()
+        self.assertTrue(result['passed'],result)
+        self.assertEqual(len(result['editorial']['matched']),5)
+        self.assertFalse(any('常见问题' in w for w in result['warnings']))
+        review['action']['quote'] = '另一个版本的做法'
+        self.assertFalse(check()['passed'])
+        review['action'] = review['answer']
+        self.assertFalse(check()['passed'])
+        del review['answer']
+        self.assertFalse(check()['passed'])
+
+    def test_internal_tags_never_ship(self):
+        for text in ['# 包裹到哪了','标题 · 图文待审\n正文','标题_V01（待审）\n正文','标题\n正文\n生成编号：示例']:
+            self.assertFalse(cc.check(text,'selfmedia',[],[],'',[],'',False)['passed'])
+
     def test_good_selfmedia_passes(self):
         r = cc.check(GOOD, 'selfmedia', ['甲烘焙'], ['生日蛋糕'], '', [], '', False)
         self.assertTrue(r['passed'], r['blocking'])
