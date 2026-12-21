@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.25.0",
-  "generatedFrom": "六级导航 v2.25.0。GEO 自然与点名分组、证据审稿、同条件复测和异常处理。",
+  "version": "2.26.0",
+  "generatedFrom": "六级导航 v2.26.0。选题库开头、策划取舍、分段实证与复盘。",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
@@ -6312,9 +6312,9 @@
       "title": "选题库",
       "type": "技能",
       "path": "brand-topic-library/SKILL.md",
-      "version": "2.21.1",
-      "summary": "客户需求报告之后的一环：从已跑出结果且对得上本品牌客户痛点的爆款里定选题卡（标题、封面、结构、关键文案、素材、平台版本），经营者定题后营销日历直接取用，每周复盘迭代。",
-      "sha256": "fefc6072fd24a062b637fe8c49a2acc6ab02e74aa5722c84e4637fd1dda83940"
+      "version": "2.26.0",
+      "summary": "面向同类客户的不同处境拆开头，从同一素材选择可兑现的角度。核对分段表上的做法、证据与对标，再交经营者定题。",
+      "sha256": "10151af1a64f840cc761c335da52953082e7dec77b98a9d5a6bdab776c3fd79b"
     },
     {
       "id": "brand-topic-library/00-选题库",
@@ -6323,9 +6323,9 @@
       "title": "选题库环节",
       "type": "环节",
       "path": "brand-topic-library/references/导航/brand-topic-library__00-选题库.md",
-      "version": "2.20.0",
-      "summary": "从爆款到选题卡、定题、日历取用和每周复盘。",
-      "sha256": "fc8218d529464568632d852579be249ff8df8489d15ce04c1e37d67795f19712"
+      "version": "2.26.0",
+      "summary": "从客户需求与有效作品，到可执行的选题策划、逐段证明、经营者定题与复盘。",
+      "sha256": "f683a8461bb28efd706070f674a10f9712d029368a5d4470a7ee6a8a14621070"
     },
     {
       "id": "nav-topic-methods",
@@ -6334,9 +6334,9 @@
       "title": "选题库方法",
       "type": "分类",
       "path": "brand-topic-library/references/导航/nav-topic-methods.md",
-      "version": "2.21.0",
-      "summary": "爆款筛选、标题封面三层分析、爆款拆解、选题卡、定题与日历取用、每周复盘、来源说明。",
-      "sha256": "f3483cb89777d751bc10911f2267b262e4d98d12b7aa34af9a7bff5d470ca306"
+      "version": "2.26.0",
+      "summary": "核对目标客户、还原原作策划、比较本品牌切口、分段实证与可拍性，再按证据复盘。",
+      "sha256": "e3ab124e0f9df32cbea3da73254350ac078b169f46a464c766bff4a1a46b1a9d"
     },
     {
       "id": "brand-topic-library/爆款筛选与痛点匹配",
@@ -6345,9 +6345,9 @@
       "title": "爆款筛选与痛点匹配",
       "type": "方法资料",
       "path": "brand-topic-library/references/爆款筛选与痛点匹配.md",
-      "version": "2.20.0",
-      "summary": "2.20.0 新增。从采集数据按门槛找出真正的爆款（点赞相对中位、绝对量、收藏转发比、低粉爆款、小众需求信号），避开陷阱，用三个问题只留下对得上本品牌客户痛点、我们有解决方案的作品，形成爆款 × 痛点匹配表。",
-      "sha256": "7afc2d243187807393fd15d9d4d5d5f7c40ecfa66268bd968e06549b83f4c11e"
+      "version": "2.26.0",
+      "summary": "保留数据门槛，找出目标客户不同处境下的共同任务、具体损失和不适用人群。",
+      "sha256": "1dbfaa85f933572c62c55c00be1645ca8d0e2c353c4ecf209ef4932956eccca6"
     },
     {
       "id": "brand-topic-library/标题与封面三层分析",
@@ -6356,9 +6356,9 @@
       "title": "标题与封面三层分析",
       "type": "方法资料",
       "path": "brand-topic-library/references/标题与封面三层分析.md",
-      "version": "2.20.0",
-      "summary": "2.20.0 新增。作品标题和封面标题按三层看：关键词布局（具体、可搜的有效关键词，泛词不算）、击中痛点（谁、卡在哪、用原话）、激发情绪；每层 0–2 分，至少两层 2 分且无 0 分才交；附经营者给的爆款与原稿对照。",
-      "sha256": "fa28e8c7dcca54e2875cd707a89f34a32fd2fba892e76cf7c39ba81843e77756"
+      "version": "2.26.0",
+      "summary": "标题与封面分别打分，原作与本品牌均核对开场承诺、依据和正文的实际兑现位置。",
+      "sha256": "0fb14ef0cdbbb1e4f147dcd1aa6026b7712265bb46d96b3cb728938b010034bb"
     },
     {
       "id": "brand-topic-library/爆款拆解",
@@ -6367,9 +6367,9 @@
       "title": "爆款拆解",
       "type": "方法资料",
       "path": "brand-topic-library/references/爆款拆解.md",
-      "version": "2.21.0",
-      "summary": "2.20.0 新增，2.21.0 起完整拆解须先存原作、抽帧、读声音时间线、看过画面，并存入带采集编号的爆款拆解与 32 维作品拆解。初筛与完整拆解两种深度；先看整体意图、推进、节奏和各表达元素的作用，再按口播和论证单元分段写时间线；按角色把主讲人、产品、证据、冲突换成本品牌；写清借什么不借什么，填进选题卡。",
-      "sha256": "a241f9b4e0e74662a3e5ee1fe075e155e908912f8cd4e7ee8aa8e0e9411cfae1"
+      "version": "2.26.0",
+      "summary": "从开头识别人群、矛盾和独特价值，反推素材选择与兑现。区分作品、片中案例与推断，按形式拆时间线。文案研究不替代完整视听检查。",
+      "sha256": "192043d0caa9ccf37c5a6dcd7bcd074c875bf702bd1c1426e80d3e2bc0d233c5"
     },
     {
       "id": "brand-topic-library/选题卡",
@@ -6378,9 +6378,9 @@
       "title": "选题卡",
       "type": "方法资料",
       "path": "brand-topic-library/references/选题卡.md",
-      "version": "2.21.1",
-      "summary": "2.20.0 新增。选题库的基本单位：身份与状态、为谁解决什么、对标证据、内容任务、主标题与备选及三层得分、封面标题、分段结构、关键文案、呈现与工艺、素材、承接、平台版本、合规、预期与复盘；证据分 E1–E3。",
-      "sha256": "0249f56cef3c6326587b3a723736791d0ae46507f9c34525b7afcc3557e42d04"
+      "version": "2.26.0",
+      "summary": "选题取舍、受众、分段方案与证据，核对实际读回的四列，经营者定题后按平台取用。",
+      "sha256": "2443efae6867c311d52f81b8e66719c0ecdebe34081dd5960942fc67826f07c9"
     },
     {
       "id": "brand-topic-library/定题与日历取用",
@@ -6400,9 +6400,9 @@
       "title": "每周复盘与选题迭代",
       "type": "方法资料",
       "path": "brand-topic-library/references/每周复盘与选题迭代.md",
-      "version": "2.21.0",
-      "summary": "2.20.0 新增。每周把本品牌作品的真实数据写回选题卡，对照近 4 周中位改证据分，找新题，并把坐实或落空的痛点回写客户需求报告下一期。",
-      "sha256": "1b7c9175b8b15bbd2cb1258de0ec632c925dcb8046c8e132514a5557e319db33"
+      "version": "2.26.0",
+      "summary": "分别核对停留、目标受众、内容兑现和后续行动，再按原口径校准与复用。",
+      "sha256": "d3d4ce04c0618c6fd0495ad278a0ee02c7bedca5b56f310b2d0c6b8351cad1b7"
     },
     {
       "id": "brand-topic-library/来源与采用说明",
@@ -6411,9 +6411,9 @@
       "title": "来源与采用说明",
       "type": "方法资料",
       "path": "brand-topic-library/references/来源与采用说明.md",
-      "version": "2.21.0",
-      "summary": "2.20.0 新增。经营者的选题与标题方法；开源视频项目的拆解思路（只借方法、用本库语言重写，附许可说明）；本库已有的复刻、爆款证据、对标拆解方法；未验证项。",
-      "sha256": "2a3b0696eeee386c5cc43f189b5944777e828c52a37e5c28495ec514ec649528"
+      "version": "2.26.0",
+      "summary": "整理原作策划、拆解和证据的采用范围，保留来源边界及未验证事项。",
+      "sha256": "bd1e89766adb22176343145a686b9eeffebce7c7277b6c7a05867f59ec9fccf9"
     },
     {
       "id": "brand-topic-library/内容框架与痛点映射",
@@ -6422,9 +6422,9 @@
       "title": "内容框架与痛点映射",
       "type": "方法资料",
       "path": "brand-topic-library/references/内容框架与痛点映射.md",
-      "version": "2.21.0",
-      "summary": "2.21.0 新增。选题库的最终目的：每段标角色（钩子、痛点共鸣、需求、原因、解决方案、演示/证据、承接），逐段对上客户痛点、需求、本品牌差异化解决方案和产品、证据素材、借自的爆款段落；中台无结构化字段时的固定写法。",
-      "sha256": "a13a9298fa0cafb557c7ebd7cba72115178cd1d2b7a11c1932543b27c0c25caf"
+      "version": "2.26.0",
+      "summary": "同一素材比较讲法。逐段写观众疑问、具体动作、可见结果、证据位置及对标改法，含四列示例和缺证处理。",
+      "sha256": "84790b9da0cd645ec2bbf7e8ac2c50a959f2c5fcac36539bb09f5bed4e004552"
     },
     {
       "id": "brand-topic-library/发布数据预测",

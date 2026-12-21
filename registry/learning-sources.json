@@ -5930,6 +5930,28 @@
         "skills/geo-growth-operations/references/00-统筹/scripts/geo_evidence.py",
         "skills/geo-growth-operations/references/01-诊断/AI可见度诊断/scripts/visibility_metrics.py"
       ]
+    },
+    {
+      "id": "topic-planning-review-20261221",
+      "kind": "runtime-observation",
+      "title": "从目标客户共同处境到可执行的选题方案",
+      "readAt": "2026-12-21",
+      "coverage": "核读指定长口播的完整自动转写、表格反馈、当前分段字段与展示方式。提炼受众边界、素材角度比较、论证和逐段取证方法。只读文字，未做视听复刻，不以单例推断传播效果。",
+      "distribution": "仅独立编写的通用方法和虚构例子，不含原作、截图、品牌记录或识别信息。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/brand-topic-library/SKILL.md",
+        "skills/brand-topic-library/references/内容框架与痛点映射.md",
+        "skills/brand-topic-library/references/导航/brand-topic-library__00-选题库.md",
+        "skills/brand-topic-library/references/导航/nav-topic-methods.md",
+        "skills/brand-topic-library/references/来源与采用说明.md",
+        "skills/brand-topic-library/references/标题与封面三层分析.md",
+        "skills/brand-topic-library/references/每周复盘与选题迭代.md",
+        "skills/brand-topic-library/references/爆款拆解.md",
+        "skills/brand-topic-library/references/爆款筛选与痛点匹配.md",
+        "skills/brand-topic-library/references/选题卡.md",
+        "skills/brand-topic-library/scripts/check_topic_plan.py"
+      ]
     }
   ]
 }

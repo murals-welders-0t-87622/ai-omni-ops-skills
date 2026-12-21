@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2.25.0",
+  "version": "2.26.0",
   "repository": "https://github.com/murals-welders-0t-87622/ai-omni-ops-skills",
   "skills": [
     {
@@ -46,12 +46,12 @@
     {
       "id": "brand-topic-library",
       "path": "skills/brand-topic-library",
-      "version": "2.21.1",
+      "version": "2.26.0",
       "dependencies": [
         "brand-omni-growth-expert"
       ],
       "kind": "domain",
-      "description": "选题库：从中台采集数据里找出已经跑出结果、并且对得上本品牌客户痛点的真爆款，按关键词布局、痛点、情绪三层拆它的标题和封面，按逐镜或逐段拆它的内容结构，再结合本品牌的解决方案做成一张张选题卡（成品标题、封面标题、结构、关键文案、素材、承接），交经营者定题；营销日历直接取用已定的选题卡。用户说找选题、定选题、选题库、标题怎么写、爆款拆解、对标作品分析、下周做什么内容时使用。",
+      "description": "选题库：从中台采集数据里找出已经跑出结果、并且对得上本品牌客户痛点的真爆款，按关键词布局、痛点、情绪三层拆它的标题和封面，拆开头怎样击中目标客户的共同困境、素材为何从这个角度讲、各段怎样兑现，再结合本品牌的解决方案做成一张张选题卡（成品标题、封面标题、结构、关键文案、素材、承接），交经营者定题；营销日历直接取用已定的选题卡。用户说找选题、定选题、选题库、标题怎么写、爆款拆解、对标作品分析、下周做什么内容时使用。",
       "status": "packaged-not-business-accepted"
     },
     {
