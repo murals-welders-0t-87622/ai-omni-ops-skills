@@ -17,7 +17,7 @@ fixture = runpy.run_path(str(Path(__file__).with_name('test_topic_plan.py')))['f
 
 def synthetic():
     card = fixture()
-    card.update(hook=card['segments'][0]['says'],titles=[{'text':'空房验收还差哪一步？'}],
+    card.update(platformVersions=[dict(platform='douyin')],hook=card['segments'][0]['says'],titles=[{'text':'空房验收还差哪一步？'}],
                 cta='试两次再签字',coverTitle={'text':'门能正常打开吗？'})
     lines = ['空房验门，要带什么？','站着量缝看不见路上的阻挡。','铺上日常要用的东西。','再把它拿走重试一次。']
     stages = list(gate.ROUND_KEYS[1])
@@ -59,6 +59,40 @@ class TestTransfer(unittest.TestCase):
     def setUp(self):
         self.p=synthetic()
         self.src=self.p['sources'][0]
+
+    def test_no_platform_or_benchmark_is_not_original_mode(self):
+        for v in ([],[dict(platform="other")],[dict(platform="douyin")]*2):
+            self.p["item"]["platformVersions"]=v
+            self.assertTrue(gate.inspect(self.p,1))
+        self.p["item"]["platformVersions"]=[dict(platform="wechat",diff="把结论放在开头")]
+        self.p["sources"]=[]
+        self.assertTrue(gate.inspect(self.p,1))
+
+    def test_reference_can_reorder_select_and_change_length(self):
+        self.src["units"]=self.src["units"][2::-2]
+        self.src["lines"][1]["text"]="用于测试的原作细节"*15
+        for platform in ("wechat","geo","xiaohongshu"):
+            self.p["item"]["platformVersions"]=[dict(platform=platform,diff="把验收依据改成对照问答")]
+            report=records(self.p)
+            report[2]["checks"]["evidence"]["quote"]=self.p["draft"][2]["text"]
+            self.assertEqual(gate.assess(self.p,report,3),[])
+            self.assertEqual(len(gate.summary(self.p,report)["rounds"][1]["checks"]),2)
+        self.p["item"]["platformVersions"].append(dict(platform="douyin"))
+        self.assertTrue(gate.inspect(self.p,2))
+
+    def test_reference_must_have_two_applications_and_card(self):
+        self.p["item"]["platformVersions"]=[dict(platform="wechat",diff="https://example.invalid")]
+        self.assertTrue(gate.inspect(self.p,1))
+        self.p["item"]["platformVersions"][0]["diff"]="改用入住前后实测"
+        self.src["units"].pop(2)
+        self.assertIn("不同段落"," ".join(gate.inspect(self.p,2)))
+        self.p["stage"]="draft"
+        self.assertIn("已定选题卡"," ".join(gate.inspect(self.p,1)))
+        self.p["item"].update(id="sample",revision=2,status="APPROVED")
+        self.p["topicRef"]=dict(id="sample",revision=2,platform="wechat")
+        self.assertFalse(gate.inspect(self.p,1))
+        self.p["item"]["revision"]=3
+        self.assertTrue(gate.inspect(self.p,1))
 
     def test_normal(self):
         self.assertEqual(gate.assess(self.p,records(self.p),3),[])

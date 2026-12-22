@@ -30,6 +30,22 @@ def group(row, keys):
     return [text(row.get(k)) for k in keys]
 
 
+TARGETS = {"douyin", "xiaohongshu", "wechat", "geo"}
+
+
+def channels(item):
+    return [text(obj(v).get("platform")) for v in array(item.get("platformVersions"))]
+
+
+def round_keys(packet, step):
+    targets = channels(obj(packet.get("item")))
+    if packet.get("stage") in ("draft","finished"):
+        targets = [obj(packet.get("topicRef")).get("platform")]
+    if step == 2 and "douyin" not in targets:
+        return ("opening", "evidence")
+    return ROUND_KEYS[step-1]
+
+
 def card_key(item):
     """Stable across MCP input and readback. The server independently checks these fields."""
     parts = []
@@ -42,8 +58,12 @@ def card_key(item):
             parts[-1][0] = "演示证据"
         parts[-1].extend([str(int(ref["atSec"] * 1000)) if type(ref.get("atSec")) in (float,int) else "",
                           text(p.get("evidenceRef")), text(p.get("productId"))])
+    primary = next((text(obj(t).get("text")) for t in array(item.get("titles")) if obj(t).get("isPrimary")), "")
+    cover = text(obj(item.get("coverTitle")).get("text"))
+    versions = [[text(v.get("platform")), text(v.get("title")) or primary, text(v.get("coverTitle")) or cover,
+                 text(v.get("diff"))] for v in map(obj, array(item.get("platformVersions")))]
     return hash_of([group(item, ("hook", "cta", "solutionAngle")), text(obj(item.get("coverTitle")).get("text")),
-                    [text(obj(t).get("text")) for t in array(item.get("titles"))], parts])
+                    [text(obj(t).get("text")) for t in array(item.get("titles"))], parts, versions])
 
 
 def located(prefix, e, src):
@@ -125,6 +145,21 @@ def inspect(packet, step):
         if not ok:
             problems.append(message)
 
+    targets = channels(item)
+    imitate = "douyin" in targets
+    need(bool(targets) and set(targets) <= TARGETS and len(targets) == len(set(targets)), "缺目标板块或版本重复，禁止按无对标原创处理")
+    for v in map(obj, array(item.get("platformVersions"))):
+        if v.get("platform") != "douyin":
+            need(meaningful(v.get("diff")), "参考稿要写本平台具体应用，不能只给链接")
+    adapted = [words(obj(v).get("diff")) for v in array(item.get("platformVersions")) if obj(v).get("platform") != "douyin"]
+    need(len(set(adapted)) == len(adapted), "不同平台不能复用同一条应用说明")
+    if packet.get("stage") in ("draft","finished"):
+        ref = obj(packet.get("topicRef"))
+        need(text(ref.get("id")) and type(ref.get("revision")) is int and ref["revision"] > 0
+             and ref.get("platform") in targets and ref.get("id") == item.get("id")
+             and ref.get("revision") == item.get("revision") and item.get("status") in ("APPROVED","SCHEDULED","PUBLISHED","REVIEWED"),
+             "制作须回读本平台已定选题卡，绑定同一编号和修订")
+        imitate = ref.get("platform") == "douyin"
     need(bool(item.get("hook")) and bool(item.get("titles")) and bool(obj(item.get("coverTitle")).get("text")), "缺卡片标题、封面标题或开头")
     need(bool(main) and main in refs, "主对标未锁定或不在选题卡中")
     need(len(sources) == len(refs) and {text(s.get("recordId")) for s in sources} == refs, "对标遗漏、重复或来源不符")
@@ -163,15 +198,17 @@ def inspect(packet, step):
         units = list(map(obj, array(src.get("units"))))
         need(bool(units), label+"无逐段对照")
         need(len(units) <= 160, label+"单元过多，请按论证关系归组，保留逐句记录")
-        if primary and units:
+        covered, used = set(), {}
+        if primary and units and imitate:
             need(units[0].get("role") == "opening" and units[-1].get("role") == "ending",
                  label+"主作首尾未对应原片")
         for i, unit in enumerate(units, 1):
             note = label+f"第 {i} 段 · "
             left, right, part = (unit.get(k) for k in ("first", "last", "part"))
-            if type(left) is not int or type(right) is not int or not (left == cursor <= right <= len(lines)):
+            if type(left) is not int or type(right) is not int or not (1 <= left <= right <= len(lines)) or (imitate and left != cursor) or covered.intersection(range(left,right+1)):
                 problems.append(note+"原作有断段、重叠或越界")
                 continue
+            covered.update(range(left,right+1))
             cursor = right + 1
             need(meaningful(unit.get("purpose")), note+"缺段落作用")
             need(unit.get("role") not in ("opening", "turn", "evidence", "ending") or
@@ -190,13 +227,18 @@ def inspect(packet, step):
             quote = text(unit.get("quote"))
             need(bool(quote) and quote in actual, note+"对应原句不在指定成稿段落")
             need(all(meaningful(unit.get(k)) for k in ("keep", "replace", "proof")), note+"缺保留逻辑、替换内容或自有依据")
+            if primary and role in ("opening","evidence"):
+                used[role] = (part, words(quote))
             if primary:
-                need(part >= previous, note+"主线顺序倒置")
+                need(not imitate or part >= previous, note+"主线顺序倒置")
                 primary_parts.append(part)
             previous = part
-        need(cursor == len(lines)+1, label+"未覆盖原作结尾")
+        need(not imitate or cursor == len(lines)+1, label+"未覆盖原作结尾")
         need(previous > 0, label+"没有一处实际采用，移回观察素材")
-        if primary:
+        if primary and not imitate:
+            need(len(used)==2 and len({v[0] for v in used.values()})==2 and len({v[1] for v in used.values() if v[1]})==2,
+                 "参考稿须在不同段落举证读者切入与论据应用，两处都要能定位到实稿")
+        if primary and imitate:
             need(set(ROUND_KEYS[1]) <= roles, "主对标缺开头、转折、证据或结尾对应")
             need(len(set(primary_parts)) >= min(len(parts), 3) and bool(primary_parts)
                  and primary_parts[0] == 1 and primary_parts[-1] == len(drafts), "主线未贯穿自己的开头、推进和结尾")
@@ -209,9 +251,9 @@ def inspect(packet, step):
             if packet.get("stage") == "topic":
                 need(text(draft.get("text")) == text(part.get("says")) and text(draft.get("visual")) == text(part.get("visual")),
                      f"第 {i} 段试写与选题卡不一致")
-            need(i in primary_parts or meaningful(draft.get("addition")), f"第 {i} 段自有补充缺理由")
+            need(not imitate or i in primary_parts or meaningful(draft.get("addition")), f"第 {i} 段自有补充缺理由")
         contract = obj(packet.get("contract"))
-        for k in ("question", "claim", "turn", "ending", "difference"):
+        for k in (("question", "claim", "turn", "ending", "difference") if imitate else ("question", "claim", "difference")):
             need(meaningful(contract.get(k)), "缺本稿命题对照 "+k)
         if packet.get("stage") != "topic":
             need(meaningful(packet.get("readback")), "未核最终版本")
@@ -228,7 +270,7 @@ def inspect(packet, step):
             raw = words("".join(text(obj(x).get("text")) for x in array(src.get("lines"))))
             if raw and draft:
                 need(not any(draft[j:j+10] in raw for j in range(len(draft)-9)), "有连续十字符重合，需改写后复核")
-            if src.get("recordId") == main and src.get("kind") == "speech":
+            if imitate and src.get("recordId") == main and src.get("kind") == "speech":
                 need(lines_total and 4*lines_total <= len(draft)*5 <= 6*lines_total, "口播篇幅超出主对标的 80%–120%")
     return list(dict.fromkeys(problems))
 
@@ -240,7 +282,7 @@ def checklist(packet, step, record):
     checks = obj(record.get("checks"))
     if type(record.get("round")) is not int or record.get("round") != step or record.get("digest") != hash_of(packet) or record.get("decision") != "pass":
         errors.append("轮次、版本或结论不符")
-    for key in ROUND_KEYS[step-1]:
+    for key in round_keys(packet, step):
         entry = obj(checks.get(key))
         quote = text(entry.get("quote"))
         pool = src.get("lines") if step == 1 else packet.get("draft")
@@ -259,7 +301,7 @@ def assess(packet, records, step):
     for n in range(1,step+1):
         record = obj(records.get(n))
         errors.extend(f"复核 {n} · "+w for w in checklist(packet, n, record))
-        for key in ROUND_KEYS[n-1]:
+        for key in round_keys(packet, n):
             why = words(obj(obj(record.get("checks")).get(key)).get("why"))
             if why and why in reasons:
                 errors.append(f"复核 {n} · 重复使用检查说明")
@@ -271,6 +313,7 @@ def summary(packet, records):
     item, refs, main, sources = collect(packet)
     src = next(s for s in sources if s.get("recordId") == main)
     return {
+        "performance": src["metric"],
         "mainId": main, "cardKey": card_key(item), "digest": hash_of(packet),
         "sources": [{"recordId": s["recordId"], "kind": s["kind"],
                      "resultIds": array(s.get("resultIds")), "count": s["sourceCount"]} for s in sources],
@@ -279,7 +322,7 @@ def summary(packet, records):
         "moves": [{k: u[k] for k in ("first","last","part","role","quote","keep","replace","proof")} for u in src["units"]],
         "scores": [packet["scores"][key]["value"] for key in SCORES],
         "rounds": [{"round":n, "checks":[{"key":k, "why":records[n]["checks"][k]["why"]} for k in keys]}
-                   for n, keys in enumerate(ROUND_KEYS,1)]
+                   for n, keys in ((n,round_keys(packet,n)) for n in (1,2,3))]
     }
 
 

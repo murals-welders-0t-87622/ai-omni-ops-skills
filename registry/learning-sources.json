@@ -5986,6 +5986,50 @@
         "skills/brand-topic-library/scripts/check_transfer.py",
         "skills/douyin-operations/references/03-创作/创作包/文案/竞品视频文案仿写.md"
       ]
+    },
+    {
+      "id": "platform-benchmark-20261222",
+      "kind": "runtime-observation",
+      "title": "四板块选题与爆款拆解",
+      "readAt": "2026-12-22",
+      "coverage": "对照统筹、选题卡、视频仿写、笔记文案、公众号策划与写作、GEO 写作和高引参考。要求每个板块先读卡和原作，分别执行逐段仿写和可定位的参考。拒绝只有方向就写稿的旧路线。未验证发布表现。",
+      "distribution": "独立编写的通用方法和合成测试，品牌资料不入库。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/brand-omni-growth-expert/SKILL.md",
+        "skills/douyin-operations/SKILL.md",
+        "skills/douyin-operations/references/02-选题/目录.md",
+        "skills/douyin-operations/references/03-创作/创作包/目录.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案总则.md",
+        "skills/douyin-operations/references/03-创作/创作包/文案/竞品视频文案仿写.md",
+        "skills/xiaohongshu-operations/SKILL.md",
+        "skills/xiaohongshu-operations/references/02-选题/目录.md",
+        "skills/xiaohongshu-operations/references/03-创作/目录.md",
+        "skills/xiaohongshu-operations/references/03-创作/文案/笔记文案总则.md",
+        "skills/xiaohongshu-operations/references/03-创作/文案/笔记类型写法.md",
+        "skills/xiaohongshu-operations/references/03-创作/二创/爆文二创流程.md",
+        "skills/wechat-content-operations/SKILL.md",
+        "skills/wechat-content-operations/references/02-选题/目录.md",
+        "skills/wechat-content-operations/references/02-选题/工作流一：内容策划.md",
+        "skills/wechat-content-operations/references/03-创作/目录.md",
+        "skills/wechat-content-operations/references/03-创作/写作/目录.md",
+        "skills/wechat-content-operations/references/03-创作/写作/工作流二：文章创作与发布.md",
+        "skills/wechat-content-operations/references/03-创作/写作/中台内置提示词-文章撰写.md",
+        "skills/geo-growth-operations/SKILL.md",
+        "skills/geo-growth-operations/references/05-内容生产/目录.md",
+        "skills/geo-growth-operations/references/05-内容生产/共用写作规范/目录.md",
+        "skills/geo-growth-operations/references/05-内容生产/共用写作规范/GEO写作规则.md",
+        "skills/geo-growth-operations/references/05-内容生产/共用写作规范/高引结构拆解与平台适配.md",
+        "skills/geo-growth-operations/references/05-内容生产/自媒体内容/目录.md",
+        "skills/geo-growth-operations/references/05-内容生产/第三方媒体内容/目录.md",
+        "skills/geo-growth-operations/references/05-内容生产/品牌官网内容/目录.md",
+        "skills/brand-topic-library/SKILL.md",
+        "skills/brand-topic-library/references/爆款拆解.md",
+        "skills/brand-topic-library/references/选题卡.md",
+        "skills/brand-topic-library/references/定题与日历取用.md",
+        "skills/brand-topic-library/references/来源与采用说明.md",
+        "skills/brand-topic-library/scripts/check_transfer.py"
+      ]
     }
   ]
 }

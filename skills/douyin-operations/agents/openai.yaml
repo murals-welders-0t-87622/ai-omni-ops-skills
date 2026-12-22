@@ -1,6 +1,6 @@
 interface:
   display_name: "抖音／视频号运营"
   short_description: "抖音和视频号：从有效客资目标倒推每周条数，策略、选题与营销日历、创作包、各类视频制作、发布承接和每周复盘。"
-  default_prompt: "使用 $douyin-operations 完成本品牌当前委托，凡有对标都要把拆解落实到自有稿，含口播时并用竞品视频文案仿写，三轮复核不过就退改。"
+  default_prompt: "先查选题库与爆款拆解。抖音视频号须仿写，小红书、公众号和 GEO 须参考，禁止无依据原创。三轮核实后交稿。使用 $douyin-operations 完成本品牌当前委托，凡有对标都要把拆解落实到自有稿，含口播时并用竞品视频文案仿写，三轮复核不过就退改。"
 policy:
   allow_implicit_invocation: true
