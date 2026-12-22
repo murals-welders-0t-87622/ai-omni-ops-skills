@@ -17,7 +17,7 @@ fixture = runpy.run_path(str(Path(__file__).with_name('test_topic_plan.py')))['f
 
 def synthetic():
     card = fixture()
-    card.update(platformVersions=[dict(platform='douyin')],hook=card['segments'][0]['says'],titles=[{'text':'空房验收还差哪一步？'}],
+    card.update(evidenceScore='E2',platformVersions=[dict(platform='douyin')],hook=card['segments'][0]['says'],titles=[{'text':'空房验收还差哪一步？'}],
                 cta='试两次再签字',coverTitle={'text':'门能正常打开吗？'})
     lines = ['空房验门，要带什么？','站着量缝看不见路上的阻挡。','铺上日常要用的东西。','再把它拿走重试一次。']
     stages = list(gate.ROUND_KEYS[1])
@@ -34,7 +34,7 @@ def synthetic():
                              transcriptReadable=True,alignmentKnown=True),annotations=ann))
     src=dict(recordId='sample',kind='speech',sourceCount=4,durationMs=11500,tail='最后一帧为复验',
              question='静态量缝能否替代开门验证',claim='要带着实际铺垫复验',mechanism='把验收换到入住状态',
-             alternative='临近交房季',metric='收藏率与复验反馈',boundary='仅讨论同一户型的实测',
+             alternative='临近交房季',metric='样本采集时赞6100，超过同类对照的三倍',boundary='仅讨论同一户型的实测',
              lossIfRemoved='去掉复验无法排除地面问题',resultIds=['video-demo','text-demo'],profiles=profiles)
     src['lines'] = [dict(n=i+1,text=q,at=i*2500,job=stages[i],why='核实第%d个预期转折'%i,
                          link='对应门缝试验第%d步'%i) for i,q in enumerate(lines)]
@@ -93,6 +93,13 @@ class TestTransfer(unittest.TestCase):
         self.assertFalse(gate.inspect(self.p,1))
         self.p["item"]["revision"]=3
         self.assertTrue(gate.inspect(self.p,1))
+
+    def test_signal_is_not_a_benchmark(self):
+        self.p["item"]["evidenceScore"]="E1"
+        self.assertIn("研究线索"," ".join(gate.inspect(self.p,1)))
+        self.p["item"]["evidenceScore"]="E2"
+        self.src["metric"]="题材很热"
+        self.assertIn("实际表现"," ".join(gate.inspect(self.p,1)))
 
     def test_normal(self):
         self.assertEqual(gate.assess(self.p,records(self.p),3),[])

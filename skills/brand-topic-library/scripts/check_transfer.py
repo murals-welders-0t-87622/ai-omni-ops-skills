@@ -145,6 +145,7 @@ def inspect(packet, step):
         if not ok:
             problems.append(message)
 
+    need(item.get("evidenceScore") in ("E2","E3"), "缺真实爆款证据等级，研究线索不能进入创作")
     targets = channels(item)
     imitate = "douyin" in targets
     need(bool(targets) and set(targets) <= TARGETS and len(targets) == len(set(targets)), "缺目标板块或版本重复，禁止按无对标原创处理")
@@ -174,6 +175,7 @@ def inspect(packet, step):
         need(bool(array(src.get("resultIds"))) and all(text(x) for x in src["resultIds"]), label+"缺拆解结果编号或本地核对记录编号")
         for key in ("question", "claim", "mechanism", "lossIfRemoved", "alternative", "metric", "boundary"):
             need(meaningful(src.get(key)), label+"缺 "+key)
+        need(bool(re.search(r"[1-9]", words(src.get("metric")))), label+"爆款依据需有采集记录中的实际表现数值")
         lines = list(map(obj, array(src.get("lines"))))
         need(bool(lines) and type(src.get("sourceCount")) is int and len(lines) == src["sourceCount"], label+"原始条数与逐句/逐镜记录不符")
         prior, reasons = -1, set()

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.29.0",
-  "generatedFrom": "六级导航 v2.29.0。四板块先选题和拆解，视频仿写，笔记和文章实证参考。",
+  "version": "2.29.1",
+  "generatedFrom": "六级导航 v2.29.1。四板块全部核卡，取消测试题与旧排期例外。",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
@@ -6312,9 +6312,9 @@
       "title": "选题库",
       "type": "技能",
       "path": "brand-topic-library/SKILL.md",
-      "version": "2.29.0",
+      "version": "2.29.1",
       "summary": "从真实作品找出哪些机制值得借，逐段落到自有试写，三轮检查通过才交选题。",
-      "sha256": "0949f26fac0b4fa4dd12a4e74b257296a71935a6f6071458a7553dca97f8e7f7"
+      "sha256": "e43f7b84860edb4aa0507cf4150398c86573edc917ff92dc2065056045f095c9"
     },
     {
       "id": "brand-topic-library/00-选题库",
@@ -6378,9 +6378,9 @@
       "title": "选题卡",
       "type": "方法资料",
       "path": "brand-topic-library/references/选题卡.md",
-      "version": "2.29.0",
+      "version": "2.29.1",
       "summary": "保留四列，完整呈现本品牌主版与迁移依据。交付后分三次核对原作、逐段应用和独立阅读，任一失败重来。",
-      "sha256": "89665880c2189a3a12a5bb07202012f380140a74cc57cc6fde5fb7099448acbc"
+      "sha256": "05dea1cb2ff3a396df92471be70b16163d6a4149df484f001369115fd93cf8c7"
     },
     {
       "id": "brand-topic-library/定题与日历取用",
@@ -6389,9 +6389,9 @@
       "title": "定题与日历取用",
       "type": "方法资料",
       "path": "brand-topic-library/references/定题与日历取用.md",
-      "version": "2.29.0",
+      "version": "2.29.1",
       "summary": "2.20.0 新增。选题卡成批交经营者定题；营销日历只选卡、定时间平台、搬内容并记卡号；有卡号的条目制作以卡为准，确需调整写复核记录；发布后回到选题库。 有对标时逐段应用并三轮复核。",
-      "sha256": "87cc2d8c52c7fac8e380d82725c77cae8ee880bad64dfd74c8b76e56df273f68"
+      "sha256": "48b94cc588df8d162117d62427846c249a2f26411f5cdc0c9aa21479f2f170ff"
     },
     {
       "id": "brand-topic-library/每周复盘与选题迭代",
