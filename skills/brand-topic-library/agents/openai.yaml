@@ -1,6 +1,6 @@
 interface:
   display_name: "选题库"
-  short_description: "从目标客户共同困境拆开头与策划，把每段做法、证据和对标写进选题卡。"
-  default_prompt: "使用 $brand-topic-library 为当前品牌找真爆款，拆出开头对谁有用、素材怎样选角度、承诺在哪里兑现，再比较本品牌讲法，逐段写可执行方案和证据，交经营者定题。"
+  short_description: "找出目标客户停留和转发的原因，按主对标逐段试写，三轮核对不过就退改。"
+  default_prompt: "使用 $brand-topic-library 为当前品牌找真爆款，拆出开头对谁有用、素材怎样选角度、承诺在哪里兑现，再比较本品牌讲法，逐段写可执行方案和证据，交出完整试写，三轮复核都通过后再交经营者定题。"
 policy:
   allow_implicit_invocation: true

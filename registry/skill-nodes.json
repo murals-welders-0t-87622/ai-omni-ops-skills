@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "library": "品牌技能库",
-  "version": "2.27.0",
-  "generatedFrom": "六级导航 v2.27.0。GEO 成文比读、实操核对与逐篇全平台推送准备。",
+  "version": "2.28.0",
+  "generatedFrom": "六级导航 v2.28.0。主作拆解、完整自有试写与三轮退改。",
   "rule": "编号一经发布不再改变；改名、移动、合并时在对照表里写旧编号到新编号；找不到去处的品牌改动放进待归位，不删除。",
   "counts": {
     "一级": 1,
@@ -42,9 +42,9 @@
       "title": "品牌全域增长统筹",
       "type": "技能",
       "path": "brand-omni-growth-expert/SKILL.md",
-      "version": "2.24.0",
-      "summary": "品牌经营委托的统一入口。用户提出任何与品牌增长、内容、获客、投放、达人、销售、私域、电商有关的事，或说“继续”“按今天的选题做”这类没点名技能的话时，先用它判断该由哪个技能、从哪个环节接手，并负责交接和验收。它自己不做专业工作。",
-      "sha256": "8ee43a3e54ef2177c89052577d8306b53b2cd57863515217bd25ed4f3324033d"
+      "version": "2.28.0",
+      "summary": "品牌经营委托的统一入口。用户提出任何与品牌增长、内容、获客、投放、达人、销售、私域、电商有关的事，或说“继续”“按今天的选题做”这类没点名技能的话时，先用它判断该由哪个技能、从哪个环节接手，并负责交接和验收。它自己不做专业工作。 有对标时逐段应用并三轮复核。",
+      "sha256": "dcfb00602e0f4362a93feeef4019e9207f5607222b50a8ea84c20606942115db"
     },
     {
       "id": "brand-omni-growth-expert/00-统筹",
@@ -196,9 +196,9 @@
       "title": "抖音／视频号运营",
       "type": "技能",
       "path": "douyin-operations/SKILL.md",
-      "version": "2.24.0",
-      "summary": "抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。",
-      "sha256": "5faa8c7235071740dd71dc83731ad853c099d8c79be1976677d6d40f71497489"
+      "version": "2.28.0",
+      "summary": "抖音／视频号的完整运营流程：从有效客资目标倒推每周做多少条、做哪几类内容，接单、策略、选题与营销日历、创作包、制作方案、视频制作、发布承接、每周复盘，并把需求和内容沉淀成品牌资产。用户提到抖音或视频号的目标、策略、选题、脚本、做视频、发作品、看数据、复盘时使用；各类视频的具体工艺在本技能 references 内按环节读取。 有对标时逐段应用并三轮复核。",
+      "sha256": "09dc484fdce3cc47b2721a86b08730d72df75360407943d48e3e9f9fccb414d9"
     },
     {
       "id": "douyin-operations/00-统筹",
@@ -449,9 +449,9 @@
       "title": "选题环节",
       "type": "环节",
       "path": "douyin-operations/references/02-选题/目录.md",
-      "version": "2.20.0",
-      "summary": "这一环节把方案和日历变成一张张能直接开工的制作单：先定内容任务（流量、需求、专业、案例、转化），再在这一类下选呈现形式；选题先看爆款证据表，再看案例库和客户需求库，评论只作佐证；先打证据分（E≤1 不进日历）再七维评分，写进营销日历。",
-      "sha256": "439d9e59610a3ddcf11ef17314f6b157bbe1ad297701f1f0c51cb7659da5777b"
+      "version": "2.28.0",
+      "summary": "这一环节把方案和日历变成一张张能直接开工的制作单：先定内容任务（流量、需求、专业、案例、转化），再在这一类下选呈现形式；选题先看爆款证据表，再看案例库和客户需求库，评论只作佐证；先打证据分（E≤1 不进日历）再七维评分，写进营销日历。 有对标时逐段应用并三轮复核。",
+      "sha256": "7ca9f2de0559b0cc478a7d3640303f8df5af448da9560a192849d913f80e81d6"
     },
     {
       "id": "douyin-operations/02-选题/流量型",
@@ -581,9 +581,9 @@
       "title": "科普讲解",
       "type": "方法资料",
       "path": "douyin-operations/references/02-选题/专业型/科普讲解.md",
-      "version": "2.8.0",
-      "summary": "专业型 × 科普讲解：误区、对比、标准、算账，用图解和数据让“有方法”看得见；推荐工艺、信号、钩子、指标和交接字段。",
-      "sha256": "afd27caab6aca9a14b4cb6b70f67b279c245037cc8a0bb80470752070cf15e1f"
+      "version": "2.28.0",
+      "summary": "科普有对标也须先仿写，保留主问题、关键验证与结尾，再处理讲法。",
+      "sha256": "bcafb60c99dcb5a96ab0dc7f067bdec49dc4e9d28dfa40fe02ab2e84998520ca"
     },
     {
       "id": "douyin-operations/02-选题/专业型/数字人与动态视频",
@@ -768,9 +768,9 @@
       "title": "创作一：文案与封面",
       "type": "环节",
       "path": "douyin-operations/references/03-创作/创作包/目录.md",
-      "version": "2.8.0",
-      "summary": "选题确认后，先写文案和封面：四变量锁定、按内容任务起稿、三版自检，再出封面图，最后过违禁词与发布前检查。",
-      "sha256": "cce85e5c02c2e22a08e7d4bb11797f764411000c7daa1cba1fe97ed7ac61ffaf"
+      "version": "2.28.0",
+      "summary": "选题确认后，先写文案和封面：四变量锁定、按内容任务起稿、三版自检，再出封面图，最后过违禁词与发布前检查。 有对标时逐段应用并三轮复核。",
+      "sha256": "75e7dcd3461650e1ec6e80b95c62dd5d3138f1a47c12083c9149acfc7509b963"
     },
     {
       "id": "douyin-operations/03-创作/创作包/文案",
@@ -779,9 +779,9 @@
       "title": "文案",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__文案.md",
-      "version": "2.7.0",
-      "summary": "文案相关方法。",
-      "sha256": "b44b8042c7af005e9c3ba3558311f464b8b1f05743686284ce081f9c6182c90c"
+      "version": "2.28.0",
+      "summary": "文案相关方法。 有对标时逐段应用并三轮复核。",
+      "sha256": "e032338e050624379a52ffa1b14ed2aaae4b0caf5fc8dce8adc809309c6031da"
     },
     {
       "id": "douyin-operations/03-创作/创作包/copywriting-general",
@@ -790,9 +790,9 @@
       "title": "文案总则",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创作包/文案总则.md",
-      "version": "2.8.0",
-      "summary": "任何短视频文案动笔之前：四变量、按内容任务分流、定角度到自查五步、3–5 版候选逐版自检、1–3 版精修交付，挂共享文案参考库。",
-      "sha256": "670ff0e71f0991985d6ebdc143f0a37185fac14fa2c50f0e4c436748307ffdf7"
+      "version": "2.28.0",
+      "summary": "任何短视频文案动笔之前：四变量、按内容任务分流、定角度到自查五步、3–5 版候选逐版自检、1–3 版精修交付，挂共享文案参考库。 有对标时逐段应用并三轮复核。",
+      "sha256": "f334c154bad301fb193347cadb7051ca97363d91dba0b08294e82d349671b56f"
     },
     {
       "id": "douyin-operations/03-创作/创作包/task-copywriting",
@@ -856,9 +856,9 @@
       "title": "竞品视频文案仿写",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创作包/文案/竞品视频文案仿写.md",
-      "version": "2.20.0",
-      "summary": "视频复刻时把竞品爆款的口播和字幕改写成本品牌的：按公式库拆机制、替换映射、按原节奏重写，过抄袭、机制、事实和违禁词检查。",
-      "sha256": "48ff329b1596b3cbad80b4769e42b76aaf13c96927e83edc04d04c2837fc4907"
+      "version": "2.28.0",
+      "summary": "有口播或信息字幕的对标视频均执行，包含热点和科普。按真实原作成文并三轮反查。",
+      "sha256": "7bccc4190ed88f18e8a87e9fcded664eaf90975a8d62c6d4383f1a745655b936"
     },
     {
       "id": "douyin-operations/03-创作/创作包/drama-dialogue",
@@ -1043,9 +1043,9 @@
       "title": "检查",
       "type": "分类",
       "path": "brand-omni-growth-expert/references/导航/douyin-operations__03-创作__创作包__检查.md",
-      "version": "2.7.0",
-      "summary": "检查相关方法。",
-      "sha256": "365f42b0da8c79a9360bee51387feded424458fe940287e8fa32ee1c018aca31"
+      "version": "2.28.0",
+      "summary": "检查相关方法。 有对标时逐段应用并三轮复核。",
+      "sha256": "70a73fd32df9ab3577330005645cc2696d1a85bf7c8af7a6555780df68cd22b5"
     },
     {
       "id": "douyin-operations/03-创作/创作包/precheck",
@@ -1054,9 +1054,9 @@
       "title": "违禁词检查",
       "type": "主工艺",
       "path": "douyin-operations/references/03-创作/创作包/检查/违禁词检查.md",
-      "version": "2.7.0",
-      "summary": "发布前逐平台审七处：判定方法、通用/商业/行业/平台四层规则、保意修复、品牌自定规则、被罚复盘，配自建扫描脚本。",
-      "sha256": "74d1fa35b242d1157c784dd721295d660a6686e23f25f44d991c7ec4a16f3268"
+      "version": "2.28.0",
+      "summary": "发布前逐平台审七处：判定方法、通用/商业/行业/平台四层规则、保意修复、品牌自定规则、被罚复盘，配自建扫描脚本。 有对标时逐段应用并三轮复核。",
+      "sha256": "12d6a0bfb20e72c29b0aa0b68d6526fa20bdd1e6dca2959d1576d53f25ea360b"
     },
     {
       "id": "douyin-operations/03-创作/创作包/内容简报",
@@ -6312,9 +6312,9 @@
       "title": "选题库",
       "type": "技能",
       "path": "brand-topic-library/SKILL.md",
-      "version": "2.26.0",
-      "summary": "面向同类客户的不同处境拆开头，从同一素材选择可兑现的角度。核对分段表上的做法、证据与对标，再交经营者定题。",
-      "sha256": "10151af1a64f840cc761c335da52953082e7dec77b98a9d5a6bdab776c3fd79b"
+      "version": "2.28.0",
+      "summary": "从真实作品找出哪些机制值得借，逐段落到自有试写，三轮检查通过才交选题。",
+      "sha256": "6268f23e10ba8bd130dc5b60f424d786980cb11792b686f76ab9a9d5cc832a70"
     },
     {
       "id": "brand-topic-library/00-选题库",
@@ -6323,9 +6323,9 @@
       "title": "选题库环节",
       "type": "环节",
       "path": "brand-topic-library/references/导航/brand-topic-library__00-选题库.md",
-      "version": "2.26.0",
-      "summary": "从客户需求与有效作品，到可执行的选题策划、逐段证明、经营者定题与复盘。",
-      "sha256": "f683a8461bb28efd706070f674a10f9712d029368a5d4470a7ee6a8a14621070"
+      "version": "2.28.0",
+      "summary": "从客户需求与有效作品，到可执行的选题策划、逐段证明、经营者定题与复盘。 有对标时逐段应用并三轮复核。",
+      "sha256": "079bcc69db1ce77b97ece8e7d777b0a2de412b6530682e0286cca60f9e629020"
     },
     {
       "id": "nav-topic-methods",
@@ -6367,9 +6367,9 @@
       "title": "爆款拆解",
       "type": "方法资料",
       "path": "brand-topic-library/references/爆款拆解.md",
-      "version": "2.26.0",
-      "summary": "从开头识别人群、矛盾和独特价值，反推素材选择与兑现。区分作品、片中案例与推断，按形式拆时间线。文案研究不替代完整视听检查。",
-      "sha256": "192043d0caa9ccf37c5a6dcd7bcd074c875bf702bd1c1426e80d3e2bc0d233c5"
+      "version": "2.28.0",
+      "summary": "核原作、逐句与逐镜证据，解释观众预期变化、反事实和适用条件，举证怎样用到自己稿里。",
+      "sha256": "2e58301c688bf338aa130df7140c7fec23706de2bd1a6d2518f3fddfbffc0011"
     },
     {
       "id": "brand-topic-library/选题卡",
@@ -6378,9 +6378,9 @@
       "title": "选题卡",
       "type": "方法资料",
       "path": "brand-topic-library/references/选题卡.md",
-      "version": "2.26.0",
-      "summary": "选题取舍、受众、分段方案与证据，核对实际读回的四列，经营者定题后按平台取用。",
-      "sha256": "2443efae6867c311d52f81b8e66719c0ecdebe34081dd5960942fc67826f07c9"
+      "version": "2.28.0",
+      "summary": "保留四列，完整呈现本品牌主版与迁移依据。交付后分三次核对原作、逐段应用和独立阅读，任一失败重来。",
+      "sha256": "227fe57292a4a8813425f583a8928d999a767c3df34ffb907599769ea53af271"
     },
     {
       "id": "brand-topic-library/定题与日历取用",
@@ -6389,9 +6389,9 @@
       "title": "定题与日历取用",
       "type": "方法资料",
       "path": "brand-topic-library/references/定题与日历取用.md",
-      "version": "2.21.1",
-      "summary": "2.20.0 新增。选题卡成批交经营者定题；营销日历只选卡、定时间平台、搬内容并记卡号；有卡号的条目制作以卡为准，确需调整写复核记录；发布后回到选题库。",
-      "sha256": "51d136bfcdf44dcd419fa4e1ab3aa09344cce873467eb0877afd95d8862f5844"
+      "version": "2.28.0",
+      "summary": "2.20.0 新增。选题卡成批交经营者定题；营销日历只选卡、定时间平台、搬内容并记卡号；有卡号的条目制作以卡为准，确需调整写复核记录；发布后回到选题库。 有对标时逐段应用并三轮复核。",
+      "sha256": "9016a036a0bf4260de249834bf0eb6cc22eab506146b7dcf3a4d3e4925bd6d55"
     },
     {
       "id": "brand-topic-library/每周复盘与选题迭代",
@@ -6411,9 +6411,9 @@
       "title": "来源与采用说明",
       "type": "方法资料",
       "path": "brand-topic-library/references/来源与采用说明.md",
-      "version": "2.26.0",
-      "summary": "整理原作策划、拆解和证据的采用范围，保留来源边界及未验证事项。",
-      "sha256": "bd1e89766adb22176343145a686b9eeffebce7c7277b6c7a05867f59ec9fccf9"
+      "version": "2.28.0",
+      "summary": "整理原作策划、拆解和证据的采用范围，保留来源边界及未验证事项。 有对标时逐段应用并三轮复核。",
+      "sha256": "0f933f8a0c56adc24e45690f2e4c97c3974b134f3f03f91c2cbe00099a4e4e25"
     },
     {
       "id": "brand-topic-library/内容框架与痛点映射",
@@ -6422,9 +6422,9 @@
       "title": "内容框架与痛点映射",
       "type": "方法资料",
       "path": "brand-topic-library/references/内容框架与痛点映射.md",
-      "version": "2.26.0",
-      "summary": "同一素材比较讲法。逐段写观众疑问、具体动作、可见结果、证据位置及对标改法，含四列示例和缺证处理。",
-      "sha256": "84790b9da0cd645ec2bbf7e8ac2c50a959f2c5fcac36539bb09f5bed4e004552"
+      "version": "2.28.0",
+      "summary": "同一素材比较讲法。逐段写观众疑问、具体动作、可见结果、证据位置及对标改法，含四列示例和缺证处理。 有对标时逐段应用并三轮复核。",
+      "sha256": "102fb4e9e5c80be7d5e65e1b7021652170ec681b3857a3946e186fec1837b2e3"
     },
     {
       "id": "brand-topic-library/发布数据预测",

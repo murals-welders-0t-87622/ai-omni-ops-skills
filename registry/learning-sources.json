@@ -5969,6 +5969,23 @@
         "skills/geo-growth-operations/references/06-投放与发布/自有渠道发布/自有账号与官网发布.md",
         "skills/geo-growth-operations/references/06-投放与发布/自有渠道发布/scripts/article_plan.py"
       ]
+    },
+    {
+      "id": "topic-transfer-20261222",
+      "kind": "runtime-observation",
+      "title": "从对标拆解到自有稿回读",
+      "readAt": "2026-12-22",
+      "coverage": "对照实际拆解表、候选卡、补做的文字分析与本库的仿写、评分、定题方法。采用原意核对、反事实、实际稿件定位和三次验收，拒绝无依据的因果归纳和照搬表达。未验证发布效果。",
+      "distribution": "仅独立编写的通用方法和合成测试，原材料与品牌资料不入库。",
+      "status": "adopted",
+      "adoptions": [
+        "skills/brand-omni-growth-expert/SKILL.md",
+        "skills/brand-topic-library/SKILL.md",
+        "skills/brand-topic-library/references/爆款拆解.md",
+        "skills/brand-topic-library/references/选题卡.md",
+        "skills/brand-topic-library/scripts/check_transfer.py",
+        "skills/douyin-operations/references/03-创作/创作包/文案/竞品视频文案仿写.md"
+      ]
     }
   ]
 }

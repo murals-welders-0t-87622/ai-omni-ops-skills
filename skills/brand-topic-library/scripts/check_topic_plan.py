@@ -128,7 +128,7 @@ def main():
         return 2
     result = review(obj(data).get("item", data))
     print(json.dumps(result, ensure_ascii=False, indent=2))
-    print("仅检查表格，仍需对照原作、客户需求、事实与承诺。")
+    print("仅检查表格。即使无错也不能交付对标稿，须另跑 check_transfer.py 三轮并核对真实成稿。")
     return 1 if result["需修改"] else 3 if result["需核实"] else 0
 
 
